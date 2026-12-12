@@ -876,7 +876,7 @@
   const copyAmberBtn = document.getElementById('btn-copy-amber');
 
   const handleCopySummary = (btn: HTMLElement, code: string) => {
-    const summary = `[ALERTA DENGUE RD - TRIAJE CLÍNICO MISPAS]\nEstado: ${code}\nFiebre: ${selectedFeverDays || 'No especificada'} días continuos.\nFecha: ${new Date().toLocaleDateString('es-DO', { dateStyle: 'full' })}\nProtocolo oficial MISPAS: https://FrankBetances.github.io/proyectos/alerta-dengue#triaje`;
+    const summary = `[ALERTA DENGUE RD - TRIAJE CLÍNICO MISPAS]\nEstado: ${code}\nFiebre: ${selectedFeverDays || 'No especificada'} días continuos.\nFecha: ${new Date().toLocaleDateString('es-DO', { dateStyle: 'full' })}\nProtocolo oficial MISPAS: https://earlifyhealth.com/alerta-dengue#triaje`;
     navigator.clipboard.writeText(summary).then(() => {
       const originalText = btn.textContent;
       btn.textContent = "✓ Resumen copiado";

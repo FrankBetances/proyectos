@@ -12,34 +12,24 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
   ? import.meta.env.BASE_URL.slice(0, -1)
   : import.meta.env.BASE_URL;
 
-const pageTitle = "Valeria+ · Entiende su lenguaje, practica en casa. Lúa os acompaña";
-const pageDescription = "Aplicación educativa Android sin conexión y sin cuentas para madres, padres y cuidadores: forma en Academy y guía la práctica del lenguaje en casa entre consultas con el profesional.";
+const pageTitle = "Earlify Health · Consulta, aula, juego y hogar bajo un mismo criterio";
+const pageDescription = "Ecosistema pediátrico de audición y lenguaje diseñado por el Dr. Frank Betances: VIA+, Valeria+, Descubre con Lúa, Lúa y Construye con Lúa. Sin conexión y con el adulto siempre al mando.";
 
-const valeriaJsonLd = {
+const earlifyJsonLd = {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "SoftwareApplication",
-      "@id": "https://FrankBetances.github.io/proyectos/#software",
-      "name": "Valeria+",
-      "applicationCategory": "EducationalApplication",
-      "operatingSystem": "Android",
-      "downloadUrl": "https://play.google.com/store/apps/details?id=eu.futureforkids.valeria",
+      "@type": "Organization",
+      "@id": "https://earlifyhealth.com/#organization",
+      "name": "Earlify Health S.L.",
+      "url": "https://earlifyhealth.com/",
+      "logo": "https://earlifyhealth.com/assets/earlify-logo.png",
       "description": pageDescription,
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "EUR"
-      },
-      "author": {
+      "email": "frank.alberto.betances.reinoso@gmail.com",
+      "founder": {
         "@type": "Person",
         "name": "Dr. Frank Alberto Betances Reinoso",
-        "url": "https://FrankBetances.github.io/proyectos/cv"
-      },
-      "provider": {
-        "@type": "Organization",
-        "name": "Earlify Health S.L.",
-        "url": "https://FrankBetances.github.io/proyectos/earlify"
+        "url": "https://earlifyhealth.com/cv"
       }
     }
   ]
@@ -49,127 +39,113 @@ const valeriaJsonLd = {
 <Layout
   title={pageTitle}
   description={pageDescription}
-  image="https://FrankBetances.github.io/proyectos/assets/valeria-screen-bienvenida.png"
-  keywords="Valeria+, lenguaje infantil en casa, app educativa familias, logopedia, hipoacusia, implante coclear, TEA, dislexia, dislalias, Lúa, Earlify Health, Dr. Frank Betances"
-  jsonLd={valeriaJsonLd}
+  image="https://earlifyhealth.com/assets/earlify-logo.png"
+  keywords="Earlify Health, VIA+, Valeria+, Descubre con Lúa, Lúa, Construye con Lúa, audición infantil, lenguaje infantil, Business Factory Health&Care, Galicia, Dr. Frank Betances"
+  jsonLd={earlifyJsonLd}
 >
-  <Header activeTab="home" />
+  <Header activeTab="earlify" />
 
-  <main id="main-content" class="cl-page cl-theme-valeria">
+  <main id="main-content" class="cl-page cl-theme-earlify">
     <!-- PANTALLA 1: HERO -->
-    <section class="cl-screen cl-hero" aria-labelledby="valeria-title">
+    <section class="cl-screen cl-hero" aria-labelledby="earlify-title">
       <div class="container cl-hero-grid">
         <div>
           <div class="cl-brand-row">
             <img
-              src={`${baseUrl}/assets/valeria-logo.jpg`}
-              alt="Logotipo de Valeria+"
+              src={`${baseUrl}/assets/earlify-logo.png`}
+              alt="Logotipo de Earlify Health S.L."
               class="cl-brand-logo"
               decoding="async"
             />
-            <GaliciaOriginBadge label="Diseñado en Galicia" detail="Maker Faire Galicia 2026" variant="inline" />
+            <GaliciaOriginBadge label="Diseñado en Galicia" variant="inline" />
             <BfhcBadge />
           </div>
 
           <div class="cl-eyebrow">
             <span class="cl-eyebrow-dot" aria-hidden="true"></span>
-            <span>App educativa para familias · Android offline</span>
+            <span>Ecosistema de audición y lenguaje infantil</span>
           </div>
 
-          <h1 id="valeria-title" class="cl-title">
-            Entiende su lenguaje, practica en casa. <span class="cl-title-accent">Lúa os acompaña</span>
+          <h1 id="earlify-title" class="cl-title">
+            Un mismo criterio entre la consulta, <span class="cl-title-accent">el aula y tu casa</span>
           </h1>
 
           <p class="cl-lead">
-            Aplicación educativa para madres, padres y cuidadores que forma primero al adulto con <strong>Academy</strong> y facilita la práctica diaria guiada por el profesional.
-            Funciona <strong>sin conexión, sin cuentas y sin servidor</strong>.
+            Cinco herramientas coordinadas para acompañar la audición, el habla y el desarrollo infantil.
+            Funcionan <strong>sin conexión</strong> y mantienen siempre a la persona adulta al mando.
           </p>
 
           <p class="cl-axiom">
-            Valeria+ es una app educativa, no un dispositivo médico. El adulto guía y valida siempre.
+            Earlify ayuda a ordenar el criterio del profesional y acompaña a la familia. Nunca sustituye a ninguno de los dos.
           </p>
 
           <div class="cl-actions">
-            <a
-              href="https://play.google.com/store/apps/details?id=eu.futureforkids.valeria"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="cl-btn-primary"
-            >
-              Descargar en Google Play
-            </a>
-            <a href="#solucion-valeria" class="cl-btn-secondary">Qué incluye la app</a>
+            <a href="#probar-earlify" class="cl-btn-primary">Probar o solicitar piloto</a>
+            <a href="#solucion-earlify" class="cl-btn-secondary">Ver las 5 soluciones</a>
           </div>
 
           <div class="cl-meta-pills">
-            <span class="cl-pill">Sin servidor ni cuentas</span>
-            <span class="cl-pill">Cifrada en el móvil</span>
-            <span class="cl-pill">4 idiomas · 6 variedades de voz</span>
+            <span class="cl-pill">100% offline</span>
+            <span class="cl-pill">Sin cuentas ni servidor</span>
+            <span class="cl-pill">Cero pantallas para el menor</span>
+            <span class="cl-pill">Sello ITEMAS-ISCIII 2024</span>
           </div>
         </div>
 
         <div class="cl-hero-visual">
-          <div class="cl-phone-pair">
-            <div class="cl-phone-frame">
-              <img
-                src={`${baseUrl}/assets/valeria-screen-bienvenida.png`}
-                alt="Pantalla de bienvenida de Valeria+"
-                class="cl-phone-img"
-                fetchpriority="high"
-                decoding="async"
-              />
-            </div>
-            <div class="cl-phone-frame">
-              <img
-                src={`${baseUrl}/assets/valeria-screen-practica-mesa.jpg`}
-                alt="Pantalla de práctica guiada con consigna para el adulto en Valeria+"
-                class="cl-phone-img"
-                loading="lazy"
-                decoding="async"
-              />
-            </div>
+          <div class="cl-media-frame">
+            <img
+              src={`${baseUrl}/assets/earlify-hero-metaphor.jpg`}
+              alt="Continuidad entre consulta médica, escuela infantil y hogar en Earlify Health"
+              class="cl-media-img"
+              fetchpriority="high"
+              decoding="async"
+            />
           </div>
-          <span class="cl-media-caption">Capturas reales de Valeria+ en Android</span>
+          <span class="cl-media-caption">Consulta (VIA+) · Escuela (Descubre con Lúa) · Hogar (Valeria+) · Juego físico (Lúa y Construye)</span>
         </div>
       </div>
     </section>
 
     <!-- PANTALLA 2: EL PROBLEMA -->
-    <section class="cl-screen" aria-labelledby="valeria-problem">
+    <section class="cl-screen" aria-labelledby="earlify-problem">
       <div class="container">
         <div class="cl-head">
           <div class="cl-eyebrow">
             <span class="cl-eyebrow-dot" aria-hidden="true"></span>
             <span>El problema</span>
           </div>
-          <h2 id="valeria-problem" class="cl-h2">Entre consulta y consulta, las familias se quedan solas</h2>
+          <h2 id="earlify-problem" class="cl-h2">Entre consulta, colegio y casa el hilo se rompe</h2>
           <p class="cl-sub">
-            Querer ayudar en casa sin saber cómo hacerlo genera frustración tanto en los padres como en el niño.
+            El desarrollo del lenguaje ocurre cada día, pero los entornos donde crece el niño trabajan por separado.
           </p>
         </div>
 
         <div class="cl-grid-3">
           <article class="cl-card cl-card-problem">
-            <span class="cl-card-kicker">01 · Falta de guía</span>
-            <h3>Saber qué practicar sin improvisar</h3>
+            <span class="cl-card-kicker">01 · Fragmentación</span>
+            <h3>Treinta minutos de consulta y meses de espera</h3>
             <p>
-              Las pautas verbales al salir de logopedia o consulta ORL se diluyen con la rutina. Hace falta un orden sencillo para el día a día.
+              La familia sale de consulta con pautas en papel y vuelve a casa sin saber cómo convertirlas en juego diario.
+              La escuela infantil y el gabinete tampoco comparten lenguaje común.
             </p>
           </article>
 
           <article class="cl-card cl-card-problem">
-            <span class="cl-card-kicker">02 · Desconexión con el profesional</span>
-            <h3>Llegar a la revisión sin recordar la semana</h3>
+            <span class="cl-card-kicker">02 · Pantallas solitarias</span>
+            <h3>Apps diseñadas para distraer al niño</h3>
             <p>
-              Sin un registro claro de lo practicado ni un cuaderno de dudas, cuesta ajustar la frecuencia semanal o coordinarse con otros centros.
+              La mayoría de aplicaciones sientan al menor solo frente a la pantalla y miden clics.
+              El lenguaje nace al revés: mirando a un adulto, tocando objetos reales y conversando.
             </p>
           </article>
 
           <article class="cl-card cl-card-problem">
-            <span class="cl-card-kicker">03 · Exposición infantil</span>
-            <h3>Juegos con anuncios, cuentas y nube</h3>
+            <span class="cl-card-kicker">03 · Privacidad y caja negra</span>
+            <h3>Datos de menores en servidores externos</h3>
             <p>
-              Muchas apps captan la atención del niño en solitario y recogen datos personales. La práctica del lenguaje necesita a un adulto delante y privacidad real.
+              Muchas plataformas suben grabaciones de voz o informes clínicos a la nube y aplican modelos opacos.
+              En infancia y salud, esa exposición es inasumible.
             </p>
           </article>
         </div>
@@ -177,117 +153,107 @@ const valeriaJsonLd = {
     </section>
 
     <!-- PANTALLA 3: NUESTRA SOLUCIÓN -->
-    <section id="solucion-valeria" class="cl-screen" aria-labelledby="valeria-solution">
+    <section id="solucion-earlify" class="cl-screen" aria-labelledby="earlify-solution">
       <div class="container">
         <div class="cl-head">
           <div class="cl-eyebrow">
             <span class="cl-eyebrow-dot" aria-hidden="true"></span>
             <span>Nuestra solución</span>
           </div>
-          <h2 id="valeria-solution" class="cl-h2">Formación para el adulto, 10 bloques de práctica y seguimiento</h2>
+          <h2 id="earlify-solution" class="cl-h2">Cinco piezas con límites claros</h2>
           <p class="cl-sub">
-            Pensada también para familias con hipoacusia o implante coclear, dislalias, dislexia o TEA. Nombrar la condición ayuda a encontrar el contenido, sin prometer efecto clínico.
+            Cada producto cubre un entorno concreto y separa con claridad el ámbito clínico del educativo.
           </p>
         </div>
 
-        <div class="cl-grid-3">
-          <article class="cl-card">
-            <span class="cl-card-kicker">Para la familia</span>
-            <h3>Academy y práctica en casa</h3>
-            <p>
-              Cápsulas breves antes de jugar, actividades con voz grabada y vista clara de lo hecho frente a lo recomendado esta semana y en las ocho últimas.
-            </p>
-          </article>
+        <div class="cl-grid-5">
+          <a href={`${baseUrl}/via`} class="cl-card cl-card-link">
+            <span class="cl-card-kicker">Consulta · CDSS</span>
+            <h3>VIA+</h3>
+            <p>13 módulos clínicos en tableta Android e informe PDF por reglas. En desarrollo hacia SaMD Clase IIa (sin marcado CE todavía).</p>
+          </a>
 
-          <article class="cl-card">
-            <span class="cl-card-kicker">Para el profesional (con PIN)</span>
-            <h3>Frecuencia y notas firmadas</h3>
-            <p>
-              Cada especialista entra con su PIN, fija cuántas sesiones semanales recomienda de cada área, ajusta retos y deja indicaciones asíncronas (sin triaje ni urgencias).
-            </p>
-          </article>
+          <a href={`${baseUrl}/proyectos`} class="cl-card cl-card-link">
+            <span class="cl-card-kicker">Hogar · App educativa</span>
+            <h3>Valeria+</h3>
+            <p>Academy para padres, 10 bloques de práctica y seguimiento entre consultas con PIN profesional. Disponible en Google Play.</p>
+          </a>
 
-          <article class="cl-card">
-            <span class="cl-card-kicker">Otros centros y Lúa</span>
-            <h3>Resumen bajo permiso familiar</h3>
-            <p>
-              La familia puede autorizar y revocar un resumen (QR o texto, sin ficha clínica) para otro centro. Lúa acompaña y celebra; nunca puntúa ni evalúa.
-            </p>
-          </article>
+          <a href={`${baseUrl}/descubre-con-lua`} class="cl-card cl-card-link">
+            <span class="cl-card-kicker">Escuela y hogar · 0–6 años</span>
+            <h3>Descubre con Lúa</h3>
+            <p>5 cursos (0–6 años), 4.000 palabras inglesas, 39.834 locuciones offline, STEAM y pulso visual para hipoacusia.</p>
+          </a>
+
+          <a href={`${baseUrl}/lua`} class="cl-card cl-card-link">
+            <span class="cl-card-kicker">Periférico físico · Prototipo</span>
+            <h3>Lúa</h3>
+            <p>Muñeco V5 de dos aparatos independientes (cabeza ESP32-C3 + cubo NFC con luz y vibración). Sin micrófono ni altavoz.</p>
+          </a>
+
+          <a href={`${baseUrl}/construye-con-lua`} class="cl-card cl-card-link">
+            <span class="cl-card-kicker">3D manipulativo · 11 sets</span>
+            <h3>Construye con Lúa</h3>
+            <p>11 sets + kit impresos en 3D con enganche único y ficha NFC para provocar fenómenos físicos y nombrarlos con el adulto.</p>
+          </a>
         </div>
-
-        <details class="cl-details">
-          <summary>Ver los 10 bloques de práctica incluidos en Valeria+</summary>
-          <div class="cl-details-body">
-            <div class="cl-chip-list">
-              <span class="cl-chip">1. Aventuras con Lúa (juegos, cuentos y canciones por edad)</span>
-              <span class="cl-chip">2. Audición (con Test de Ling previo para audífono/implante)</span>
-              <span class="cl-chip">3. Lenguaje (atención conjunta, imitación, comprensión y expresión)</span>
-              <span class="cl-chip">4. TEA (rutinas predecibles, espera estructurada y CAA)</span>
-              <span class="cl-chip">5. Dislexia (conciencia fonológica, acceso léxico, rotaciones b/d · p/q)</span>
-              <span class="cl-chip">6. Pares mínimos (con veredicto del adulto)</span>
-              <span class="cl-chip">7. Expansión semántica (imagen, voz y acción)</span>
-              <span class="cl-chip">8. Integración sensorial auditiva (parar nunca resta)</span>
-              <span class="cl-chip">9. Pizarra Mágica (trazos guiados)</span>
-              <span class="cl-chip">10. Realidad Aumentada (sets Construye con Lúa y cámara con validación táctil)</span>
-            </div>
-          </div>
-        </details>
       </div>
     </section>
 
-    <!-- PANTALLA 4: PRIVACIDAD, IDIOMAS Y LÍMITES -->
-    <section class="cl-screen" aria-labelledby="valeria-privacy">
+    <!-- PANTALLA 4: PRINCIPIOS Y TRANSPARENCIA -->
+    <section class="cl-screen" aria-labelledby="earlify-proof">
       <div class="container">
         <div class="cl-head">
           <div class="cl-eyebrow">
             <span class="cl-eyebrow-dot" aria-hidden="true"></span>
-            <span>Privacidad e idiomas</span>
+            <span>Principios y rigor</span>
           </div>
-          <h2 id="valeria-privacy" class="cl-h2">Todo se queda cifrado en tu teléfono</h2>
+          <h2 id="earlify-proof" class="cl-h2">Muro regulatorio claro y cero datos en la nube</h2>
         </div>
 
         <div class="cl-grid-4">
           <div class="cl-stat">
             <div class="cl-stat-val">0 servidores</div>
-            <div class="cl-stat-label">Sin cuentas, sin SDK de terceros y sin llamadas de red propias.</div>
+            <div class="cl-stat-label">Todas las aplicaciones operan sin conexión, sin cuentas externas y sin analítica de terceros.</div>
           </div>
           <div class="cl-stat">
-            <div class="cl-stat-val">Cifrado local</div>
-            <div class="cl-stat-label">Fichas, sesiones, notas y consentimientos cifrados en el aparato; se borran al desinstalar.</div>
+            <div class="cl-stat-val">0 IA en consulta</div>
+            <div class="cl-stat-label">Las voces se sintetizan al compilar y las reglas clínicas son deterministas y auditables.</div>
           </div>
           <div class="cl-stat">
-            <div class="cl-stat-val">Sin grabaciones</div>
-            <div class="cl-stat-label">La voz se descarta en el turno y la cámara RA solo produce números; jamás se guarda vídeo ni audio.</div>
+            <div class="cl-stat-val">Adulto al mando</div>
+            <div class="cl-stat-label">La familia, la docente o el facultativo operan la pantalla; el menor escucha, toca y conversa.</div>
           </div>
           <div class="cl-stat">
-            <div class="cl-stat-val">6 variedades</div>
-            <div class="cl-stat-label">Interfaz en es, gl, ca y en; ejercicios en castellano, dominicano, galego, euskara, català e inglés EE. UU.</div>
+            <BfhcBadge variant="card" />
+            <div class="cl-stat-label">
+              Impulsado en <a href="https://bfhealthcare.gal" target="_blank" rel="noopener noreferrer" style="color: var(--cl-accent-text);">Business Factory Health&amp;Care</a> y reconocido con el Sello ITEMAS-ISCIII 2024.
+            </div>
           </div>
         </div>
 
         <div class="cl-status-box">
-          <span class="cl-status-tag">Límite educativo</span>
+          <span class="cl-status-tag">Estado del ecosistema</span>
           <p>
-            <strong>Valeria+ no diagnostica, no evalúa, no trata ni sustituye</strong> a la logopeda, al otorrino ni a ningún profesional.
-            No calcula puntuaciones clínicas ni analiza automáticamente las notas entre familia y profesional.
+            <strong>Valeria+</strong> ya puede descargarse en Google Play y <strong>Descubre con Lúa</strong> cuenta con paquete Android de 0 a 6 años.
+            <strong>VIA+</strong> se desarrolla hacia SaMD Clase IIa (sin marcado CE todavía), y <strong>Lúa</strong> junto a <strong>Construye con Lúa</strong> llevan la estimulación a la mesa de juego.
           </p>
         </div>
       </div>
     </section>
 
-    <!-- PANTALLA 5: DESCARGA Y CONTACTO -->
-    <section class="cl-screen" aria-labelledby="valeria-cta">
+    <!-- PANTALLA 5: PROBAR Y CONTACTO -->
+    <section id="probar-earlify" class="cl-screen" aria-labelledby="earlify-cta">
       <div class="container">
         <div class="cl-cta-panel">
           <div>
             <div class="cl-eyebrow">
               <span class="cl-eyebrow-dot" aria-hidden="true"></span>
-              <span>Empieza hoy en Android</span>
+              <span>Empieza hoy</span>
             </div>
-            <h2 id="valeria-cta" class="cl-h2">Descarga Valeria+ o consulta para tu gabinete</h2>
+            <h2 id="earlify-cta" class="cl-h2">Prueba Valeria+ o acuerda un piloto para tu centro</h2>
             <p class="cl-sub">
-              Disponible para Android en Google Play. Si eres logopeda, profesional sanitario o institución y quieres probarla con familias, escríbeme.
+              Si diriges una escuela infantil, un gabinete de logopedia, un servicio de ORL o buscas colaborar en el piloto hardware, escríbeme directamente.
             </p>
             <div class="cl-actions" style="margin-top: 1.25rem; margin-bottom: 0;">
               <a
@@ -296,27 +262,31 @@ const valeriaJsonLd = {
                 rel="noopener noreferrer"
                 class="cl-btn-primary"
               >
-                Descargar en Google Play
+                Descargar Valeria+ en Google Play
               </a>
-              <button type="button" data-open-contact class="cl-btn-secondary">Contactar con Frank</button>
+              <button type="button" data-open-contact class="cl-btn-secondary">
+                Escribir al Dr. Frank Betances
+              </button>
             </div>
           </div>
 
           <div class="cl-contact-box">
-            <span class="cl-card-kicker">Privacidad y contacto</span>
+            <span class="cl-card-kicker">Contacto directo</span>
             <strong>Dr. Frank Alberto Betances Reinoso</strong>
-            <a href="mailto:frank.alberto.betances.reinoso@gmail.com?subject=Consulta%20Valeria%2B" class="cl-contact-email">
+            <p style="font-size: 0.86rem; color: var(--text-muted);">
+              Otorrinolaringólogo · Fundador de Earlify Health S.L.
+            </p>
+            <a href="mailto:frank.alberto.betances.reinoso@gmail.com?subject=Consulta%20Earlify%20Health" class="cl-contact-email">
               frank.alberto.betances.reinoso@gmail.com
             </a>
             <div class="cl-eco-links" style="margin-top: 0.4rem;">
-              <a href="https://frankbetances.github.io/Valeria/privacidad.html" target="_blank" rel="noopener noreferrer" class="cl-eco-link">Política de privacidad</a>
-              <a href={`${baseUrl}/lua`} class="cl-eco-link">Mascota Lúa</a>
-              <a href={`${baseUrl}/construye-con-lua`} class="cl-eco-link">Construye con Lúa</a>
+              <a href={`${baseUrl}/cv`} class="cl-eco-link">Ver CV médico</a>
+              <a href="https://github.com/FrankBetances" target="_blank" rel="noopener noreferrer" class="cl-eco-link">GitHub</a>
             </div>
           </div>
         </div>
 
-        <TelegramBotCard scope="valeria" />
+        <TelegramBotCard scope="earlify" />
       </div>
     </section>
   </main>

@@ -2,8 +2,8 @@ import { defineConfig } from 'astro/config';
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://FrankBetances.github.io',
-  base: '/proyectos',
+  site: 'https://earlifyhealth.com',
+  output: 'static',
   build: {
     format: 'file'
   },
