@@ -2,34 +2,33 @@
 import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
-import ContactModal from '../components/cv/ContactModal.astro';
-import GaliciaOriginBadge from '../components/GaliciaOriginBadge.astro';
-import BfhcBadge from '../components/BfhcBadge.astro';
-import '../styles/compact-landing.css';
+import ContactModal from '../components/ContactModal.astro';
 
 const baseUrl = import.meta.env.BASE_URL.endsWith('/')
   ? import.meta.env.BASE_URL.slice(0, -1)
   : import.meta.env.BASE_URL;
 
-const pageTitle = "Construye con Lúa · 11 sets de construcción para aprender con las manos";
-const pageDescription = "Once sets de construcción más el kit Lúa: el niño monta un pequeño mundo, provoca un fenómeno con las manos o la boca, Lúa reacciona y la tableta del adulto pone la voz.";
+const pageTitle = "Construye con Lúa · 11 sets manipulativos con NFC | Earlify Health Technologies";
+const pageDescription = "Once sets de encaje sin tornillos ni pegamento bajo norma EN 71-1 con ficha NFC. El niño construye un mundo físico con las manos y le pone palabra junto al adulto.";
 
-const jsonLd = {
+const construyeJsonLd = {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "Product",
       "@id": "https://earlifyhealth.com/construye-con-lua#product",
-      "name": "Construye con Lúa · 11 sets de construcción manipulativa",
+      "name": "Construye con Lúa",
       "description": pageDescription,
       "brand": {
         "@type": "Organization",
-        "name": "Earlify Health S.L."
+        "name": "Earlify Health Technologies"
       },
-      "manufacturer": {
-        "@type": "Person",
-        "name": "Dr. Frank Alberto Betances Reinoso",
-        "url": "https://earlifyhealth.com/cv"
+      "offers": {
+        "@type": "Offer",
+        "price": "490",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/PreOrder",
+        "description": "Kit de aula pago único desde 2028 (sin IVA)"
       }
     }
   ]
@@ -40,211 +39,136 @@ const jsonLd = {
   title={pageTitle}
   description={pageDescription}
   image="https://earlifyhealth.com/assets/lua-prototipo-bloques.jpg"
-  keywords="Construye con Lúa, Lúa Construye, sets construcción infantil, bloques manipulativos, juego sin pantallas, Valeria+, Lúa, Earlify Health, Business Factory Health&Care"
-  jsonLd={jsonLd}
+  keywords="Construye con Lúa, bloques manipulativos EN 71-1, sets construcción infantil NFC, atención temprana, escuelas infantiles, Earlify Health Technologies"
+  jsonLd={construyeJsonLd}
 >
   <Header activeTab="construye-con-lua" />
 
-  <main id="main-content" class="cl-page cl-theme-construye">
-    <!-- PANTALLA 1: HERO -->
-    <section class="cl-screen cl-hero" aria-labelledby="construye-title">
-      <div class="container cl-hero-grid">
+  <main id="main-content">
+    <!-- 1. HERO -->
+    <section class="hero-section" aria-labelledby="construye-heading">
+      <div class="container hero-grid">
         <div>
-          <div class="cl-brand-row">
-            <img
-              src={`${baseUrl}/assets/valeria_lua.png`}
-              alt="Lúa en Construye con Lúa"
-              class="cl-brand-logo-dark"
-              decoding="async"
-            />
-            <GaliciaOriginBadge label="Diseñado en Galicia" variant="inline" />
-            <BfhcBadge />
+          <div class="product-badge-row">
+            <img src={`${baseUrl}/assets/valeria_lua.png`} alt="Construye con Lúa" class="product-icon product-icon-contain" decoding="async" />
+            <span class="tag">11 sets de encaje · Norma EN 71-1</span>
           </div>
 
-          <div class="cl-eyebrow">
-            <span class="cl-eyebrow-dot" aria-hidden="true"></span>
-            <span>11 sets + kit Lúa · Juego manipulativo</span>
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>Construye con Lúa · Juego manipulativo</span>
           </div>
 
-          <h1 id="construye-title" class="cl-title">
-            Primero lo monta con las manos; <span class="cl-title-accent">después llega la palabra</span>
+          <h1 id="construye-heading" class="hero-title">
+            Primero las manos, después la palabra
           </h1>
 
-          <p class="cl-lead">
-            Sets de construcción donde el niño arma un pequeño mundo, provoca un fenómeno con las manos o la boca y <strong>Lúa</strong> reacciona.
-            La tableta del adulto aporta la voz, la palabra y la realidad aumentada.
+          <p class="hero-lead">
+            Once sets de construcción sin tornillos ni pegamento para montar un pequeño mundo sobre la mesa, provocar un fenómeno físico con las manos o el soplo y nombrarlo en conversación con el adulto.
           </p>
 
-          <p class="cl-axiom">
-            El niño construye y mueve. La app decide. Lúa reacciona. El adulto media siempre.
-          </p>
-
-          <div class="cl-actions">
-            <button type="button" data-open-contact class="cl-btn-primary">Solicitar piloto o colaboración</button>
-            <a href="#solucion-construye" class="cl-btn-secondary">Ver los 11 sets</a>
+          <div class="notice-bar">
+            <strong>Conexión física con Lúa y Valeria+:</strong> cada escenario incorpora una ficha NFC que el muñeco Lúa reconoce para proponer el reto mientras el adulto guía la sesión.
           </div>
 
-          <div class="cl-meta-pills">
-            <span class="cl-pill">11 sets + kit Lúa</span>
-            <span class="cl-pill">Sin pantallas para el menor</span>
-            <span class="cl-pill">Sin tornillos ni pegamento</span>
+          <div class="btn-row">
+            <button type="button" data-open-contact class="btn-accent">Reservar kit de aula o piloto</button>
+            <a href="#sets-construye" class="btn-secondary">Ver los 11 sets</a>
           </div>
         </div>
 
-        <div class="cl-hero-visual">
-          <div class="cl-media-frame">
+        <div>
+          <div class="media-card">
             <img
               src={`${baseUrl}/assets/lua-prototipo-bloques.jpg`}
-              alt="Lúa con bloques de construcción iluminados sobre la mesa"
-              class="cl-media-img"
+              alt="Prototipo de bloques modulares de Construye con Lúa junto al muñeco Lúa"
+              class="media-img"
               fetchpriority="high"
               decoding="async"
             />
-          </div>
-          <span class="cl-media-caption">El niño construye caminos, rampas y escenarios por los que mueve a Lúa con sus propias manos</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- PANTALLA 2: EL PROBLEMA -->
-    <section class="cl-screen" aria-labelledby="construye-problem">
-      <div class="container">
-        <div class="cl-head">
-          <div class="cl-eyebrow">
-            <span class="cl-eyebrow-dot" aria-hidden="true"></span>
-            <span>El problema</span>
-          </div>
-          <h2 id="construye-problem" class="cl-h2">Aprender palabras tocando un cristal se queda corto</h2>
-          <p class="cl-sub">
-            En la primera infancia, el lenguaje arraiga cuando nombra algo que acaba de ocurrir en la mesa, delante de las manos del niño.
-          </p>
-        </div>
-
-        <div class="cl-grid-3">
-          <article class="cl-card cl-card-problem">
-            <span class="cl-card-kicker">01 · Abstracción temprana</span>
-            <h3>Vocabulario suelto sin fenómeno físico</h3>
-            <p>
-              Repetir palabras sobre dibujos planos pierde fuerza frente a empujar una rampa, equilibrar un puente o soplar una máquina y ponerle nombre al instante.
-            </p>
-          </article>
-
-          <article class="cl-card cl-card-problem">
-            <span class="cl-card-kicker">02 · Juguetes cerrados</span>
-            <h3>Robots que se mueven solos y desplazan al niño</h3>
-            <p>
-              Si el juguete rueda y habla por sí solo, el niño pasa a ser espectador. Aquí el protagonista siempre empuja, encaja y provoca el cambio.
-            </p>
-          </article>
-
-          <article class="cl-card cl-card-problem">
-            <span class="cl-card-kicker">03 · Sistemas incompatibles</span>
-            <h3>Piezas con tornillos, pegamento o enganches distintos</h3>
-            <p>
-              Mantener material de aula y gabinete requiere piezas modulares que encajen todas igual, sin herrajes sueltos y fáciles de reproducir.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- PANTALLA 3: NUESTRA SOLUCIÓN -->
-    <section id="solucion-construye" class="cl-screen" aria-labelledby="construye-solution">
-      <div class="container">
-        <div class="cl-head">
-          <div class="cl-eyebrow">
-            <span class="cl-eyebrow-dot" aria-hidden="true"></span>
-            <span>Nuestra solución</span>
-          </div>
-          <h2 id="construye-solution" class="cl-h2">Once mundos de construcción que se enlazan con Lúa y Valeria+</h2>
-          <p class="cl-sub">
-            Todas las piezas comparten el mismo encaje sin tornillos ni pegamento. Al colocar a Lúa en un escenario, reconoce en qué mundo está y propone su reto mientras el adulto guía la conversación desde la tableta.
-          </p>
-        </div>
-
-        <details class="cl-details" open>
-          <summary>Explorar los 11 sets + kit Lúa incluidos</summary>
-          <div class="cl-details-body">
-            <div class="cl-chip-list">
-              <span class="cl-chip">S0 · Kit Lúa</span>
-              <span class="cl-chip">S1 · El Camino de Lúa</span>
-              <span class="cl-chip">S2 · La Estación de Sonido</span>
-              <span class="cl-chip">S3 · El Laboratorio de Rampas</span>
-              <span class="cl-chip">S4 · La Máquina de Soplo</span>
-              <span class="cl-chip">S5 · El Puente de Equilibrio</span>
-              <span class="cl-chip">S6 · El Jardín</span>
-              <span class="cl-chip">S8 · La Comisaría</span>
-              <span class="cl-chip">S9 · El Parque de Bomberos</span>
-              <span class="cl-chip">S10 · El Hospital</span>
-              <span class="cl-chip">S11 · Los Trenes</span>
-            </div>
-          </div>
-        </details>
-      </div>
-    </section>
-
-    <!-- PANTALLA 4: SEGURIDAD Y PRIVACIDAD -->
-    <section class="cl-screen" aria-labelledby="construye-status">
-      <div class="container">
-        <div class="cl-head">
-          <div class="cl-eyebrow">
-            <span class="cl-eyebrow-dot" aria-hidden="true"></span>
-            <span>Seguridad y privacidad</span>
-          </div>
-          <h2 id="construye-status" class="cl-h2">Diseñado para jugar seguro en casa, aula y consulta</h2>
-        </div>
-
-        <div class="cl-grid-4">
-          <div class="cl-stat">
-            <div class="cl-stat-val">11 sets + S0</div>
-            <div class="cl-stat-label">Escenarios de física cotidiana y juego simbólico con manuales visuales paso a paso.</div>
-          </div>
-          <div class="cl-stat">
-            <div class="cl-stat-val">Gran formato</div>
-            <div class="cl-stat-label">Piezas grandes y resistentes pensadas para manos pequeñas, sin tornillos ni pegamento.</div>
-          </div>
-          <div class="cl-stat">
-            <div class="cl-stat-val">Set 4 · Higiene</div>
-            <div class="cl-stat-label">Las embocaduras de soplo son individuales (una por niño) y de material higiénico aparte.</div>
-          </div>
-          <div class="cl-stat">
-            <div class="cl-stat-val">100% offline</div>
-            <div class="cl-stat-label">Todo el apoyo digital con Valeria+ y Lúa funciona sin red y sin recoger datos del niño.</div>
+            <p class="media-caption">Paso modular compatible 31,80 mm · Sin cables ni pantallas para el menor</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- PANTALLA 5: PROBAR O COLABORAR -->
-    <section class="cl-screen" aria-labelledby="construye-cta">
+    <!-- 2. SEGURIDAD Y DISEÑO PARA EL AULA -->
+    <section class="section" aria-labelledby="construye-seguridad">
       <div class="container">
-        <div class="cl-cta-panel">
-          <div>
-            <div class="cl-eyebrow">
-              <span class="cl-eyebrow-dot" aria-hidden="true"></span>
-              <span>Pilotos y centros</span>
+        <div class="grid-4" style="margin-bottom: 2.25rem;">
+          <div class="card">
+            <span class="kicker">Seguridad infantil</span>
+            <div class="stat-number stat-number-ink">EN 71-1</div>
+            <p class="stat-caption">Piezas de gran tamaño (&gt; 31,75 mm) que no caben en el cilindro de piezas pequeñas y paredes de al menos 3,2 mm.</p>
+          </div>
+          <div class="card">
+            <span class="kicker">Montaje limpio</span>
+            <div class="stat-number stat-number-ink">0 herrajes</div>
+            <p class="stat-caption">Unión mecánica uniforme sin tornillos sueltos ni adhesivos, pensada para uso intensivo en aula y consulta.</p>
+          </div>
+          <div class="card">
+            <span class="kicker">Higiene clínica</span>
+            <div class="stat-number stat-number-ink">1 boquilla</div>
+            <p class="stat-caption">En La Máquina de Soplo las embocaduras son individuales e intercambiables para cada niño.</p>
+          </div>
+          <div class="card">
+            <span class="kicker">Reconocimiento</span>
+            <div class="stat-number stat-number-ink">Ficha NFC</div>
+            <p class="stat-caption">Cada mundo incluye su identificador pasivo sin batería para enlazar con el muñeco Lúa sin conexión a red.</p>
+          </div>
+        </div>
+
+        <div id="sets-construye">
+          <details class="clean-details" open>
+            <summary>Los 11 sets incluidos en Construye con Lúa</summary>
+            <div class="clean-details-body">
+              <div class="chip-grid">
+                <span class="chip">1. Kit Lúa (base de iniciación)</span>
+                <span class="chip">2. El Camino de Lúa</span>
+                <span class="chip">3. La Estación de Sonido</span>
+                <span class="chip">4. El Laboratorio de Rampas</span>
+                <span class="chip">5. La Máquina de Soplo (con boquillas individuales)</span>
+                <span class="chip">6. El Puente de Equilibrio</span>
+                <span class="chip">7. El Jardín</span>
+                <span class="chip">8. La Comisaría</span>
+                <span class="chip">9. El Parque de Bomberos</span>
+                <span class="chip">10. El Hospital</span>
+                <span class="chip">11. Los Trenes</span>
+              </div>
             </div>
-            <h2 id="construye-cta" class="cl-h2">Lleva Construye con Lúa a tu centro o colabora en el piloto</h2>
-            <p class="cl-sub">
-              Si diriges una escuela infantil, un gabinete de logopedia o buscas colaborar en la producción de los primeros kits junto a Valeria+ y Lúa, escríbeme.
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. TARIFA -->
+    <section class="section section-last" aria-labelledby="construye-tarifa">
+      <div class="container">
+        <div class="grid-3">
+          <div class="card">
+            <span class="kicker">Desde 2028 · Kit de aula</span>
+            <div class="stat-number">490 €</div>
+            <p class="stat-caption">
+              Pago único por kit completo (sin IVA). Cuatro kits para red municipal de escuelas: 1.960 € dentro de contrato menor.
             </p>
-            <div class="cl-actions" style="margin-top: 1.25rem; margin-bottom: 0;">
-              <button type="button" data-open-contact class="cl-btn-primary">Contactar con Frank</button>
-              <a href={`${baseUrl}/lua`} class="cl-btn-secondary">Ver el muñeco Lúa</a>
-            </div>
           </div>
 
-          <div class="cl-contact-box">
-            <span class="cl-card-kicker">Contacto directo</span>
-            <strong>Dr. Frank Alberto Betances Reinoso</strong>
-            <a href="mailto:frank.alberto.betances.reinoso@gmail.com?subject=Construye%20con%20Lua%20-%20Piloto" class="cl-contact-email">
-              frank.alberto.betances.reinoso@gmail.com
-            </a>
-            <div class="cl-eco-links" style="margin-top: 0.4rem;">
-              <a href={`${baseUrl}/proyectos`} class="cl-eco-link">Valeria+</a>
-              <a href={`${baseUrl}/descubre-con-lua`} class="cl-eco-link">Descubre con Lúa</a>
-              <a href={`${baseUrl}/`} class="cl-eco-link">Earlify Health</a>
-            </div>
+          <div class="card">
+            <span class="kicker">Complemento físico</span>
+            <h3 style="font-size: 1.2rem; margin-bottom: 0.45rem;">Enlazado con el muñeco Lúa</h3>
+            <p class="stat-caption" style="margin-bottom: 1rem;">
+              Al posar a Lúa sobre cualquier set, el cuerpo ilumina y acompaña la actividad sin emitir ruido que tape al adulto.
+            </p>
+            <a href={`${baseUrl}/lua`} class="btn-secondary" style="width: 100%;">Conocer Lúa (129 €)</a>
+          </div>
+
+          <div class="card">
+            <span class="kicker">Centros interesados</span>
+            <h3 style="font-size: 1.2rem; margin-bottom: 0.45rem;">Solicitar información</h3>
+            <p class="stat-caption" style="margin-bottom: 1rem;">
+              Atendemos consultas de escuelas infantiles, unidades de atención temprana y gabinetes para la serie de 2028.
+            </p>
+            <button type="button" data-open-contact class="btn-primary" style="width: 100%;">Contactar</button>
           </div>
         </div>
       </div>

@@ -2,34 +2,33 @@
 import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
-import ContactModal from '../components/cv/ContactModal.astro';
-import GaliciaOriginBadge from '../components/GaliciaOriginBadge.astro';
-import BfhcBadge from '../components/BfhcBadge.astro';
-import '../styles/compact-landing.css';
+import ContactModal from '../components/ContactModal.astro';
 
 const baseUrl = import.meta.env.BASE_URL.endsWith('/')
   ? import.meta.env.BASE_URL.slice(0, -1)
   : import.meta.env.BASE_URL;
 
-const pageTitle = "Lúa · Firmware y muñeco físico de acompañamiento pediátrico";
-const pageDescription = "Lúa es la gata negra de Valeria+ y VIA+ y un muñeco físico en prototipo V5 con dos aparatos independientes (cabeza ESP32-C3 y cubo NFC con luz y vibración). Sin micrófono ni altavoz.";
+const pageTitle = "Lúa · Muñeco físico sin micrófono ni altavoz | Earlify Health Technologies";
+const pageDescription = "La gata negra de Earlify Health hecha muñeco físico: pantalla circular de caras y pictogramas, cuerpo con luces, vibración opcional y lector NFC. Sin micrófono ni altavoz.";
 
-const jsonLd = {
+const luaJsonLd = {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "Product",
       "@id": "https://earlifyhealth.com/lua#product",
-      "name": "Lúa · Muñeco físico y firmware (Prototipo V5)",
+      "name": "Lúa",
       "description": pageDescription,
       "brand": {
         "@type": "Organization",
-        "name": "Earlify Health S.L."
+        "name": "Earlify Health Technologies"
       },
-      "manufacturer": {
-        "@type": "Person",
-        "name": "Dr. Frank Alberto Betances Reinoso",
-        "url": "https://earlifyhealth.com/cv"
+      "offers": {
+        "@type": "Offer",
+        "price": "129",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/PreOrder",
+        "description": "Disponible desde 2028 (sin IVA)"
       }
     }
   ]
@@ -40,198 +39,124 @@ const jsonLd = {
   title={pageTitle}
   description={pageDescription}
   image="https://earlifyhealth.com/assets/lua-prototipo-bloques.jpg"
-  keywords="Mascota Lúa, firmware ESP32-C3, Seeed XIAO ESP32-C3, GC9A01, NFC, ESP-NOW, BLE, silencio clínico, Valeria+, VIA+, Construye con Lúa, Earlify Health"
-  jsonLd={jsonLd}
+  keywords="Lúa, muñeco físico logopedia, periférico sin micrófono ni altavoz, hipoacusia, implante coclear, NFC infantil, Earlify Health Technologies"
+  jsonLd={luaJsonLd}
 >
   <Header activeTab="lua" />
 
-  <main id="main-content" class="cl-page cl-theme-lua">
-    <!-- PANTALLA 1: HERO -->
-    <section class="cl-screen cl-hero" aria-labelledby="lua-title">
-      <div class="container cl-hero-grid">
+  <main id="main-content">
+    <!-- 1. HERO -->
+    <section class="hero-section" aria-labelledby="lua-heading">
+      <div class="container hero-grid">
         <div>
-          <div class="cl-brand-row">
-            <img
-              src={`${baseUrl}/assets/valeria_lua.png`}
-              alt="Lúa, gata negra en píxel art"
-              class="cl-brand-logo-dark"
-              decoding="async"
-            />
-            <GaliciaOriginBadge label="Diseñado en Galicia" detail="Prototipo V5 · C++17" variant="inline" />
-            <BfhcBadge />
+          <div class="product-badge-row">
+            <img src={`${baseUrl}/assets/lua-mascota-valeria.png`} alt="Lúa, la gata negra de Earlify Health" class="product-icon product-icon-contain" decoding="async" />
+            <span class="tag">Sin micrófono · Sin altavoz · Cero datos</span>
           </div>
 
-          <div class="cl-eyebrow">
-            <span class="cl-eyebrow-dot" aria-hidden="true"></span>
-            <span>Muñeco físico de construcción y firmware</span>
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>Lúa · Periférico físico de acompañamiento</span>
           </div>
 
-          <h1 id="lua-title" class="cl-title">
-            Lúa reacciona en la mesa, <span class="cl-title-accent">sin robar la voz al adulto</span>
+          <h1 id="lua-heading" class="hero-title">
+            El muñeco que saca la atención de la pantalla sin tapar la voz del adulto
           </h1>
 
-          <p class="cl-lead">
-            La gata negra de <strong>Valeria+</strong> y <strong>VIA+</strong> hecha muñeco de construcción:
-            muestra caras e insignias en una pantalla redonda y responde con luces y vibración en su cubo.
-            <strong>Sin micrófono ni altavoz.</strong>
+          <p class="hero-lead">
+            <strong>Lúa</strong> lleva la gata negra de nuestras aplicaciones a la mesa de trabajo: muestra expresiones y pictogramas en su pantalla redonda y responde con luz suave, vibración opcional y lectura NFC.
           </p>
 
-          <p class="cl-axiom">
-            La app decide. Lúa reacciona. El adulto media siempre.
-          </p>
-
-          <div class="cl-actions">
-            <button type="button" data-open-contact class="cl-btn-primary">Solicitar información o piloto</button>
-            <a href="#solucion-lua" class="cl-btn-secondary">Cómo está diseñada</a>
+          <div class="notice-bar">
+            <strong>Silencio acústico deliberado:</strong> al prescindir de altavoz y micrófono en el hardware, la única voz que escucha el niño es la del profesional o su familia —esencial con audífono o implante coclear— y jamás existe grabación de audio.
           </div>
 
-          <div class="cl-meta-pills">
-            <span class="cl-pill cl-pill-warn">Estado: prototipo V5</span>
-            <span class="cl-pill">Sin micrófono</span>
-            <span class="cl-pill">Sin altavoz</span>
-            <span class="cl-pill">Cero datos del niño</span>
+          <div class="btn-row">
+            <button type="button" data-open-contact class="btn-accent">Consultar disponibilidad para centros</button>
+            <a href="#arquitectura-lua" class="btn-secondary">Cómo funciona</a>
           </div>
         </div>
 
-        <div class="cl-hero-visual">
-          <div class="cl-media-frame">
+        <div>
+          <div class="media-card">
             <img
               src={`${baseUrl}/assets/lua-prototipo-bloques.jpg`}
-              alt="Prototipo físico de Lúa con pantalla circular y cuerpo luminoso"
-              class="cl-media-img"
+              alt="Prototipo físico de Lúa con pantalla circular y cuerpo iluminado"
+              class="media-img"
               fetchpriority="high"
               decoding="async"
             />
+            <p class="media-caption">Cabeza con pantalla circular 240 × 240 px y cuerpo con luz RGB, vibración y lector NFC</p>
           </div>
-          <span class="cl-media-caption">Prototipo físico de Lúa · Pantalla circular GC9A01 y respuesta lumínica silenciosa</span>
         </div>
       </div>
     </section>
 
-    <!-- PANTALLA 2: EL PROBLEMA -->
-    <section class="cl-screen" aria-labelledby="lua-problem">
+    <!-- 2. POR QUÉ SIN MICRÓFONO NI ALTAVOZ -->
+    <section id="arquitectura-lua" class="section" aria-labelledby="lua-diseno">
       <div class="container">
-        <div class="cl-head">
-          <div class="cl-eyebrow">
-            <span class="cl-eyebrow-dot" aria-hidden="true"></span>
-            <span>El problema</span>
+        <div class="section-head">
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>Diseño centrado en la consulta y el hogar</span>
           </div>
-          <h2 id="lua-problem" class="cl-h2">Los juguetes conectados interrumpen la sesión y escuchan demasiado</h2>
-          <p class="cl-sub">
-            En logopedia, audiología y primera infancia, un robot parlante con micrófono molesta más de lo que ayuda.
+          <h2 id="lua-diseno" class="section-title">El niño mira a Lúa y conversa con el adulto</h2>
+          <p class="section-lead">
+            Construida en dos módulos independientes por encaje sin cables entre sí ni tornillos expuestos, para acompañar sesiones de Valeria+, VIA+ y Construye con Lúa.
           </p>
         </div>
 
-        <div class="cl-grid-3">
-          <article class="cl-card cl-card-problem">
-            <span class="cl-card-kicker">01 · Ruido en consulta</span>
-            <h3>Altavoces que tapan la voz humana</h3>
-            <p>
-              Los juguetes con altavoz compiten con la voz del adulto o del especialista, especialmente cuando el menor lleva audífono o implante coclear.
-            </p>
+        <div class="grid-2">
+          <article class="card">
+            <span class="kicker">Módulo 1 · Cabeza expresiva</span>
+            <h3 style="margin-bottom: 0.75rem;">Expresiones, pictogramas e insignias</h3>
+            <ul class="clean-list">
+              <li><span class="list-mark">+</span><span>Pantalla circular integrada que muestra estados de atención, espera de turno y celebración visual.</span></li>
+              <li><span class="list-mark">+</span><span>Se enlaza por radio local de bajo consumo con la tableta o el móvil del adulto sin necesidad de wifi.</span></li>
+              <li><span class="list-mark">+</span><span>Silencio clínico automático: detiene estímulos visuales durante la escucha o respuesta del menor.</span></li>
+            </ul>
           </article>
 
-          <article class="cl-card cl-card-problem">
-            <span class="cl-card-kicker">02 · Privacidad infantil</span>
-            <h3>Micrófonos grabando en casa o en el aula</h3>
-            <p>
-              Introducir un micrófono en un muñeco obliga a confiar en que nunca grabará ni enviará voz de menores. Eliminarlo en hardware resuelve el riesgo de raíz.
-            </p>
-          </article>
-
-          <article class="cl-card cl-card-problem">
-            <span class="cl-card-kicker">03 · Frustración por error</span>
-            <h3>Luces rojas y zumbidos punitivos</h3>
-            <p>
-              Muchos dispositivos electrónicos señalan el fallo con sonidos negativos. En estimulación infantil, el error debe ser neutro para no bloquear la intención comunicativa.
-            </p>
+          <article class="card">
+            <span class="kicker">Módulo 2 · Cuerpo sensorial y NFC</span>
+            <h3 style="margin-bottom: 0.75rem;">Luz, tacto regulable y lectura de mundos</h3>
+            <ul class="clean-list">
+              <li><span class="list-mark">+</span><span>Reconoce la ficha NFC de cada set de Construye con Lúa incluso en juego autónomo sin tableta.</span></li>
+              <li><span class="list-mark">+</span><span>Error siempre neutro: jamás emite luces rojas ni vibraciones punitivas ante un fallo.</span></li>
+              <li><span class="list-mark">+</span><span>La vibración háptica arranca apagada por respeto sensorial y solo se activa si el adulto lo decide.</span></li>
+            </ul>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- PANTALLA 3: NUESTRA SOLUCIÓN -->
-    <section id="solucion-lua" class="cl-screen" aria-labelledby="lua-solution">
+    <!-- 3. TARIFA Y LANZAMIENTO -->
+    <section class="section section-last" aria-labelledby="lua-tarifa">
       <div class="container">
-        <div class="cl-head">
-          <div class="cl-eyebrow">
-            <span class="cl-eyebrow-dot" aria-hidden="true"></span>
-            <span>Nuestra solución</span>
-          </div>
-          <h2 id="lua-solution" class="cl-h2">Dos aparatos independientes, sin cables entre sí ni tornillos</h2>
-          <p class="cl-sub">
-            Piezas impresas en PLA con uniones por encaje (clic, rosca o bayoneta), sin tornillos ni pegamento, gobernadas por firmware determinista en C++17.
-          </p>
-        </div>
-
-        <div class="cl-grid-2">
-          <article class="cl-card">
-            <span class="cl-card-kicker">Aparato 1 · Cabeza</span>
-            <h3>Placa redonda ESP32-C3 + pantalla 240 × 240</h3>
-            <ul class="cl-list">
-              <li><span class="cl-bullet" aria-hidden="true">+</span><span>Pantalla circular GC9A01 con táctil capacitivo para expresiones, pictogramas, insignias y niveles.</span></li>
-              <li><span class="cl-bullet" aria-hidden="true">+</span><span>Batería LiPo 3,7 V propia con carga USB-C.</span></li>
-              <li><span class="cl-bullet" aria-hidden="true">+</span><span>Enlace BLE con la tableta y radio ESP-NOW hacia el cubo (sin conexión eléctrica entre ambos).</span></li>
-            </ul>
-          </article>
-
-          <article class="cl-card">
-            <span class="cl-card-kicker">Aparato 2 · Cuerpo (cubo de 140 mm)</span>
-            <h3>Seeed XIAO ESP32-C3 + RGB, vibración y NFC</h3>
-            <ul class="cl-list">
-              <li><span class="cl-bullet" aria-hidden="true">+</span><span>4 luces RGB (una por cara), vibración, acelerómetro y lector NFC, con batería LiPo 3,7 V e interruptor.</span></li>
-              <li><span class="cl-bullet" aria-hidden="true">+</span><span>En sesión obedece por ESP-NOW lo que la app ha decidido a través de la cabeza.</span></li>
-              <li><span class="cl-bullet" aria-hidden="true">+</span><span>Sin cabeza o sin tableta <strong>juega solo</strong>: reacciona al movimiento y lee la ficha NFC de cada set de Construye con Lúa.</span></li>
-            </ul>
-          </article>
-        </div>
-
-        <details class="cl-details">
-          <summary>Ver los 5 principios de seguridad que impone el firmware (y qué no hace Lúa)</summary>
-          <div class="cl-details-body">
-            <div class="cl-chip-list">
-              <span class="cl-chip">Reposo por defecto: exige permiso GRANT reciente de la app que caduca solo</span>
-              <span class="cl-chip">Silencio clínico: apaga luz y vibración mientras la tableta escucha o el niño responde</span>
-              <span class="cl-chip">Error neutro: nunca cara triste ni luz o vibración como señal de fallo</span>
-              <span class="cl-chip">Vibración opcional: arranca apagada en modo autónomo; la activa un adulto desde el mínimo</span>
-              <span class="cl-chip">Sin datos: solo índices a catálogos fijos y estado de 8 bytes (sin texto, audio ni datos del niño)</span>
-              <span class="cl-chip">Límite: no mide, no puntúa, no diagnostica ni sustituye al clínico</span>
-            </div>
-          </div>
-        </details>
-      </div>
-    </section>
-
-    <!-- PANTALLA 4: PROBAR O COLABORAR -->
-    <section class="cl-screen" aria-labelledby="lua-cta">
-      <div class="container">
-        <div class="cl-cta-panel">
-          <div>
-            <div class="cl-eyebrow">
-              <span class="cl-eyebrow-dot" aria-hidden="true"></span>
-              <span>Colaboración y prototipado</span>
-            </div>
-            <h2 id="lua-cta" class="cl-h2">¿Quieres probar el emulador o colaborar en el prototipo V5?</h2>
-            <p class="cl-sub">
-              Buscamos talleres de fabricación aditiva, socios de electrónica educativa y centros interesados en evaluar el prototipo junto a Valeria+ y Construye con Lúa.
+        <div class="grid-3">
+          <div class="card">
+            <span class="kicker">Desde 2028 · Precio unitario</span>
+            <div class="stat-number">129 €</div>
+            <p class="stat-caption">
+              por unidad (sin IVA), pensada para consultas de logopedia, atención temprana, aulas de Educación Infantil y hogares.
             </p>
-            <div class="cl-actions" style="margin-top: 1.25rem; margin-bottom: 0;">
-              <button type="button" data-open-contact class="cl-btn-primary">Hablar con el Dr. Frank Betances</button>
-              <a href={`${baseUrl}/construye-con-lua`} class="cl-btn-secondary">Ver los 11 sets de Construye</a>
-            </div>
           </div>
 
-          <div class="cl-contact-box">
-            <span class="cl-card-kicker">Contacto directo</span>
-            <strong>Dr. Frank Alberto Betances Reinoso</strong>
-            <a href="mailto:frank.alberto.betances.reinoso@gmail.com?subject=Prototipo%20Lua%20V5" class="cl-contact-email">
-              frank.alberto.betances.reinoso@gmail.com
-            </a>
-            <div class="cl-eco-links" style="margin-top: 0.4rem;">
-              <a href={`${baseUrl}/proyectos`} class="cl-eco-link">Valeria+</a>
-              <a href={`${baseUrl}/via`} class="cl-eco-link">VIA+</a>
-              <a href={`${baseUrl}/`} class="cl-eco-link">Earlify Health</a>
-            </div>
+          <div class="card">
+            <span class="kicker">Privacidad por hardware</span>
+            <div class="stat-number stat-number-ink">0 datos</div>
+            <p class="stat-caption">
+              No almacena nombres, grabaciones ni historial del niño: solo recibe órdenes efímeras de animación desde la app del adulto.
+            </p>
+          </div>
+
+          <div class="card">
+            <span class="kicker">Reservas institucionales</span>
+            <h3 style="font-size: 1.2rem; margin-bottom: 0.45rem;">Incluir Lúa en su proyecto</h3>
+            <p class="stat-caption" style="margin-bottom: 1rem;">
+              Combine Lúa con las licencias de Valeria+, Descubre con Lúa o el kit de aula Construye con Lúa dentro de un mismo contrato menor.
+            </p>
+            <button type="button" data-open-contact class="btn-primary" style="width: 100%;">Solicitar propuesta</button>
           </div>
         </div>
       </div>

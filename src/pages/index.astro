@@ -2,35 +2,37 @@
 import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
-import ContactModal from '../components/cv/ContactModal.astro';
-import GaliciaOriginBadge from '../components/GaliciaOriginBadge.astro';
-import BfhcBadge from '../components/BfhcBadge.astro';
-import TelegramBotCard from '../components/TelegramBotCard.astro';
-import '../styles/compact-landing.css';
+import ContactModal from '../components/ContactModal.astro';
 
 const baseUrl = import.meta.env.BASE_URL.endsWith('/')
   ? import.meta.env.BASE_URL.slice(0, -1)
   : import.meta.env.BASE_URL;
 
-const pageTitle = "Earlify Health · Consulta, aula, juego y hogar bajo un mismo criterio";
-const pageDescription = "Ecosistema pediátrico de audición y lenguaje diseñado por el Dr. Frank Betances: VIA+, Valeria+, Descubre con Lúa, Lúa y Construye con Lúa. Sin conexión y con el adulto siempre al mando.";
+const pageTitle = "Earlify Health Technologies · Un mismo criterio. Mejor continuidad.";
+const pageDescription = "Tecnología clínica y educativa para conectar consulta, escuela infantil y casa sin servidores: VIA+, Valeria+, Descubre con Lúa, Construye con Lúa y Lúa.";
 
-const earlifyJsonLd = {
+const dots = Array.from({ length: 100 }, (_, i) => i < 10);
+
+const homeJsonLd = {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "Organization",
       "@id": "https://earlifyhealth.com/#organization",
-      "name": "Earlify Health S.L.",
+      "name": "Earlify Health Technologies",
+      "legalName": "Earlify Health S.L.",
+      "slogan": "Un mismo criterio. Mejor continuidad.",
       "url": "https://earlifyhealth.com/",
       "logo": "https://earlifyhealth.com/assets/earlify-logo.png",
       "description": pageDescription,
       "email": "frank.alberto.betances.reinoso@gmail.com",
-      "founder": {
-        "@type": "Person",
-        "name": "Dr. Frank Alberto Betances Reinoso",
-        "url": "https://earlifyhealth.com/cv"
-      }
+      "award": [
+        "Business Factory Health&Care 2026",
+        "Primer premio Jornada de la Industria Maker Faire Galicia 2026",
+        "Premio Ennova Health de Transformación Digital 2025 y 2023",
+        "Sello de Calidad ITEMAS (Instituto de Salud Carlos III) 2024",
+        "Primer premio de Innovación en Salud (SERGAS) 2023"
+      ]
     }
   ]
 };
@@ -40,253 +42,442 @@ const earlifyJsonLd = {
   title={pageTitle}
   description={pageDescription}
   image="https://earlifyhealth.com/assets/earlify-logo.png"
-  keywords="Earlify Health, VIA+, Valeria+, Descubre con Lúa, Lúa, Construye con Lúa, audición infantil, lenguaje infantil, Business Factory Health&Care, Galicia, Dr. Frank Betances"
-  jsonLd={earlifyJsonLd}
+  keywords="Earlify Health Technologies, VIA+, Valeria+, Descubre con Lúa, Construye con Lúa, Lúa, audición infantil, lenguaje infantil, atención temprana, escuelas infantiles, contrato menor"
+  jsonLd={homeJsonLd}
 >
   <Header activeTab="earlify" />
 
-  <main id="main-content" class="cl-page cl-theme-earlify">
-    <!-- PANTALLA 1: HERO -->
-    <section class="cl-screen cl-hero" aria-labelledby="earlify-title">
-      <div class="container cl-hero-grid">
+  <main id="main-content">
+    <!-- 1. HERO COMERCIAL -->
+    <section class="hero-section" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
         <div>
-          <div class="cl-brand-row">
-            <img
-              src={`${baseUrl}/assets/earlify-logo.png`}
-              alt="Logotipo de Earlify Health S.L."
-              class="cl-brand-logo"
-              decoding="async"
-            />
-            <GaliciaOriginBadge label="Diseñado en Galicia" variant="inline" />
-            <BfhcBadge />
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>Un mismo criterio. Mejor continuidad.</span>
           </div>
 
-          <div class="cl-eyebrow">
-            <span class="cl-eyebrow-dot" aria-hidden="true"></span>
-            <span>Ecosistema de audición y lenguaje infantil</span>
-          </div>
-
-          <h1 id="earlify-title" class="cl-title">
-            Un mismo criterio entre la consulta, <span class="cl-title-accent">el aula y tu casa</span>
+          <h1 id="hero-heading" class="hero-title">
+            Consulta, escuela infantil y casa, conectadas sin servidores
           </h1>
 
-          <p class="cl-lead">
-            Cinco herramientas coordinadas para acompañar la audición, el habla y el desarrollo infantil.
-            Funcionan <strong>sin conexión</strong> y mantienen siempre a la persona adulta al mando.
+          <p class="hero-lead">
+            <strong>Earlify Health Technologies</strong> desarrolla cinco productos coordinados para la audición, el habla y el desarrollo infantil.
+            Funcionan <strong>sin conexión</strong>, mantienen siempre al adulto al mando y no envían datos de menores a la nube.
           </p>
 
-          <p class="cl-axiom">
-            Earlify ayuda a ordenar el criterio del profesional y acompaña a la familia. Nunca sustituye a ninguno de los dos.
-          </p>
-
-          <div class="cl-actions">
-            <a href="#probar-earlify" class="cl-btn-primary">Probar o solicitar piloto</a>
-            <a href="#solucion-earlify" class="cl-btn-secondary">Ver las 5 soluciones</a>
+          <div class="btn-row" style="margin-bottom: 1.5rem;">
+            <button type="button" data-open-contact class="btn-accent">Solicitar reunión</button>
+            <a href="#productos" class="btn-secondary">Ver los 5 productos</a>
           </div>
 
-          <div class="cl-meta-pills">
-            <span class="cl-pill">100% offline</span>
-            <span class="cl-pill">Sin cuentas ni servidor</span>
-            <span class="cl-pill">Cero pantallas para el menor</span>
-            <span class="cl-pill">Sello ITEMAS-ISCIII 2024</span>
+          <div class="tag-row">
+            <span class="tag">0 servidores externos</span>
+            <span class="tag">Adulto al mando</span>
+            <span class="tag">Gratis para las familias</span>
+            <span class="tag tag-accent">Sello ITEMAS · ISCIII</span>
           </div>
         </div>
 
-        <div class="cl-hero-visual">
-          <div class="cl-media-frame">
-            <img
-              src={`${baseUrl}/assets/earlify-hero-metaphor.jpg`}
-              alt="Continuidad entre consulta médica, escuela infantil y hogar en Earlify Health"
-              class="cl-media-img"
-              fetchpriority="high"
-              decoding="async"
-            />
+        <aside class="card epi-card" aria-label="Magnitud epidemiológica">
+          <div class="dots-grid" aria-hidden="true">
+            {dots.map((isHighlighted) => (
+              <span class={isHighlighted ? 'dot dot-active' : 'dot'}></span>
+            ))}
           </div>
-          <span class="cl-media-caption">Consulta (VIA+) · Escuela (Descubre con Lúa) · Hogar (Valeria+) · Juego físico (Lúa y Construye)</span>
-        </div>
+          <div class="epi-main">
+            <div class="stat-number">9,92 %</div>
+            <p class="stat-caption">
+              de los niños empieza el colegio con un trastorno del lenguaje: <strong>dos por aula</strong>, también en la escuela rural.
+            </p>
+            <span class="stat-source">Norbury y cols., J Child Psychol Psychiatry, 2016</span>
+          </div>
+          <div class="epi-divider"></div>
+          <div class="epi-sub">
+            <span class="epi-sub-val">88 %</span>
+            <p>de esos niños no alcanza el progreso académico esperado cuando la intervención pierde continuidad entre entornos.</p>
+          </div>
+        </aside>
       </div>
     </section>
 
-    <!-- PANTALLA 2: EL PROBLEMA -->
-    <section class="cl-screen" aria-labelledby="earlify-problem">
+    <!-- 2. LOS 5 PRODUCTOS -->
+    <section id="productos" class="section" aria-labelledby="productos-heading">
       <div class="container">
-        <div class="cl-head">
-          <div class="cl-eyebrow">
-            <span class="cl-eyebrow-dot" aria-hidden="true"></span>
-            <span>El problema</span>
+        <div class="section-head">
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>Catálogo de productos</span>
           </div>
-          <h2 id="earlify-problem" class="cl-h2">Entre consulta, colegio y casa el hilo se rompe</h2>
-          <p class="cl-sub">
-            El desarrollo del lenguaje ocurre cada día, pero los entornos donde crece el niño trabajan por separado.
+          <h2 id="productos-heading" class="section-title">Cinco herramientas con funciones y límites claros</h2>
+          <p class="section-lead">
+            Separamos con rigor la valoración clínica en consulta del acompañamiento educativo en casa, en el aula y en la mesa de juego.
           </p>
         </div>
 
-        <div class="cl-grid-3">
-          <article class="cl-card cl-card-problem">
-            <span class="cl-card-kicker">01 · Fragmentación</span>
-            <h3>Treinta minutos de consulta y meses de espera</h3>
-            <p>
-              La familia sale de consulta con pautas en papel y vuelve a casa sin saber cómo convertirlas en juego diario.
-              La escuela infantil y el gabinete tampoco comparten lenguaje común.
-            </p>
-          </article>
-
-          <article class="cl-card cl-card-problem">
-            <span class="cl-card-kicker">02 · Pantallas solitarias</span>
-            <h3>Apps diseñadas para distraer al niño</h3>
-            <p>
-              La mayoría de aplicaciones sientan al menor solo frente a la pantalla y miden clics.
-              El lenguaje nace al revés: mirando a un adulto, tocando objetos reales y conversando.
-            </p>
-          </article>
-
-          <article class="cl-card cl-card-problem">
-            <span class="cl-card-kicker">03 · Privacidad y caja negra</span>
-            <h3>Datos de menores en servidores externos</h3>
-            <p>
-              Muchas plataformas suben grabaciones de voz o informes clínicos a la nube y aplican modelos opacos.
-              En infancia y salud, esa exposición es inasumible.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- PANTALLA 3: NUESTRA SOLUCIÓN -->
-    <section id="solucion-earlify" class="cl-screen" aria-labelledby="earlify-solution">
-      <div class="container">
-        <div class="cl-head">
-          <div class="cl-eyebrow">
-            <span class="cl-eyebrow-dot" aria-hidden="true"></span>
-            <span>Nuestra solución</span>
-          </div>
-          <h2 id="earlify-solution" class="cl-h2">Cinco piezas con límites claros</h2>
-          <p class="cl-sub">
-            Cada producto cubre un entorno concreto y separa con claridad el ámbito clínico del educativo.
-          </p>
-        </div>
-
-        <div class="cl-grid-5">
-          <a href={`${baseUrl}/via`} class="cl-card cl-card-link">
-            <span class="cl-card-kicker">Consulta · CDSS</span>
+        <div class="products-grid">
+          <a href={`${baseUrl}/via`} class="card product-card">
+            <div class="product-top">
+              <img src={`${baseUrl}/assets/via-logo.png`} alt="Logotipo de VIA+" class="product-icon" loading="lazy" decoding="async" />
+              <span class="tag tag-accent">En validación clínica</span>
+            </div>
+            <span class="kicker">Consulta · Tableta llave en mano</span>
             <h3>VIA+</h3>
-            <p>13 módulos clínicos en tableta Android e informe PDF por reglas. En desarrollo hacia SaMD Clase IIa (sin marcado CE todavía).</p>
+            <p>
+              Trece módulos de audición, voz, habla, deglución y neurodesarrollo con calibración acústica fijada de fábrica e informe PDF por reglas fijas (cero IA en el dispositivo).
+            </p>
+            <div class="product-meta">
+              <span>Sin coste para centro colaborador (desde 2028)</span>
+              <span class="product-arrow">Ver VIA+ &rarr;</span>
+            </div>
           </a>
 
-          <a href={`${baseUrl}/proyectos`} class="cl-card cl-card-link">
-            <span class="cl-card-kicker">Hogar · App educativa</span>
+          <a href={`${baseUrl}/valeria`} class="card product-card">
+            <div class="product-top">
+              <img src={`${baseUrl}/assets/valeria-logo.jpg`} alt="Logotipo de Valeria+" class="product-icon" loading="lazy" decoding="async" />
+              <span class="tag tag-teal">Disponible en Google Play</span>
+            </div>
+            <span class="kicker">Consulta, casa y modo aula</span>
             <h3>Valeria+</h3>
-            <p>Academy para padres, 10 bloques de práctica y seguimiento entre consultas con PIN profesional. Disponible en Google Play.</p>
+            <p>
+              App educativa que resuelve lo que pasa entre citas: cartera con solo alias y edad, pase en QR, diez plantillas de pauta, Academy para familias y diez bloques de práctica.
+            </p>
+            <div class="product-meta">
+              <span>300 € / centro y año · Gratis para familias</span>
+              <span class="product-arrow">Ver Valeria+ &rarr;</span>
+            </div>
           </a>
 
-          <a href={`${baseUrl}/descubre-con-lua`} class="cl-card cl-card-link">
-            <span class="cl-card-kicker">Escuela y hogar · 0–6 años</span>
+          <a href={`${baseUrl}/descubre-con-lua`} class="card product-card">
+            <div class="product-top">
+              <img src={`${baseUrl}/assets/descubre-con-lua/app-icon.png`} alt="Icono de Descubre con Lúa" class="product-icon" loading="lazy" decoding="async" />
+              <span class="tag tag-teal">0 a 6 años · Gallego, castellano e inglés</span>
+            </div>
+            <span class="kicker">Escuelas infantiles, colegios y hogar</span>
             <h3>Descubre con Lúa</h3>
-            <p>5 cursos (0–6 años), 4.000 palabras inglesas, 39.834 locuciones offline, STEAM y pulso visual para hipoacusia.</p>
+            <p>
+              Un curso entero preparado con la misma lección semanal en clase y en casa: 4.000 palabras de inglés, 100 cuentos, 50 experimentos de ciencia y 43.439 locuciones sin conexión.
+            </p>
+            <div class="product-meta">
+              <span>150 € / centro y año · Gratis para familias</span>
+              <span class="product-arrow">Ver Descubre con Lúa &rarr;</span>
+            </div>
           </a>
 
-          <a href={`${baseUrl}/lua`} class="cl-card cl-card-link">
-            <span class="cl-card-kicker">Periférico físico · Prototipo</span>
-            <h3>Lúa</h3>
-            <p>Muñeco V5 de dos aparatos independientes (cabeza ESP32-C3 + cubo NFC con luz y vibración). Sin micrófono ni altavoz.</p>
-          </a>
-
-          <a href={`${baseUrl}/construye-con-lua`} class="cl-card cl-card-link">
-            <span class="cl-card-kicker">3D manipulativo · 11 sets</span>
+          <a href={`${baseUrl}/construye-con-lua`} class="card product-card">
+            <div class="product-top">
+              <img src={`${baseUrl}/assets/valeria_lua.png`} alt="Construye con Lúa" class="product-icon product-icon-contain" loading="lazy" decoding="async" />
+              <span class="tag">Seguridad EN 71-1 · NFC</span>
+            </div>
+            <span class="kicker">Juego manipulativo · 11 sets</span>
             <h3>Construye con Lúa</h3>
-            <p>11 sets + kit impresos en 3D con enganche único y ficha NFC para provocar fenómenos físicos y nombrarlos con el adulto.</p>
+            <p>
+              Once sets de encaje sin tornillos ni pegamento para montar un escenario físico, provocar un fenómeno con las manos o el soplo y ponerle nombre junto al adulto.
+            </p>
+            <div class="product-meta">
+              <span>Kit de aula: 490 € pago único (desde 2028)</span>
+              <span class="product-arrow">Ver Construye con Lúa &rarr;</span>
+            </div>
+          </a>
+
+          <a href={`${baseUrl}/lua`} class="card product-card">
+            <div class="product-top">
+              <img src={`${baseUrl}/assets/lua-mascota-valeria.png`} alt="Muñeco físico Lúa" class="product-icon product-icon-contain" loading="lazy" decoding="async" />
+              <span class="tag">Sin micrófono ni altavoz</span>
+            </div>
+            <span class="kicker">Periférico físico de mesa</span>
+            <h3>Lúa</h3>
+            <p>
+              La gata negra de las aplicaciones convertida en muñeco con pantalla redonda, luces, vibración opcional y lector NFC. No compite con la voz del adulto ni graba audio.
+            </p>
+            <div class="product-meta">
+              <span>129 € por unidad (desde 2028)</span>
+              <span class="product-arrow">Ver Lúa &rarr;</span>
+            </div>
           </a>
         </div>
       </div>
     </section>
 
-    <!-- PANTALLA 4: PRINCIPIOS Y TRANSPARENCIA -->
-    <section class="cl-screen" aria-labelledby="earlify-proof">
+    <!-- 3. ARQUITECTURA SIN SERVIDORES Y CANALES COMERCIALES -->
+    <section id="hospitales" class="section" aria-labelledby="continuidad-heading">
       <div class="container">
-        <div class="cl-head">
-          <div class="cl-eyebrow">
-            <span class="cl-eyebrow-dot" aria-hidden="true"></span>
-            <span>Principios y rigor</span>
+        <div class="section-head">
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>Continuidad asistencial y educativa</span>
           </div>
-          <h2 id="earlify-proof" class="cl-h2">Muro regulatorio claro y cero datos en la nube</h2>
-        </div>
-
-        <div class="cl-grid-4">
-          <div class="cl-stat">
-            <div class="cl-stat-val">0 servidores</div>
-            <div class="cl-stat-label">Todas las aplicaciones operan sin conexión, sin cuentas externas y sin analítica de terceros.</div>
-          </div>
-          <div class="cl-stat">
-            <div class="cl-stat-val">0 IA en consulta</div>
-            <div class="cl-stat-label">Las voces se sintetizan al compilar y las reglas clínicas son deterministas y auditables.</div>
-          </div>
-          <div class="cl-stat">
-            <div class="cl-stat-val">Adulto al mando</div>
-            <div class="cl-stat-label">La familia, la docente o el facultativo operan la pantalla; el menor escucha, toca y conversa.</div>
-          </div>
-          <div class="cl-stat">
-            <BfhcBadge variant="card" />
-            <div class="cl-stat-label">
-              Impulsado en <a href="https://bfhealthcare.gal" target="_blank" rel="noopener noreferrer" style="color: var(--cl-accent-text);">Business Factory Health&amp;Care</a> y reconocido con el Sello ITEMAS-ISCIII 2024.
-            </div>
-          </div>
-        </div>
-
-        <div class="cl-status-box">
-          <span class="cl-status-tag">Estado del ecosistema</span>
-          <p>
-            <strong>Valeria+</strong> ya puede descargarse en Google Play y <strong>Descubre con Lúa</strong> cuenta con paquete Android de 0 a 6 años.
-            <strong>VIA+</strong> se desarrolla hacia SaMD Clase IIa (sin marcado CE todavía), y <strong>Lúa</strong> junto a <strong>Construye con Lúa</strong> llevan la estimulación a la mesa de juego.
+          <h2 id="continuidad-heading" class="section-title">Cómo se coordinan consulta, casa y aula sin tocar la nube</h2>
+          <p class="section-lead">
+            El intercambio ocurre mediante códigos QR y resúmenes cifrados bajo control de la familia, sin servidores intermedios ni integración informática con la historia clínica.
           </p>
         </div>
-      </div>
-    </section>
 
-    <!-- PANTALLA 5: PROBAR Y CONTACTO -->
-    <section id="probar-earlify" class="cl-screen" aria-labelledby="earlify-cta">
-      <div class="container">
-        <div class="cl-cta-panel">
-          <div>
-            <div class="cl-eyebrow">
-              <span class="cl-eyebrow-dot" aria-hidden="true"></span>
-              <span>Empieza hoy</span>
-            </div>
-            <h2 id="earlify-cta" class="cl-h2">Prueba Valeria+ o acuerda un piloto para tu centro</h2>
-            <p class="cl-sub">
-              Si diriges una escuela infantil, un gabinete de logopedia, un servicio de ORL o buscas colaborar en el piloto hardware, escríbeme directamente.
-            </p>
-            <div class="cl-actions" style="margin-top: 1.25rem; margin-bottom: 0;">
-              <a
-                href="https://play.google.com/store/apps/details?id=eu.futureforkids.valeria"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="cl-btn-primary"
-              >
-                Descargar Valeria+ en Google Play
-              </a>
-              <button type="button" data-open-contact class="cl-btn-secondary">
-                Escribir al Dr. Frank Betances
-              </button>
+        <div class="card triangle-panel" aria-label="Diagrama de conexión sin servidores entre consulta, casa y aula">
+          <svg viewBox="0 0 860 270" class="triangle-svg" role="img" aria-labelledby="triangle-svg-title">
+            <title id="triangle-svg-title">Consulta, casa y aula conectadas mediante pase en QR, código de vuelta y la misma pauta semanal</title>
+            <!-- Top Node: Consulta / Atención Temprana -->
+            <rect x="310" y="16" width="240" height="68" rx="34" fill="#FFFFFF" stroke="#DF5A38" stroke-width="2.5" />
+            <text x="430" y="46" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="17" fill="#171717">Consulta / Temprana</text>
+            <text x="430" y="67" text-anchor="middle" font-family="Inter, sans-serif" font-size="13.5" fill="#706B63">el profesional</text>
+
+            <!-- Bottom Left Node: Casa -->
+            <rect x="40" y="182" width="220" height="68" rx="34" fill="#FFFFFF" stroke="#DF5A38" stroke-width="2.5" />
+            <text x="150" y="212" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="17" fill="#171717">Casa</text>
+            <text x="150" y="233" text-anchor="middle" font-family="Inter, sans-serif" font-size="13.5" fill="#706B63">la familia</text>
+
+            <!-- Bottom Right Node: Aula / Escuela -->
+            <rect x="600" y="182" width="220" height="68" rx="34" fill="#FFFFFF" stroke="#DF5A38" stroke-width="2.5" />
+            <text x="710" y="212" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="17" fill="#171717">Aula / Escuela</text>
+            <text x="710" y="233" text-anchor="middle" font-family="Inter, sans-serif" font-size="13.5" fill="#706B63">el docente</text>
+
+            <!-- Arrows Left (Consulta <-> Casa) -->
+            <line x1="322" y1="84" x2="205" y2="174" stroke="#DF5A38" stroke-width="2.2" />
+            <line x1="222" y1="180" x2="339" y2="90" stroke="#DF5A38" stroke-width="2.2" />
+            <text x="215" y="116" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="13" fill="#171717">Pase en QR</text>
+            <text x="215" y="135" text-anchor="end" font-family="Inter, sans-serif" font-size="12.5" fill="#4A4640">Informe de la familia</text>
+
+            <!-- Arrows Right (Consulta <-> Aula) -->
+            <line x1="538" y1="84" x2="655" y2="174" stroke="#DF5A38" stroke-width="2.2" />
+            <line x1="638" y1="180" x2="521" y2="90" stroke="#DF5A38" stroke-width="2.2" />
+            <text x="645" y="116" text-anchor="start" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="13" fill="#171717">Pauta para el aula</text>
+            <text x="645" y="135" text-anchor="start" font-family="Inter, sans-serif" font-size="12.5" fill="#4A4640">Código de vuelta</text>
+
+            <!-- Arrows Bottom (Casa <-> Aula) -->
+            <line x1="276" y1="210" x2="584" y2="210" stroke="#DF5A38" stroke-width="2.2" />
+            <line x1="584" y1="224" x2="276" y2="224" stroke="#DF5A38" stroke-width="2.2" />
+            <text x="430" y="198" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="13.5" fill="#171717">La misma pauta y la misma lección</text>
+          </svg>
+        </div>
+
+        <div class="dual-channels">
+          <div class="channel-block">
+            <span class="kicker">Para hospitales, ORL, rehabilitación y atención temprana</span>
+            <h3>Cada familia sale de la consulta sabiendo qué hacer en casa</h3>
+            <div class="compare-stack" style="margin-top: 1.1rem;">
+              <div class="compare-row">
+                <div class="compare-today">
+                  <span class="compare-today-label">Hoy</span>
+                  <p>La familia sale con pautas en papel y en la revisión nadie sabe qué se practicó.</p>
+                </div>
+                <div class="compare-arrow" aria-hidden="true">&rarr;</div>
+                <div class="compare-solution">
+                  <span class="kicker">Con Valeria+</span>
+                  <h3>Pase en QR y adherencia a la vista</h3>
+                  <p>Diez plantillas de pauta con un toque y vista de lo hecho frente a lo recomendado en las últimas ocho semanas.</p>
+                </div>
+              </div>
+
+              <div class="compare-row">
+                <div class="compare-today">
+                  <span class="compare-today-label">Hoy</span>
+                  <p>Cuestionarios dispersos en papel y transcripción manual del informe clínico.</p>
+                </div>
+                <div class="compare-arrow" aria-hidden="true">&rarr;</div>
+                <div class="compare-solution">
+                  <span class="kicker">Con VIA+ (en validación)</span>
+                  <h3>Trece módulos en una tableta calibrada</h3>
+                  <p>90 sobre 100 en usabilidad (52.º Congreso de la SGORL). Informe PDF por reglas auditables que el facultativo revisa y firma.</p>
+                </div>
+              </div>
             </div>
           </div>
 
-          <div class="cl-contact-box">
-            <span class="cl-card-kicker">Contacto directo</span>
-            <strong>Dr. Frank Alberto Betances Reinoso</strong>
-            <p style="font-size: 0.86rem; color: var(--text-muted);">
-              Otorrinolaringólogo · Fundador de Earlify Health S.L.
-            </p>
-            <a href="mailto:frank.alberto.betances.reinoso@gmail.com?subject=Consulta%20Earlify%20Health" class="cl-contact-email">
-              frank.alberto.betances.reinoso@gmail.com
-            </a>
-            <div class="cl-eco-links" style="margin-top: 0.4rem;">
-              <a href={`${baseUrl}/cv`} class="cl-eco-link">Ver CV médico</a>
-              <a href="https://github.com/FrankBetances" target="_blank" rel="noopener noreferrer" class="cl-eco-link">GitHub</a>
+          <div id="sector-publico" class="channel-block">
+            <span class="kicker">Para concellos, diputaciones y escuelas infantiles (0 a 6 años)</span>
+            <h3>Escuela infantil y casa, con la misma lección cada semana</h3>
+            <div class="compare-stack" style="margin-top: 1.1rem;">
+              <div class="compare-row">
+                <div class="compare-today">
+                  <span class="compare-today-label">Hoy</span>
+                  <p>La escuela y el hogar van por separado y la educadora no tiene tiempo para preparar material diario.</p>
+                </div>
+                <div class="compare-arrow" aria-hidden="true">&rarr;</div>
+                <div class="compare-solution">
+                  <span class="kicker">Con Descubre con Lúa</span>
+                  <h3>Sesión lista con un toque y código para casa</h3>
+                  <p>Asamblea, sesión de 45 minutos en el aula y práctica de 3 minutos en casa con la nota semanal, en gallego, castellano e inglés.</p>
+                </div>
+              </div>
+
+              <div class="compare-row">
+                <div class="compare-today">
+                  <span class="compare-today-label">Hoy</span>
+                  <p>Los municipios rurales con poca cobertura quedan fuera de las plataformas digitales escolares.</p>
+                </div>
+                <div class="compare-arrow" aria-hidden="true">&rarr;</div>
+                <div class="compare-solution">
+                  <span class="kicker">Despliegue municipal y provincial</span>
+                  <h3>Funciona sin cobertura y sin guardar datos en el aula</h3>
+                  <p>Todo el audio viaja dentro de la app. Primer despliegue rural previsto en San Xoán de Río (mayo a octubre de 2027) y convenio provincial escalable.</p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
+      </div>
+    </section>
 
-        <TelegramBotCard scope="earlify" />
+    <!-- 4. TARIFAS, CONTRATO MENOR Y HOJA DE RUTA -->
+    <section id="tarifas" class="section" aria-labelledby="tarifas-heading">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>Contratación transparente</span>
+          </div>
+          <h2 id="tarifas-heading" class="section-title">Todo cabe en un contrato menor y es gratis para las familias</h2>
+          <p class="section-lead">
+            Tarifas institucionales claras, sin costes ocultos de servidores y muy por debajo del límite de 15.000 € del contrato menor (Ley 9/2017, artículo 118).
+          </p>
+        </div>
+
+        <div class="grid-5 pricing-cards">
+          <article class="card price-card">
+            <span class="kicker">Descubre con Lúa</span>
+            <div class="price-val">150 €</div>
+            <p class="price-unit">por centro y año (desde 2027)</p>
+            <p class="price-note">Convenio piloto de un curso a acordar (puede ser gratuito). Cuatro escuelas: 600 €/año.</p>
+          </article>
+
+          <article class="card price-card">
+            <span class="kicker">Valeria+</span>
+            <div class="price-val">300 €</div>
+            <p class="price-unit">por centro y año (desde 2027)</p>
+            <p class="price-note">Para servicios hospitalarios, atención temprana y gabinetes. Descarga gratuita para las familias.</p>
+          </article>
+
+          <article class="card price-card">
+            <span class="kicker">Construye con Lúa</span>
+            <div class="price-val">490 €</div>
+            <p class="price-unit">kit de aula · pago único (desde 2028)</p>
+            <p class="price-note">Once sets de construcción manipulativa con ficha NFC y piezas de gran formato EN 71-1.</p>
+          </article>
+
+          <article class="card price-card">
+            <span class="kicker">Lúa</span>
+            <div class="price-val">129 €</div>
+            <p class="price-unit">por unidad (desde 2028)</p>
+            <p class="price-note">Muñeco físico con pantalla circular, luces, vibración opcional y lector NFC.</p>
+          </article>
+
+          <article class="card price-card">
+            <span class="kicker">VIA+</span>
+            <div class="price-val">Sin coste</div>
+            <p class="price-unit">centro colaborador en validación (2028)</p>
+            <p class="price-note">Tras marcado CE (2031): 3.900 € equipo llave en mano + 1.500 €/año de licencia y soporte.</p>
+          </article>
+        </div>
+
+        <div class="contract-bar-wrap" aria-label="Comparativa frente al límite del contrato menor">
+          <div class="contract-bar-labels">
+            <span>Valeria+, 300 € · Cuatro escuelas con Descubre con Lúa, 600 €</span>
+            <span>VIA+ llave en mano el primer año (tras CE), 5.400 €</span>
+          </div>
+          <div class="contract-track">
+            <div class="contract-fill"></div>
+          </div>
+          <div class="contract-foot">
+            <span>0 €</span>
+            <span>15.000 €, límite del contrato menor · Tarifas sin IVA</span>
+          </div>
+        </div>
+
+        <div class="roadmap-wrap">
+          <h3 class="roadmap-heading">Hoja de ruta 2027–2031</h3>
+          <div class="roadmap-track">
+            <div class="roadmap-step">
+              <span class="roadmap-year">2027</span>
+              <div class="roadmap-rail"><span class="roadmap-dot"></span></div>
+              <div class="roadmap-card">
+                <strong>Primeros servicios y escuelas</strong>
+                Valeria+ y Descubre con Lúa en centros clínicos, escuelas infantiles y piloto rural en San Xoán de Río.
+              </div>
+            </div>
+
+            <div class="roadmap-step">
+              <span class="roadmap-year">2028</span>
+              <div class="roadmap-rail"><span class="roadmap-dot"></span></div>
+              <div class="roadmap-card">
+                <strong>Hardware y protocolo clínico</strong>
+                Lúa y Construye con Lúa a la venta; inicio del protocolo clínico de VIA+ con servicios colaboradores.
+              </div>
+            </div>
+
+            <div class="roadmap-step">
+              <span class="roadmap-year">2029 y 2030</span>
+              <div class="roadmap-rail"><span class="roadmap-dot"></span></div>
+              <div class="roadmap-card">
+                <strong>Estudio multicéntrico</strong>
+                Validación clínica de sensibilidad, especificidad y concordancia de VIA+ junto a hospitales colaboradores.
+              </div>
+            </div>
+
+            <div class="roadmap-step">
+              <span class="roadmap-year">2031</span>
+              <div class="roadmap-rail"><span class="roadmap-dot"></span></div>
+              <div class="roadmap-card roadmap-card-dark">
+                <strong>Marcado CE de VIA+</strong>
+                Certificación como producto sanitario Clase IIa bajo MDR y despliegue comercial en sistemas hospitalarios.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. EMPRESA, AVALES Y CONTACTO -->
+    <section id="empresa" class="section section-last" aria-labelledby="empresa-heading">
+      <div class="container">
+        <div class="company-split">
+          <div>
+            <div class="eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>Earlify Health Technologies</span>
+            </div>
+            <h2 id="empresa-heading" class="section-title">Conocemos el problema porque lo vivimos en consulta cada día</h2>
+            <p class="section-lead" style="margin-bottom: 1.1rem;">
+              Earlify Health Technologies nace en Galicia desde la práctica asistencial en otorrinolaringología infantil, oftalmología y rehabilitación del lenguaje, desarrollada en colaboración con equipos de logopedia de <strong>ACOPROS</strong> y <strong>Ulertuz</strong> e investigadores universitarios.
+            </p>
+            <div class="milestones-list">
+              <div class="milestone-item">
+                <span class="milestone-year">2026</span>
+                <span>Incubación en <strong>Business Factory Health&amp;Care</strong> (Igape, XesGalicia y Clúster Saúde de Galicia) y 1.er Premio Industria en <strong>Maker Faire Galicia</strong>.</span>
+              </div>
+              <div class="milestone-item">
+                <span class="milestone-year">2025</span>
+                <span>Premio <strong>Ennova Health</strong> de Transformación Digital (también en 2023) y Programa <strong>USC-INTEGRA</strong>.</span>
+              </div>
+              <div class="milestone-item">
+                <span class="milestone-year">2024</span>
+                <span><strong>Sello de Calidad ITEMAS</strong> del Instituto de Salud Carlos III (ISCIII) y Premio <strong>IDeaLugo</strong>.</span>
+              </div>
+              <div class="milestone-item">
+                <span class="milestone-year">2023</span>
+                <span><strong>Primer premio de Innovación en Salud</strong> del Servizo Galego de Saúde (SERGAS).</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card cta-box">
+            <span class="kicker">Contacto institucional</span>
+            <h3>Agende una demostración de 20 minutos</h3>
+            <p>
+              Presentamos el funcionamiento real en tableta o móvil para su servicio hospitalario, centro de atención temprana, concello o escuela infantil, y preparamos la memoria para convenio piloto o contrato menor.
+            </p>
+            <div class="cta-emails">
+              <div>
+                <span class="cta-mail-label">Contacto comercial</span>
+                <a href="mailto:fbetances@earlifyhealth.com?subject=Reuni%C3%B3n%20Earlify%20Health%20Technologies" class="cta-mail-link">fbetances@earlifyhealth.com</a>
+              </div>
+              <div>
+                <span class="cta-mail-label">Contacto legal y protección de datos</span>
+                <a href="mailto:frank.alberto.betances.reinoso@gmail.com" class="cta-mail-link cta-mail-secondary">frank.alberto.betances.reinoso@gmail.com</a>
+              </div>
+            </div>
+            <button type="button" data-open-contact class="btn-accent" style="width: 100%;">Solicitar reunión</button>
+          </div>
+        </div>
       </div>
     </section>
   </main>
@@ -294,3 +485,285 @@ const earlifyJsonLd = {
   <Footer />
   <ContactModal />
 </Layout>
+
+<style>
+  .epi-card {
+    padding: 1.75rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.1rem;
+  }
+
+  .dots-grid {
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    gap: 7px;
+    max-width: 240px;
+  }
+
+  .dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #DDD7CC;
+  }
+
+  .dot-active {
+    background: var(--accent);
+  }
+
+  .epi-divider {
+    height: 1px;
+    background: var(--border);
+  }
+
+  .epi-sub {
+    display: flex;
+    align-items: baseline;
+    gap: 0.85rem;
+  }
+
+  .epi-sub-val {
+    font-family: var(--font-heading);
+    font-size: 1.55rem;
+    font-weight: 800;
+    color: var(--accent);
+    flex-shrink: 0;
+  }
+
+  .epi-sub p {
+    font-size: 0.88rem;
+    color: var(--ink-secondary);
+    line-height: 1.45;
+  }
+
+  .products-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
+  }
+
+  .product-card {
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    transition: border-color 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
+  }
+
+  .product-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-elevated);
+  }
+
+  .product-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+  }
+
+  .product-card h3 {
+    font-size: 1.35rem;
+    font-weight: 800;
+    margin-bottom: 0.45rem;
+  }
+
+  .product-card p {
+    font-size: 0.93rem;
+    color: var(--ink-secondary);
+    line-height: 1.55;
+    flex: 1;
+    margin-bottom: 1.25rem;
+  }
+
+  .product-meta {
+    padding-top: 0.9rem;
+    border-top: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--ink-muted);
+  }
+
+  .product-arrow {
+    color: var(--accent);
+    font-family: var(--font-heading);
+    font-weight: 700;
+    white-space: nowrap;
+  }
+
+  .triangle-panel {
+    padding: 1.5rem 1rem;
+    margin-bottom: 2.5rem;
+    background: #FAF8F4;
+  }
+
+  .triangle-svg {
+    width: 100%;
+    max-width: 820px;
+    height: auto;
+    margin: 0 auto;
+  }
+
+  .dual-channels {
+    display: flex;
+    flex-direction: column;
+    gap: 2.75rem;
+  }
+
+  .channel-block > h3 {
+    font-size: clamp(1.3rem, 2.2vw, 1.65rem);
+    font-weight: 800;
+  }
+
+  .price-card {
+    display: flex;
+    flex-direction: column;
+    padding: 1.35rem;
+  }
+
+  .price-val {
+    font-family: var(--font-heading);
+    font-size: 1.85rem;
+    font-weight: 800;
+    color: var(--accent);
+    line-height: 1.1;
+    margin: 0.2rem 0 0.25rem;
+  }
+
+  .price-unit {
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: 0.65rem;
+  }
+
+  .price-note {
+    font-size: 0.84rem;
+    color: var(--ink-secondary);
+    line-height: 1.45;
+  }
+
+  .roadmap-wrap {
+    margin-top: 2.75rem;
+  }
+
+  .roadmap-heading {
+    font-size: 1.3rem;
+    font-weight: 800;
+    margin-bottom: 1.25rem;
+  }
+
+  .company-split {
+    display: grid;
+    grid-template-columns: 1.25fr 0.85fr;
+    gap: 2.25rem;
+    align-items: start;
+  }
+
+  .milestones-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+    margin-top: 1.25rem;
+  }
+
+  .milestone-item {
+    display: grid;
+    grid-template-columns: 56px 1fr;
+    gap: 0.75rem;
+    font-size: 0.92rem;
+    color: var(--ink-secondary);
+    padding: 0.7rem 0.95rem;
+    background: var(--bg-surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+  }
+
+  .milestone-year {
+    font-family: var(--font-heading);
+    font-weight: 800;
+    color: var(--accent);
+  }
+
+  .milestone-item strong {
+    color: var(--ink);
+  }
+
+  .cta-box {
+    padding: 1.85rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.95rem;
+  }
+
+  .cta-box h3 {
+    font-size: 1.4rem;
+    font-weight: 800;
+  }
+
+  .cta-box p {
+    font-size: 0.93rem;
+    color: var(--ink-secondary);
+    line-height: 1.55;
+  }
+
+  .cta-emails {
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+    padding: 0.9rem 1rem;
+    background: var(--bg-page);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+  }
+
+  .cta-mail-label {
+    display: block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--ink-muted);
+  }
+
+  .cta-mail-link {
+    font-family: var(--font-mono);
+    font-size: 0.86rem;
+    font-weight: 600;
+    color: var(--ink);
+    text-decoration: none;
+    word-break: break-all;
+  }
+
+  .cta-mail-link:hover {
+    color: var(--accent);
+  }
+
+  .cta-mail-secondary {
+    font-size: 0.8rem;
+    color: var(--ink-secondary);
+  }
+
+  @media (max-width: 1024px) {
+    .products-grid,
+    .company-split {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .company-split {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .products-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

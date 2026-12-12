@@ -2,83 +2,64 @@
 import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import ContactModal from '../components/ContactModal.astro';
 
-const baseUrl = import.meta.env.BASE_URL.endsWith('/') 
-  ? import.meta.env.BASE_URL.slice(0, -1) 
+const baseUrl = import.meta.env.BASE_URL.endsWith('/')
+  ? import.meta.env.BASE_URL.slice(0, -1)
   : import.meta.env.BASE_URL;
 ---
 
-<Layout title="Página no encontrada (404) · Dr. Frank Betances">
+<Layout title="Página no encontrada (404) · Earlify Health Technologies">
   <Header />
   <main class="error-page">
     <div class="container">
-      <div class="error-card glass-card">
-        <div class="error-code">404</div>
-        <h1 class="error-title">Página no encontrada</h1>
-        <p class="error-desc">
-          La ruta solicitada no existe o se ha movido. Puedes acceder a las secciones principales del sitio:
+      <div class="card error-card">
+        <span class="kicker">Error 404</span>
+        <h1>Página no encontrada</h1>
+        <p>
+          La dirección solicitada no está disponible. Puede acceder directamente a cualquiera de los cinco productos de Earlify Health Technologies:
         </p>
-
-        <div class="error-actions">
-          <a href={`${baseUrl}/`} class="btn-primary">
-            <span>Ir al Inicio (Earlify Health)</span>
-          </a>
-          <a href={`${baseUrl}/proyectos`} class="btn-secondary">
-            <span>Ver Valeria+</span>
-          </a>
-          <a href={`${baseUrl}/cv`} class="btn-secondary">
-            <span>Ver Currículum Vítae (CV)</span>
-          </a>
+        <div class="btn-row error-links">
+          <a href={`${baseUrl}/`} class="btn-primary">Inicio</a>
+          <a href={`${baseUrl}/via`} class="btn-secondary">VIA+</a>
+          <a href={`${baseUrl}/valeria`} class="btn-secondary">Valeria+</a>
+          <a href={`${baseUrl}/descubre-con-lua`} class="btn-secondary">Descubre con Lúa</a>
+          <a href={`${baseUrl}/construye-con-lua`} class="btn-secondary">Construye con Lúa</a>
+          <a href={`${baseUrl}/lua`} class="btn-secondary">Lúa</a>
         </div>
       </div>
     </div>
   </main>
   <Footer />
+  <ContactModal />
 </Layout>
 
 <style>
   .error-page {
-    padding: 10rem 0 6rem 0;
-    min-height: 80vh;
+    padding: 8.5rem 0 5rem;
+    min-height: 75vh;
     display: flex;
     align-items: center;
-    justify-content: center;
   }
 
   .error-card {
-    text-align: center;
-    max-width: 600px;
+    max-width: 680px;
     margin: 0 auto;
-    padding: 3.5rem 2rem;
+    padding: 2.5rem;
   }
 
-  .error-code {
-    font-size: 5rem;
-    font-weight: 800;
-    font-family: var(--font-heading);
-    background: linear-gradient(135deg, var(--accent-cyan), var(--accent-purple));
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    line-height: 1;
-    margin-bottom: 1rem;
-  }
-
-  .error-title {
+  .error-card h1 {
     font-size: 2rem;
     font-weight: 800;
-    margin-bottom: 1rem;
+    margin-bottom: 0.75rem;
   }
 
-  .error-desc {
-    color: var(--text-muted);
-    font-size: 1.1rem;
-    margin-bottom: 2rem;
+  .error-card p {
+    color: var(--ink-secondary);
+    margin-bottom: 1.5rem;
   }
 
-  .error-actions {
-    display: flex;
-    gap: 1rem;
-    justify-content: center;
-    flex-wrap: wrap;
+  .error-links {
+    gap: 0.6rem;
   }
 </style>

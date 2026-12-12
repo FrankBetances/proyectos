@@ -2,40 +2,36 @@
 import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
-import ContactModal from '../components/cv/ContactModal.astro';
-import GaliciaOriginBadge from '../components/GaliciaOriginBadge.astro';
-import BfhcBadge from '../components/BfhcBadge.astro';
-import TelegramBotCard from '../components/TelegramBotCard.astro';
-import '../styles/compact-landing.css';
+import ContactModal from '../components/ContactModal.astro';
 
 const baseUrl = import.meta.env.BASE_URL.endsWith('/')
   ? import.meta.env.BASE_URL.slice(0, -1)
   : import.meta.env.BASE_URL;
 
-const pageTitle = "Descubre con Lúa · Edición Vigo | App educativa 0–6 años sin conexión";
-const pageDescription = "Aplicación Android educativa sin conexión en gallego y castellano para escuelas infantiles, colegios (0–6 años) y familias de Vigo. 5 cursos, 4.000 palabras inglesas, 39.834 locuciones y cero permisos de red.";
+const pageTitle = "Descubre con Lúa · Escuela infantil y casa (0 a 6 años) | Earlify Health Technologies";
+const pageDescription = "Lenguaje y pensamiento de 0 a 6 años sin conexión, en gallego, castellano e inglés. La misma lección semanal en el aula y en casa, con pulso visual y gratis para las familias.";
 
-const jsonLd = {
+const descubreJsonLd = {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "SoftwareApplication",
       "@id": "https://earlifyhealth.com/descubre-con-lua#software",
-      "name": "Descubre con Lúa · Edición Vigo",
-      "operatingSystem": "Android (minSdk 24, targetSdk 36)",
+      "name": "Descubre con Lúa",
       "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Android",
+      "inLanguage": ["gl-ES", "es-ES", "en-US"],
       "description": pageDescription,
-      "inLanguage": ["gl-ES", "es-ES"],
       "offers": {
         "@type": "Offer",
         "price": "0",
         "priceCurrency": "EUR",
-        "category": "Gratis para familias; licencia por escrito para instituciones"
+        "description": "Gratis para las familias; licencia institucional de 150 EUR por centro y año"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Dr. Frank Alberto Betances Reinoso",
-        "url": "https://earlifyhealth.com/cv"
+      "provider": {
+        "@type": "Organization",
+        "name": "Earlify Health Technologies",
+        "url": "https://earlifyhealth.com/"
       }
     }
   ]
@@ -46,263 +42,173 @@ const jsonLd = {
   title={pageTitle}
   description={pageDescription}
   image="https://earlifyhealth.com/assets/descubre-con-lua/descubre-bienvenida.jpg"
-  keywords="Descubre con Lúa, Edición Vigo, educación infantil 0-6 años, escuelas infantiles Vigo, bilingüe gallego castellano, inglés TPR, pulso visual, STEAM infantil, Business Factory Health&Care, Galicia"
-  jsonLd={jsonLd}
+  keywords="Descubre con Lúa, educación infantil 0-6 años, escuelas infantiles Galicia, concellos, diputaciones, bilingüe gallego castellano, inglés infantil, pulso visual, Earlify Health Technologies"
+  jsonLd={descubreJsonLd}
 >
   <Header activeTab="descubre-con-lua" />
 
-  <main id="main-content" class="cl-page cl-theme-descubre">
-    <!-- PANTALLA 1: HERO -->
-    <section class="cl-screen cl-hero" aria-labelledby="descubre-title">
-      <div class="container cl-hero-grid">
+  <main id="main-content">
+    <!-- 1. HERO -->
+    <section class="hero-section" aria-labelledby="descubre-heading">
+      <div class="container hero-grid">
         <div>
-          <div class="cl-brand-row">
-            <img
-              src={`${baseUrl}/assets/descubre-con-lua/dr-betances-emblem.jpg`}
-              alt="Emblema del Dr. Frank Alberto Betances Reinoso"
-              class="cl-brand-logo-dark"
-              decoding="async"
-            />
-            <GaliciaOriginBadge label="Diseñado en Galicia" detail="Vigo" variant="inline" />
-            <BfhcBadge />
+          <div class="product-badge-row">
+            <img src={`${baseUrl}/assets/descubre-con-lua/app-icon.png`} alt="Icono de Descubre con Lúa" class="product-icon" decoding="async" />
+            <span class="tag tag-teal">0 a 6 años · Gallego, castellano e inglés</span>
           </div>
 
-          <div class="cl-eyebrow">
-            <span class="cl-eyebrow-dot" aria-hidden="true"></span>
-            <span>Edición Vigo · 0–6 años · Gallego y castellano · Offline</span>
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>Descubre con Lúa · Escuelas infantiles, colegios y familias</span>
           </div>
 
-          <h1 id="descubre-title" class="cl-title">
-            Escuela infantil y casa en la misma lección, <span class="cl-title-accent">sin pantallas para el niño</span>
+          <h1 id="descubre-heading" class="hero-title">
+            Escuela infantil y casa, con la misma lección cada semana
           </h1>
 
-          <p class="cl-lead">
-            Aplicación Android educativa, <strong>sin conexión</strong>, para primer ciclo (0–3 años) y segundo ciclo (3–6 años).
-            Una sola pregunta al abrir (<strong>¿Dónde la vas a usar?</strong>) conecta el <strong>Portal Docentes</strong> y el <strong>Portal Familias</strong> cada semana.
+          <p class="hero-lead">
+            Un curso entero preparado para los dos ciclos de Educación Infantil (0 a 3 y 3 a 6 años). Funciona <strong>sin conexión</strong> para llegar hasta el concello más pequeño, no guarda ningún dato en el aula y es <strong>gratis para las familias</strong>.
           </p>
 
-          <p class="cl-axiom">
-            Finalidad exclusivamente educativa: el niño o la niña no usa la pantalla; la app es para la persona adulta que acompaña.
-          </p>
-
-          <div class="cl-actions">
-            <button type="button" data-open-contact class="cl-btn-primary">Pedir convenio o piloto escolar</button>
-            <a href="#solucion-descubre" class="cl-btn-secondary">Ver qué trae la app</a>
+          <div class="notice-bar">
+            <strong>Sin pantallas para el menor:</strong> el niño o la niña no toca el teléfono ni la tableta. La aplicación guía a la educadora en clase y a la familia en casa.
           </div>
 
-          <div class="cl-meta-pills">
-            <span class="cl-pill">Gratis para familias</span>
-            <span class="cl-pill">0 permisos de red</span>
-            <span class="cl-pill">Pulso visual (audífono/implante)</span>
+          <div class="btn-row">
+            <button type="button" data-open-contact class="btn-accent">Solicitar convenio piloto o licencia</button>
+            <a href="#contenido-descubre" class="btn-secondary">Ver inventario del curso</a>
           </div>
         </div>
 
-        <div class="cl-hero-visual">
-          <div class="cl-phone-pair">
-            <div class="cl-phone-frame">
+        <div>
+          <div class="phone-duo">
+            <div class="phone-shell">
               <img
                 src={`${baseUrl}/assets/descubre-con-lua/descubre-bienvenida.jpg`}
-                alt="Pantalla inicial de Descubre con Lúa con selección En casa o En la escuela"
-                class="cl-phone-img"
+                alt="Selección inicial En casa o En la escuela en Descubre con Lúa"
                 fetchpriority="high"
                 decoding="async"
               />
             </div>
-            <div class="cl-phone-frame">
+            <div class="phone-shell">
               <img
                 src={`${baseUrl}/assets/descubre-con-lua/descubre-na-escola.jpg`}
-                alt="Portal docentes Na escola en Descubre con Lúa"
-                class="cl-phone-img"
+                alt="Portal Docentes Na escola en Descubre con Lúa"
                 loading="lazy"
                 decoding="async"
               />
             </div>
           </div>
-          <span class="cl-media-caption">Mismo contenido en gallego y castellano · Portal Familias y Portal Docentes</span>
+          <p class="media-caption">Dos portales sincronizados · Cero permisos de red en el APK</p>
         </div>
       </div>
     </section>
 
-    <!-- PANTALLA 2: EL PROBLEMA -->
-    <section class="cl-screen" aria-labelledby="descubre-problem">
+    <!-- 2. CIFRAS CLAVE DEL FOLLETO -->
+    <section id="contenido-descubre" class="section" aria-labelledby="descubre-cifras">
       <div class="container">
-        <div class="cl-head">
-          <div class="cl-eyebrow">
-            <span class="cl-eyebrow-dot" aria-hidden="true"></span>
-            <span>El problema</span>
+        <div class="grid-4" style="margin-bottom: 2.5rem;">
+          <div class="card">
+            <div class="stat-number">4.000</div>
+            <p class="stat-caption">palabras de inglés con su voz grabada, su gesto y su significado en gallego y castellano (cinco nuevas al día).</p>
           </div>
-          <h2 id="descubre-problem" class="cl-h2">Aula y hogar van por libre y el inglés frena a muchos adultos</h2>
-          <p class="cl-sub">
-            Acompañar el lenguaje de 0 a 6 años exige continuidad entre la escuela y la familia, sin exigir pronunciación nativa ni pantallas infantiles.
+          <div class="card">
+            <div class="stat-number">100</div>
+            <p class="stat-caption">cuentos para leer en diálogo entre adulto y menor, acompañados de 40 microcuentos y guías por edad.</p>
+          </div>
+          <div class="card">
+            <div class="stat-number">50</div>
+            <p class="stat-caption">experimentos de ciencia (uno al mes por curso) con material cotidiano en versión de aula y de casa.</p>
+          </div>
+          <div class="card">
+            <div class="stat-number">43.439</div>
+            <p class="stat-caption">locuciones integradas en gallego, castellano e inglés para funcionar sin cobertura móvil ni wifi.</p>
+          </div>
+        </div>
+
+        <div class="compare-stack">
+          <div class="compare-row">
+            <div class="compare-today">
+              <span class="compare-today-label">Hoy</span>
+              <p>La escuela infantil y la casa trabajan cada una por su lado durante la semana.</p>
+            </div>
+            <div class="compare-arrow" aria-hidden="true">&rarr;</div>
+            <div class="compare-solution">
+              <span class="kicker">Portal Docentes + Portal Familias</span>
+              <h3>La misma lección en clase y en casa</h3>
+              <p>La familia introduce el código de la nota escolar y practica en 3 minutos las mismas palabras y canciones que su hijo vio por la mañana (con soporte para varios hermanos).</p>
+            </div>
+          </div>
+
+          <div class="compare-row">
+            <div class="compare-today">
+              <span class="compare-today-label">Hoy</span>
+              <p>La educadora carece de tiempo para preparar sesiones estructuradas de lenguaje e inglés cada mañana.</p>
+            </div>
+            <div class="compare-arrow" aria-hidden="true">&rarr;</div>
+            <div class="compare-solution">
+              <span class="kicker">Sesión lista con un toque</span>
+              <h3>Asamblea en 4 fases y sesión de 45 minutos</h3>
+              <p>Incluye guía previa de 2 minutos para el docente, 12 cápsulas breves de formación y 10 canciones con <strong>pulso visual</strong> sin metrónomo sonoro que tape la voz en niños con audífono o implante coclear.</p>
+            </div>
+          </div>
+
+          <div class="compare-row">
+            <div class="compare-today">
+              <span class="compare-today-label">Hoy</span>
+              <p>Cuesta estimular la expresión oral en grupo sin respuestas cerradas.</p>
+            </div>
+            <div class="compare-arrow" aria-hidden="true">&rarr;</div>
+            <div class="compare-solution">
+              <span class="kicker">Metodología mensual</span>
+              <h3>Cada mes, un asombro y cuatro caminos</h3>
+              <p>Parte de un fenómeno real con espera en silencio para que el niño tome la iniciativa y recorre cuatro vías: imitación, comunicación expresiva, comunicación receptiva y juego simbólico.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. CÓMO EMPEZAMOS Y TARIFA MUNICIPAL / PROVINCIAL -->
+    <section class="section section-last" aria-labelledby="descubre-implantacion">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>Implantación municipal, provincial o por centro</span>
+          </div>
+          <h2 id="descubre-implantacion" class="section-title">Cuatro escuelas por 600 € al año, gratis para las familias</h2>
+          <p class="section-lead">
+            Edición Vigo ya adaptada y primer despliegue rural previsto en San Xoán de Río (mayo a octubre de 2027), escalable mediante convenio provincial donde cada concello elige sus centros.
           </p>
         </div>
 
-        <div class="cl-grid-3">
-          <article class="cl-card cl-card-problem">
-            <span class="cl-card-kicker">01 · Desconexión aula–casa</span>
-            <h3>Las familias no saben qué se trabaja hoy</h3>
-            <p>
-              Sin un calendario compartido, lo que la docente introduce en la asamblea o el taller STEAM rara vez tiene continuidad natural en casa esa misma semana.
+        <div class="grid-3">
+          <div class="card">
+            <span class="kicker">1 · Primero</span>
+            <h3 style="margin-bottom: 0.45rem;">Convenio piloto de un curso</h3>
+            <p class="stat-caption">
+              A acordar con el concello, diputación o titular del centro (puede ser gratuito en fase piloto), con informe final de uso real sin datos personales.
             </p>
-          </article>
+          </div>
 
-          <article class="cl-card cl-card-problem">
-            <span class="cl-card-kicker">02 · Barrera con el inglés</span>
-            <h3>Nadie debería improvisar pronunciación de oído</h3>
-            <p>
-              Introducir inglés temprano cuesta cuando docentes y familias dudan de cómo se dice una orden o frase. Hace falta oír la grabación antes de decirla con calma.
+          <div class="card">
+            <span class="kicker">2 · Después</span>
+            <h3 style="margin-bottom: 0.45rem;">Formación y ajuste docente</h3>
+            <p class="stat-caption">
+              Acompañamos al equipo educativo y ajustamos el vocabulario local con las educadoras antes de enviar la nota de bienvenida a las familias.
             </p>
-          </article>
+          </div>
 
-          <article class="cl-card cl-card-problem">
-            <span class="cl-card-kicker">03 · Accesibilidad auditiva</span>
-            <h3>Metrónomos sonoros que compiten con la voz</h3>
-            <p>
-              En aulas con niños y niñas que llevan audífono o implante coclear, un metrónomo que suena tapa justo la voz que necesitan seguir.
+          <div class="card-dark">
+            <span class="kicker">3 · Continuidad anual</span>
+            <h3 style="margin-bottom: 0.45rem;">150 € por centro y año</h3>
+            <p style="font-size: 0.9rem; color: #D6D3CD; margin-bottom: 1rem;">
+              Cuatro escuelas: 600 €/año. Veinticinco centros: 3.750 €/año (sin IVA). Las familias nunca pagan nada.
             </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- PANTALLA 3: NUESTRA SOLUCIÓN -->
-    <section id="solucion-descubre" class="cl-screen" aria-labelledby="descubre-solution">
-      <div class="container">
-        <div class="cl-head">
-          <div class="cl-eyebrow">
-            <span class="cl-eyebrow-dot" aria-hidden="true"></span>
-            <span>Nuestra solución</span>
-          </div>
-          <h2 id="descubre-solution" class="cl-h2">Un trayecto completo de 0 a 6 años en dos portales sincronizados</h2>
-          <p class="cl-sub">
-            Los dos portales abren por la lección de la semana y comparten el Calendario Escola · Fogar de cinco cursos (0–2 a 5–6 años).
-          </p>
-        </div>
-
-        <div class="cl-grid-3">
-          <article class="cl-card">
-            <span class="cl-card-kicker">En la escuela · Portal Docentes</span>
-            <h3>Asamblea, sesión de 45 min y Planificador</h3>
-            <p>
-              Pestañas <em>Hoy · Calendario · Recursos · Yo</em>. Incluye 20 asambleas (1.º ciclo), 3 de 2.º ciclo, sesión semanal de 45 min, 10 canciones con <strong>pulso visual</strong> y formación docente (El modelo).
-            </p>
-          </article>
-
-          <article class="cl-card">
-            <span class="cl-card-kicker">En casa · Portal Familias</span>
-            <h3>Juego de 3 minutos, cuentos y Ponte al día</h3>
-            <p>
-              Pestañas <em>Hoy · Calendario · Explorar · Guías</em>. Comparte las mismas palabras del día que la escuela, <strong>Ponte al día</strong> para nuevas incorporaciones, micro-rutinas y guías de 0 meses a 6 años.
-            </p>
-          </article>
-
-          <article class="cl-card">
-            <span class="cl-card-kicker">Inglés que se escucha + STEAM</span>
-            <h3>4.000 palabras sin repetir y ciencia con las manos</h3>
-            <p>
-              5 palabras inglesas nuevas al día (L–J) y reto el viernes, con voz grabada y gesto (TPR en 2.º ciclo). Más 5 sesiones STEAM y 50 experimentos del mes en versión aula y casa.
-            </p>
-          </article>
-        </div>
-
-        <details class="cl-details">
-          <summary>Ver el inventario completo de contenido y voces de Descubre con Lúa</summary>
-          <div class="cl-details-body">
-            <div class="cl-chip-list">
-              <span class="cl-chip">50 meses de calendario (5 cursos × 10) y 48 unidades de gramática (A1–C1 adaptadas)</span>
-              <span class="cl-chip">4.000 palabras inglesas (800/curso), 63 colocaciones y 44 fonemas</span>
-              <span class="cl-chip">100 cuentos dialogados (350 láminas pixel art) + 40 microcuentos + 200 cuentos semanales + 103 adicionales</span>
-              <span class="cl-chip">Ponte al día: 250 palabras previas revisadas a mano con gesto y voz</span>
-              <span class="cl-chip">12 cápsulas (6 Academy familias + 6 formación docente) y El modelo (parentese, espera, expansión, recast)</span>
-              <span class="cl-chip">39.834 locuciones offline: 18.118 en inglés (LJSpeech), 10.858 en gallego (Celtia/Nós) y 10.858 en castellano (Sharvard)</span>
-              <span class="cl-chip">Estimulación del lenguaje y el pensamiento: 40 piezas (2–6 años) + 10 proyectos «mira y nota» (0–2)</span>
-            </div>
-          </div>
-        </details>
-      </div>
-    </section>
-
-    <!-- PANTALLA 4: PRIVACIDAD Y VERIFICACIÓN -->
-    <section class="cl-screen" aria-labelledby="descubre-privacy">
-      <div class="container">
-        <div class="cl-head">
-          <div class="cl-eyebrow">
-            <span class="cl-eyebrow-dot" aria-hidden="true"></span>
-            <span>Privacidad verificada en el APK</span>
-          </div>
-          <h2 id="descubre-privacy" class="cl-h2">Cero red, cero dependencias externas y 24 gates automáticos</h2>
-        </div>
-
-        <div class="cl-grid-4">
-          <div class="cl-stat">
-            <div class="cl-stat-val">39.834</div>
-            <div class="cl-stat-label">Locuciones generadas al compilar; los modelos de voz nunca corren en el móvil.</div>
-          </div>
-          <div class="cl-stat">
-            <div class="cl-stat-val">0 red</div>
-            <div class="cl-stat-label">Sin permiso de internet verificado con <code>aapt2</code> sobre el APK compilado (Android <code>minSdk 24</code>, <code>targetSdk 36</code>).</div>
-          </div>
-          <div class="cl-stat">
-            <div class="cl-stat-val">24 / 24</div>
-            <div class="cl-stat-label">Gates automáticos de contenido, audio, tempo medido, privacidad y compilación release.</div>
-          </div>
-          <div class="cl-stat">
-            <div class="cl-stat-val">Aula 0 datos</div>
-            <div class="cl-stat-label">En el aula no se registra a ningún niño; en casa todo vive en el teléfono con fechas sin hora.</div>
+            <button type="button" data-open-contact class="btn-accent" style="width: 100%;">Solicitar propuesta</button>
           </div>
         </div>
-
-        <div class="cl-status-box">
-          <span class="cl-status-tag">Licencia y origen</span>
-          <p>
-            Impulsado en <a href="https://bfhealthcare.gal" target="_blank" rel="noopener noreferrer" style="color: var(--cl-accent-text);"><strong>Business Factory Health&amp;Care</strong></a> y pensado para las escuelas infantiles, colegios y familias de Vigo.
-            <strong>Gratis para las familias para siempre</strong>; para escuelas, ayuntamientos, gabinetes o empresas requiere licencia previa por escrito (puede ser gratuita vía convenio o piloto).
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- PANTALLA 5: PROBAR O SOLICITAR CONVENIO -->
-    <section class="cl-screen" aria-labelledby="descubre-cta">
-      <div class="container">
-        <div class="cl-cta-panel">
-          <div>
-            <div class="cl-eyebrow">
-              <span class="cl-eyebrow-dot" aria-hidden="true"></span>
-              <span>Acceso para familias y centros</span>
-            </div>
-            <h2 id="descubre-cta" class="cl-h2">Prueba Descubre con Lúa o solicita convenio para tu escuela</h2>
-            <p class="cl-sub">
-              Uso individual y familiar gratuito para siempre. Si representas una escuela infantil, colegio o ayuntamiento, acordamos la licencia o piloto caso por caso.
-            </p>
-            <div class="cl-actions" style="margin-top: 1.25rem; margin-bottom: 0;">
-              <button type="button" data-open-contact class="cl-btn-primary">Solicitar convenio o acceso</button>
-              <a
-                href="https://frankbetances.github.io/Descubre-con-lua/"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="cl-btn-secondary"
-              >
-                Sitio del proyecto y privacidad
-              </a>
-            </div>
-          </div>
-
-          <div class="cl-contact-box">
-            <span class="cl-card-kicker">Contacto y licencias</span>
-            <strong>Dr. Frank Alberto Betances Reinoso</strong>
-            <a href="mailto:frank.alberto.betances.reinoso@gmail.com?subject=Descubre%20con%20Lua%20-%20Licencia%20o%20Piloto" class="cl-contact-email">
-              frank.alberto.betances.reinoso@gmail.com
-            </a>
-            <div class="cl-eco-links" style="margin-top: 0.4rem;">
-              <a href="https://frankbetances.github.io/Descubre-con-lua/privacy.html" target="_blank" rel="noopener noreferrer" class="cl-eco-link">Privacidad</a>
-              <a href={`${baseUrl}/proyectos`} class="cl-eco-link">Valeria+</a>
-              <a href={`${baseUrl}/`} class="cl-eco-link">Earlify Health</a>
-            </div>
-          </div>
-        </div>
-
-        <TelegramBotCard scope="descubre" />
       </div>
     </section>
   </main>
