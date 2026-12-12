@@ -8,8 +8,8 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
   ? import.meta.env.BASE_URL.slice(0, -1)
   : import.meta.env.BASE_URL;
 
-const pageTitle = "Valeria+ · Continuidad entre consulta, casa y aula | Earlify Health Technologies";
-const pageDescription = "Aplicación educativa Android sin servidores para conectar consulta, familia y apoyo en el aula: cartera con alias y edad, pase en QR, 10 plantillas de pauta, Academy y 10 bloques de práctica.";
+const pageTitle = "Valeria+ · Continuidad entre consulta, hogar y aula | Earlify Health Technologies";
+const pageDescription = "Plataforma educativa sin servidores que conecta servicios clínicos, familias y docentes de apoyo mediante cartera local, pase QR, 10 plantillas de pauta y seguimiento de ocho semanas.";
 
 const valeriaJsonLd = {
   "@context": "https://schema.org",
@@ -22,12 +22,6 @@ const valeriaJsonLd = {
       "operatingSystem": "Android",
       "downloadUrl": "https://play.google.com/store/apps/details?id=eu.futureforkids.valeria",
       "description": pageDescription,
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "EUR",
-        "description": "Gratis para las familias; licencia de centro 300 EUR al año"
-      },
       "provider": {
         "@type": "Organization",
         "name": "Earlify Health Technologies",
@@ -36,212 +30,208 @@ const valeriaJsonLd = {
     }
   ]
 };
+
+const blocks = [
+  { num: "01", name: "Aventuras con Lúa", desc: "Juegos, cuentos y canciones estructurados por etapa de desarrollo." },
+  { num: "02", name: "Audición y Test de Ling", desc: "Verificación previa adaptada para usuarios de audífono o implante coclear." },
+  { num: "03", name: "Lenguaje", desc: "Atención conjunta, imitación, comprensión y expresión guiada." },
+  { num: "04", name: "TEA", desc: "Rutinas predecibles, espera estructurada y apoyo a comunicación aumentativa." },
+  { num: "05", name: "Dislexia", desc: "Conciencia fonológica, acceso léxico y trabajo de rotaciones b/d · p/q." },
+  { num: "06", name: "Pares mínimos", desc: "Contraste fonológico con validación directa del adulto." },
+  { num: "07", name: "Expansión semántica", desc: "Relación estructurada entre imagen, locución y acción cotidiana." },
+  { num: "08", name: "Integración sensorial auditiva", desc: "Estímulo acústico normalizado a −20 dBFS donde pausar nunca penaliza." },
+  { num: "09", name: "Pizarra mágica", desc: "Trazos guiados de apoyo visomotor con acompañamiento adulto." },
+  { num: "10", name: "Realidad aumentada", desc: "Extensión espacial integrada con los sets físicos de Construye con Lúa." }
+];
 ---
 
 <Layout
   title={pageTitle}
   description={pageDescription}
   image="https://earlifyhealth.com/assets/valeria-screen-bienvenida.png"
-  keywords="Valeria+, continuidad asistencial logopedia, atención temprana, hipoacusia, implante coclear, TEA, dislexia, modo aula PT AL, Earlify Health Technologies"
+  keywords="Valeria+, continuidad logopedia, atención temprana, hipoacusia, implante coclear, TEA, dislexia, modo aula PT AL, Earlify Health Technologies"
   jsonLd={valeriaJsonLd}
 >
   <Header activeTab="valeria" />
 
   <main id="main-content">
     <!-- 1. HERO -->
-    <section class="hero-section" aria-labelledby="valeria-heading">
-      <div class="container hero-grid">
+    <section class="hero-band" aria-labelledby="valeria-heading">
+      <div class="container product-hero-grid">
         <div>
-          <div class="product-badge-row">
-            <img src={`${baseUrl}/assets/valeria-logo.jpg`} alt="Logotipo de Valeria+" class="product-icon" decoding="async" />
-            <span class="tag tag-teal">Disponible en Google Play · Gratis para familias</span>
+          <div class="product-identity">
+            <img src={`${baseUrl}/assets/valeria-logo.jpg`} alt="Logotipo de Valeria+" class="product-mark" decoding="async" />
+            <span class="status-pill status-pill-teal">Disponible en Google Play · Plataforma educativa</span>
           </div>
 
-          <div class="eyebrow">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>Valeria+ · Consulta, casa y modo aula</span>
-          </div>
-
-          <h1 id="valeria-heading" class="hero-title">
-            Cada familia sale de la consulta sabiendo qué hacer en casa
+          <h1 id="valeria-heading" class="display-h1">
+            Lo que ocurre entre consultas, <span class="muted-span">por fin medible y ordenado.</span>
           </h1>
 
-          <p class="hero-lead">
-            Y en la siguiente cita, el servicio ve lo que se hizo. <strong>Valeria+</strong> conecta al profesional, a la familia y al docente de apoyo con datos cifrados en el teléfono, sin cuentas y sin servidores externos.
+          <p class="section-lead" style="margin-top: 1.25rem;">
+            <strong>Valeria+</strong> conecta al profesional, a la familia y al docente de apoyo con un mismo criterio. Datos cifrados en el propio teléfono, cero cuentas infantiles y cero servidores externos.
           </p>
 
-          <div class="notice-bar">
-            <strong>Límite educativo claro:</strong> Valeria+ es una aplicación educativa, no un dispositivo médico. No diagnostica ni evalúa; el profesional pauta y decide siempre.
+          <div class="product-notice">
+            <strong>Frontera educativa:</strong> Valeria+ es una aplicación educativa, no un dispositivo médico. No diagnostica ni evalúa; el profesional pauta y decide en todo momento.
           </div>
 
           <div class="btn-row">
-            <button type="button" data-open-contact class="btn-accent">Licenciar para mi servicio o centro</button>
+            <button type="button" data-open-contact class="btn btn-primary">Solicitar demostración institucional</button>
             <a
               href="https://play.google.com/store/apps/details?id=eu.futureforkids.valeria"
               target="_blank"
               rel="noopener noreferrer"
-              class="btn-secondary"
+              class="btn btn-secondary"
             >
               Ver en Google Play
             </a>
           </div>
         </div>
 
-        <div>
-          <div class="phone-duo">
-            <div class="phone-shell">
+        <div class="studio-frame valeria-stage">
+          <div class="duo-devices">
+            <div class="device-phone">
               <img
                 src={`${baseUrl}/assets/valeria-screen-bienvenida.png`}
-                alt="Pantalla de inicio de Valeria+"
+                alt="Pantalla de bienvenida de Valeria+"
                 fetchpriority="high"
                 decoding="async"
               />
             </div>
-            <div class="phone-shell">
+            <div class="device-phone duo-offset">
               <img
                 src={`${baseUrl}/assets/valeria-screen-practica-mesa.jpg`}
-                alt="Práctica guiada para el adulto en Valeria+"
+                alt="Consigna guiada para el adulto en Valeria+"
                 loading="lazy"
                 decoding="async"
               />
             </div>
           </div>
-          <p class="media-caption">El adulto opera la pantalla · 6 variedades de voz · Cero datos en la nube</p>
         </div>
       </div>
     </section>
 
-    <!-- 2. HOY -> CON VALERIA+ (EXACTO AL FOLLETO DE HOSPITALES) -->
-    <section class="section" aria-labelledby="valeria-flujo">
+    <!-- 2. METRICS STRIP -->
+    <section class="band-white" aria-label="Capacidades principales de Valeria+">
       <div class="container">
-        <div class="section-head">
-          <div class="eyebrow">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>Qué cambia en el servicio</span>
+        <div class="metrics-strip">
+          <div class="metric-cell">
+            <div class="metric-val">10</div>
+            <p class="metric-label">Bloques de práctica guiada y 10 plantillas de pauta aplicables con un toque.</p>
           </div>
-          <h2 id="valeria-flujo" class="section-title">Continuidad real entre una cita y la siguiente</h2>
-          <p class="section-lead">
-            Diseñada para servicios hospitalarios de ORL y rehabilitación, unidades de atención temprana, gabinetes de logopedia y especialistas de PT y AL.
-          </p>
-        </div>
-
-        <div class="compare-stack">
-          <div class="compare-row">
-            <div class="compare-today">
-              <span class="compare-today-label">Hoy</span>
-              <p>La familia sale de la consulta con unas pautas en papel que cuesta llevar a la rutina diaria.</p>
-            </div>
-            <div class="compare-arrow" aria-hidden="true">&rarr;</div>
-            <div class="compare-solution">
-              <span class="kicker">Valeria+ · Pase de consulta</span>
-              <h3>Sale con su pase en el móvil</h3>
-              <p>Veces por semana de cada área, fecha de revisión y nota del profesional en un código QR o enlace, sin abrir cuentas ni tocar la historia clínica.</p>
-            </div>
+          <div class="metric-cell">
+            <div class="metric-val">8 sem.</div>
+            <p class="metric-label">Histórico comparativo de práctica realizada frente a recomendada en cada revisión.</p>
           </div>
-
-          <div class="compare-row">
-            <div class="compare-today">
-              <span class="compare-today-label">Hoy</span>
-              <p>En la siguiente cita, nadie recuerda con precisión qué se practicó en casa.</p>
-            </div>
-            <div class="compare-arrow" aria-hidden="true">&rarr;</div>
-            <div class="compare-solution">
-              <span class="kicker">Valeria+ · Seguimiento de 8 semanas</span>
-              <h3>La cita empieza con lo hecho en casa</h3>
-              <p>La familia forma su criterio en cápsulas breves de <strong>Academy</strong>, acompaña al niño y comparte su resumen para ver lo hecho frente a lo recomendado.</p>
-            </div>
+          <div class="metric-cell">
+            <div class="metric-val">6</div>
+            <p class="metric-label">Variedades de voz: castellano, gallego, catalán, euskera, dominicano e inglés.</p>
           </div>
-
-          <div class="compare-row">
-            <div class="compare-today">
-              <span class="compare-today-label">Hoy</span>
-              <p>Cada profesional pauta a su manera dentro del mismo servicio.</p>
-            </div>
-            <div class="compare-arrow" aria-hidden="true">&rarr;</div>
-            <div class="compare-solution">
-              <span class="kicker">Valeria+ · Mi cartera y plantillas</span>
-              <h3>Un mismo criterio para todo el equipo</h3>
-              <p>Cartera local con solo alias y edad del menor, y diez plantillas de pauta (incluidas cinco de coordinación atención temprana–educación) aplicables con un toque.</p>
-            </div>
-          </div>
-
-          <div class="compare-row">
-            <div class="compare-today">
-              <span class="compare-today-label">Hoy</span>
-              <p>La consulta y el colegio no comparten registro de apoyos.</p>
-            </div>
-            <div class="compare-arrow" aria-hidden="true">&rarr;</div>
-            <div class="compare-solution">
-              <span class="kicker">Valeria+ · Modo aula (PT, AL y TEA)</span>
-              <h3>La misma pauta en casa y en el aula</h3>
-              <p>Agenda visual y curva de ayudas con un toque por alumno o grupo; el colegio devuelve un código sin datos personales para comparar casa frente a aula.</p>
-            </div>
+          <div class="metric-cell">
+            <div class="metric-val">0</div>
+            <p class="metric-label">Servidores externos, cuentas de usuario o exposición de historia clínica.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 3. LOS 10 BLOQUES E IDIOMAS -->
-    <section class="section" aria-labelledby="valeria-bloques">
+    <!-- 3. ARCHITECTURE OF CONTINUITY -->
+    <section class="band band-soft" aria-labelledby="valeria-flujo-heading">
       <div class="container">
-        <div class="section-head">
-          <div class="eyebrow">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>Contenido incluido</span>
-          </div>
-          <h2 id="valeria-bloques" class="section-title">Diez bloques de práctica guiada en seis variedades lingüísticas</h2>
-          <p class="section-lead">
-            Ejercicios locutados en castellano, gallego, catalán, euskera, español dominicano e inglés, con Lúa acompañando sin puntuar ni penalizar el error.
-          </p>
+        <div style="max-width: 680px; margin-bottom: 2.5rem;">
+          <span class="overline">Flujo asistencial y educativo</span>
+          <h2 id="valeria-flujo-heading" class="section-h2">Consulta, hogar y aula sincronizados sin nube</h2>
         </div>
 
-        <details class="clean-details" open>
-          <summary>Explorar los 10 bloques de práctica de Valeria+</summary>
-          <div class="clean-details-body">
-            <div class="chip-grid">
-              <span class="chip">1. Aventuras con Lúa (juegos, cuentos y canciones por edad)</span>
-              <span class="chip">2. Audición (con Test de Ling previo para audífono o implante coclear)</span>
-              <span class="chip">3. Lenguaje (atención conjunta, imitación, comprensión y expresión)</span>
-              <span class="chip">4. TEA (rutinas predecibles, espera estructurada y comunicación aumentativa)</span>
-              <span class="chip">5. Dislexia (conciencia fonológica, acceso léxico y rotaciones b/d · p/q)</span>
-              <span class="chip">6. Pares mínimos (con validación del adulto)</span>
-              <span class="chip">7. Expansión semántica (imagen, voz y acción)</span>
-              <span class="chip">8. Integración sensorial auditiva (a −20 dBFS, parar nunca resta)</span>
-              <span class="chip">9. Pizarra mágica (trazos guiados)</span>
-              <span class="chip">10. Realidad aumentada con los sets de Construye con Lúa</span>
-            </div>
-          </div>
-        </details>
-      </div>
-    </section>
-
-    <!-- 4. TARIFA Y PRIVACIDAD -->
-    <section class="section section-last" aria-labelledby="valeria-tarifa">
-      <div class="container">
         <div class="grid-3">
-          <div class="card">
-            <span class="kicker">Licencia institucional</span>
-            <div class="stat-number">300 €</div>
-            <p class="stat-caption">
-              por centro o servicio al año (desde 2027, sin IVA). Encaje directo en contrato menor sin trámites complejos.
+          <article class="surface-card">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+                <path d="M14 14h3v3h-3zM17 17h4v4h-4z"></path>
+              </svg>
+            </div>
+            <h3>Mi cartera y pase QR</h3>
+            <p>
+              El profesional gestiona su cartera local con solo alias y edad, selecciona una plantilla o ajusta frecuencias semanales y entrega la pauta mediante código QR o enlace.
             </p>
-          </div>
+          </article>
 
-          <div class="card">
-            <span class="kicker">Acceso familiar</span>
-            <div class="stat-number stat-number-ink">0 €</div>
-            <p class="stat-caption">
-              Gratis para todas las familias en Android. Todo queda cifrado en el teléfono familiar y se borra al desinstalar.
+          <article class="surface-card">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+              </svg>
+            </div>
+            <h3>Academy y práctica en casa</h3>
+            <p>
+              La familia se forma primero en cápsulas breves antes de jugar, guía cada sesión sin ceder la pantalla al menor y envía su informe local para la siguiente cita.
             </p>
-          </div>
+          </article>
 
-          <div class="card">
-            <span class="kicker">Empezar en su servicio</span>
-            <h3 style="font-size: 1.2rem; margin-bottom: 0.5rem;">Solicitar piloto o licencia</h3>
-            <p class="stat-caption" style="margin-bottom: 1rem;">
-              Configuramos las plantillas de pauta con su equipo clínico o de atención temprana en una sesión breve.
+          <article class="surface-card">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <h3>Modo aula (PT, AL y TEA)</h3>
+            <p>
+              Agenda visual, registro de apoyos con un toque y curva de ayudas por alumno o grupo; devuelve un código anónimo u hoja A4 de transición entre etapas.
             </p>
-            <button type="button" data-open-contact class="btn-primary" style="width: 100%;">Solicitar reunión</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. THE 10 PRACTICE BLOCKS -->
+    <section class="band band-white" aria-labelledby="valeria-bloques-heading">
+      <div class="container">
+        <div style="max-width: 680px; margin-bottom: 2.5rem;">
+          <span class="overline">Bloques incluidos</span>
+          <h2 id="valeria-bloques-heading" class="section-h2">Diez áreas de intervención educativa</h2>
+        </div>
+
+        <div class="module-grid">
+          {blocks.map((b) => (
+            <article class="module-item">
+              <span class="module-num">{b.num}</span>
+              <div>
+                <h3 class="module-name">{b.name}</h3>
+                <p class="module-desc">{b.desc}</p>
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PRIVACY & EXECUTIVE CTA -->
+    <section class="band band-white" style="padding-top: 0;" aria-labelledby="valeria-cta-heading">
+      <div class="container">
+        <div class="exec-cta">
+          <span class="overline overline-dark" style="margin-bottom: 1rem;">Implantación en servicios y centros</span>
+          <h2 id="valeria-cta-heading">Estandarice el seguimiento entre citas en su servicio</h2>
+          <p>
+            Presentamos Valeria+ a servicios de ORL, unidades de atención temprana, equipos de rehabilitación y centros educativos para alinear consulta, familia y aula.
+          </p>
+          <div class="btn-row btn-row-center">
+            <button type="button" data-open-contact class="btn btn-white">Solicitar demostración</button>
+            <a
+              href="https://play.google.com/store/apps/details?id=eu.futureforkids.valeria"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-ghost-dark"
+            >
+              Abrir en Google Play
+            </a>
           </div>
         </div>
       </div>
@@ -251,3 +241,22 @@ const valeriaJsonLd = {
   <Footer />
   <ContactModal />
 </Layout>
+
+<style>
+  .valeria-stage {
+    padding: 2rem;
+  }
+
+  .duo-devices {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.1rem;
+    max-width: 400px;
+    margin: 0 auto;
+    align-items: start;
+  }
+
+  .duo-offset {
+    margin-top: 1.5rem;
+  }
+</style>

@@ -7,45 +7,49 @@ const currentYear = new Date().getFullYear();
 ---
 
 <footer class="site-footer print-hide">
-  <div class="container footer-grid">
+  <div class="container footer-top">
     <div class="footer-brand">
       <a href={`${baseUrl}/`} class="footer-logo">
         <img src={`${baseUrl}/assets/earlify-logo.png`} alt="Earlify Health Technologies" class="footer-logo-img" loading="lazy" decoding="async" />
-        <div>
-          <span class="footer-brand-name">Earlify Health Technologies</span>
-          <span class="footer-claim">Un mismo criterio. Mejor continuidad.</span>
-        </div>
+        <span>
+          <strong>Earlify Health Technologies</strong>
+          <em>Un mismo criterio. Mejor continuidad.</em>
+        </span>
       </a>
-      <p class="footer-summary">
-        Tecnología clínica y educativa para la audición, el habla y el desarrollo infantil.
-        Consulta, escuela infantil y casa conectadas sin servidores externos ni exposición de datos de menores.
+      <p class="footer-copy">
+        Plataforma clínica y educativa para la audición, el habla y el desarrollo infantil.
+        Diseñada bajo arquitectura local Zero-PHI para hospitales, atención temprana, centros educativos y familias.
       </p>
-      <div class="footer-origin">
-        <img src={`${baseUrl}/assets/galicia/bandera-galicia.svg`} alt="" class="footer-flag" loading="lazy" decoding="async" />
-        <span>Galicia · Incubada en Business Factory Health&amp;Care · Sello ITEMAS-ISCIII</span>
-      </div>
     </div>
 
     <div class="footer-col">
       <h4>Productos</h4>
       <ul>
-        <li><a href={`${baseUrl}/via`}>VIA+ · Valoración clínica</a></li>
-        <li><a href={`${baseUrl}/valeria`}>Valeria+ · Consulta, casa y aula</a></li>
-        <li><a href={`${baseUrl}/descubre-con-lua`}>Descubre con Lúa · 0 a 6 años</a></li>
-        <li><a href={`${baseUrl}/construye-con-lua`}>Construye con Lúa · 11 sets</a></li>
-        <li><a href={`${baseUrl}/lua`}>Lúa · Muñeco físico sin voz</a></li>
+        <li><a href={`${baseUrl}/via`}>VIA+</a></li>
+        <li><a href={`${baseUrl}/valeria`}>Valeria+</a></li>
+        <li><a href={`${baseUrl}/descubre-con-lua`}>Descubre con Lúa</a></li>
+        <li><a href={`${baseUrl}/construye-con-lua`}>Construye con Lúa</a></li>
+        <li><a href={`${baseUrl}/lua`}>Lúa</a></li>
       </ul>
     </div>
 
     <div class="footer-col">
-      <h4>Instituciones y privacidad</h4>
+      <h4>Soluciones</h4>
       <ul>
-        <li><a href={`${baseUrl}/#hospitales`}>Hospitales y atención temprana</a></li>
-        <li><a href={`${baseUrl}/#sector-publico`}>Concellos, diputaciones y escuelas</a></li>
-        <li><a href={`${baseUrl}/#tarifas`}>Tarifas y contrato menor</a></li>
-        <li><a href="https://frankbetances.github.io/Valeria/privacidad.html" target="_blank" rel="noopener noreferrer">Política de privacidad · Valeria+</a></li>
-        <li><a href="https://frankbetances.github.io/Descubre-con-lua/privacy.html" target="_blank" rel="noopener noreferrer">Política de privacidad · Descubre con Lúa</a></li>
-        <li><button type="button" id="open-contact-modal-footer" class="footer-link-btn">Contacto comercial</button></li>
+        <li><a href={`${baseUrl}/#arquitectura`}>Arquitectura Zero-PHI</a></li>
+        <li><a href={`${baseUrl}/#soluciones`}>Hospitales y atención temprana</a></li>
+        <li><a href={`${baseUrl}/#soluciones`}>Administraciones y escuelas</a></li>
+        <li><a href={`${baseUrl}/#hoja-de-ruta`}>Hoja de ruta regulatoria</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Gobierno y privacidad</h4>
+      <ul>
+        <li><a href="https://frankbetances.github.io/Valeria/privacidad.html" target="_blank" rel="noopener noreferrer">Privacidad · Valeria+</a></li>
+        <li><a href="https://frankbetances.github.io/Descubre-con-lua/privacy.html" target="_blank" rel="noopener noreferrer">Privacidad · Descubre con Lúa</a></li>
+        <li><a href="mailto:fbetances@earlifyhealth.com">fbetances@earlifyhealth.com</a></li>
+        <li><button type="button" id="open-contact-modal-footer" class="footer-btn-link">Solicitar demostración</button></li>
       </ul>
     </div>
   </div>
@@ -53,8 +57,8 @@ const currentYear = new Date().getFullYear();
   <div class="footer-bottom">
     <div class="container footer-bottom-inner">
       <p>&copy; {currentYear} Earlify Health Technologies (Earlify Health S.L.). Todos los derechos reservados.</p>
-      <p class="footer-legal-mail">
-        Contacto legal y privacidad: <a href="mailto:frank.alberto.betances.reinoso@gmail.com">frank.alberto.betances.reinoso@gmail.com</a>
+      <p class="footer-legal">
+        Contacto legal y protección de datos: <a href="mailto:frank.alberto.betances.reinoso@gmail.com">frank.alberto.betances.reinoso@gmail.com</a>
       </p>
     </div>
   </div>
@@ -62,16 +66,16 @@ const currentYear = new Date().getFullYear();
 
 <style>
   .site-footer {
-    background: var(--bg-surface);
+    background: var(--bg-white);
     border-top: 1px solid var(--border);
-    padding-top: 3.5rem;
+    padding-top: 4rem;
   }
 
-  .footer-grid {
+  .footer-top {
     display: grid;
-    grid-template-columns: 1.8fr 1fr 1.1fr;
+    grid-template-columns: 1.7fr 1fr 1.1fr 1.1fr;
     gap: 2.5rem;
-    padding-bottom: 2.75rem;
+    padding-bottom: 3.25rem;
   }
 
   .footer-logo {
@@ -79,82 +83,60 @@ const currentYear = new Date().getFullYear();
     align-items: center;
     gap: 0.7rem;
     text-decoration: none;
-    margin-bottom: 0.9rem;
+    margin-bottom: 1rem;
   }
 
   .footer-logo-img {
-    width: 38px;
-    height: 38px;
-    border-radius: 9px;
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
     object-fit: contain;
-    border: 1px solid var(--border);
-    padding: 3px;
-    background: #FFFFFF;
   }
 
-  .footer-brand-name {
+  .footer-logo strong {
     display: block;
-    font-family: var(--font-heading);
-    font-size: 1.05rem;
-    font-weight: 800;
+    font-family: var(--font-display);
+    font-size: 0.96rem;
+    font-weight: 700;
     color: var(--ink);
     line-height: 1.15;
   }
 
-  .footer-claim {
+  .footer-logo em {
     display: block;
-    font-size: 0.78rem;
+    font-style: normal;
+    font-size: 0.76rem;
     color: var(--ink-muted);
   }
 
-  .footer-summary {
-    font-size: 0.9rem;
-    color: var(--ink-secondary);
-    line-height: 1.55;
-    max-width: 46ch;
-    margin-bottom: 1rem;
-  }
-
-  .footer-origin {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.5rem;
-    font-size: 0.8rem;
+  .footer-copy {
+    font-size: 0.86rem;
     color: var(--ink-muted);
-    background: var(--bg-page);
-    border: 1px solid var(--border);
-    padding: 0.32rem 0.75rem;
-    border-radius: var(--radius-full);
-  }
-
-  .footer-flag {
-    width: 18px;
-    height: 12px;
-    border-radius: 2px;
-    object-fit: contain;
-    flex-shrink: 0;
+    line-height: 1.6;
+    max-width: 38ch;
   }
 
   .footer-col h4 {
-    font-size: 0.82rem;
-    font-weight: 800;
+    font-family: var(--font-sans);
+    font-size: 0.74rem;
+    font-weight: 600;
     text-transform: uppercase;
-    letter-spacing: 0.07em;
-    color: var(--ink-muted);
-    margin-bottom: 0.95rem;
+    letter-spacing: 0.08em;
+    color: var(--ink);
+    margin-bottom: 1rem;
   }
 
   .footer-col ul {
     list-style: none;
     display: flex;
     flex-direction: column;
-    gap: 0.55rem;
+    gap: 0.6rem;
   }
 
   .footer-col a,
-  .footer-link-btn {
-    font-size: 0.9rem;
-    color: var(--ink-secondary);
+  .footer-btn-link {
+    font-size: 0.86rem;
+    color: var(--ink-muted);
     text-decoration: none;
     background: none;
     border: none;
@@ -162,18 +144,18 @@ const currentYear = new Date().getFullYear();
     font-family: inherit;
     cursor: pointer;
     text-align: left;
-    transition: color 0.16s ease;
+    transition: color 0.15s ease;
   }
 
   .footer-col a:hover,
-  .footer-link-btn:hover {
-    color: var(--accent);
+  .footer-btn-link:hover {
+    color: var(--ink);
   }
 
   .footer-bottom {
     border-top: 1px solid var(--border);
-    padding: 1.2rem 0;
-    background: var(--bg-page);
+    padding: 1.35rem 0;
+    background: var(--bg-soft);
   }
 
   .footer-bottom-inner {
@@ -182,22 +164,21 @@ const currentYear = new Date().getFullYear();
     align-items: center;
     flex-wrap: wrap;
     gap: 0.75rem;
-    font-size: 0.82rem;
+    font-size: 0.8rem;
     color: var(--ink-muted);
   }
 
-  .footer-legal-mail a {
+  .footer-legal a {
     color: var(--ink-secondary);
+    text-decoration: none;
+  }
+
+  .footer-legal a:hover {
     text-decoration: underline;
-    text-underline-offset: 2px;
   }
 
-  .footer-legal-mail a:hover {
-    color: var(--accent);
-  }
-
-  @media (max-width: 860px) {
-    .footer-grid {
+  @media (max-width: 960px) {
+    .footer-top {
       grid-template-columns: 1fr 1fr;
     }
 
@@ -207,9 +188,9 @@ const currentYear = new Date().getFullYear();
   }
 
   @media (max-width: 560px) {
-    .footer-grid {
+    .footer-top {
       grid-template-columns: 1fr;
-      gap: 1.85rem;
+      gap: 2rem;
     }
 
     .footer-brand {

@@ -8,8 +8,8 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
   ? import.meta.env.BASE_URL.slice(0, -1)
   : import.meta.env.BASE_URL;
 
-const pageTitle = "Lúa · Muñeco físico sin micrófono ni altavoz | Earlify Health Technologies";
-const pageDescription = "La gata negra de Earlify Health hecha muñeco físico: pantalla circular de caras y pictogramas, cuerpo con luces, vibración opcional y lector NFC. Sin micrófono ni altavoz.";
+const pageTitle = "Lúa · Periférico físico silencioso de acompañamiento | Earlify Health Technologies";
+const pageDescription = "La gata negra de Earlify Health convertida en periférico físico de mesa con pantalla circular, luz suave, háptica opcional y lector NFC. Sin micrófono ni altavoz.";
 
 const luaJsonLd = {
   "@context": "https://schema.org",
@@ -22,13 +22,6 @@ const luaJsonLd = {
       "brand": {
         "@type": "Organization",
         "name": "Earlify Health Technologies"
-      },
-      "offers": {
-        "@type": "Offer",
-        "price": "129",
-        "priceCurrency": "EUR",
-        "availability": "https://schema.org/PreOrder",
-        "description": "Disponible desde 2028 (sin IVA)"
       }
     }
   ]
@@ -39,124 +32,137 @@ const luaJsonLd = {
   title={pageTitle}
   description={pageDescription}
   image="https://earlifyhealth.com/assets/lua-prototipo-bloques.jpg"
-  keywords="Lúa, muñeco físico logopedia, periférico sin micrófono ni altavoz, hipoacusia, implante coclear, NFC infantil, Earlify Health Technologies"
+  keywords="Lúa, periférico físico pediátrico, silencio clínico, sin micrófono ni altavoz, hipoacusia, implante coclear, NFC, Earlify Health Technologies"
   jsonLd={luaJsonLd}
 >
   <Header activeTab="lua" />
 
   <main id="main-content">
     <!-- 1. HERO -->
-    <section class="hero-section" aria-labelledby="lua-heading">
-      <div class="container hero-grid">
+    <section class="hero-band" aria-labelledby="lua-heading">
+      <div class="container product-hero-grid">
         <div>
-          <div class="product-badge-row">
-            <img src={`${baseUrl}/assets/lua-mascota-valeria.png`} alt="Lúa, la gata negra de Earlify Health" class="product-icon product-icon-contain" decoding="async" />
-            <span class="tag">Sin micrófono · Sin altavoz · Cero datos</span>
+          <div class="product-identity">
+            <img src={`${baseUrl}/assets/lua-mascota-valeria.png`} alt="Lúa, la gata negra de Earlify Health" class="product-mark product-mark-contain" decoding="async" />
+            <span class="status-pill">Periférico físico · Sin micrófono ni altavoz</span>
           </div>
 
-          <div class="eyebrow">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>Lúa · Periférico físico de acompañamiento</span>
-          </div>
-
-          <h1 id="lua-heading" class="hero-title">
-            El muñeco que saca la atención de la pantalla sin tapar la voz del adulto
+          <h1 id="lua-heading" class="display-h1">
+            Presencia física en la mesa <span class="muted-span">sin competir con la voz humana.</span>
           </h1>
 
-          <p class="hero-lead">
-            <strong>Lúa</strong> lleva la gata negra de nuestras aplicaciones a la mesa de trabajo: muestra expresiones y pictogramas en su pantalla redonda y responde con luz suave, vibración opcional y lectura NFC.
+          <p class="section-lead" style="margin-top: 1.25rem;">
+            <strong>Lúa</strong> saca la atención infantil de la tableta y la lleva a un objeto físico expresivo con pantalla circular, iluminación suave, háptica opcional y lector NFC.
           </p>
 
-          <div class="notice-bar">
-            <strong>Silencio acústico deliberado:</strong> al prescindir de altavoz y micrófono en el hardware, la única voz que escucha el niño es la del profesional o su familia —esencial con audífono o implante coclear— y jamás existe grabación de audio.
+          <div class="product-notice">
+            <strong>Silencio acústico por hardware:</strong> la ausencia física de altavoz y micrófono garantiza que la única voz que escucha el niño sea la del adulto —crítico con audífono o implante coclear— y elimina cualquier riesgo de grabación ambiental.
           </div>
 
           <div class="btn-row">
-            <button type="button" data-open-contact class="btn-accent">Consultar disponibilidad para centros</button>
-            <a href="#arquitectura-lua" class="btn-secondary">Cómo funciona</a>
+            <button type="button" data-open-contact class="btn btn-primary">Consultar para su centro</button>
+            <a href="#arquitectura-lua" class="btn btn-secondary">Arquitectura hardware</a>
           </div>
         </div>
 
-        <div>
-          <div class="media-card">
-            <img
-              src={`${baseUrl}/assets/lua-prototipo-bloques.jpg`}
-              alt="Prototipo físico de Lúa con pantalla circular y cuerpo iluminado"
-              class="media-img"
-              fetchpriority="high"
-              decoding="async"
-            />
-            <p class="media-caption">Cabeza con pantalla circular 240 × 240 px y cuerpo con luz RGB, vibración y lector NFC</p>
+        <div class="studio-frame lua-stage">
+          <img
+            src={`${baseUrl}/assets/lua-mascota-valeria.png`}
+            alt="Diseño oficial de la mascota Lúa"
+            class="lua-hero-img"
+            fetchpriority="high"
+            decoding="async"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. METRICS STRIP -->
+    <section class="band-white" aria-label="Principios hardware de Lúa">
+      <div class="container">
+        <div class="metrics-strip">
+          <div class="metric-cell">
+            <div class="metric-val">0 mic</div>
+            <p class="metric-label">Sin micrófono en placa: privacidad acústica garantizada a nivel de circuito.</p>
+          </div>
+          <div class="metric-cell">
+            <div class="metric-val">0 audio</div>
+            <p class="metric-label">Sin altavoz para no enmascarar la voz humana en menores con audífono o implante.</p>
+          </div>
+          <div class="metric-cell">
+            <div class="metric-val">240 px</div>
+            <p class="metric-label">Pantalla circular de expresiones, turnos e insignias que acompañan sin distraer.</p>
+          </div>
+          <div class="metric-cell">
+            <div class="metric-val">0 datos</div>
+            <p class="metric-label">Sin almacenamiento personal: solo recibe estados efímeros desde la app del adulto.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 2. POR QUÉ SIN MICRÓFONO NI ALTAVOZ -->
-    <section id="arquitectura-lua" class="section" aria-labelledby="lua-diseno">
+    <!-- 3. TWO-MODULE HARDWARE ARCHITECTURE (OBSIDIAN) -->
+    <section id="arquitectura-lua" class="band band-obsidian" aria-labelledby="lua-arch-heading">
       <div class="container">
-        <div class="section-head">
-          <div class="eyebrow">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>Diseño centrado en la consulta y el hogar</span>
-          </div>
-          <h2 id="lua-diseno" class="section-title">El niño mira a Lúa y conversa con el adulto</h2>
-          <p class="section-lead">
-            Construida en dos módulos independientes por encaje sin cables entre sí ni tornillos expuestos, para acompañar sesiones de Valeria+, VIA+ y Construye con Lúa.
-          </p>
+        <div style="max-width: 680px; margin-bottom: 3rem;">
+          <span class="overline overline-dark">Ingeniería embebida determinista</span>
+          <h2 id="lua-arch-heading" class="section-h2 section-h2-dark">Dos módulos independientes sin cables entre sí ni tornillos</h2>
         </div>
 
         <div class="grid-2">
-          <article class="card">
-            <span class="kicker">Módulo 1 · Cabeza expresiva</span>
-            <h3 style="margin-bottom: 0.75rem;">Expresiones, pictogramas e insignias</h3>
-            <ul class="clean-list">
-              <li><span class="list-mark">+</span><span>Pantalla circular integrada que muestra estados de atención, espera de turno y celebración visual.</span></li>
-              <li><span class="list-mark">+</span><span>Se enlaza por radio local de bajo consumo con la tableta o el móvil del adulto sin necesidad de wifi.</span></li>
-              <li><span class="list-mark">+</span><span>Silencio clínico automático: detiene estímulos visuales durante la escucha o respuesta del menor.</span></li>
+          <article class="dark-card">
+            <span class="status-pill status-pill-dark" style="margin-bottom: 1.1rem;">Módulo 1 · Cabeza expresiva</span>
+            <h3 style="color: #FFFFFF; font-size: 1.25rem; margin-bottom: 1rem;">Expresiones y silencio clínico</h3>
+            <ul class="spec-list spec-list-dark">
+              <li>
+                <svg class="spec-check spec-check-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Pantalla redonda con animaciones suaves de atención, espera de turno y celebración visual.</span>
+              </li>
+              <li>
+                <svg class="spec-check spec-check-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Enlace local de bajo consumo con la tableta o móvil del adulto, sin wifi ni nube.</span>
+              </li>
+              <li>
+                <svg class="spec-check spec-check-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Silencio clínico automático durante la escucha o respuesta oral del menor.</span>
+              </li>
             </ul>
           </article>
 
-          <article class="card">
-            <span class="kicker">Módulo 2 · Cuerpo sensorial y NFC</span>
-            <h3 style="margin-bottom: 0.75rem;">Luz, tacto regulable y lectura de mundos</h3>
-            <ul class="clean-list">
-              <li><span class="list-mark">+</span><span>Reconoce la ficha NFC de cada set de Construye con Lúa incluso en juego autónomo sin tableta.</span></li>
-              <li><span class="list-mark">+</span><span>Error siempre neutro: jamás emite luces rojas ni vibraciones punitivas ante un fallo.</span></li>
-              <li><span class="list-mark">+</span><span>La vibración háptica arranca apagada por respeto sensorial y solo se activa si el adulto lo decide.</span></li>
+          <article class="dark-card">
+            <span class="status-pill status-pill-dark" style="margin-bottom: 1.1rem;">Módulo 2 · Cuerpo sensorial y NFC</span>
+            <h3 style="color: #FFFFFF; font-size: 1.25rem; margin-bottom: 1rem;">Reconocimiento táctil y respeto sensorial</h3>
+            <ul class="spec-list spec-list-dark">
+              <li>
+                <svg class="spec-check spec-check-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Lector NFC integrado para reconocer los once escenarios de Construye con Lúa.</span>
+              </li>
+              <li>
+                <svg class="spec-check spec-check-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Error siempre neutro: jamás emplea luz roja ni vibración para señalar un fallo.</span>
+              </li>
+              <li>
+                <svg class="spec-check spec-check-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Vibración háptica desactivada por defecto; solo se enciende cuando un adulto la habilita.</span>
+              </li>
             </ul>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- 3. TARIFA Y LANZAMIENTO -->
-    <section class="section section-last" aria-labelledby="lua-tarifa">
+    <!-- 4. EXECUTIVE CTA -->
+    <section class="band band-white" aria-labelledby="lua-cta-heading">
       <div class="container">
-        <div class="grid-3">
-          <div class="card">
-            <span class="kicker">Desde 2028 · Precio unitario</span>
-            <div class="stat-number">129 €</div>
-            <p class="stat-caption">
-              por unidad (sin IVA), pensada para consultas de logopedia, atención temprana, aulas de Educación Infantil y hogares.
-            </p>
-          </div>
-
-          <div class="card">
-            <span class="kicker">Privacidad por hardware</span>
-            <div class="stat-number stat-number-ink">0 datos</div>
-            <p class="stat-caption">
-              No almacena nombres, grabaciones ni historial del niño: solo recibe órdenes efímeras de animación desde la app del adulto.
-            </p>
-          </div>
-
-          <div class="card">
-            <span class="kicker">Reservas institucionales</span>
-            <h3 style="font-size: 1.2rem; margin-bottom: 0.45rem;">Incluir Lúa en su proyecto</h3>
-            <p class="stat-caption" style="margin-bottom: 1rem;">
-              Combine Lúa con las licencias de Valeria+, Descubre con Lúa o el kit de aula Construye con Lúa dentro de un mismo contrato menor.
-            </p>
-            <button type="button" data-open-contact class="btn-primary" style="width: 100%;">Solicitar propuesta</button>
+        <div class="exec-cta">
+          <span class="overline overline-dark" style="margin-bottom: 1rem;">Disponibilidad 2028</span>
+          <h2 id="lua-cta-heading">Integre Lúa en su consulta, aula o unidad de atención temprana</h2>
+          <p>
+            Trabajamos con centros clínicos, escuelas infantiles y socios de ingeniería para el despliegue de la primera serie institucional de Lúa junto a Valeria+ y Construye con Lúa.
+          </p>
+          <div class="btn-row btn-row-center">
+            <button type="button" data-open-contact class="btn btn-white">Solicitar información</button>
+            <a href={`${baseUrl}/construye-con-lua`} class="btn btn-ghost-dark">Ver Construye con Lúa</a>
           </div>
         </div>
       </div>
@@ -166,3 +172,19 @@ const luaJsonLd = {
   <Footer />
   <ContactModal />
 </Layout>
+
+<style>
+  .lua-stage {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem 2rem;
+  }
+
+  .lua-hero-img {
+    max-width: 280px;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+</style>

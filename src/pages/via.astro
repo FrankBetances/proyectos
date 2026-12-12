@@ -8,8 +8,8 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
   ? import.meta.env.BASE_URL.slice(0, -1)
   : import.meta.env.BASE_URL;
 
-const pageTitle = "VIA+ · Valoración clínica en una tableta | Earlify Health Technologies";
-const pageDescription = "Trece módulos pediátricos de audición, voz, habla, deglución y neurodesarrollo en una tableta calibrada, con informe PDF por reglas fijas y cero IA en el dispositivo. En validación hacia SaMD Clase IIa.";
+const pageTitle = "VIA+ · Valoración clínica pediátrica en tableta | Earlify Health Technologies";
+const pageDescription = "Batería de 13 módulos de audición, voz, habla, deglución y neurodesarrollo en tableta calibrada de fábrica, con informe PDF determinista por reglas y cero IA en el dispositivo.";
 
 const viaJsonLd = {
   "@context": "https://schema.org",
@@ -19,7 +19,7 @@ const viaJsonLd = {
       "@id": "https://earlifyhealth.com/via#software",
       "name": "VIA+",
       "applicationCategory": "MedicalApplication",
-      "operatingSystem": "Android (tableta con calibración acústica de fábrica)",
+      "operatingSystem": "Android (tableta calibrada)",
       "description": pageDescription,
       "provider": {
         "@type": "Organization",
@@ -29,6 +29,22 @@ const viaJsonLd = {
     }
   ]
 };
+
+const modules = [
+  { num: "01", name: "Evaluación clínica previa", desc: "Contexto estructurado de consulta y registro de consentimiento." },
+  { num: "02", name: "Cuestionario M-CHAT-R", desc: "Cribado estandarizado del neurodesarrollo temprano." },
+  { num: "03", name: "Sonómetro de sala", desc: "Certificado de aptitud acústica en dB(A) antes de explorar." },
+  { num: "04", name: "Audiometría tonal infantil", desc: "Evaluación umbral adaptada a consulta pediátrica." },
+  { num: "05", name: "El Tren del Sonido", desc: "Audiometría condicionada por juego visual para mantener la atención." },
+  { num: "06", name: "Análisis acústico de voz", desc: "Parámetros F0, jitter, shimmer, HNR, formantes y escala GRBAS." },
+  { num: "07", name: "Exploración de disfagia", desc: "Protocolo estructurado MECV-V en sesión supervisada." },
+  { num: "08", name: "Cribado de SAHS infantil", desc: "Valoración estructurada de riesgo respiratorio nocturno." },
+  { num: "09", name: "Articulación (T.A.R.)", desc: "Registro fonético-fonológico con soporte guiado local." },
+  { num: "10", name: "Audiometría verbal", desc: "Discriminación del habla con locuciones calibradas sin red." },
+  { num: "11", name: "Funciones ejecutivas", desc: "Pruebas breves de control atencional y flexibilidad cognitiva." },
+  { num: "12", name: "Análisis prosódico", desc: "Medición objetiva de entonación, ritmo y dinámica vocal." },
+  { num: "13", name: "Hitos del lenguaje (ASHA)", desc: "Referencia estructurada por tramos de desarrollo infantil." }
+];
 ---
 
 <Layout
@@ -42,187 +58,164 @@ const viaJsonLd = {
 
   <main id="main-content">
     <!-- 1. HERO -->
-    <section class="hero-section" aria-labelledby="via-heading">
-      <div class="container hero-grid">
+    <section class="hero-band" aria-labelledby="via-heading">
+      <div class="container product-hero-grid">
         <div>
-          <div class="product-badge-row">
-            <img src={`${baseUrl}/assets/via-logo.png`} alt="Logotipo de VIA+" class="product-icon" decoding="async" />
-            <span class="tag tag-accent">En validación clínica · Sin marcado CE todavía</span>
+          <div class="product-identity">
+            <img src={`${baseUrl}/assets/via-logo.png`} alt="Logotipo de VIA+" class="product-mark" decoding="async" />
+            <span class="status-pill status-pill-cobalt">En validación clínica · Hacia MDR Clase IIa</span>
           </div>
 
-          <div class="eyebrow">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>VIA+ · Apoyo a la decisión clínica en tableta</span>
-          </div>
-
-          <h1 id="via-heading" class="hero-title">
-            Toda la valoración pediátrica en una tableta, con informe por reglas
+          <h1 id="via-heading" class="display-h1">
+            Valoración clínica pediátrica <span class="muted-span">en una sola tableta.</span>
           </h1>
 
-          <p class="hero-lead">
-            <strong>VIA+</strong> reúne trece módulos de audición, voz, habla, deglución y neurodesarrollo en una tableta comercial configurada de fábrica, y redacta un borrador PDF auditable sin inteligencia artificial generativa que el profesional revisa, completa y firma.
+          <p class="section-lead" style="margin-top: 1.25rem;">
+            <strong>VIA+</strong> integra trece módulos de audición, voz, habla, deglución y neurodesarrollo en hardware calibrado de fábrica, generando un borrador PDF determinista por reglas que el especialista revisa y firma.
           </p>
 
-          <div class="notice-bar">
-            <strong>Transparencia regulatoria:</strong> VIA+ se encuentra en fase de validación hacia producto sanitario Clase IIa (MDR 2017/745). Apoya al facultativo cualificado y nunca emite diagnósticos autónomos.
+          <div class="product-notice">
+            <strong>Estado regulatorio:</strong> VIA+ se encuentra en fase de validación clínica hacia producto sanitario SaMD Clase IIa (MDR 2017/745, sin marcado CE todavía). Apoya al facultativo y nunca emite diagnósticos autónomos.
           </div>
 
           <div class="btn-row">
-            <button type="button" data-open-contact class="btn-accent">Participar como servicio colaborador</button>
-            <a href="#modulos-via" class="btn-secondary">Ver los 13 módulos</a>
+            <button type="button" data-open-contact class="btn btn-primary">Unirse al programa de validación</button>
+            <a href="#modulos" class="btn btn-secondary">Ver los 13 módulos</a>
           </div>
         </div>
 
-        <div>
-          <div class="media-card">
+        <div class="studio-frame via-stage">
+          <div class="device-tablet via-tablet">
             <img
               src={`${baseUrl}/assets/via-app-clean.png`}
-              alt="Interfaz de selección de pruebas de VIA+ en tableta"
-              class="media-img"
+              alt="Selección de pruebas clínicas en VIA+"
               fetchpriority="high"
               decoding="async"
             />
-            <p class="media-caption">Calibración acústica fijada de fábrica · 7 variedades lingüísticas · 100 % sin conexión</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 2. USABILIDAD Y FLUJO CLÍNICO -->
-    <section class="section" aria-labelledby="via-usabilidad">
+    <!-- 2. METRICS STRIP -->
+    <section class="band-white" aria-label="Indicadores clínicos de VIA+">
       <div class="container">
-        <div class="card-coral via-highlight">
-          <div>
-            <span class="via-coral-kicker">Presentado en el 52.º Congreso de la SGORL (Pontevedra, mayo de 2026)</span>
-            <h2 id="via-usabilidad">Buscamos servicios hospitalarios para validar sensibilidad y concordancia</h2>
-            <p>
-              El equipo llave en mano se entrega sin coste mediante convenio de investigación a servicios de ORL, foniatría y rehabilitación interesados en co-diseñar el protocolo clínico aprobado por comité de ética.
-            </p>
+        <div class="metrics-strip">
+          <div class="metric-cell">
+            <div class="metric-val">13</div>
+            <p class="metric-label">Módulos pediátricos de audición, voz, habla, deglución y neurodesarrollo.</p>
           </div>
-          <div class="via-score-box">
-            <span class="via-score-num">90 / 100</span>
-            <span class="via-score-label">en escala de usabilidad clínica</span>
+          <div class="metric-cell">
+            <div class="metric-val">90 / 100</div>
+            <p class="metric-label">Puntuación en escala de usabilidad clínica presentada en el 52.º Congreso de la SGORL.</p>
           </div>
-        </div>
-
-        <div class="compare-stack" style="margin-top: 2rem;">
-          <div class="compare-row">
-            <div class="compare-today">
-              <span class="compare-today-label">Hoy</span>
-              <p>Pruebas repartidas en distintos equipos y hojas que obligan a transcribir resultados a mano al terminar la consulta.</p>
-            </div>
-            <div class="compare-arrow" aria-hidden="true">&rarr;</div>
-            <div class="compare-solution">
-              <span class="kicker">Con VIA+</span>
-              <h3>Flujo guiado desde el ruido de sala hasta el PDF firmado</h3>
-              <p>Comprueba el ruido ambiente en dB(A), guía las pruebas seleccionadas y consolida las mediciones en un único documento listo para incorporar como PDF firmado a la historia clínica.</p>
-            </div>
+          <div class="metric-cell">
+            <div class="metric-val">0 IA</div>
+            <p class="metric-label">Procesado acústico y motor de informes 100 % deterministas y auditables.</p>
           </div>
-
-          <div class="compare-row">
-            <div class="compare-today">
-              <span class="compare-today-label">Hoy</span>
-              <p>Herramientas con modelos generativos opacos o conexión permanente a servidores externos.</p>
-            </div>
-            <div class="compare-arrow" aria-hidden="true">&rarr;</div>
-            <div class="compare-solution">
-              <span class="kicker">Con VIA+</span>
-              <h3>Cero IA en el dispositivo y base de datos local</h3>
-              <p>Cada frase del informe procede de una regla explícita y un umbral clínico documentado. Fuera del alcance del Reglamento Europeo de IA por diseño.</p>
-            </div>
+          <div class="metric-cell">
+            <div class="metric-val">7</div>
+            <p class="metric-label">Variedades lingüísticas con calibración acústica fijada de fábrica y operación sin red.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 3. LOS 13 MÓDULOS Y LÍMITES DE SEGURIDAD -->
-    <section id="modulos-via" class="section" aria-labelledby="via-modulos-heading">
+    <!-- 3. MODULE CATALOG -->
+    <section id="modulos" class="band band-soft" aria-labelledby="via-modulos-heading">
       <div class="container">
-        <div class="section-head">
-          <div class="eyebrow">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>Batería clínica</span>
-          </div>
-          <h2 id="via-modulos-heading" class="section-title">Trece módulos en una sola sesión supervisada</h2>
-          <p class="section-lead">
-            Disponible en siete variedades lingüísticas (castellano, gallego, euskera, español dominicano, catalán, inglés y español latinoamericano).
+        <div style="max-width: 680px; margin-bottom: 2.5rem;">
+          <span class="overline">Batería modular</span>
+          <h2 id="via-modulos-heading" class="section-h2">De la aptitud acústica de sala al informe firmado</h2>
+          <p class="section-lead" style="margin-top: 0.75rem;">
+            Cada módulo registra mediciones locales trazables y consolida el informe clínico sin depender de integraciones invasivas con el sistema informático hospitalario.
           </p>
         </div>
 
-        <div class="grid-2">
-          <article class="card">
-            <span class="kicker">Qué aporta al clínico</span>
-            <h3 style="margin-bottom: 0.85rem;">Medición determinista y trazabilidad</h3>
-            <ul class="clean-list">
-              <li><span class="list-mark">+</span><span>Certificado de aptitud acústica de la sala con sonómetro integrado en dB(A) antes de explorar.</span></li>
-              <li><span class="list-mark">+</span><span>Exploración adaptada a la infancia (como <em>El Tren del Sonido</em>) para sostener la atención sin perder rigor métrico.</span></li>
-              <li><span class="list-mark">+</span><span>Motor de redacción por reglas fijas: si falta un dato o hay ruido excesivo, lo advierte en lugar de asumir normalidad.</span></li>
-              <li><span class="list-mark">+</span><span>Sin integración informática compleja con el hospital: funciona aislado de la red y exporta el informe en PDF.</span></li>
-            </ul>
-          </article>
-
-          <article class="card">
-            <span class="kicker">Límites de seguridad</span>
-            <h3 style="margin-bottom: 0.85rem;">Qué no hace nunca VIA+</h3>
-            <ul class="clean-list">
-              <li><span class="list-mark-ink">&times;</span><span>No emite diagnósticos automáticos ni sustituye el criterio del especialista colegiado.</span></li>
-              <li><span class="list-mark-ink">&times;</span><span>No clasifica por su cuenta a un paciente como «sano» o «patológico»: presenta medidas y referencias.</span></li>
-              <li><span class="list-mark-ink">&times;</span><span>No utiliza modelos de lenguaje ni envía grabaciones de voz fuera de la tableta.</span></li>
-              <li><span class="list-mark-ink">&times;</span><span>No opera sin la supervisión presencial de un profesional sanitario.</span></li>
-            </ul>
-          </article>
+        <div class="module-grid">
+          {modules.map((m) => (
+            <article class="module-item">
+              <span class="module-num">{m.num}</span>
+              <div>
+                <h3 class="module-name">{m.name}</h3>
+                <p class="module-desc">{m.desc}</p>
+              </div>
+            </article>
+          ))}
         </div>
-
-        <details class="clean-details" open>
-          <summary>Listado completo de los 13 módulos incluidos en VIA+</summary>
-          <div class="clean-details-body">
-            <div class="chip-grid">
-              <span class="chip">1. Evaluación clínica previa</span>
-              <span class="chip">2. Cuestionario M-CHAT-R</span>
-              <span class="chip">3. Sonómetro de sala (Certificado de Aptitud)</span>
-              <span class="chip">4. Audiometría tonal infantil</span>
-              <span class="chip">5. Audiometría condicionada (El Tren del Sonido)</span>
-              <span class="chip">6. Análisis acústico de voz (F0, jitter, shimmer, HNR, GRBAS)</span>
-              <span class="chip">7. Exploración de la disfagia (MECV-V)</span>
-              <span class="chip">8. Cribado de SAHS infantil</span>
-              <span class="chip">9. Articulación (T.A.R.)</span>
-              <span class="chip">10. Audiometría verbal</span>
-              <span class="chip">11. Funciones ejecutivas</span>
-              <span class="chip">12. Análisis prosódico</span>
-              <span class="chip">13. Cribado de hitos del lenguaje (ASHA)</span>
-            </div>
-          </div>
-        </details>
       </div>
     </section>
 
-    <!-- 4. MODALIDAD DE ACCESO Y TARIFAS -->
-    <section class="section section-last" aria-labelledby="via-acceso">
+    <!-- 4. REGULATORY & DETERMINISTIC ASSURANCE (OBSIDIAN) -->
+    <section class="band band-obsidian" aria-labelledby="via-seguridad-heading">
       <div class="container">
-        <div class="grid-3">
-          <div class="card">
-            <span class="kicker">Desde 2028 · Validación</span>
-            <div class="stat-number">Sin coste</div>
-            <p class="stat-caption">
-              Para servicios hospitalarios colaboradores mediante convenio de investigación clínica aprobado por comité de ética.
-            </p>
-          </div>
+        <div style="max-width: 680px; margin-bottom: 3rem;">
+          <span class="overline overline-dark">Gobierno clínico y seguridad</span>
+          <h2 id="via-seguridad-heading" class="section-h2 section-h2-dark">Transparencia absoluta en cada frase del informe</h2>
+        </div>
 
-          <div class="card">
-            <span class="kicker">Desde 2031 · Con marcado CE</span>
-            <div class="stat-number stat-number-ink">3.900 €</div>
-            <p class="stat-caption">
-              Equipo llave en mano con tableta configurada y calibrada, más <strong>1.500 € al año</strong> de licencia y soporte (5.400 € el primer año, dentro de contrato menor).
-            </p>
-          </div>
+        <div class="grid-2">
+          <article class="dark-card">
+            <span class="status-pill status-pill-dark" style="margin-bottom: 1.1rem;">Qué garantiza la arquitectura</span>
+            <h3 style="color: #FFFFFF; font-size: 1.25rem; margin-bottom: 1rem;">Trazabilidad determinista</h3>
+            <ul class="spec-list spec-list-dark">
+              <li>
+                <svg class="spec-check spec-check-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Motor de redacción basado en reglas explícitas y cortes clínicos centralizados.</span>
+              </li>
+              <li>
+                <svg class="spec-check spec-check-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Detección automática de ruido ambiente excesivo o datos incompletos antes de sintetizar.</span>
+              </li>
+              <li>
+                <svg class="spec-check spec-check-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Base de datos SQLite estrictamente local sin servicios remotos ni subida de audio.</span>
+              </li>
+              <li>
+                <svg class="spec-check spec-check-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Fuera del ámbito del Reglamento Europeo de IA (UE 2024/1689) por diseño sin inferencia IA.</span>
+              </li>
+            </ul>
+          </article>
 
-          <div class="card">
-            <span class="kicker">Demostración clínica</span>
-            <h3 style="font-size: 1.2rem; margin-bottom: 0.5rem;">Ver VIA+ en directo</h3>
-            <p class="stat-caption" style="margin-bottom: 1rem;">
-               Enseñamos la batería completa y la generación del informe en una sesión de 20 minutos con su servicio.
-            </p>
-            <button type="button" data-open-contact class="btn-primary" style="width: 100%;">Solicitar demostración</button>
+          <article class="dark-card">
+            <span class="status-pill status-pill-dark" style="margin-bottom: 1.1rem;">Límites no negociables</span>
+            <h3 style="color: #FFFFFF; font-size: 1.25rem; margin-bottom: 1rem;">El criterio siempre es médico</h3>
+            <ul class="spec-list spec-list-dark">
+              <li>
+                <svg class="spec-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                <span>Nunca emite diagnósticos cerrados ni sustituye la decisión del facultativo colegiado.</span>
+              </li>
+              <li>
+                <svg class="spec-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                <span>No etiqueta un hallazgo como «normal» o «patológico» de forma autónoma.</span>
+              </li>
+              <li>
+                <svg class="spec-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                <span>No prescribe tratamientos ni funciona sin supervisión presencial en consulta.</span>
+              </li>
+              <li>
+                <svg class="spec-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                <span>Sin comercialización clínica previa a la obtención del marcado CE Clase IIa.</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. EXECUTIVE CTA -->
+    <section class="band band-white" aria-labelledby="via-cta-heading">
+      <div class="container">
+        <div class="exec-cta">
+          <span class="overline overline-dark" style="margin-bottom: 1rem;">Programa de centros colaboradores</span>
+          <h2 id="via-cta-heading">Co-diseñe el estudio clínico de VIA+ con su servicio</h2>
+          <p>
+            Trabajamos con servicios hospitalarios de ORL, foniatría y rehabilitación para validar sensibilidad, especificidad y concordancia clínica bajo protocolo aprobado por comité de ética.
+          </p>
+          <div class="btn-row btn-row-center">
+            <button type="button" data-open-contact class="btn btn-white">Solicitar demostración clínica</button>
+            <a href={`${baseUrl}/valeria`} class="btn btn-ghost-dark">Ver Valeria+</a>
           </div>
         </div>
       </div>
@@ -234,61 +227,14 @@ const viaJsonLd = {
 </Layout>
 
 <style>
-  .via-highlight {
-    display: grid;
-    grid-template-columns: 1.4fr 0.6fr;
-    gap: 2rem;
-    align-items: center;
+  .via-stage {
+    display: flex;
+    justify-content: center;
+    padding: 2rem;
   }
 
-  .via-coral-kicker {
-    display: inline-block;
-    font-family: var(--font-heading);
-    font-size: 0.75rem;
-    font-weight: 800;
-    text-transform: uppercase;
-    letter-spacing: 0.07em;
-    color: rgba(23, 23, 23, 0.8);
-    margin-bottom: 0.45rem;
-  }
-
-  .via-highlight h2 {
-    font-size: clamp(1.5rem, 2.6vw, 2rem);
-    font-weight: 800;
-    margin-bottom: 0.6rem;
-  }
-
-  .via-highlight p {
-    color: rgba(255, 255, 255, 0.94);
-    font-size: 0.98rem;
-    line-height: 1.55;
-  }
-
-  .via-score-box {
-    background: rgba(23, 23, 23, 0.92);
-    color: #FFFFFF;
-    border-radius: var(--radius-md);
-    padding: 1.5rem;
-    text-align: center;
-  }
-
-  .via-score-num {
-    display: block;
-    font-family: var(--font-heading);
-    font-size: 2.35rem;
-    font-weight: 800;
-    line-height: 1.05;
-    margin-bottom: 0.3rem;
-  }
-
-  .via-score-label {
-    font-size: 0.85rem;
-    color: #D6D3CD;
-  }
-
-  @media (max-width: 820px) {
-    .via-highlight {
-      grid-template-columns: 1fr;
-    }
+  .via-tablet {
+    max-width: 410px;
+    width: 100%;
   }
 </style>
