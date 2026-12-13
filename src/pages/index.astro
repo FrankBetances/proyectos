@@ -39,11 +39,36 @@ const homeJsonLd = {
 };
 
 const credentials = [
-  "Business Factory Health&Care 2026",
-  "Sello de Calidad ITEMAS (ISCIII) 2024",
-  "Premio Ennova Health 2023 y 2025",
-  "Premio Innovación en Salud SERGAS 2023",
-  "Maker Faire Galicia 2026"
+  {
+    year: "2026",
+    tag: "Incubación",
+    title: "Business Factory Health&Care",
+    issuer: "Igape · XesGalicia · Clúster Saúde de Galicia"
+  },
+  {
+    year: "2024",
+    tag: "Sello ISCIII",
+    title: "Sello de Calidad ITEMAS",
+    issuer: "Instituto de Salud Carlos III"
+  },
+  {
+    year: "2023 · 2025",
+    tag: "2× Premio",
+    title: "Premio Ennova Health",
+    issuer: "Diario Médico y Correo Farmacéutico"
+  },
+  {
+    year: "2023",
+    tag: "1.er Premio",
+    title: "Innovación en Salud",
+    issuer: "Servizo Galego de Saúde (SERGAS)"
+  },
+  {
+    year: "2026",
+    tag: "1.er Premio",
+    title: "Maker Faire Galicia",
+    issuer: "Jornada de la Industria · Valeria+"
+  }
 ];
 
 const indicators = [
@@ -152,13 +177,29 @@ const indicators = [
       </div>
     </section>
 
-    <!-- 2. BANDA DISCRETA DE CREDENCIALES VERIFICADAS -->
-    <section class="credentials-band" aria-label="Credenciales institucionales verificadas">
+    <!-- 2. RECONOCIMIENTOS Y CREDENCIALES INSTITUCIONALES DESTACADAS -->
+    <section class="credentials-band" aria-labelledby="credentials-title">
       <div class="container">
-        <p class="credentials-heading">Credenciales clínicas e institucionales verificadas</p>
-        <ul class="credentials-list">
+        <div class="credentials-header">
+          <div>
+            <span class="overline" style="margin-bottom: 0.55rem;">Reconocimientos clínicos e institucionales verificados</span>
+            <h2 id="credentials-title" class="credentials-headline">
+              Avalados por el sistema sanitario público y la transferencia biomédica.
+            </h2>
+          </div>
+          <span class="credentials-badge">5 distinciones · 2023—2026</span>
+        </div>
+
+        <ul class="credentials-grid">
           {credentials.map((item) => (
-            <li>{item}</li>
+            <li class="credential-card">
+              <div class="credential-top">
+                <span class="credential-year">{item.year}</span>
+                <span class="credential-tag">{item.tag}</span>
+              </div>
+              <h3 class="credential-name">{item.title}</h3>
+              <p class="credential-issuer">{item.issuer}</p>
+            </li>
           ))}
         </ul>
       </div>
@@ -226,52 +267,83 @@ const indicators = [
           </p>
         </div>
 
-        <!-- Diagrama vectorial a medida 1px -->
+        <!-- Diagrama arquitectónico responsivo sin colisiones ni servidores -->
         <div class="arch-diagram-frame" aria-label="Diagrama de continuidad local sin servidores entre consulta, hogar y escuela">
-          <svg viewBox="0 0 1040 270" fill="none" class="arch-svg" role="img" aria-labelledby="arch-svg-title">
-            <title id="arch-svg-title">Continuidad local cifrada entre consulta clínica, hogar y escuela infantil sin servidores externos</title>
+          <div class="arch-frame-bar">
+            <span class="arch-frame-kicker">FLUJO LOCAL DE CONFIANZA CERO</span>
+            <span class="arch-frame-pill">0 servidores externos · Intercambio directo cifrado</span>
+          </div>
 
-            <!-- Retícula arquitectónica 1px -->
-            <line x1="0" y1="135" x2="1040" y2="135" stroke="rgba(255,255,255,0.08)" stroke-width="1" stroke-dasharray="4 6" />
-            <line x1="346" y1="16" x2="346" y2="254" stroke="rgba(255,255,255,0.07)" stroke-width="1" />
-            <line x1="694" y1="16" x2="694" y2="254" stroke="rgba(255,255,255,0.07)" stroke-width="1" />
+          <div class="arch-flow">
+            <!-- Nodo 01: Consulta -->
+            <div class="arch-node">
+              <div class="arch-node-head">
+                <span class="arch-node-num">01</span>
+                <span class="arch-node-eyebrow">Consulta clínica</span>
+              </div>
+              <h3>Especialista y servicio</h3>
+              <p>Valoración en tableta con VIA+ y cartera local en Valeria+ únicamente con alias y edad.</p>
+              <span class="arch-node-meta">Sin integración HIS obligatoria</span>
+            </div>
 
-            <!-- Conectores vectoriales de flujo local -->
-            <path d="M294 114 C 330 88, 364 88, 400 114" stroke="#14919B" stroke-width="1.5" />
-            <path d="M400 156 C 364 182, 330 182, 294 156" stroke="rgba(255,255,255,0.38)" stroke-width="1.5" stroke-dasharray="4 4" />
-            <path d="M640 114 C 676 88, 710 88, 746 114" stroke="#14919B" stroke-width="1.5" />
-            <path d="M746 156 C 710 182, 676 182, 640 156" stroke="rgba(255,255,255,0.38)" stroke-width="1.5" stroke-dasharray="4 4" />
+            <!-- Conector 01 <-> 02 -->
+            <div class="arch-connector" aria-label="Intercambio directo entre consulta y hogar">
+              <div class="arch-lane arch-lane-forward">
+                <span class="arch-lane-pill">Pase QR local</span>
+                <svg viewBox="0 0 96 14" fill="none" class="arch-arrow-svg" aria-hidden="true">
+                  <line x1="2" y1="7" x2="88" y2="7" stroke="#5EEAD4" stroke-width="1.6" />
+                  <path d="M83 2.5L91 7L83 11.5" stroke="#5EEAD4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div class="arch-lane arch-lane-return">
+                <svg viewBox="0 0 96 14" fill="none" class="arch-arrow-svg" aria-hidden="true">
+                  <line x1="8" y1="7" x2="94" y2="7" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="4 4" />
+                  <path d="M13 2.5L5 7L13 11.5" stroke="#94A3B8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span class="arch-lane-pill arch-lane-pill-muted">Informe cifrado</span>
+              </div>
+            </div>
 
-            <!-- Etiquetas de protocolo sobre los arcos -->
-            <text x="347" y="84" text-anchor="middle" fill="#5EEAD4" font-family="JetBrains Mono, monospace" font-size="11">PASE QR LOCAL</text>
-            <text x="347" y="196" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="11">RESUMEN 8 SEMANAS</text>
-            <text x="693" y="84" text-anchor="middle" fill="#5EEAD4" font-family="JetBrains Mono, monospace" font-size="11">MISMA PAUTA Y LECCIÓN</text>
-            <text x="693" y="196" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="11">CÓDIGO ANÓNIMO</text>
+            <!-- Nodo 02: Hogar (Hub central) -->
+            <div class="arch-node arch-node-center">
+              <div class="arch-node-head">
+                <span class="arch-node-num arch-node-num-accent">02</span>
+                <span class="arch-node-eyebrow">Hogar</span>
+              </div>
+              <h3>Familia al mando</h3>
+              <p>Datos cifrados en el móvil familiar, sin cuentas infantiles y sin ceder la pantalla al menor.</p>
+              <span class="arch-node-meta arch-node-meta-accent">Control exclusivo del adulto</span>
+            </div>
 
-            <!-- Nodo 1: Consulta -->
-            <rect x="28" y="64" width="266" height="142" rx="16" fill="#0C1B28" stroke="rgba(255,255,255,0.16)" stroke-width="1" />
-            <circle cx="54" cy="92" r="4" fill="#14919B" />
-            <text x="68" y="96" fill="#5EEAD4" font-family="JetBrains Mono, monospace" font-size="11">01. CONSULTA CLÍNICA</text>
-            <text x="50" y="128" fill="#F1F5F9" font-family="Plus Jakarta Sans, sans-serif" font-weight="600" font-size="17">Especialista y servicio</text>
-            <text x="50" y="154" fill="#94A3B8" font-family="Plus Jakarta Sans, sans-serif" font-size="13">Valoración con VIA+ y cartera</text>
-            <text x="50" y="174" fill="#94A3B8" font-family="Plus Jakarta Sans, sans-serif" font-size="13">local en Valeria+ con solo alias.</text>
+            <!-- Conector 02 <-> 03 -->
+            <div class="arch-connector" aria-label="Intercambio directo entre hogar y escuela">
+              <div class="arch-lane arch-lane-forward">
+                <span class="arch-lane-pill">Pauta y lección</span>
+                <svg viewBox="0 0 96 14" fill="none" class="arch-arrow-svg" aria-hidden="true">
+                  <line x1="2" y1="7" x2="88" y2="7" stroke="#5EEAD4" stroke-width="1.6" />
+                  <path d="M83 2.5L91 7L83 11.5" stroke="#5EEAD4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div class="arch-lane arch-lane-return">
+                <svg viewBox="0 0 96 14" fill="none" class="arch-arrow-svg" aria-hidden="true">
+                  <line x1="8" y1="7" x2="94" y2="7" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="4 4" />
+                  <path d="M13 2.5L5 7L13 11.5" stroke="#94A3B8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span class="arch-lane-pill arch-lane-pill-muted">Código anónimo</span>
+              </div>
+            </div>
 
-            <!-- Nodo 2: Hogar -->
-            <rect x="400" y="64" width="240" height="142" rx="16" fill="#0F2233" stroke="#14919B" stroke-width="1.2" />
-            <circle cx="426" cy="92" r="4" fill="#14919B" />
-            <text x="440" y="96" fill="#5EEAD4" font-family="JetBrains Mono, monospace" font-size="11">02. HOGAR</text>
-            <text x="422" y="128" fill="#F1F5F9" font-family="Plus Jakarta Sans, sans-serif" font-weight="600" font-size="17">Familia al mando</text>
-            <text x="422" y="154" fill="#CBD5E1" font-family="Plus Jakarta Sans, sans-serif" font-size="13">Datos cifrados en el móvil,</text>
-            <text x="422" y="174" fill="#CBD5E1" font-family="Plus Jakarta Sans, sans-serif" font-size="13">sin cuentas ni pantallas al niño.</text>
-
-            <!-- Nodo 3: Escuela -->
-            <rect x="746" y="64" width="266" height="142" rx="16" fill="#0C1B28" stroke="rgba(255,255,255,0.16)" stroke-width="1" />
-            <circle cx="772" cy="92" r="4" fill="#14919B" />
-            <text x="786" y="96" fill="#5EEAD4" font-family="JetBrains Mono, monospace" font-size="11">03. ESCUELA Y AULA</text>
-            <text x="768" y="128" fill="#F1F5F9" font-family="Plus Jakarta Sans, sans-serif" font-weight="600" font-size="17">Docente y apoyo</text>
-            <text x="768" y="154" fill="#94A3B8" font-family="Plus Jakarta Sans, sans-serif" font-size="13">Descubre con Lúa y Modo Aula</text>
-            <text x="768" y="174" fill="#94A3B8" font-family="Plus Jakarta Sans, sans-serif" font-size="13">con cero datos nominales.</text>
-          </svg>
+            <!-- Nodo 03: Escuela -->
+            <div class="arch-node">
+              <div class="arch-node-head">
+                <span class="arch-node-num">03</span>
+                <span class="arch-node-eyebrow">Escuela y aula</span>
+              </div>
+              <h3>Docente y apoyo</h3>
+              <p>Descubre con Lúa sin cobertura y Modo Aula en Valeria+ con cero datos nominales.</p>
+              <span class="arch-node-meta">Sin permiso de red</span>
+            </div>
+          </div>
         </div>
 
         <div class="obsidian-pillars">
@@ -451,7 +523,7 @@ const indicators = [
               <HealthIcon name="qr-continuity" />
               <h3>Criterio homogéneo entre revisiones</h3>
               <p>
-                Diez plantillas clínicas y de transición entre atención temprana y escuela aplicables en segundos, con visibilidad real de lo practicado en casa durante las últimas ocho semanas.
+                Diez plantillas clínicas y de transición entre atención temprana y escuela aplicables en segundos, con trazabilidad objetiva de la práctica realizada en casa antes de cada revisión.
               </p>
             </article>
 
@@ -714,44 +786,116 @@ const indicators = [
     font-weight: 600;
   }
 
-  /* Banda discreta de credenciales */
+  /* Banda destacada de credenciales institucionales */
   .credentials-band {
-    background: var(--bg-alabaster);
+    background: var(--bg-white);
     border-top: 1px solid var(--border);
-    padding: 2.25rem 0;
+    padding: clamp(3rem, 5.5vw, 4.25rem) 0;
   }
 
-  .credentials-heading {
-    text-align: center;
-    font-family: var(--font-mono);
-    font-size: 0.7rem;
-    font-weight: 500;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    color: var(--ink-muted);
-    margin-bottom: 1.15rem;
-  }
-
-  .credentials-list {
-    list-style: none;
+  .credentials-header {
     display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1.5rem;
     flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;
-    gap: 0.65rem 0;
+    margin-bottom: 2rem;
   }
 
-  .credentials-list li {
+  .credentials-headline {
+    font-family: var(--font-serif);
+    font-size: clamp(1.45rem, 2.4vw, 1.95rem);
+    font-weight: 500;
+    color: var(--ink);
+    letter-spacing: -0.025em;
+    line-height: 1.18;
+    max-width: 34ch;
+  }
+
+  .credentials-badge {
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    font-weight: 500;
+    color: var(--accent-dark);
+    background: var(--accent-soft);
+    border: 1px solid var(--accent-border);
+    padding: 0.42rem 0.9rem;
+    border-radius: var(--radius-full);
+    white-space: nowrap;
+  }
+
+  .credentials-grid {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1rem;
+  }
+
+  .credential-card {
+    background: var(--bg-alabaster);
+    border: 1px solid var(--border);
+    border-top: 2px solid var(--accent);
+    border-radius: var(--radius-md);
+    padding: 1.35rem 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
+  }
+
+  .credential-card:hover {
+    background: var(--bg-white);
+    border-color: var(--accent-border);
+    border-top-color: var(--ink);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-card);
+  }
+
+  .credential-top {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.5rem;
+  }
+
+  .credential-year {
+    font-family: var(--font-serif);
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: var(--accent-dark);
+    letter-spacing: -0.02em;
+    line-height: 1;
+  }
+
+  .credential-tag {
+    font-family: var(--font-mono);
+    font-size: 0.65rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--ink-muted);
+    background: var(--bg-white);
+    border: 1px solid var(--border);
+    padding: 0.16rem 0.48rem;
+    border-radius: var(--radius-full);
+    white-space: nowrap;
+  }
+
+  .credential-name {
     font-family: var(--font-sans);
-    font-size: 0.84rem;
-    font-weight: 600;
-    color: var(--ink-secondary);
-    padding: 0.15rem 1.15rem;
-    border-right: 1px solid var(--border-strong);
+    font-size: 0.96rem;
+    font-weight: 700;
+    color: var(--ink);
+    line-height: 1.28;
   }
 
-  .credentials-list li:last-child {
-    border-right: none;
+  .credential-issuer {
+    margin-top: auto;
+    padding-top: 0.65rem;
+    border-top: 1px solid var(--border);
+    font-size: 0.78rem;
+    color: var(--ink-secondary);
+    line-height: 1.42;
   }
 
   /* Evidencia Científica Asimétrica + Indicadores Interactivos */
@@ -900,15 +1044,166 @@ const indicators = [
     background: #0A1824;
     border: 1px solid var(--border-dark);
     border-radius: var(--radius-xl);
-    padding: 1.5rem 1.25rem;
+    padding: 1.75rem;
     margin-bottom: 3.5rem;
-    overflow-x: auto;
+    background-image: radial-gradient(rgba(94, 234, 212, 0.08) 1px, transparent 1px);
+    background-size: 22px 22px;
   }
 
-  .arch-svg {
+  .arch-frame-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+    padding-bottom: 1.25rem;
+    margin-bottom: 1.5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .arch-frame-kicker {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.09em;
+    color: #94A3B8;
+  }
+
+  .arch-frame-pill {
+    font-family: var(--font-mono);
+    font-size: 0.71rem;
+    color: #5EEAD4;
+    background: rgba(20, 145, 155, 0.15);
+    border: 1px solid rgba(94, 234, 212, 0.28);
+    padding: 0.28rem 0.78rem;
+    border-radius: var(--radius-full);
+  }
+
+  .arch-flow {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 152px minmax(0, 1fr) 152px minmax(0, 1fr);
+    gap: 0.75rem;
+    align-items: stretch;
+  }
+
+  .arch-node {
+    background: #0C1C2A;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: var(--radius-lg);
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+  }
+
+  .arch-node-center {
+    background: linear-gradient(160deg, #0F2638 0%, #0C1E2D 100%);
+    border-color: rgba(94, 234, 212, 0.45);
+    box-shadow: 0 18px 40px -22px rgba(20, 145, 155, 0.55);
+  }
+
+  .arch-node-head {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.2rem;
+  }
+
+  .arch-node-num {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    font-family: var(--font-serif);
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: #CBD5E1;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .arch-node-num-accent {
+    color: #07131D;
+    background: #5EEAD4;
+    border-color: #5EEAD4;
+  }
+
+  .arch-node-eyebrow {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #5EEAD4;
+  }
+
+  .arch-node h3 {
+    font-family: var(--font-sans);
+    font-size: 1.12rem;
+    font-weight: 700;
+    color: #FFFFFF;
+    line-height: 1.25;
+  }
+
+  .arch-node p {
+    font-size: 0.88rem;
+    color: #CBD5E1;
+    line-height: 1.56;
+  }
+
+  .arch-node-meta {
+    margin-top: auto;
+    padding-top: 0.75rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.09);
+    font-family: var(--font-mono);
+    font-size: 0.69rem;
+    color: #94A3B8;
+  }
+
+  .arch-node-meta-accent {
+    color: #5EEAD4;
+  }
+
+  .arch-connector {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1.15rem;
+    padding: 0 0.2rem;
+  }
+
+  .arch-lane {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.35rem;
+  }
+
+  .arch-lane-pill {
+    font-family: var(--font-mono);
+    font-size: 0.66rem;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #5EEAD4;
+    background: rgba(20, 145, 155, 0.16);
+    border: 1px solid rgba(94, 234, 212, 0.28);
+    padding: 0.24rem 0.58rem;
+    border-radius: var(--radius-full);
+    white-space: nowrap;
+  }
+
+  .arch-lane-pill-muted {
+    color: #CBD5E1;
+    background: rgba(255, 255, 255, 0.05);
+    border-color: rgba(255, 255, 255, 0.14);
+  }
+
+  .arch-arrow-svg {
     width: 100%;
-    min-width: 720px;
-    height: auto;
+    max-width: 112px;
+    height: 14px;
   }
 
   .obsidian-pillars {
@@ -1256,13 +1551,32 @@ const indicators = [
       border-bottom: none;
     }
 
-    .credentials-list li {
-      border-right: none;
-      padding: 0.25rem 0.75rem;
+    .credentials-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .arch-flow {
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+
+    .arch-connector {
+      flex-direction: row;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      padding: 0.25rem 0;
+    }
+
+    .arch-arrow-svg {
+      display: none;
     }
   }
 
   @media (max-width: 640px) {
+    .credentials-grid {
+      grid-template-columns: 1fr;
+    }
     .segmented {
       width: 100%;
       flex-direction: column;

@@ -1,5 +1,6 @@
 ---
-import { ArrowRight, ArrowUpRight, Stethoscope, Building2 } from 'lucide-astro';
+import { ArrowLeft, ArrowRight, ArrowUpRight, Stethoscope, Building2 } from 'lucide-astro';
+import HealthIcon from './HealthIcon.astro';
 import problemSolutionsData from '../data/problemSolutions.json';
 
 const baseUrl = import.meta.env.BASE_URL.endsWith('/')
@@ -15,10 +16,10 @@ const { groups } = problemSolutionsData;
       <div class="ps-intro">
         <span class="overline">02. Problemas y soluciones</span>
         <h2 id="ps-heading" class="section-h2">
-          Cada fricción real, <span class="serif-italic">su respuesta exacta.</span>
+          A cada reto, <span class="serif-italic">una respuesta a medida.</span>
         </h2>
         <p class="section-lead ps-lead">
-          Elige tu ámbito para contrastar qué falla hoy en la práctica diaria y qué pieza del ecosistema lo resuelve sin servidores ni fricción técnica.
+          Explora cada situación real en el selector: el esquema visual muestra qué se rompe hoy y cómo lo resuelve el ecosistema sin servidores ni fricción.
         </p>
       </div>
 
@@ -39,9 +40,9 @@ const { groups } = problemSolutionsData;
             class={`ps-tab ${idx === 0 ? 'is-active' : ''}`}
           >
             {group.id === 'clinico' ? (
-              <Stethoscope size={17} stroke-width={1.8} aria-hidden="true" />
+              <Stethoscope size={19} stroke-width={1.85} aria-hidden="true" />
             ) : (
-              <Building2 size={17} stroke-width={1.8} aria-hidden="true" />
+              <Building2 size={19} stroke-width={1.85} aria-hidden="true" />
             )}
             <span>{group.tabLabel}</span>
             <span class="ps-tab-count" aria-hidden="true">{group.count}</span>
@@ -50,79 +51,189 @@ const { groups } = problemSolutionsData;
       </div>
     </div>
 
-    {groups.map((group, idx) => (
+    {groups.map((group, groupIdx) => (
       <div
         id={`ps-panel-${group.id}`}
         role="tabpanel"
         aria-labelledby={`ps-tab-${group.id}`}
         data-tab-panel="problem-solution"
-        class={`ps-ledger ${idx === 0 ? 'is-active' : ''}`}
-        hidden={idx !== 0}
+        data-blueprint-scope={group.id}
+        class={`ps-studio ${groupIdx === 0 ? 'is-active' : ''}`}
+        hidden={groupIdx !== 0}
       >
-        <div class="ps-ledger-head" aria-hidden="true">
-          <span class="ps-col-tag ps-col-index">#</span>
-          <span class="ps-col-tag">
-            <span class="ps-dot ps-dot-muted"></span>
-            <span>Hoy en la práctica</span>
-          </span>
-          <span class="ps-col-bridge"></span>
-          <span class="ps-col-tag ps-col-tag-solution">
-            <span class="ps-dot ps-dot-teal"></span>
-            <span>Respuesta Earlify Health</span>
-          </span>
+        <!-- Left Rail: Tactile Challenge Selector with Editorial Display Numerals -->
+        <div class="ps-rail" role="listbox" aria-label={group.countLabel}>
+          {group.items.map((item, itemIdx) => (
+            <button
+              type="button"
+              role="option"
+              aria-selected={itemIdx === 0 ? 'true' : 'false'}
+              data-case-trigger={itemIdx}
+              class={`ps-case-btn ${itemIdx === 0 ? 'is-selected' : ''}`}
+            >
+              <span class="ps-num-emblem" aria-hidden="true">{item.index}</span>
+              <span class="ps-case-copy">
+                <span class="ps-case-title">{item.shortLabel}</span>
+                <span class="ps-case-product">{item.product}{item.badge ? ` · ${item.badge}` : ''}</span>
+              </span>
+              <span class="ps-case-chevron" aria-hidden="true">
+                <ArrowRight size={16} stroke-width={1.9} />
+              </span>
+            </button>
+          ))}
         </div>
 
-        <ol class="ps-rows" aria-label={group.countLabel}>
-          {group.items.map((item) => (
-            <li class="ps-row">
-              <span class="ps-index" aria-hidden="true">{item.index}</span>
+        <!-- Right Stage: Creative Visual Blueprint Canvas -->
+        <div class="ps-stage">
+          {group.items.map((item, itemIdx) => (
+            <article
+              data-case-panel={itemIdx}
+              class={`ps-blueprint-card ${itemIdx === 0 ? 'is-visible' : ''}`}
+              hidden={itemIdx !== 0}
+            >
+              <!-- Creative Architectural Flow Graphic -->
+              <div class="ps-canvas" aria-label={`Transformación de ${item.beforeState} a ${item.afterState} mediante ${item.bridgeProtocol}`}>
+                <div class="ps-canvas-grid-bg" aria-hidden="true"></div>
 
-              <div class="ps-cell-problem">
-                <span class="ps-mobile-kicker">
-                  <span>{item.index}</span>
-                  <span class="ps-mobile-sep" aria-hidden="true">·</span>
-                  <span>Hoy</span>
-                </span>
-                <p class="ps-problem-text">{item.today}</p>
-              </div>
-
-              <div class="ps-bridge" aria-hidden="true">
-                <span class="ps-bridge-node">
-                  <ArrowRight size={14} stroke-width={1.9} />
-                </span>
-              </div>
-
-              <div class="ps-cell-solution">
-                <div class="ps-solution-meta">
-                  <a href={`${baseUrl}${item.productHref}`} class="ps-product-chip">
-                    <span>{item.product}</span>
-                    <ArrowUpRight size={13} stroke-width={2} aria-hidden="true" />
-                  </a>
-                  {item.badge && (
-                    <span class="ps-status-note">{item.badge}</span>
-                  )}
+                <div class="ps-canvas-topbar">
+                  <span class="ps-canvas-kicker">ESQUEMA OPERATIVO · RETO {item.index} / {group.count}</span>
+                  <span class="ps-canvas-tag">{item.product}{item.badge ? ` · ${item.badge}` : ''}</span>
                 </div>
-                <p class="ps-solution-text">{item.solution}</p>
-              </div>
-            </li>
-          ))}
-        </ol>
 
-        <div class="ps-ledger-foot">
-          <p class="ps-foot-note">
-            <span class="ps-foot-scope">{group.countLabel}</span>
-            <span class="ps-foot-sep" aria-hidden="true">·</span>
-            <span>{group.summary}</span>
-          </p>
-          <button type="button" data-open-contact class="ps-foot-cta">
-            <span>Verlo en una demostración</span>
-            <ArrowUpRight size={15} stroke-width={1.9} aria-hidden="true" />
-          </button>
+                <div class="ps-flow-diagram">
+                  <!-- Node A: Broken Current State -->
+                  <div class="ps-flow-node ps-flow-node-before">
+                    <span class="ps-node-badge ps-node-badge-muted">Hoy</span>
+                    <div class="ps-node-glyph ps-node-glyph-muted" aria-hidden="true">
+                      <svg viewBox="0 0 28 28" fill="none">
+                        <circle cx="14" cy="14" r="10.5" stroke="currentColor" stroke-width="1.6" stroke-dasharray="3 3" />
+                        <path d="M10.5 10.5L17.5 17.5M17.5 10.5L10.5 17.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" />
+                      </svg>
+                    </div>
+                    <strong class="ps-node-label">{item.beforeState}</strong>
+                  </div>
+
+                  <!-- Center Directional Signal Beam -->
+                  <div class="ps-flow-beam" aria-hidden="true">
+                    <span class="ps-beam-pill">{item.bridgeProtocol}</span>
+                    <div class="ps-beam-line">
+                      <svg viewBox="0 0 120 20" fill="none" preserveAspectRatio="none" class="ps-beam-svg">
+                        <line x1="2" y1="10" x2="108" y2="10" stroke={`url(#beamGrad-${group.id}-${itemIdx})`} stroke-width="2" />
+                        <path d="M102 4.5L111.5 10L102 15.5" stroke="#5EEAD4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        <circle cx="5" cy="10" r="3" fill="#64748B" />
+                        <defs>
+                          <linearGradient id={`beamGrad-${group.id}-${itemIdx}`} x1="0" y1="10" x2="112" y2="10" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#64748B" stop-opacity="0.45" />
+                            <stop offset="1" stop-color="#5EEAD4" />
+                          </linearGradient>
+                        </defs>
+                      </svg>
+                    </div>
+                  </div>
+
+                  <!-- Node B: Resolved Earlify State -->
+                  <div class="ps-flow-node ps-flow-node-after">
+                    <span class="ps-node-badge ps-node-badge-teal">Con {item.product}</span>
+                    <div class="ps-node-icon-wrap">
+                      <HealthIcon name={item.icon as any} tone="dark" />
+                    </div>
+                    <strong class="ps-node-label ps-node-label-light">{item.afterState}</strong>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Editorial Narrative Resolution -->
+              <div class="ps-detail-body">
+                <div class="ps-detail-block ps-detail-problem">
+                  <span class="ps-detail-label">Qué ocurre hoy</span>
+                  <p>{item.today}</p>
+                </div>
+
+                <div class="ps-detail-divider" aria-hidden="true"></div>
+
+                <div class="ps-detail-block ps-detail-solution">
+                  <div class="ps-detail-solution-head">
+                    <span class="ps-detail-label ps-detail-label-teal">Respuesta a medida</span>
+                    <a href={`${baseUrl}${item.productHref}`} class="ps-product-link">
+                      <span>Explorar {item.product}</span>
+                      <ArrowUpRight size={14} stroke-width={2} aria-hidden="true" />
+                    </a>
+                  </div>
+                  <p>{item.solution}</p>
+                </div>
+              </div>
+            </article>
+          ))}
+
+          <!-- Interactive Stage Controls -->
+          <div class="ps-stage-foot">
+            <div class="ps-step-controls">
+              <button type="button" class="ps-step-btn" data-case-prev aria-label="Reto anterior">
+                <ArrowLeft size={16} stroke-width={1.9} aria-hidden="true" />
+                <span>Anterior</span>
+              </button>
+              <button type="button" class="ps-step-btn" data-case-next aria-label="Siguiente reto">
+                <span>Siguiente</span>
+                <ArrowRight size={16} stroke-width={1.9} aria-hidden="true" />
+              </button>
+            </div>
+
+            <button type="button" data-open-contact class="ps-foot-cta">
+              <span>Verlo en una demostración</span>
+              <ArrowUpRight size={15} stroke-width={1.9} aria-hidden="true" />
+            </button>
+          </div>
         </div>
       </div>
     ))}
   </div>
 </section>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const scopes = document.querySelectorAll<HTMLElement>('[data-blueprint-scope]');
+
+    scopes.forEach((scope) => {
+      const triggers = Array.from(scope.querySelectorAll<HTMLButtonElement>('[data-case-trigger]'));
+      const panels = Array.from(scope.querySelectorAll<HTMLElement>('[data-case-panel]'));
+      const prevBtn = scope.querySelector<HTMLButtonElement>('[data-case-prev]');
+      const nextBtn = scope.querySelector<HTMLButtonElement>('[data-case-next]');
+      let activeIndex = 0;
+
+      const selectCase = (idx: number) => {
+        activeIndex = (idx + triggers.length) % triggers.length;
+        triggers.forEach((btn, i) => {
+          const match = i === activeIndex;
+          btn.classList.toggle('is-selected', match);
+          btn.setAttribute('aria-selected', match ? 'true' : 'false');
+        });
+        panels.forEach((panel, i) => {
+          const match = i === activeIndex;
+          panel.hidden = !match;
+          panel.classList.toggle('is-visible', match);
+        });
+      };
+
+      triggers.forEach((btn, idx) => {
+        btn.addEventListener('click', () => selectCase(idx));
+        btn.addEventListener('keydown', (e) => {
+          if (e.key === 'ArrowDown' || e.key === 'ArrowRight') {
+            e.preventDefault();
+            selectCase(idx + 1);
+            triggers[(idx + 1) % triggers.length]?.focus();
+          } else if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') {
+            e.preventDefault();
+            selectCase(idx - 1);
+            triggers[(idx - 1 + triggers.length) % triggers.length]?.focus();
+          }
+        });
+      });
+
+      prevBtn?.addEventListener('click', () => selectCase(activeIndex - 1));
+      nextBtn?.addEventListener('click', () => selectCase(activeIndex + 1));
+    });
+  });
+</script>
 
 <style>
   .ps-header {
@@ -131,7 +242,7 @@ const { groups } = problemSolutionsData;
     justify-content: space-between;
     gap: 1.75rem;
     flex-wrap: wrap;
-    margin-bottom: 2.25rem;
+    margin-bottom: 2.5rem;
   }
 
   .ps-intro {
@@ -143,10 +254,10 @@ const { groups } = problemSolutionsData;
   }
 
   .ps-lead {
-    margin-top: 0.95rem;
+    margin-top: 0.9rem;
   }
 
-  /* Tactile San Francisco Studio Segmented Control */
+  /* Segmented Control */
   .ps-switcher {
     display: inline-flex;
     align-items: center;
@@ -162,10 +273,10 @@ const { groups } = problemSolutionsData;
     appearance: none;
     border: none;
     background: transparent;
-    padding: 0.65rem 1.15rem;
+    padding: 0.68rem 1.2rem;
     border-radius: var(--radius-full);
     font-family: var(--font-sans);
-    font-size: 0.85rem;
+    font-size: 0.86rem;
     font-weight: 600;
     color: var(--ink-secondary);
     cursor: pointer;
@@ -180,52 +291,173 @@ const { groups } = problemSolutionsData;
     color: var(--ink);
   }
 
-  .ps-tab:focus-visible {
-    outline: 2px solid var(--accent);
-    outline-offset: 2px;
-  }
-
   .ps-tab-count {
     font-family: var(--font-mono);
-    font-size: 0.68rem;
+    font-size: 0.72rem;
     font-weight: 500;
-    padding: 0.12rem 0.44rem;
+    padding: 0.14rem 0.48rem;
     border-radius: var(--radius-full);
     background: var(--bg-alabaster);
     color: var(--ink-muted);
     border: 1px solid var(--border);
-    transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease;
   }
 
   .ps-tab.is-active {
     background: var(--ink);
     color: #FFFFFF;
-    box-shadow: 0 4px 12px -4px rgba(10, 30, 46, 0.28);
+    box-shadow: 0 6px 16px -6px rgba(10, 30, 46, 0.3);
   }
 
   .ps-tab.is-active .ps-tab-count {
-    background: rgba(94, 234, 212, 0.14);
-    border-color: rgba(94, 234, 212, 0.3);
+    background: rgba(94, 234, 212, 0.16);
+    border-color: rgba(94, 234, 212, 0.34);
     color: #5EEAD4;
   }
 
-  /* Architectural Comparison Ledger */
-  .ps-ledger {
+  /* Split-Stage Interactive Studio Grid */
+  .ps-studio {
+    display: grid;
+    grid-template-columns: 0.86fr 1.14fr;
+    gap: 1.75rem;
+    align-items: stretch;
+  }
+
+  .ps-studio[hidden] {
+    display: none;
+  }
+
+  /* Left Interactive Rail */
+  .ps-rail {
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+  }
+
+  .ps-case-btn {
+    appearance: none;
+    width: 100%;
+    text-align: left;
+    background: rgba(255, 255, 255, 0.62);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 0.9rem 1.05rem;
+    display: flex;
+    align-items: center;
+    gap: 0.95rem;
+    cursor: pointer;
+    transition: background-color 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease, transform 0.18s ease;
+  }
+
+  .ps-case-btn:hover {
+    background: var(--bg-white);
+    border-color: var(--border-strong);
+  }
+
+  .ps-case-btn:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  .ps-case-btn.is-selected {
+    background: var(--bg-white);
+    border-color: var(--accent);
+    box-shadow: var(--shadow-card);
+  }
+
+  /* Oversized Editorial Studio Numeral Emblem */
+  .ps-num-emblem {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    font-family: var(--font-serif);
+    font-size: 1.32rem;
+    font-weight: 500;
+    letter-spacing: -0.03em;
+    line-height: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    background: var(--bg-alabaster);
+    border: 1px solid var(--border);
+    color: var(--ink-secondary);
+    transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+  }
+
+  .ps-case-btn.is-selected .ps-num-emblem {
+    background: var(--ink);
+    border-color: var(--ink);
+    color: #FFFFFF;
+  }
+
+  .ps-case-copy {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+    flex: 1;
+    min-width: 0;
+  }
+
+  .ps-case-title {
+    font-family: var(--font-sans);
+    font-size: 0.94rem;
+    font-weight: 600;
+    color: var(--ink);
+    line-height: 1.32;
+  }
+
+  .ps-case-product {
+    font-family: var(--font-mono);
+    font-size: 0.71rem;
+    color: var(--ink-muted);
+  }
+
+  .ps-case-btn.is-selected .ps-case-product {
+    color: var(--accent-dark);
+  }
+
+  .ps-case-chevron {
+    color: var(--ink-soft);
+    display: inline-flex;
+    flex-shrink: 0;
+    transition: transform 0.18s ease, color 0.18s ease;
+  }
+
+  .ps-case-btn.is-selected .ps-case-chevron {
+    color: var(--accent);
+    transform: translateX(3px);
+  }
+
+  /* Right Stage: Visual Blueprint Surface */
+  .ps-stage {
     background: var(--bg-white);
     border: 1px solid var(--border);
     border-radius: var(--radius-xl);
-    box-shadow: var(--shadow-card);
+    box-shadow: var(--shadow-elevated);
     overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
   }
 
-  .ps-ledger.is-active {
-    animation: psFadeIn 0.22s ease;
+  .ps-blueprint-card {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
   }
 
-  @keyframes psFadeIn {
+  .ps-blueprint-card[hidden] {
+    display: none;
+  }
+
+  .ps-blueprint-card.is-visible {
+    animation: blueprintIn 0.24s ease;
+  }
+
+  @keyframes blueprintIn {
     from {
       opacity: 0;
-      transform: translateY(4px);
+      transform: translateY(5px);
     }
     to {
       opacity: 1;
@@ -233,237 +465,283 @@ const { groups } = problemSolutionsData;
     }
   }
 
-  .ps-ledger-head {
-    display: grid;
-    grid-template-columns: 3rem minmax(0, 0.92fr) 3.25rem minmax(0, 1.24fr);
-    gap: 1.5rem;
-    align-items: center;
-    padding: 0.95rem 2.25rem;
-    background: #FAFBFA;
-    border-bottom: 1px solid var(--border);
+  /* Creative Dark Blueprint Canvas */
+  .ps-canvas {
+    position: relative;
+    background: linear-gradient(155deg, #07131D 0%, #0C2030 100%);
+    padding: 1.65rem 2rem 2rem;
+    color: var(--ink-dark);
+    overflow: hidden;
   }
 
-  .ps-col-tag {
+  .ps-canvas-grid-bg {
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(rgba(94, 234, 212, 0.12) 1px, transparent 1px);
+    background-size: 20px 20px;
+    opacity: 0.55;
+    pointer-events: none;
+  }
+
+  .ps-canvas-topbar {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 1.75rem;
+    padding-bottom: 0.9rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .ps-canvas-kicker {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+    color: #94A3B8;
+  }
+
+  .ps-canvas-tag {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 500;
+    color: #5EEAD4;
+    background: rgba(20, 145, 155, 0.16);
+    border: 1px solid rgba(94, 234, 212, 0.28);
+    padding: 0.22rem 0.7rem;
+    border-radius: var(--radius-full);
+  }
+
+  .ps-flow-diagram {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(132px, 0.75fr) minmax(0, 1fr);
+    gap: 0.9rem;
+    align-items: center;
+  }
+
+  .ps-flow-node {
+    border-radius: var(--radius-md);
+    padding: 1.25rem 1.15rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 0.75rem;
+  }
+
+  .ps-flow-node-before {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px dashed rgba(255, 255, 255, 0.2);
+  }
+
+  .ps-flow-node-after {
+    background: rgba(20, 145, 155, 0.14);
+    border: 1px solid rgba(94, 234, 212, 0.36);
+    box-shadow: 0 14px 34px -18px rgba(20, 145, 155, 0.6);
+  }
+
+  .ps-node-badge {
+    font-family: var(--font-mono);
+    font-size: 0.67rem;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    padding: 0.18rem 0.55rem;
+    border-radius: var(--radius-full);
+  }
+
+  .ps-node-badge-muted {
+    color: #94A3B8;
+    background: rgba(255, 255, 255, 0.06);
+  }
+
+  .ps-node-badge-teal {
+    color: #5EEAD4;
+    background: rgba(94, 234, 212, 0.14);
+  }
+
+  .ps-node-glyph-muted {
+    width: 56px;
+    height: 56px;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    color: #94A3B8;
     display: inline-flex;
     align-items: center;
-    gap: 0.5rem;
+    justify-content: center;
+  }
+
+  .ps-node-glyph-muted svg {
+    width: 28px;
+    height: 28px;
+  }
+
+  .ps-node-icon-wrap :global(.dh-icon) {
+    margin-bottom: 0;
+    width: 56px;
+    height: 56px;
+  }
+
+  .ps-node-label {
+    font-family: var(--font-sans);
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #CBD5E1;
+    line-height: 1.3;
+  }
+
+  .ps-node-label-light {
+    color: #FFFFFF;
+  }
+
+  /* Directional Beam */
+  .ps-flow-beam {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.55rem;
+  }
+
+  .ps-beam-pill {
     font-family: var(--font-mono);
     font-size: 0.69rem;
     font-weight: 500;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--ink-muted);
+    color: #5EEAD4;
+    background: #0A1B29;
+    border: 1px solid rgba(94, 234, 212, 0.34);
+    padding: 0.3rem 0.65rem;
+    border-radius: var(--radius-full);
+    text-align: center;
+    line-height: 1.25;
   }
 
-  .ps-col-tag-solution {
-    color: var(--accent-dark);
+  .ps-beam-line {
+    width: 100%;
+    padding: 0 0.25rem;
   }
 
-  .ps-dot {
-    width: 7px;
-    height: 7px;
-    border-radius: 50%;
-    flex-shrink: 0;
+  .ps-beam-svg {
+    width: 100%;
+    height: 20px;
   }
 
-  .ps-dot-muted {
-    background: var(--ink-soft);
-  }
-
-  .ps-dot-teal {
-    background: var(--accent-bright);
-  }
-
-  .ps-rows {
-    list-style: none;
-  }
-
-  .ps-row {
-    position: relative;
-    display: grid;
-    grid-template-columns: 3rem minmax(0, 0.92fr) 3.25rem minmax(0, 1.24fr);
-    gap: 1.5rem;
-    align-items: center;
-    padding: 1.25rem 2.25rem;
-    border-bottom: 1px solid var(--border-subtle);
-    transition: background-color 0.18s ease;
-  }
-
-  .ps-row::before {
-    content: '';
-    position: absolute;
-    left: 0;
-    top: 0;
-    bottom: 0;
-    width: 3px;
-    background: transparent;
-    transition: background-color 0.18s ease;
-  }
-
-  .ps-row:last-child {
-    border-bottom: none;
-  }
-
-  .ps-row:hover,
-  .ps-row:focus-within {
-    background: #F9FBFA;
-  }
-
-  .ps-row:hover::before,
-  .ps-row:focus-within::before {
-    background: var(--accent);
-  }
-
-  .ps-index {
-    font-family: var(--font-mono);
-    font-size: 0.78rem;
-    font-weight: 500;
-    color: var(--ink-soft);
-    transition: color 0.18s ease;
-  }
-
-  .ps-row:hover .ps-index,
-  .ps-row:focus-within .ps-index {
-    color: var(--accent);
-  }
-
-  .ps-mobile-kicker {
-    display: none;
-  }
-
-  .ps-problem-text {
-    font-size: 0.96rem;
-    font-weight: 500;
-    color: var(--ink-secondary);
-    line-height: 1.56;
-    transition: color 0.18s ease;
-  }
-
-  .ps-row:hover .ps-problem-text,
-  .ps-row:focus-within .ps-problem-text {
-    color: var(--ink);
-  }
-
-  .ps-bridge {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-  }
-
-  .ps-bridge-node {
-    width: 32px;
-    height: 32px;
-    border-radius: 50%;
-    border: 1px solid var(--border);
-    background: var(--bg-alabaster);
-    color: var(--ink-muted);
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease, transform 0.18s ease;
-  }
-
-  .ps-row:hover .ps-bridge-node,
-  .ps-row:focus-within .ps-bridge-node {
-    background: var(--accent-soft);
-    border-color: var(--accent-border);
-    color: var(--accent);
-    transform: translateX(2px);
-  }
-
-  .ps-cell-solution {
+  /* Narrative Resolution Area */
+  .ps-detail-body {
+    padding: 1.85rem 2rem;
     display: flex;
     flex-direction: column;
-    gap: 0.45rem;
+    gap: 1.25rem;
+    flex: 1;
   }
 
-  .ps-solution-meta {
+  .ps-detail-label {
+    display: inline-block;
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--ink-muted);
+    margin-bottom: 0.4rem;
+  }
+
+  .ps-detail-label-teal {
+    color: var(--accent-dark);
+    margin-bottom: 0;
+  }
+
+  .ps-detail-problem p {
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--ink-secondary);
+    line-height: 1.6;
+  }
+
+  .ps-detail-divider {
+    height: 1px;
+    background: var(--border);
+  }
+
+  .ps-detail-solution-head {
     display: flex;
     align-items: center;
-    gap: 0.5rem;
+    justify-content: space-between;
+    gap: 1rem;
     flex-wrap: wrap;
+    margin-bottom: 0.55rem;
   }
 
-  .ps-product-chip {
+  .ps-detail-solution p {
+    font-size: 1.04rem;
+    font-weight: 500;
+    color: var(--ink);
+    line-height: 1.64;
+  }
+
+  .ps-product-link {
     display: inline-flex;
     align-items: center;
-    gap: 0.3rem;
-    padding: 0.22rem 0.65rem;
-    border-radius: var(--radius-full);
+    gap: 0.35rem;
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    font-weight: 500;
+    color: var(--accent-dark);
     background: var(--accent-soft);
     border: 1px solid var(--accent-border);
-    color: var(--accent-dark);
-    font-family: var(--font-mono);
-    font-size: 0.71rem;
-    font-weight: 500;
+    padding: 0.28rem 0.75rem;
+    border-radius: var(--radius-full);
     text-decoration: none;
     transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
   }
 
-  .ps-product-chip:hover {
+  .ps-product-link:hover {
     background: var(--accent);
     border-color: var(--accent);
     color: #FFFFFF;
   }
 
-  .ps-product-chip:focus-visible {
-    outline: 2px solid var(--accent);
-    outline-offset: 2px;
-  }
-
-  .ps-status-note {
-    font-family: var(--font-mono);
-    font-size: 0.67rem;
-    font-weight: 500;
-    letter-spacing: 0.03em;
-    color: var(--ink-muted);
-    padding: 0.2rem 0.55rem;
-    border-radius: var(--radius-full);
-    background: var(--bg-alabaster);
-    border: 1px solid var(--border);
-  }
-
-  .ps-solution-text {
-    font-size: 0.96rem;
-    font-weight: 400;
-    color: var(--ink);
-    line-height: 1.6;
-  }
-
-  /* Calm Ledger Footer */
-  .ps-ledger-foot {
+  /* Stage Footer */
+  .ps-stage-foot {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 1.25rem;
+    gap: 1rem;
     flex-wrap: wrap;
-    padding: 1rem 2.25rem;
+    padding: 1rem 2rem;
     background: #FAFBFA;
     border-top: 1px solid var(--border);
   }
 
-  .ps-foot-note {
-    display: flex;
+  .ps-step-controls {
+    display: inline-flex;
     align-items: center;
-    flex-wrap: wrap;
     gap: 0.5rem;
-    flex: 1 1 380px;
-    font-size: 0.84rem;
-    color: var(--ink-secondary);
-    line-height: 1.5;
   }
 
-  .ps-foot-scope {
-    font-family: var(--font-mono);
-    font-size: 0.72rem;
-    font-weight: 500;
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
-    color: var(--accent-dark);
+  .ps-step-btn {
+    appearance: none;
+    background: var(--bg-white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-full);
+    padding: 0.42rem 0.85rem;
+    font-family: var(--font-sans);
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--ink);
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.38rem;
+    transition: border-color 0.16s ease, background-color 0.16s ease;
   }
 
-  .ps-foot-sep {
-    color: var(--border-strong);
+  .ps-step-btn:hover {
+    border-color: var(--ink);
+    background: var(--bg-alabaster);
   }
 
   .ps-foot-cta {
@@ -477,64 +755,50 @@ const { groups } = problemSolutionsData;
     font-family: var(--font-sans);
     font-size: 0.86rem;
     font-weight: 600;
-    color: var(--ink);
+    color: var(--accent-dark);
     cursor: pointer;
     transition: color 0.16s ease;
-    white-space: nowrap;
   }
 
   .ps-foot-cta:hover {
-    color: var(--accent);
+    color: var(--ink);
   }
 
-  .ps-foot-cta:focus-visible {
-    outline: 2px solid var(--accent);
-    outline-offset: 4px;
-    border-radius: 4px;
-  }
-
-  @media (max-width: 960px) {
-    .ps-ledger-head {
-      display: none;
-    }
-
-    .ps-row {
+  @media (max-width: 1024px) {
+    .ps-studio {
       grid-template-columns: 1fr;
-      gap: 0.9rem;
-      padding: 1.45rem 1.35rem;
-      align-items: start;
     }
 
-    .ps-index,
-    .ps-bridge {
+    .ps-rail {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (max-width: 720px) {
+    .ps-rail {
+      grid-template-columns: 1fr;
+    }
+
+    .ps-canvas {
+      padding: 1.35rem 1.25rem 1.5rem;
+    }
+
+    .ps-flow-diagram {
+      grid-template-columns: 1fr;
+      gap: 0.85rem;
+    }
+
+    .ps-beam-line {
       display: none;
     }
 
-    .ps-mobile-kicker {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.4rem;
-      font-family: var(--font-mono);
-      font-size: 0.68rem;
-      font-weight: 500;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--ink-muted);
-      margin-bottom: 0.35rem;
+    .ps-detail-body {
+      padding: 1.4rem 1.25rem;
     }
 
-    .ps-mobile-sep {
-      color: var(--border-strong);
-    }
-
-    .ps-cell-solution {
-      padding-left: 0.95rem;
-      border-left: 2px solid var(--accent-border);
-      gap: 0.5rem;
-    }
-
-    .ps-ledger-foot {
-      padding: 1.15rem 1.35rem;
+    .ps-stage-foot {
+      padding: 1rem 1.25rem;
     }
   }
 

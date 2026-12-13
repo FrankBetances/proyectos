@@ -1,22 +1,4 @@
 ---
-import {
-  ShieldCheck,
-  ServerOff,
-  FileCheck2,
-  Layers,
-  Eye,
-  QrCode,
-  Stethoscope,
-  WifiOff,
-  GraduationCap,
-  BookOpen,
-  Users,
-  Building2,
-  Cpu,
-  Blocks,
-  Home
-} from 'lucide-astro';
-
 interface Props {
   name:
     | 'shield-clinical'
@@ -41,44 +23,175 @@ const { name, tone = 'light' } = Astro.props;
 ---
 
 <span class={`dh-icon dh-icon-${tone}`} aria-hidden="true">
-  {name === 'shield-clinical' && <ShieldCheck size={24} stroke-width={1.65} />}
-  {name === 'server-off' && <ServerOff size={24} stroke-width={1.65} />}
-  {name === 'waveform-audit' && <FileCheck2 size={24} stroke-width={1.65} />}
-  {name === 'layers-mdr' && <Layers size={24} stroke-width={1.65} />}
-  {name === 'ear-accessibility' && <Eye size={24} stroke-width={1.65} />}
-  {name === 'qr-continuity' && <QrCode size={24} stroke-width={1.65} />}
-  {name === 'stethoscope-trial' && <Stethoscope size={24} stroke-width={1.65} />}
-  {name === 'offline-globe' && <WifiOff size={24} stroke-width={1.65} />}
-  {name === 'classroom-sync' && <GraduationCap size={24} stroke-width={1.65} />}
-  {name === 'academy-guide' && <BookOpen size={24} stroke-width={1.65} />}
-  {name === 'aula-support' && <Users size={24} stroke-width={1.65} />}
-  {name === 'building' && <Building2 size={24} stroke-width={1.65} />}
-  {name === 'cpu' && <Cpu size={24} stroke-width={1.65} />}
-  {name === 'blocks' && <Blocks size={24} stroke-width={1.65} />}
-  {name === 'home' && <Home size={24} stroke-width={1.65} />}
+  {name === 'shield-clinical' && (
+    <svg viewBox="0 0 32 32" fill="none" class="dh-svg">
+      <path d="M16 3.5L26 7.5V15.5C26 21.8 21.8 26.8 16 28.8C10.2 26.8 6 21.8 6 15.5V7.5L16 3.5Z" fill="currentColor" fill-opacity="0.14" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" />
+      <path d="M16 11V20M11.5 15.5H20.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+      <circle cx="16" cy="7.5" r="1.4" fill="currentColor" />
+    </svg>
+  )}
+
+  {name === 'server-off' && (
+    <svg viewBox="0 0 32 32" fill="none" class="dh-svg">
+      <rect x="4.5" y="5.5" width="23" height="8" rx="2.5" fill="currentColor" fill-opacity="0.14" stroke="currentColor" stroke-width="1.75" />
+      <rect x="4.5" y="18.5" width="23" height="8" rx="2.5" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="1.75" />
+      <circle cx="9.5" cy="9.5" r="1.4" fill="currentColor" />
+      <circle cx="9.5" cy="22.5" r="1.4" fill="currentColor" />
+      <path d="M16 9.5H23M16 22.5H23" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" />
+      <path d="M5 27L27 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+    </svg>
+  )}
+
+  {name === 'waveform-audit' && (
+    <svg viewBox="0 0 32 32" fill="none" class="dh-svg">
+      <rect x="4" y="4.5" width="24" height="23" rx="4" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.75" />
+      <path d="M8.5 16H11L13 10.5L15.8 21.5L18.4 13.5L20.4 16H23.5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="24" cy="23.5" r="4.5" fill="var(--icon-badge-bg)" stroke="currentColor" stroke-width="1.75" />
+      <path d="M22.2 23.5L23.5 24.8L26 22.2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+    </svg>
+  )}
+
+  {name === 'layers-mdr' && (
+    <svg viewBox="0 0 32 32" fill="none" class="dh-svg">
+      <path d="M16 4.5L28 10.8L16 17.1L4 10.8L16 4.5Z" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" />
+      <path d="M4 16.5L16 22.8L28 16.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M4 22L16 28L28 22" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2.5 2.5" />
+      <circle cx="16" cy="10.8" r="1.7" fill="currentColor" />
+    </svg>
+  )}
+
+  {name === 'ear-accessibility' && (
+    <svg viewBox="0 0 32 32" fill="none" class="dh-svg">
+      <circle cx="16" cy="16" r="11.5" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3" />
+      <circle cx="16" cy="16" r="7" fill="currentColor" fill-opacity="0.16" stroke="currentColor" stroke-width="1.75" />
+      <circle cx="16" cy="16" r="2.6" fill="currentColor" />
+      <path d="M16 4.5V7.5M16 24.5V27.5M4.5 16H7.5M24.5 16H27.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" />
+    </svg>
+  )}
+
+  {name === 'qr-continuity' && (
+    <svg viewBox="0 0 32 32" fill="none" class="dh-svg">
+      <rect x="4.5" y="4.5" width="9" height="9" rx="2" fill="currentColor" fill-opacity="0.16" stroke="currentColor" stroke-width="1.75" />
+      <rect x="7.8" y="7.8" width="2.4" height="2.4" rx="0.5" fill="currentColor" />
+      <rect x="18.5" y="4.5" width="9" height="9" rx="2" fill="currentColor" fill-opacity="0.16" stroke="currentColor" stroke-width="1.75" />
+      <rect x="21.8" y="7.8" width="2.4" height="2.4" rx="0.5" fill="currentColor" />
+      <rect x="4.5" y="18.5" width="9" height="9" rx="2" fill="currentColor" fill-opacity="0.16" stroke="currentColor" stroke-width="1.75" />
+      <rect x="7.8" y="21.8" width="2.4" height="2.4" rx="0.5" fill="currentColor" />
+      <path d="M18.5 19.5H23V24M18.5 27.5H27.5V18.5" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+    </svg>
+  )}
+
+  {name === 'stethoscope-trial' && (
+    <svg viewBox="0 0 32 32" fill="none" class="dh-svg">
+      <path d="M8 5.5V12.5C8 16.4 11.1 19.5 15 19.5C18.9 19.5 22 16.4 22 12.5V5.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+      <path d="M6 5.5H10M20 5.5H24" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+      <path d="M15 19.5V22.5C15 25.5 17.5 27.5 20.5 27.5C23.5 27.5 26 25.5 26 22.5V18.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+      <circle cx="26" cy="15.5" r="3.2" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="1.75" />
+      <circle cx="26" cy="15.5" r="1.1" fill="currentColor" />
+    </svg>
+  )}
+
+  {name === 'offline-globe' && (
+    <svg viewBox="0 0 32 32" fill="none" class="dh-svg">
+      <circle cx="16" cy="16" r="11" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.75" />
+      <ellipse cx="16" cy="16" rx="5.2" ry="11" stroke="currentColor" stroke-width="1.6" />
+      <path d="M5.5 12.5H26.5M5.5 19.5H26.5" stroke="currentColor" stroke-width="1.6" />
+      <path d="M6 26L26 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+    </svg>
+  )}
+
+  {name === 'classroom-sync' && (
+    <svg viewBox="0 0 32 32" fill="none" class="dh-svg">
+      <path d="M4.5 14L12.5 7.5L20.5 14V25.5H4.5V14Z" fill="currentColor" fill-opacity="0.14" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" />
+      <path d="M16.5 17L22.5 12L28.5 17V25.5H16.5V17Z" fill="var(--icon-badge-bg)" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" />
+      <path d="M9.5 25.5V19.5H13.5V25.5" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
+      <circle cx="22.5" cy="20.5" r="1.6" fill="currentColor" />
+    </svg>
+  )}
+
+  {name === 'academy-guide' && (
+    <svg viewBox="0 0 32 32" fill="none" class="dh-svg">
+      <path d="M4.5 7.5C8.2 7.5 12.5 8.3 16 10.5C19.5 8.3 23.8 7.5 27.5 7.5V24C23.8 24 19.5 24.8 16 26.8C12.5 24.8 8.2 24 4.5 24V7.5Z" fill="currentColor" fill-opacity="0.14" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" />
+      <path d="M16 10.5V26.8" stroke="currentColor" stroke-width="1.75" />
+      <path d="M8.5 13.5H12.5M8.5 17.5H12.5M19.5 13.5H23.5M19.5 17.5H23.5" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" />
+    </svg>
+  )}
+
+  {name === 'aula-support' && (
+    <svg viewBox="0 0 32 32" fill="none" class="dh-svg">
+      <rect x="4.5" y="5" width="23" height="22" rx="4" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.75" />
+      <rect x="8.5" y="18" width="3.5" height="5.5" rx="1" fill="currentColor" />
+      <rect x="14.2" y="14" width="3.5" height="9.5" rx="1" fill="currentColor" fill-opacity="0.65" />
+      <rect x="20" y="10" width="3.5" height="13.5" rx="1" fill="currentColor" />
+      <path d="M8.5 11.5L15 8.5L23 8.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 2" />
+    </svg>
+  )}
+
+  {name === 'building' && (
+    <svg viewBox="0 0 32 32" fill="none" class="dh-svg">
+      <path d="M4.5 27H27.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" />
+      <path d="M6.5 11.5L16 5.5L25.5 11.5H6.5Z" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" />
+      <path d="M9.5 11.5V27M16 11.5V27M22.5 11.5V27" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+    </svg>
+  )}
+
+  {name === 'cpu' && (
+    <svg viewBox="0 0 32 32" fill="none" class="dh-svg">
+      <rect x="8" y="8" width="16" height="16" rx="3.5" fill="currentColor" fill-opacity="0.14" stroke="currentColor" stroke-width="1.75" />
+      <rect x="12.5" y="12.5" width="7" height="7" rx="1.5" fill="currentColor" />
+      <path d="M12 4V8M20 4V8M12 24V28M20 24V28M4 12H8M4 20H8M24 12H28M24 20H28" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" />
+    </svg>
+  )}
+
+  {name === 'blocks' && (
+    <svg viewBox="0 0 32 32" fill="none" class="dh-svg">
+      <path d="M16 5L26 10.5V21.5L16 27L6 21.5V10.5L16 5Z" fill="currentColor" fill-opacity="0.14" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" />
+      <path d="M16 16L26 10.5M16 16L6 10.5M16 16V27" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" />
+      <circle cx="16" cy="10.5" r="1.7" fill="currentColor" />
+    </svg>
+  )}
+
+  {name === 'home' && (
+    <svg viewBox="0 0 32 32" fill="none" class="dh-svg">
+      <path d="M5 14.5L16 5.5L27 14.5V26.5H5V14.5Z" fill="currentColor" fill-opacity="0.14" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" />
+      <path d="M12.5 26.5V18.5H19.5V26.5" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" />
+      <circle cx="16" cy="12.5" r="1.7" fill="currentColor" />
+    </svg>
+  )}
 </span>
 
 <style>
   .dh-icon {
-    width: 48px;
-    height: 48px;
-    border-radius: 12px;
+    width: 60px;
+    height: 60px;
+    border-radius: 16px;
     display: inline-flex;
     align-items: center;
     justify-content: center;
     flex-shrink: 0;
-    margin-bottom: 1.25rem;
+    margin-bottom: 1.4rem;
+    position: relative;
+  }
+
+  .dh-svg {
+    width: 32px;
+    height: 32px;
+    display: block;
   }
 
   .dh-icon-light {
-    background: rgba(15, 107, 122, 0.08);
-    border: 1px solid rgba(15, 107, 122, 0.16);
-    color: #0F6B7A;
+    --icon-badge-bg: #FFFFFF;
+    background: linear-gradient(145deg, #FFFFFF 0%, var(--accent-soft) 100%);
+    border: 1px solid var(--accent-border);
+    color: var(--accent);
+    box-shadow: 0 8px 20px -12px rgba(15, 107, 122, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.9);
   }
 
   .dh-icon-dark {
-    background: rgba(20, 145, 155, 0.14);
-    border: 1px solid rgba(255, 255, 255, 0.14);
+    --icon-badge-bg: #0C1B28;
+    background: linear-gradient(145deg, rgba(20, 145, 155, 0.22) 0%, rgba(15, 107, 122, 0.08) 100%);
+    border: 1px solid rgba(94, 234, 212, 0.26);
     color: #5EEAD4;
+    box-shadow: 0 10px 24px -12px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.12);
   }
 </style>
