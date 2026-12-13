@@ -3,12 +3,13 @@ import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import ContactModal from '../components/ContactModal.astro';
+import HealthIcon from '../components/HealthIcon.astro';
 
 const baseUrl = import.meta.env.BASE_URL.endsWith('/')
   ? import.meta.env.BASE_URL.slice(0, -1)
   : import.meta.env.BASE_URL;
 
-const pageTitle = "Descubre con Lúa · Lenguaje y pensamiento de 0 a 6 años | Earlify Health Technologies";
+const pageTitle = "Descubre con Lúa, lenguaje y pensamiento de 0 a 6 años de Earlify Health Technologies";
 const pageDescription = "Plataforma educativa sin conexión para los dos ciclos de Educación Infantil (0 a 6 años) en gallego, castellano e inglés. Portal docente y portal familiar sincronizados, con pulso visual y cero permisos de red.";
 
 const descubreJsonLd = {
@@ -36,7 +37,7 @@ const descubreJsonLd = {
   title={pageTitle}
   description={pageDescription}
   image="https://earlifyhealth.com/assets/descubre-con-lua/descubre-bienvenida.jpg"
-  keywords="Descubre con Lúa, educación infantil 0-6 años, escuelas infantiles, bilingüe gallego castellano, inglés infantil, pulso visual, Earlify Health Technologies"
+  keywords="Descubre con Lúa, educación infantil 0 a 6 años, escuelas infantiles, bilingüe gallego castellano, inglés infantil, pulso visual, Earlify Health Technologies"
   jsonLd={descubreJsonLd}
 >
   <Header activeTab="descubre-con-lua" />
@@ -48,7 +49,7 @@ const descubreJsonLd = {
         <div>
           <div class="product-identity">
             <img src={`${baseUrl}/assets/descubre-con-lua/app-icon.png`} alt="Icono de Descubre con Lúa" class="product-mark" decoding="async" />
-            <span class="status-pill status-pill-teal">0 a 6 años · Gallego, castellano e inglés</span>
+            <span class="status-pill status-pill-teal">De 0 a 6 años en gallego, castellano e inglés</span>
           </div>
 
           <h1 id="descubre-heading" class="display-h1">
@@ -56,14 +57,10 @@ const descubreJsonLd = {
           </h1>
 
           <p class="section-lead" style="margin-top: 1.25rem;">
-            Dos ciclos completos de Educación Infantil preparados para operar <strong>sin cobertura ni wifi</strong>, sin guardar datos personales en el aula y sin exponer al menor a pantallas solitarias.
+            Dos ciclos completos de Educación Infantil preparados para operar <strong>sin cobertura ni wifi</strong>, sin guardar datos personales en el aula y diseñados exclusivamente para el adulto que acompaña.
           </p>
 
-          <div class="product-notice">
-            <strong>Principio pedagógico:</strong> la aplicación está diseñada exclusivamente para el adulto —la educadora en clase y la familia en casa—. El menor escucha, experimenta y conversa.
-          </div>
-
-          <div class="btn-row">
+          <div class="btn-row" style="margin-top: 2rem;">
             <button type="button" data-open-contact class="btn btn-primary">Solicitar piloto institucional</button>
             <a href="#arquitectura-descubre" class="btn btn-secondary">Cómo se estructura</a>
           </div>
@@ -92,7 +89,7 @@ const descubreJsonLd = {
       </div>
     </section>
 
-    <!-- 2. METRICS STRIP -->
+    <!-- 2. INDICADORES -->
     <section class="band-white" aria-label="Inventario pedagógico y de locución">
       <div class="container">
         <div class="metrics-strip">
@@ -106,7 +103,7 @@ const descubreJsonLd = {
           </div>
           <div class="metric-cell">
             <div class="metric-val">100</div>
-            <p class="metric-label">Cuentos para lectura dialogada, más 40 microcuentos y 50 experimentos STEAM.</p>
+            <p class="metric-label">Cuentos para lectura dialogada, más 40 microcuentos y 50 experimentos de ciencia.</p>
           </div>
           <div class="metric-cell">
             <div class="metric-val">0 red</div>
@@ -116,7 +113,7 @@ const descubreJsonLd = {
       </div>
     </section>
 
-    <!-- 3. TWO SYNCHRONIZED PORTALS -->
+    <!-- 3. PORTALES SINCRONIZADOS -->
     <section id="arquitectura-descubre" class="band band-soft" aria-labelledby="descubre-portales">
       <div class="container">
         <div style="max-width: 680px; margin-bottom: 2.5rem;">
@@ -126,49 +123,33 @@ const descubreJsonLd = {
 
         <div class="grid-3">
           <article class="surface-card">
-            <div class="icon-box" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="2" y="3" width="20" height="14" rx="2"></rect>
-                <line x1="8" y1="21" x2="16" y2="21"></line>
-                <line x1="12" y1="17" x2="12" y2="21"></line>
-              </svg>
-            </div>
+            <HealthIcon name="classroom-sync" />
             <h3>Portal Docentes</h3>
             <p>
-              Asamblea diaria en cuatro fases, sesión semanal de 45 minutos lista con un toque, guía previa de 2 minutos y 12 cápsulas de formación docente.
+              Asamblea diaria en cuatro fases, sesión semanal de 45 minutos lista con un toque, guía previa de 2 minutos y doce cápsulas de formación docente.
             </p>
           </article>
 
           <article class="surface-card">
-            <div class="icon-box" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
-                <polyline points="9 22 9 12 15 12 15 22"></polyline>
-              </svg>
-            </div>
+            <HealthIcon name="academy-guide" />
             <h3>Portal Familias</h3>
             <p>
-              Abre la misma lección de la semana con el código de la nota escolar para jugar 3 minutos en casa, con soporte para varios hermanos y módulo <em>Ponte al día</em>.
+              Abre la misma lección de la semana con el código de la nota escolar para jugar tres minutos en casa, con soporte para varios hermanos y módulo <em>Ponte al día</em>.
             </p>
           </article>
 
           <article class="surface-card">
-            <div class="icon-box" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="12" cy="12" r="10"></circle>
-                <path d="M12 6v6l4 2"></path>
-              </svg>
-            </div>
+            <HealthIcon name="ear-accessibility" />
             <h3>Asombro, cuatro caminos y pulso visual</h3>
             <p>
-              Cada mes parte de un experimento real hacia imitación, comunicación expresiva, receptiva y juego simbólico, con 10 canciones de pulso estrictamente visual accesible para hipoacusia.
+              Cada mes parte de un experimento real hacia imitación, comunicación expresiva, receptiva y juego simbólico, con diez canciones de pulso estrictamente visual accesible para hipoacusia.
             </p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- 4. DEPLOYMENT & PRIVACY (OBSIDIAN) -->
+    <!-- 4. DESPLIEGUE TERRITORIAL Y PRIVACIDAD -->
     <section class="band band-obsidian" aria-labelledby="descubre-rural">
       <div class="container">
         <div class="grid-2" style="align-items: center;">
@@ -192,7 +173,7 @@ const descubreJsonLd = {
               </li>
               <li>
                 <svg class="spec-check spec-check-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                <span>Verificado mediante 24 puertas automáticas de contenido, tempo, privacidad y compilación.</span>
+                <span>Verificado mediante 24 pruebas automáticas de contenido, tempo, privacidad y compilación.</span>
               </li>
             </ul>
           </div>
@@ -200,7 +181,7 @@ const descubreJsonLd = {
       </div>
     </section>
 
-    <!-- 5. EXECUTIVE CTA -->
+    <!-- 5. CIERRE -->
     <section class="band band-white" aria-labelledby="descubre-cta-heading">
       <div class="container">
         <div class="exec-cta">

@@ -3,13 +3,14 @@ import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import ContactModal from '../components/ContactModal.astro';
+import HealthIcon from '../components/HealthIcon.astro';
 
 const baseUrl = import.meta.env.BASE_URL.endsWith('/')
   ? import.meta.env.BASE_URL.slice(0, -1)
   : import.meta.env.BASE_URL;
 
-const pageTitle = "Valeria+ · Continuidad entre consulta, hogar y aula | Earlify Health Technologies";
-const pageDescription = "Plataforma educativa sin servidores que conecta servicios clínicos, familias y docentes de apoyo mediante cartera local, pase QR, 10 plantillas de pauta y seguimiento de ocho semanas.";
+const pageTitle = "Valeria+, continuidad entre consulta, hogar y aula de Earlify Health Technologies";
+const pageDescription = "Plataforma sin servidores que conecta servicios clínicos, familias y docentes de apoyo mediante cartera local, pase QR, diez plantillas de pauta y seguimiento de ocho semanas.";
 
 const valeriaJsonLd = {
   "@context": "https://schema.org",
@@ -36,10 +37,10 @@ const blocks = [
   { num: "02", name: "Audición y Test de Ling", desc: "Verificación previa adaptada para usuarios de audífono o implante coclear." },
   { num: "03", name: "Lenguaje", desc: "Atención conjunta, imitación, comprensión y expresión guiada." },
   { num: "04", name: "TEA", desc: "Rutinas predecibles, espera estructurada y apoyo a comunicación aumentativa." },
-  { num: "05", name: "Dislexia", desc: "Conciencia fonológica, acceso léxico y trabajo de rotaciones b/d · p/q." },
+  { num: "05", name: "Dislexia", desc: "Conciencia fonológica, acceso léxico y trabajo de rotaciones de grafías." },
   { num: "06", name: "Pares mínimos", desc: "Contraste fonológico con validación directa del adulto." },
   { num: "07", name: "Expansión semántica", desc: "Relación estructurada entre imagen, locución y acción cotidiana." },
-  { num: "08", name: "Integración sensorial auditiva", desc: "Estímulo acústico normalizado a −20 dBFS donde pausar nunca penaliza." },
+  { num: "08", name: "Integración sensorial auditiva", desc: "Estímulo acústico normalizado donde pausar nunca penaliza." },
   { num: "09", name: "Pizarra mágica", desc: "Trazos guiados de apoyo visomotor con acompañamiento adulto." },
   { num: "10", name: "Realidad aumentada", desc: "Extensión espacial integrada con los sets físicos de Construye con Lúa." }
 ];
@@ -49,7 +50,7 @@ const blocks = [
   title={pageTitle}
   description={pageDescription}
   image="https://earlifyhealth.com/assets/valeria-screen-bienvenida.png"
-  keywords="Valeria+, continuidad logopedia, atención temprana, hipoacusia, implante coclear, TEA, dislexia, modo aula PT AL, Earlify Health Technologies"
+  keywords="Valeria+, continuidad logopedia, atención temprana, hipoacusia, implante coclear, TEA, dislexia, modo aula, Earlify Health Technologies"
   jsonLd={valeriaJsonLd}
 >
   <Header activeTab="valeria" />
@@ -61,7 +62,7 @@ const blocks = [
         <div>
           <div class="product-identity">
             <img src={`${baseUrl}/assets/valeria-logo.jpg`} alt="Logotipo de Valeria+" class="product-mark" decoding="async" />
-            <span class="status-pill status-pill-teal">Disponible en Google Play · Plataforma educativa</span>
+            <span class="status-pill status-pill-teal">Disponible en Google Play</span>
           </div>
 
           <h1 id="valeria-heading" class="display-h1">
@@ -72,11 +73,7 @@ const blocks = [
             <strong>Valeria+</strong> conecta al profesional, a la familia y al docente de apoyo con un mismo criterio. Datos cifrados en el propio teléfono, cero cuentas infantiles y cero servidores externos.
           </p>
 
-          <div class="product-notice">
-            <strong>Frontera educativa:</strong> Valeria+ es una aplicación educativa, no un dispositivo médico. No diagnostica ni evalúa; el profesional pauta y decide en todo momento.
-          </div>
-
-          <div class="btn-row">
+          <div class="btn-row" style="margin-top: 2rem;">
             <button type="button" data-open-contact class="btn btn-primary">Solicitar demostración institucional</button>
             <a
               href="https://play.google.com/store/apps/details?id=eu.futureforkids.valeria"
@@ -112,13 +109,13 @@ const blocks = [
       </div>
     </section>
 
-    <!-- 2. METRICS STRIP -->
+    <!-- 2. INDICADORES -->
     <section class="band-white" aria-label="Capacidades principales de Valeria+">
       <div class="container">
         <div class="metrics-strip">
           <div class="metric-cell">
             <div class="metric-val">10</div>
-            <p class="metric-label">Bloques de práctica guiada y 10 plantillas de pauta aplicables con un toque.</p>
+            <p class="metric-label">Bloques de práctica guiada y diez plantillas de pauta aplicables con un toque.</p>
           </div>
           <div class="metric-cell">
             <div class="metric-val">8 sem.</div>
@@ -136,7 +133,7 @@ const blocks = [
       </div>
     </section>
 
-    <!-- 3. ARCHITECTURE OF CONTINUITY -->
+    <!-- 3. CONTINUIDAD -->
     <section class="band band-soft" aria-labelledby="valeria-flujo-heading">
       <div class="container">
         <div style="max-width: 680px; margin-bottom: 2.5rem;">
@@ -146,14 +143,7 @@ const blocks = [
 
         <div class="grid-3">
           <article class="surface-card">
-            <div class="icon-box" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="3" y="3" width="7" height="7" rx="1"></rect>
-                <rect x="14" y="3" width="7" height="7" rx="1"></rect>
-                <rect x="3" y="14" width="7" height="7" rx="1"></rect>
-                <path d="M14 14h3v3h-3zM17 17h4v4h-4z"></path>
-              </svg>
-            </div>
+            <HealthIcon name="qr-continuity" />
             <h3>Mi cartera y pase QR</h3>
             <p>
               El profesional gestiona su cartera local con solo alias y edad, selecciona una plantilla o ajusta frecuencias semanales y entrega la pauta mediante código QR o enlace.
@@ -161,12 +151,7 @@ const blocks = [
           </article>
 
           <article class="surface-card">
-            <div class="icon-box" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
-                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
-              </svg>
-            </div>
+            <HealthIcon name="academy-guide" />
             <h3>Academy y práctica en casa</h3>
             <p>
               La familia se forma primero en cápsulas breves antes de jugar, guía cada sesión sin ceder la pantalla al menor y envía su informe local para la siguiente cita.
@@ -174,14 +159,7 @@ const blocks = [
           </article>
 
           <article class="surface-card">
-            <div class="icon-box" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
-                <circle cx="9" cy="7" r="4"></circle>
-                <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
-                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
-              </svg>
-            </div>
+            <HealthIcon name="aula-support" />
             <h3>Modo aula (PT, AL y TEA)</h3>
             <p>
               Agenda visual, registro de apoyos con un toque y curva de ayudas por alumno o grupo; devuelve un código anónimo u hoja A4 de transición entre etapas.
@@ -191,12 +169,12 @@ const blocks = [
       </div>
     </section>
 
-    <!-- 4. THE 10 PRACTICE BLOCKS -->
+    <!-- 4. LOS 10 BLOQUES -->
     <section class="band band-white" aria-labelledby="valeria-bloques-heading">
       <div class="container">
         <div style="max-width: 680px; margin-bottom: 2.5rem;">
           <span class="overline">Bloques incluidos</span>
-          <h2 id="valeria-bloques-heading" class="section-h2">Diez áreas de intervención educativa</h2>
+          <h2 id="valeria-bloques-heading" class="section-h2">Diez áreas de acompañamiento estructurado</h2>
         </div>
 
         <div class="module-grid">
@@ -213,14 +191,14 @@ const blocks = [
       </div>
     </section>
 
-    <!-- 5. PRIVACY & EXECUTIVE CTA -->
+    <!-- 5. CIERRE -->
     <section class="band band-white" style="padding-top: 0;" aria-labelledby="valeria-cta-heading">
       <div class="container">
         <div class="exec-cta">
           <span class="overline overline-dark" style="margin-bottom: 1rem;">Implantación en servicios y centros</span>
           <h2 id="valeria-cta-heading">Estandarice el seguimiento entre citas en su servicio</h2>
           <p>
-            Presentamos Valeria+ a servicios de ORL, unidades de atención temprana, equipos de rehabilitación y centros educativos para alinear consulta, familia y aula.
+            Presentamos Valeria+ a servicios de otorrinolaringología, unidades de atención temprana, equipos de rehabilitación y centros educativos para alinear consulta, familia y aula.
           </p>
           <div class="btn-row btn-row-center">
             <button type="button" data-open-contact class="btn btn-white">Solicitar demostración</button>

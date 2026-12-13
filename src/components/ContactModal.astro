@@ -26,28 +26,24 @@
     <form class="contact-form" id="contact-direct-form">
       <div class="form-group">
         <label for="contact-name">Nombre y organización</label>
-        <input type="text" id="contact-name" placeholder="Ej. Dirección médica, servicio clínico o administración" required />
+        <input type="text" id="contact-name" placeholder="Por ejemplo: dirección médica, servicio clínico o administración" required />
       </div>
       <div class="form-group">
         <label for="contact-topic">Área de interés</label>
         <select id="contact-topic">
-          <option value="VIA+ · Programa de validación clínica">VIA+ · Programa de validación clínica</option>
-          <option value="Valeria+ · Hospitales y atención temprana">Valeria+ · Hospitales y atención temprana</option>
-          <option value="Descubre con Lúa · Escuelas infantiles y colegios">Descubre con Lúa · Escuelas infantiles y colegios</option>
-          <option value="Construye con Lúa y Lúa · Hardware educativo">Construye con Lúa y Lúa · Hardware</option>
+          <option value="VIA+: programa de validación clínica">VIA+: programa de validación clínica</option>
+          <option value="Valeria+: hospitales y atención temprana">Valeria+: hospitales y atención temprana</option>
+          <option value="Descubre con Lúa: escuelas infantiles y colegios">Descubre con Lúa: escuelas infantiles y colegios</option>
+          <option value="Construye con Lúa y Lúa: hardware educativo">Construye con Lúa y Lúa: hardware educativo</option>
           <option value="Ecosistema Earlify Health Technologies">Ecosistema completo Earlify Health</option>
         </select>
       </div>
       <div class="form-group">
         <label for="contact-msg">Contexto</label>
-        <textarea id="contact-msg" rows="3" placeholder="Cuéntenos brevemente su entorno clínico o educativo para preparar una demostración adaptada..." required></textarea>
+        <textarea id="contact-msg" rows="3" placeholder="Cuéntenos brevemente su entorno clínico o educativo para preparar una demostración adaptada." required></textarea>
       </div>
       <button type="submit" class="btn btn-primary" style="width: 100%;">Continuar por correo</button>
     </form>
-
-    <p class="modal-legal-note">
-      Contacto legal y privacidad: <a href="mailto:frank.alberto.betances.reinoso@gmail.com">frank.alberto.betances.reinoso@gmail.com</a>
-    </p>
   </div>
 </div>
 
@@ -81,9 +77,9 @@
         const name = (document.getElementById('contact-name') as HTMLInputElement)?.value.trim() || '';
         const topic = (document.getElementById('contact-topic') as HTMLSelectElement)?.value || 'Demostración Earlify Health';
         const msg = (document.getElementById('contact-msg') as HTMLTextAreaElement)?.value.trim() || '';
-        const subject = encodeURIComponent(`[Earlify Health Technologies] ${topic}`);
-        const body = encodeURIComponent(`Organización / Contacto: ${name}\nÁrea de interés: ${topic}\n\n${msg}`);
-        window.location.href = `mailto:fbetances@earlifyhealth.com?cc=frank.alberto.betances.reinoso@gmail.com&subject=${subject}&body=${body}`;
+        const subject = encodeURIComponent(`Earlify Health Technologies: ${topic}`);
+        const body = encodeURIComponent(`Organización y contacto: ${name}\nÁrea de interés: ${topic}\n\n${msg}`);
+        window.location.href = `mailto:fbetances@earlifyhealth.com?subject=${subject}&body=${body}`;
         closeModal();
       });
     }
@@ -258,18 +254,5 @@
   .form-group textarea:focus {
     border-color: var(--ink);
     background: #FFFFFF;
-  }
-
-  .modal-legal-note {
-    margin-top: 1rem;
-    font-size: 0.76rem;
-    color: var(--ink-muted);
-    text-align: center;
-  }
-
-  .modal-legal-note a {
-    color: var(--ink-secondary);
-    text-decoration: underline;
-    text-underline-offset: 2px;
   }
 </style>

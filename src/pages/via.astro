@@ -3,12 +3,13 @@ import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import ContactModal from '../components/ContactModal.astro';
+import HealthIcon from '../components/HealthIcon.astro';
 
 const baseUrl = import.meta.env.BASE_URL.endsWith('/')
   ? import.meta.env.BASE_URL.slice(0, -1)
   : import.meta.env.BASE_URL;
 
-const pageTitle = "VIA+ · Valoración clínica pediátrica en tableta | Earlify Health Technologies";
+const pageTitle = "VIA+, valoración clínica pediátrica en tableta de Earlify Health Technologies";
 const pageDescription = "Batería de 13 módulos de audición, voz, habla, deglución y neurodesarrollo en tableta calibrada de fábrica, con informe PDF determinista por reglas y cero IA en el dispositivo.";
 
 const viaJsonLd = {
@@ -39,7 +40,7 @@ const modules = [
   { num: "06", name: "Análisis acústico de voz", desc: "Parámetros F0, jitter, shimmer, HNR, formantes y escala GRBAS." },
   { num: "07", name: "Exploración de disfagia", desc: "Protocolo estructurado MECV-V en sesión supervisada." },
   { num: "08", name: "Cribado de SAHS infantil", desc: "Valoración estructurada de riesgo respiratorio nocturno." },
-  { num: "09", name: "Articulación (T.A.R.)", desc: "Registro fonético-fonológico con soporte guiado local." },
+  { num: "09", name: "Articulación (T.A.R.)", desc: "Registro fonético y fonológico con soporte guiado local." },
   { num: "10", name: "Audiometría verbal", desc: "Discriminación del habla con locuciones calibradas sin red." },
   { num: "11", name: "Funciones ejecutivas", desc: "Pruebas breves de control atencional y flexibilidad cognitiva." },
   { num: "12", name: "Análisis prosódico", desc: "Medición objetiva de entonación, ritmo y dinámica vocal." },
@@ -63,7 +64,7 @@ const modules = [
         <div>
           <div class="product-identity">
             <img src={`${baseUrl}/assets/via-logo.png`} alt="Logotipo de VIA+" class="product-mark" decoding="async" />
-            <span class="status-pill status-pill-cobalt">En validación clínica · Hacia MDR Clase IIa</span>
+            <span class="status-pill status-pill-cobalt">En validación clínica hacia MDR Clase IIa</span>
           </div>
 
           <h1 id="via-heading" class="display-h1">
@@ -74,11 +75,11 @@ const modules = [
             <strong>VIA+</strong> integra trece módulos de audición, voz, habla, deglución y neurodesarrollo en hardware calibrado de fábrica, generando un borrador PDF determinista por reglas que el especialista revisa y firma.
           </p>
 
-          <div class="product-notice">
-            <strong>Estado regulatorio:</strong> VIA+ se encuentra en fase de validación clínica hacia producto sanitario SaMD Clase IIa (MDR 2017/745, sin marcado CE todavía). Apoya al facultativo y nunca emite diagnósticos autónomos.
-          </div>
+          <p class="via-reg-note">
+            Actualmente en fase de validación clínica hacia producto sanitario SaMD Clase IIa (MDR 2017/745, sin marcado CE todavía).
+          </p>
 
-          <div class="btn-row">
+          <div class="btn-row" style="margin-top: 1.75rem;">
             <button type="button" data-open-contact class="btn btn-primary">Unirse al programa de validación</button>
             <a href="#modulos" class="btn btn-secondary">Ver los 13 módulos</a>
           </div>
@@ -97,7 +98,7 @@ const modules = [
       </div>
     </section>
 
-    <!-- 2. METRICS STRIP -->
+    <!-- 2. INDICADORES CLÍNICOS -->
     <section class="band-white" aria-label="Indicadores clínicos de VIA+">
       <div class="container">
         <div class="metrics-strip">
@@ -121,7 +122,7 @@ const modules = [
       </div>
     </section>
 
-    <!-- 3. MODULE CATALOG -->
+    <!-- 3. CATÁLOGO DE MÓDULOS -->
     <section id="modulos" class="band band-soft" aria-labelledby="via-modulos-heading">
       <div class="container">
         <div style="max-width: 680px; margin-bottom: 2.5rem;">
@@ -146,7 +147,7 @@ const modules = [
       </div>
     </section>
 
-    <!-- 4. REGULATORY & DETERMINISTIC ASSURANCE (OBSIDIAN) -->
+    <!-- 4. GOBIERNO CLÍNICO Y SEGURIDAD -->
     <section class="band band-obsidian" aria-labelledby="via-seguridad-heading">
       <div class="container">
         <div style="max-width: 680px; margin-bottom: 3rem;">
@@ -156,7 +157,7 @@ const modules = [
 
         <div class="grid-2">
           <article class="dark-card">
-            <span class="status-pill status-pill-dark" style="margin-bottom: 1.1rem;">Qué garantiza la arquitectura</span>
+            <HealthIcon name="waveform-audit" tone="dark" />
             <h3 style="color: #FFFFFF; font-size: 1.25rem; margin-bottom: 1rem;">Trazabilidad determinista</h3>
             <ul class="spec-list spec-list-dark">
               <li>
@@ -169,7 +170,7 @@ const modules = [
               </li>
               <li>
                 <svg class="spec-check spec-check-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                <span>Base de datos SQLite estrictamente local sin servicios remotos ni subida de audio.</span>
+                <span>Base de datos local sin servicios remotos ni envío de grabaciones fuera del equipo.</span>
               </li>
               <li>
                 <svg class="spec-check spec-check-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"></polyline></svg>
@@ -179,7 +180,7 @@ const modules = [
           </article>
 
           <article class="dark-card">
-            <span class="status-pill status-pill-dark" style="margin-bottom: 1.1rem;">Límites no negociables</span>
+            <HealthIcon name="shield-clinical" tone="dark" />
             <h3 style="color: #FFFFFF; font-size: 1.25rem; margin-bottom: 1rem;">El criterio siempre es médico</h3>
             <ul class="spec-list spec-list-dark">
               <li>
@@ -188,7 +189,7 @@ const modules = [
               </li>
               <li>
                 <svg class="spec-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
-                <span>No etiqueta un hallazgo como «normal» o «patológico» de forma autónoma.</span>
+                <span>No clasifica un hallazgo como «normal» o «patológico» de forma autónoma.</span>
               </li>
               <li>
                 <svg class="spec-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
@@ -204,14 +205,14 @@ const modules = [
       </div>
     </section>
 
-    <!-- 5. EXECUTIVE CTA -->
+    <!-- 5. CIERRE -->
     <section class="band band-white" aria-labelledby="via-cta-heading">
       <div class="container">
         <div class="exec-cta">
           <span class="overline overline-dark" style="margin-bottom: 1rem;">Programa de centros colaboradores</span>
-          <h2 id="via-cta-heading">Co-diseñe el estudio clínico de VIA+ con su servicio</h2>
+          <h2 id="via-cta-heading">Diseñe el estudio clínico de VIA+ junto a su servicio</h2>
           <p>
-            Trabajamos con servicios hospitalarios de ORL, foniatría y rehabilitación para validar sensibilidad, especificidad y concordancia clínica bajo protocolo aprobado por comité de ética.
+            Trabajamos con servicios hospitalarios de otorrinolaringología, foniatría y rehabilitación para validar sensibilidad, especificidad y concordancia clínica bajo protocolo aprobado por comité de ética.
           </p>
           <div class="btn-row btn-row-center">
             <button type="button" data-open-contact class="btn btn-white">Solicitar demostración clínica</button>
@@ -236,5 +237,12 @@ const modules = [
   .via-tablet {
     max-width: 410px;
     width: 100%;
+  }
+
+  .via-reg-note {
+    margin-top: 1rem;
+    font-size: 0.86rem;
+    color: var(--ink-muted);
+    max-width: 56ch;
   }
 </style>
