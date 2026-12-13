@@ -1,0 +1,120 @@
+{
+  "groups": [
+    {
+      "id": "clinico",
+      "tabLabel": "Servicios clínicos",
+      "shortTitle": "Hospitales y atención temprana",
+      "count": "05",
+      "countLabel": "5 fricciones del servicio",
+      "summary": "Continuidad entre consulta, casa y colegio sin proyectos informáticos ni nube.",
+      "items": [
+        {
+          "index": "01",
+          "today": "La familia sale de consulta con pautas en papel y sin saber cómo aplicarlas en casa.",
+          "product": "Valeria+",
+          "productHref": "/valeria",
+          "badge": null,
+          "solution": "El profesional entrega un pase en QR con la frecuencia semanal, la fecha de revisión y una nota; antes de empezar, la familia se forma con cápsulas breves."
+        },
+        {
+          "index": "02",
+          "today": "En la siguiente cita nadie sabe qué se practicó en casa durante las semanas intermedias.",
+          "product": "Valeria+",
+          "productHref": "/valeria",
+          "badge": null,
+          "solution": "La familia envía su informe local y la cartera muestra lo practicado frente a lo recomendado en las últimas ocho semanas."
+        },
+        {
+          "index": "03",
+          "today": "Cada profesional pauta a su manera y el criterio cambia con la rotación del equipo.",
+          "product": "Valeria+",
+          "productHref": "/valeria",
+          "badge": null,
+          "solution": "Diez plantillas de pauta aplicables con un toque, ampliables con los protocolos propios del servicio."
+        },
+        {
+          "index": "04",
+          "today": "La consulta hospitalaria y el colegio trabajan desconectados.",
+          "product": "Valeria+",
+          "productHref": "/valeria",
+          "badge": null,
+          "solution": "El pase indica qué corresponde a casa, al aula o a ambos entornos; el docente devuelve su código anónimo y la cartera compara casa frente a aula."
+        },
+        {
+          "index": "05",
+          "today": "La valoración pediátrica se reparte entre varios aparatos, hojas en papel y semanas de informe.",
+          "product": "VIA+",
+          "productHref": "/via",
+          "badge": "En validación",
+          "solution": "Trece módulos clínicos en una tableta calibrada y un informe redactado por reglas auditables que el profesional revisa y firma."
+        }
+      ]
+    },
+    {
+      "id": "territorio",
+      "tabLabel": "Escuelas y territorio",
+      "shortTitle": "Escuelas infantiles, concellos y diputaciones",
+      "count": "07",
+      "countLabel": "7 necesidades del territorio",
+      "summary": "Mismo currículo semanal en aula y casa, sin cobertura y enlazado con atención temprana.",
+      "items": [
+        {
+          "index": "01",
+          "today": "La escuela infantil y la casa trabajan cada una por su lado.",
+          "product": "Descubre con Lúa",
+          "productHref": "/descubre-con-lua",
+          "badge": null,
+          "solution": "La misma lección semanal en el portal docente y en el portal familiar, enlazados con la nota del aula y su código para casa."
+        },
+        {
+          "index": "02",
+          "today": "La educadora no dispone de tiempo para preparar sesiones completas cada semana.",
+          "product": "Descubre con Lúa",
+          "productHref": "/descubre-con-lua",
+          "badge": null,
+          "solution": "La sesión de 45 minutos, la asamblea diaria y la lección semanal se abren preparadas con un toque."
+        },
+        {
+          "index": "03",
+          "today": "El inglés temprano depende de cómo lo pronuncie cada maestra.",
+          "product": "Descubre con Lúa",
+          "productHref": "/descubre-con-lua",
+          "badge": null,
+          "solution": "4.000 palabras con voz grabada, gesto asociado y significado en gallego y en castellano."
+        },
+        {
+          "index": "04",
+          "today": "Muchas escuelas rurales carecen de buena cobertura en el aula.",
+          "product": "Descubre con Lúa",
+          "productHref": "/descubre-con-lua",
+          "badge": null,
+          "solution": "Todo funciona sin conexión a internet, sin cuentas de usuario y sin servidores externos."
+        },
+        {
+          "index": "05",
+          "today": "La familia en atención temprana espera sin guía entre una sesión y la siguiente.",
+          "product": "Valeria+",
+          "productHref": "/valeria",
+          "badge": null,
+          "solution": "El profesional pauta desde su cartera local y consulta lo realizado en casa; la familia sabe qué le corresponde cada semana."
+        },
+        {
+          "index": "06",
+          "today": "Al pasar a la escuela infantil, la pauta de atención temprana no acompaña al menor.",
+          "product": "Valeria+",
+          "productHref": "/valeria",
+          "badge": null,
+          "solution": "Las plantillas de coordinación llevan la pauta y los apoyos al aula, y el docente devuelve su evolución sin datos nominales."
+        },
+        {
+          "index": "07",
+          "today": "En el aula de PT, AL o TEA cuesta registrar qué ayuda necesitó cada alumno.",
+          "product": "Valeria+",
+          "productHref": "/valeria",
+          "badge": null,
+          "solution": "Agenda visual, registro de ayudas en un toque y curva de evolución de apoyos por alumno."
+        }
+      ]
+    }
+  ]
+}

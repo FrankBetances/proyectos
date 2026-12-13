@@ -4,6 +4,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import ContactModal from '../components/ContactModal.astro';
 import HealthIcon from '../components/HealthIcon.astro';
+import ProblemSolutionMatrix from '../components/ProblemSolutionMatrix.astro';
 import { ArrowUpRight, Mail, Stethoscope, Building2 } from 'lucide-astro';
 
 const baseUrl = import.meta.env.BASE_URL.endsWith('/')
@@ -207,12 +208,15 @@ const indicators = [
       </div>
     </section>
 
-    <!-- 4. BLOQUE DE CONTRASTE ÚNICO: ARQUITECTURA Y PRIVACIDAD (OBSIDIANA #07131D) -->
+    <!-- 4. PROBLEMAS Y SOLUCIONES (MATRIZ COMPARATIVA INTERACTIVA) -->
+    <ProblemSolutionMatrix />
+
+    <!-- 5. BLOQUE DE CONTRASTE ÚNICO: ARQUITECTURA Y PRIVACIDAD (OBSIDIANA #07131D) -->
     <section id="arquitectura" class="band band-obsidian" aria-labelledby="arch-heading">
       <div class="container">
         <div class="arch-header">
           <div>
-            <span class="overline overline-dark">02. Arquitectura y privacidad</span>
+            <span class="overline overline-dark">03. Arquitectura y privacidad</span>
             <h2 id="arch-heading" class="section-h2 section-h2-dark">
               Continuidad entre entornos sin servidores, sin nube y sin caja negra.
             </h2>
@@ -298,11 +302,11 @@ const indicators = [
       </div>
     </section>
 
-    <!-- 5. SUITE DE LOS 5 PRODUCTOS -->
+    <!-- 6. SUITE DE LOS 5 PRODUCTOS -->
     <section id="productos" class="band band-soft" aria-labelledby="productos-heading">
       <div class="container">
         <div class="section-intro">
-          <span class="overline">03. Ecosistema de productos</span>
+          <span class="overline">04. Ecosistema de productos</span>
           <h2 id="productos-heading" class="section-h2">Cinco soluciones diseñadas para trabajar juntas</h2>
           <p class="section-lead" style="margin-top: 0.9rem;">
             Cada producto resuelve una fase concreta del recorrido auditivo y lingüístico del menor, conservando un único lenguaje entre especialistas, educadores y familias.
@@ -412,28 +416,28 @@ const indicators = [
       </div>
     </section>
 
-    <!-- 6. SOLUCIONES INSTITUCIONALES -->
+    <!-- 7. SOLUCIONES INSTITUCIONALES -->
     <section id="soluciones" class="band band-white" aria-labelledby="soluciones-heading">
       <div class="container">
         <div class="solutions-top">
           <div>
-            <span class="overline">04. Despliegue institucional</span>
+            <span class="overline">05. Despliegue institucional</span>
             <h2 id="soluciones-heading" class="section-h2">Integración inmediata en entornos reales</h2>
           </div>
 
-          <div class="segmented" role="tablist" aria-label="Seleccionar ámbito institucional">
-            <button type="button" role="tab" aria-selected="true" aria-controls="panel-clinico" id="tab-clinico" class="seg-btn active">
+          <div class="segmented" role="tablist" aria-label="Seleccionar ámbito institucional" data-tab-group="institutional">
+            <button type="button" role="tab" aria-selected="true" aria-controls="panel-clinico" id="tab-clinico" tabindex="0" class="seg-btn active">
               <Stethoscope size={20} stroke-width={1.75} aria-hidden="true" />
               <span>Hospitales y atención temprana</span>
             </button>
-            <button type="button" role="tab" aria-selected="false" aria-controls="panel-educativo" id="tab-educativo" class="seg-btn">
+            <button type="button" role="tab" aria-selected="false" aria-controls="panel-educativo" id="tab-educativo" tabindex="-1" class="seg-btn">
               <Building2 size={20} stroke-width={1.75} aria-hidden="true" />
               <span>Administraciones y centros educativos</span>
             </button>
           </div>
         </div>
 
-        <div id="panel-clinico" role="tabpanel" aria-labelledby="tab-clinico" class="sol-panel active">
+        <div id="panel-clinico" role="tabpanel" aria-labelledby="tab-clinico" data-tab-panel="institutional" class="sol-panel active">
           <div class="grid-3">
             <article class="solution-card">
               <HealthIcon name="shield-clinical" />
@@ -461,7 +465,7 @@ const indicators = [
           </div>
         </div>
 
-        <div id="panel-educativo" role="tabpanel" aria-labelledby="tab-educativo" class="sol-panel" hidden>
+        <div id="panel-educativo" role="tabpanel" aria-labelledby="tab-educativo" data-tab-panel="institutional" class="sol-panel" hidden>
           <div class="grid-3">
             <article class="solution-card">
               <HealthIcon name="server-off" />
@@ -491,11 +495,11 @@ const indicators = [
       </div>
     </section>
 
-    <!-- 7. HOJA DE RUTA REGULATORIA Y TECNOLÓGICA -->
+    <!-- 8. HOJA DE RUTA REGULATORIA Y TECNOLÓGICA -->
     <section id="hoja-de-ruta" class="band band-soft" aria-labelledby="roadmap-heading">
       <div class="container">
         <div class="section-intro">
-          <span class="overline">05. Hoja de ruta</span>
+          <span class="overline">06. Hoja de ruta</span>
           <h2 id="roadmap-heading" class="section-h2">Validación clínica y despliegue progresivo</h2>
         </div>
 
@@ -558,22 +562,50 @@ const indicators = [
 
 <script>
   document.addEventListener('DOMContentLoaded', () => {
-    // Selector institucional accesible
-    const tabs = document.querySelectorAll<HTMLButtonElement>('[role="tab"]');
-    const panels = document.querySelectorAll<HTMLElement>('[role="tabpanel"]');
+    // Selectores de pestañas accesibles aislados por grupo (WAI-ARIA Tabs)
+    const tabGroups = document.querySelectorAll<HTMLElement>('[data-tab-group]');
 
-    tabs.forEach((tab) => {
-      tab.addEventListener('click', () => {
+    tabGroups.forEach((groupEl) => {
+      const groupName = groupEl.getAttribute('data-tab-group');
+      const tabs = Array.from(groupEl.querySelectorAll<HTMLButtonElement>('[role="tab"]'));
+      const panels = Array.from(
+        document.querySelectorAll<HTMLElement>(`[data-tab-panel="${groupName}"]`)
+      );
+
+      const activateTab = (tab: HTMLButtonElement, moveFocus = false) => {
         const targetId = tab.getAttribute('aria-controls');
         tabs.forEach((t) => {
           const isSelected = t === tab;
           t.setAttribute('aria-selected', isSelected ? 'true' : 'false');
+          t.setAttribute('tabindex', isSelected ? '0' : '-1');
           t.classList.toggle('active', isSelected);
+          t.classList.toggle('is-active', isSelected);
         });
         panels.forEach((p) => {
           const match = p.id === targetId;
           p.hidden = !match;
           p.classList.toggle('active', match);
+          p.classList.toggle('is-active', match);
+        });
+        if (moveFocus) tab.focus();
+      };
+
+      tabs.forEach((tab, index) => {
+        tab.addEventListener('click', () => activateTab(tab));
+        tab.addEventListener('keydown', (event) => {
+          if (event.key === 'ArrowRight' || event.key === 'ArrowDown') {
+            event.preventDefault();
+            activateTab(tabs[(index + 1) % tabs.length], true);
+          } else if (event.key === 'ArrowLeft' || event.key === 'ArrowUp') {
+            event.preventDefault();
+            activateTab(tabs[(index - 1 + tabs.length) % tabs.length], true);
+          } else if (event.key === 'Home') {
+            event.preventDefault();
+            activateTab(tabs[0], true);
+          } else if (event.key === 'End') {
+            event.preventDefault();
+            activateTab(tabs[tabs.length - 1], true);
+          }
         });
       });
     });
