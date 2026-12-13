@@ -1,4 +1,6 @@
 ---
+import { Mail, ArrowUpRight, ShieldCheck } from 'lucide-astro';
+
 const baseUrl = import.meta.env.BASE_URL.endsWith('/')
   ? import.meta.env.BASE_URL.slice(0, -1)
   : import.meta.env.BASE_URL;
@@ -21,7 +23,8 @@ const currentYear = new Date().getFullYear();
         Arquitectura local sin servidores, sin cookies de terceros y sin analítica invasiva.
       </p>
       <p class="footer-privacy-badge">
-        Esta web no utiliza cookies de seguimiento ni peticiones a terceros.
+        <ShieldCheck size={18} stroke-width={1.75} aria-hidden="true" />
+        <span>Esta web no utiliza cookies de seguimiento ni peticiones a terceros.</span>
       </p>
     </div>
 
@@ -49,9 +52,24 @@ const currentYear = new Date().getFullYear();
     <div class="footer-col">
       <h4>Gobierno y contacto</h4>
       <ul>
-        <li><a href="https://frankbetances.github.io/Valeria/privacidad.html" target="_blank" rel="noopener noreferrer">Privacidad de Valeria+</a></li>
-        <li><a href="https://frankbetances.github.io/Descubre-con-lua/privacy.html" target="_blank" rel="noopener noreferrer">Privacidad de Descubre con Lúa</a></li>
-        <li><a href="mailto:fbetances@earlifyhealth.com">fbetances@earlifyhealth.com</a></li>
+        <li>
+          <a href="https://frankbetances.github.io/Valeria/privacidad.html" target="_blank" rel="noopener noreferrer" class="footer-icon-link">
+            <span>Privacidad de Valeria+</span>
+            <ArrowUpRight size={18} stroke-width={1.75} aria-hidden="true" />
+          </a>
+        </li>
+        <li>
+          <a href="https://frankbetances.github.io/Descubre-con-lua/privacy.html" target="_blank" rel="noopener noreferrer" class="footer-icon-link">
+            <span>Privacidad de Descubre con Lúa</span>
+            <ArrowUpRight size={18} stroke-width={1.75} aria-hidden="true" />
+          </a>
+        </li>
+        <li>
+          <a href="mailto:fbetances@earlifyhealth.com" class="footer-icon-link">
+            <Mail size={18} stroke-width={1.75} aria-hidden="true" />
+            <span>fbetances@earlifyhealth.com</span>
+          </a>
+        </li>
         <li><button type="button" id="open-contact-modal-footer" class="footer-btn-link">Solicitar demostración</button></li>
       </ul>
     </div>
@@ -76,7 +94,7 @@ const currentYear = new Date().getFullYear();
 
   .footer-top {
     display: grid;
-    grid-template-columns: 1.75fr 1fr 1.1fr 1.1fr;
+    grid-template-columns: 1.75fr 1fr 1.1fr 1.15fr;
     gap: 2.5rem;
     padding-bottom: 3.5rem;
   }
@@ -118,17 +136,19 @@ const currentYear = new Date().getFullYear();
     color: var(--ink-secondary);
     line-height: 1.6;
     max-width: 38ch;
-    margin-bottom: 0.9rem;
+    margin-bottom: 0.95rem;
   }
 
   .footer-privacy-badge {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
     font-family: var(--font-mono);
     font-size: 0.72rem;
     color: var(--accent-dark);
     background: var(--accent-soft);
     border: 1px solid var(--accent-border);
-    padding: 0.32rem 0.72rem;
+    padding: 0.42rem 0.8rem;
     border-radius: var(--radius-xs);
   }
 
@@ -146,7 +166,7 @@ const currentYear = new Date().getFullYear();
     list-style: none;
     display: flex;
     flex-direction: column;
-    gap: 0.62rem;
+    gap: 0.65rem;
   }
 
   .footer-col a,
@@ -161,6 +181,12 @@ const currentYear = new Date().getFullYear();
     cursor: pointer;
     text-align: left;
     transition: color 0.15s ease;
+  }
+
+  .footer-icon-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
   }
 
   .footer-col a:hover,

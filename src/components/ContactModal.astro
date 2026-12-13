@@ -1,13 +1,11 @@
 ---
+import { X, Mail, Copy, Check, ArrowUpRight } from 'lucide-astro';
 ---
 
 <div id="contact-modal" class="modal-overlay print-hide" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
   <div class="modal-card">
     <button id="close-modal" type="button" class="close-btn" aria-label="Cerrar ventana de contacto">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-        <line x1="18" y1="6" x2="6" y2="18"></line>
-        <line x1="6" y1="6" x2="18" y2="18"></line>
-      </svg>
+      <X size={18} stroke-width={1.75} aria-hidden="true" />
     </button>
 
     <div class="modal-header">
@@ -18,9 +16,19 @@
 
     <div class="direct-row">
       <a href="mailto:fbetances@earlifyhealth.com?subject=Demostraci%C3%B3n%20Earlify%20Health%20Technologies" class="direct-pill">
-        <span>Contacto institucional</span>
-        <strong>fbetances@earlifyhealth.com</strong>
+        <span class="direct-pill-icon" aria-hidden="true">
+          <Mail size={20} stroke-width={1.75} />
+        </span>
+        <span class="direct-pill-copy">
+          <span class="direct-pill-label">Contacto institucional</span>
+          <strong>fbetances@earlifyhealth.com</strong>
+        </span>
       </a>
+      <button type="button" id="copy-email-btn" class="copy-btn" aria-label="Copiar correo corporativo">
+        <Copy size={18} stroke-width={1.75} class="copy-icon-default" aria-hidden="true" />
+        <Check size={18} stroke-width={1.75} class="copy-icon-done" aria-hidden="true" />
+        <span id="copy-email-label">Copiar</span>
+      </button>
     </div>
 
     <form class="contact-form" id="contact-direct-form">
@@ -42,7 +50,10 @@
         <label for="contact-msg">Contexto</label>
         <textarea id="contact-msg" rows="3" placeholder="Cuéntenos brevemente su entorno clínico o educativo para preparar una demostración adaptada." required></textarea>
       </div>
-      <button type="submit" class="btn btn-primary" style="width: 100%;">Continuar por correo</button>
+      <button type="submit" class="btn btn-primary" style="width: 100%;">
+        <span>Continuar por correo</span>
+        <ArrowUpRight size={18} stroke-width={1.75} aria-hidden="true" />
+      </button>
     </form>
   </div>
 </div>
@@ -52,6 +63,8 @@
     const modal = document.getElementById('contact-modal');
     const openBtns = document.querySelectorAll('#open-contact-modal, #open-contact-modal-footer, [data-open-contact]');
     const closeBtn = document.getElementById('close-modal');
+    const copyBtn = document.getElementById('copy-email-btn');
+    const copyLabel = document.getElementById('copy-email-label');
     const form = document.getElementById('contact-direct-form') as HTMLFormElement | null;
 
     function openModal() {
@@ -70,6 +83,22 @@
 
     openBtns.forEach((btn) => btn.addEventListener('click', openModal));
     if (closeBtn) closeBtn.addEventListener('click', closeModal);
+
+    if (copyBtn && copyLabel) {
+      copyBtn.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText('fbetances@earlifyhealth.com');
+          copyBtn.classList.add('copied');
+          copyLabel.textContent = 'Copiado';
+          setTimeout(() => {
+            copyBtn.classList.remove('copied');
+            copyLabel.textContent = 'Copiar';
+          }, 2000);
+        } catch {
+          // Sin acción si el portapapeles no está disponible
+        }
+      });
+    }
 
     if (form) {
       form.addEventListener('submit', (e) => {
@@ -130,7 +159,7 @@
     background: var(--bg-white);
     border: 1px solid var(--border);
     border-radius: var(--radius-lg);
-    max-width: 490px;
+    max-width: 500px;
     width: 100%;
     padding: 2.15rem;
     position: relative;
@@ -143,8 +172,8 @@
     position: absolute;
     top: 1.25rem;
     right: 1.25rem;
-    width: 36px;
-    height: 36px;
+    width: 38px;
+    height: 38px;
     border-radius: 50%;
     border: 1px solid var(--border);
     background: var(--bg-alabaster);
@@ -153,11 +182,7 @@
     align-items: center;
     justify-content: center;
     cursor: pointer;
-  }
-
-  .close-btn svg {
-    width: 18px;
-    height: 18px;
+    flex-shrink: 0;
   }
 
   .close-btn:hover {
@@ -167,7 +192,7 @@
 
   .modal-header {
     margin-bottom: 1.25rem;
-    padding-right: 2rem;
+    padding-right: 2.2rem;
   }
 
   .modal-header h3 {
@@ -184,28 +209,48 @@
   }
 
   .direct-row {
+    display: flex;
+    gap: 0.6rem;
+    align-items: stretch;
     margin-bottom: 1.25rem;
   }
 
   .direct-pill {
+    flex: 1;
     display: flex;
-    flex-direction: column;
-    gap: 0.15rem;
-    padding: 0.85rem 1rem;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.8rem 0.95rem;
     border-radius: var(--radius-sm);
     background: var(--bg-alabaster);
     border: 1px solid var(--border);
     text-decoration: none;
     transition: border-color 0.15s ease;
+    min-width: 0;
   }
 
   .direct-pill:hover {
     border-color: var(--accent);
   }
 
-  .direct-pill span {
+  .direct-pill-icon {
+    color: var(--accent);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .direct-pill-copy {
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+    min-width: 0;
+  }
+
+  .direct-pill-label {
     font-family: var(--font-mono);
-    font-size: 0.7rem;
+    font-size: 0.68rem;
     font-weight: 500;
     text-transform: uppercase;
     letter-spacing: 0.06em;
@@ -214,8 +259,50 @@
 
   .direct-pill strong {
     font-family: var(--font-mono);
-    font-size: 0.85rem;
+    font-size: 0.82rem;
     color: var(--ink);
+    overflow-wrap: anywhere;
+  }
+
+  .copy-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 0 0.95rem;
+    border-radius: var(--radius-sm);
+    background: var(--bg-white);
+    border: 1px solid var(--border-strong);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+  }
+
+  .copy-btn:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+
+  .copy-btn :global(.copy-icon-done) {
+    display: none;
+  }
+
+  .copy-btn.copied {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+    color: var(--accent-dark);
+  }
+
+  .copy-btn.copied :global(.copy-icon-default) {
+    display: none;
+  }
+
+  .copy-btn.copied :global(.copy-icon-done) {
+    display: block;
   }
 
   .contact-form {

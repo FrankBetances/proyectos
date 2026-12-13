@@ -4,6 +4,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import ContactModal from '../components/ContactModal.astro';
 import HealthIcon from '../components/HealthIcon.astro';
+import { ArrowUpRight, Mail, Stethoscope, Building2 } from 'lucide-astro';
 
 const baseUrl = import.meta.env.BASE_URL.endsWith('/')
   ? import.meta.env.BASE_URL.slice(0, -1)
@@ -83,9 +84,9 @@ const indicators = [
     <section class="hero-band hero-editorial" aria-labelledby="hero-heading">
       <div class="acoustic-backdrop" aria-hidden="true">
         <svg viewBox="0 0 1440 340" fill="none" preserveAspectRatio="none" class="acoustic-svg">
-          <path d="M0 190 C 220 120, 380 260, 620 175 C 860 90, 1080 245, 1440 155" stroke="#0F6B7A" stroke-opacity="0.16" stroke-width="1.5" />
-          <path d="M0 215 C 260 150, 440 285, 700 185 C 960 85, 1180 230, 1440 175" stroke="#14919B" stroke-opacity="0.12" stroke-width="1.5" />
-          <path d="M0 165 C 240 220, 480 105, 740 195 C 1000 285, 1200 125, 1440 190" stroke="#0A1E2E" stroke-opacity="0.06" stroke-width="1" />
+          <path d="M0 190 C 220 120, 380 260, 620 175 C 860 90, 1080 245, 1440 155" stroke="#0F6B7A" stroke-opacity="0.16" stroke-width="1.25" />
+          <path d="M0 215 C 260 150, 440 285, 700 185 C 960 85, 1180 230, 1440 175" stroke="#14919B" stroke-opacity="0.12" stroke-width="1.25" />
+          <path d="M0 165 C 240 220, 480 105, 740 195 C 1000 285, 1200 125, 1440 190" stroke="#0A1E2E" stroke-opacity="0.06" stroke-width="1.25" />
         </svg>
       </div>
 
@@ -271,7 +272,7 @@ const indicators = [
 
         <div class="obsidian-pillars">
           <div class="obsidian-pillar">
-            <HealthIcon name="shield-clinical" tone="dark" />
+            <HealthIcon name="server-off" tone="dark" />
             <h3>Privacidad local sin nube</h3>
             <p>Cifrado íntegro en el propio aparato, sin cuentas de menores, sin permisos de red en el aula y sin transferencia externa de biometría vocal.</p>
           </div>
@@ -325,7 +326,7 @@ const indicators = [
                 <span>90 sobre 100 en usabilidad (SGORL)</span>
                 <span>Informe por reglas, sin IA</span>
               </div>
-              <span class="bento-link">Explorar VIA+ &rarr;</span>
+              <span class="bento-link"><span>Explorar VIA+</span><ArrowUpRight size={18} stroke-width={1.75} aria-hidden="true" /></span>
             </div>
             <div class="bento-wide-visual">
               <div class="device-tablet bento-tablet">
@@ -352,7 +353,7 @@ const indicators = [
                 <img src={`${baseUrl}/assets/valeria-screen-practica-mesa.jpg`} alt="Práctica guiada en Valeria+" loading="lazy" decoding="async" />
               </div>
             </div>
-            <span class="bento-link">Explorar Valeria+ &rarr;</span>
+            <span class="bento-link"><span>Explorar Valeria+</span><ArrowUpRight size={18} stroke-width={1.75} aria-hidden="true" /></span>
           </a>
 
           <!-- DESCUBRE CON LÚA -->
@@ -373,7 +374,7 @@ const indicators = [
                 <img src={`${baseUrl}/assets/descubre-con-lua/descubre-na-escola.jpg`} alt="Portal docente de Descubre con Lúa" loading="lazy" decoding="async" />
               </div>
             </div>
-            <span class="bento-link">Explorar Descubre con Lúa &rarr;</span>
+            <span class="bento-link"><span>Explorar Descubre con Lúa</span><ArrowUpRight size={18} stroke-width={1.75} aria-hidden="true" /></span>
           </a>
 
           <!-- CONSTRUYE CON LÚA -->
@@ -389,7 +390,7 @@ const indicators = [
             <div class="bento-visual-box">
               <img src={`${baseUrl}/assets/construye/portada.jpg`} alt="Escenario completo de piezas modulares de Construye con Lúa" loading="lazy" decoding="async" />
             </div>
-            <span class="bento-link">Explorar Construye con Lúa &rarr;</span>
+            <span class="bento-link"><span>Explorar Construye con Lúa</span><ArrowUpRight size={18} stroke-width={1.75} aria-hidden="true" /></span>
           </a>
 
           <!-- LÚA -->
@@ -405,7 +406,7 @@ const indicators = [
             <div class="bento-visual-box">
               <img src={`${baseUrl}/assets/lua/lua-estilizado-iso.jpg`} alt="Modelo físico de estudio del acompañante Lúa" loading="lazy" decoding="async" />
             </div>
-            <span class="bento-link">Explorar Lúa &rarr;</span>
+            <span class="bento-link"><span>Explorar Lúa</span><ArrowUpRight size={18} stroke-width={1.75} aria-hidden="true" /></span>
           </a>
         </div>
       </div>
@@ -422,10 +423,12 @@ const indicators = [
 
           <div class="segmented" role="tablist" aria-label="Seleccionar ámbito institucional">
             <button type="button" role="tab" aria-selected="true" aria-controls="panel-clinico" id="tab-clinico" class="seg-btn active">
-              Hospitales y atención temprana
+              <Stethoscope size={20} stroke-width={1.75} aria-hidden="true" />
+              <span>Hospitales y atención temprana</span>
             </button>
             <button type="button" role="tab" aria-selected="false" aria-controls="panel-educativo" id="tab-educativo" class="seg-btn">
-              Administraciones y centros educativos
+              <Building2 size={20} stroke-width={1.75} aria-hidden="true" />
+              <span>Administraciones y centros educativos</span>
             </button>
           </div>
         </div>
@@ -461,7 +464,7 @@ const indicators = [
         <div id="panel-educativo" role="tabpanel" aria-labelledby="tab-educativo" class="sol-panel" hidden>
           <div class="grid-3">
             <article class="solution-card">
-              <HealthIcon name="offline-globe" />
+              <HealthIcon name="server-off" />
               <h3>Cobertura urbana y rural sin internet</h3>
               <p>
                 Las 43.439 locuciones en gallego, castellano e inglés residen en el propio dispositivo, garantizando igualdad de acceso incluso en escuelas rurales sin conectividad.
@@ -540,7 +543,8 @@ const indicators = [
           <div class="btn-row btn-row-center">
             <button type="button" data-open-contact class="btn btn-white">Solicitar demostración</button>
             <a href="mailto:fbetances@earlifyhealth.com?subject=Reuni%C3%B3n%20Earlify%20Health%20Technologies" class="btn btn-ghost-dark">
-              fbetances@earlifyhealth.com
+              <Mail size={18} stroke-width={1.75} aria-hidden="true" />
+              <span>fbetances@earlifyhealth.com</span>
             </a>
           </div>
         </div>
@@ -1061,7 +1065,7 @@ const indicators = [
     color: var(--accent);
     display: inline-flex;
     align-items: center;
-    gap: 0.35rem;
+    gap: 8px;
   }
 
   /* Soluciones Institucionales */
@@ -1093,6 +1097,10 @@ const indicators = [
     font-weight: 600;
     color: var(--ink-secondary);
     cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
     transition: background-color 0.16s ease, color 0.16s ease;
   }
 

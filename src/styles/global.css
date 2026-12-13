@@ -80,9 +80,17 @@ body {
   min-height: 100vh;
 }
 
-img, svg {
+img {
   display: block;
   max-width: 100%;
+}
+
+svg {
+  display: block;
+}
+
+svg.lucide {
+  flex-shrink: 0;
 }
 
 a {
@@ -240,7 +248,7 @@ h3, h4 {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 0.5rem;
+  gap: 8px;
   min-height: 48px;
   padding: 0.8rem 1.6rem;
   border-radius: var(--radius-full);
@@ -474,8 +482,6 @@ h3, h4 {
 }
 
 .spec-check {
-  width: 18px;
-  height: 18px;
   flex-shrink: 0;
   margin-top: 3px;
   color: var(--accent);
@@ -486,8 +492,6 @@ h3, h4 {
 }
 
 .spec-x {
-  width: 18px;
-  height: 18px;
   flex-shrink: 0;
   margin-top: 3px;
   color: var(--ink-soft);

@@ -1,7 +1,26 @@
 ---
+import {
+  ShieldCheck,
+  ServerOff,
+  FileCheck2,
+  Layers,
+  Eye,
+  QrCode,
+  Stethoscope,
+  WifiOff,
+  GraduationCap,
+  BookOpen,
+  Users,
+  Building2,
+  Cpu,
+  Blocks,
+  Home
+} from 'lucide-astro';
+
 interface Props {
   name:
     | 'shield-clinical'
+    | 'server-off'
     | 'waveform-audit'
     | 'layers-mdr'
     | 'ear-accessibility'
@@ -10,7 +29,11 @@ interface Props {
     | 'offline-globe'
     | 'classroom-sync'
     | 'academy-guide'
-    | 'aula-support';
+    | 'aula-support'
+    | 'building'
+    | 'cpu'
+    | 'blocks'
+    | 'home';
   tone?: 'light' | 'dark';
 }
 
@@ -18,114 +41,44 @@ const { name, tone = 'light' } = Astro.props;
 ---
 
 <span class={`dh-icon dh-icon-${tone}`} aria-hidden="true">
-  {name === 'shield-clinical' && (
-    <svg viewBox="0 0 28 28" fill="none">
-      <path d="M14 3.5L5.5 7v6.2c0 5.5 3.6 10.1 8.5 11.8 4.9-1.7 8.5-6.3 8.5-11.8V7L14 3.5Z" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
-      <path d="M14 9.75v6.5M10.75 13h6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
-    </svg>
-  )}
-
-  {name === 'waveform-audit' && (
-    <svg viewBox="0 0 28 28" fill="none">
-      <rect x="3.5" y="4.5" width="21" height="19" rx="5" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="1.5" />
-      <path d="M7.5 14h2.5l2-4.5 3 9 2.2-4.5h3.3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-    </svg>
-  )}
-
-  {name === 'layers-mdr' && (
-    <svg viewBox="0 0 28 28" fill="none">
-      <path d="M14 4.5L4.5 9.5 14 14.5l9.5-5L14 4.5Z" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
-      <path d="M4.5 14.5L14 19.5l9.5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-      <path d="M4.5 19L14 24l9.5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.65" />
-    </svg>
-  )}
-
-  {name === 'ear-accessibility' && (
-    <svg viewBox="0 0 28 28" fill="none">
-      <circle cx="14" cy="14" r="9.5" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 2.5" />
-      <circle cx="14" cy="14" r="5.5" fill="currentColor" fill-opacity="0.14" stroke="currentColor" stroke-width="1.5" />
-      <circle cx="14" cy="14" r="1.8" fill="currentColor" />
-    </svg>
-  )}
-
-  {name === 'qr-continuity' && (
-    <svg viewBox="0 0 28 28" fill="none">
-      <rect x="4" y="4" width="8" height="8" rx="2.2" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-width="1.5" />
-      <rect x="16" y="4" width="8" height="8" rx="2.2" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-width="1.5" />
-      <rect x="4" y="16" width="8" height="8" rx="2.2" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-width="1.5" />
-      <path d="M16 18.5a2.5 2.5 0 0 1 2.5-2.5H24M16 24h5.5A2.5 2.5 0 0 0 24 21.5V20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
-      <circle cx="8" cy="8" r="1.15" fill="currentColor" />
-      <circle cx="20" cy="8" r="1.15" fill="currentColor" />
-      <circle cx="8" cy="20" r="1.15" fill="currentColor" />
-    </svg>
-  )}
-
-  {name === 'stethoscope-trial' && (
-    <svg viewBox="0 0 28 28" fill="none">
-      <circle cx="14" cy="14" r="10" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="1.5" />
-      <path d="M9 14.5l3.2 3.2 6.8-7.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-    </svg>
-  )}
-
-  {name === 'offline-globe' && (
-    <svg viewBox="0 0 28 28" fill="none">
-      <circle cx="14" cy="14" r="9.5" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="1.5" />
-      <ellipse cx="14" cy="14" rx="4.2" ry="9.5" stroke="currentColor" stroke-width="1.5" />
-      <path d="M4.8 14h18.4" stroke="currentColor" stroke-width="1.5" />
-    </svg>
-  )}
-
-  {name === 'classroom-sync' && (
-    <svg viewBox="0 0 28 28" fill="none">
-      <rect x="3.5" y="5.5" width="10" height="10" rx="3" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-width="1.5" />
-      <rect x="14.5" y="12.5" width="10" height="10" rx="3" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-width="1.5" />
-      <path d="M16.5 7.5h3a2 2 0 0 1 2 2v1M11.5 20.5h-3a2 2 0 0 1-2-2v-1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
-    </svg>
-  )}
-
-  {name === 'academy-guide' && (
-    <svg viewBox="0 0 28 28" fill="none">
-      <path d="M4.5 7.5A2.5 2.5 0 0 1 7 5h5.5A3.5 3.5 0 0 1 16 8.5V23a2.5 2.5 0 0 0-2.5-2.5H7A2.5 2.5 0 0 1 4.5 18V7.5Z" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
-      <path d="M23.5 7.5A2.5 2.5 0 0 0 21 5h-2.5A2.5 2.5 0 0 0 16 7.5V23a2.5 2.5 0 0 1 2.5-2.5H21a2.5 2.5 0 0 0 2.5-2.5V7.5Z" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
-    </svg>
-  )}
-
-  {name === 'aula-support' && (
-    <svg viewBox="0 0 28 28" fill="none">
-      <circle cx="10.5" cy="10" r="3.5" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-width="1.5" />
-      <path d="M4.5 21.5c.6-3.3 2.9-5 6-5s5.4 1.7 6 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
-      <circle cx="19.5" cy="11" r="2.5" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="1.5" />
-      <path d="M18.5 16.8c2.2.3 3.9 1.7 4.5 4.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
-    </svg>
-  )}
+  {name === 'shield-clinical' && <ShieldCheck size={24} stroke-width={1.65} />}
+  {name === 'server-off' && <ServerOff size={24} stroke-width={1.65} />}
+  {name === 'waveform-audit' && <FileCheck2 size={24} stroke-width={1.65} />}
+  {name === 'layers-mdr' && <Layers size={24} stroke-width={1.65} />}
+  {name === 'ear-accessibility' && <Eye size={24} stroke-width={1.65} />}
+  {name === 'qr-continuity' && <QrCode size={24} stroke-width={1.65} />}
+  {name === 'stethoscope-trial' && <Stethoscope size={24} stroke-width={1.65} />}
+  {name === 'offline-globe' && <WifiOff size={24} stroke-width={1.65} />}
+  {name === 'classroom-sync' && <GraduationCap size={24} stroke-width={1.65} />}
+  {name === 'academy-guide' && <BookOpen size={24} stroke-width={1.65} />}
+  {name === 'aula-support' && <Users size={24} stroke-width={1.65} />}
+  {name === 'building' && <Building2 size={24} stroke-width={1.65} />}
+  {name === 'cpu' && <Cpu size={24} stroke-width={1.65} />}
+  {name === 'blocks' && <Blocks size={24} stroke-width={1.65} />}
+  {name === 'home' && <Home size={24} stroke-width={1.65} />}
 </span>
 
 <style>
   .dh-icon {
-    width: 46px;
-    height: 46px;
-    border-radius: 13px;
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    margin-bottom: 1.25rem;
     flex-shrink: 0;
-  }
-
-  .dh-icon svg {
-    width: 24px;
-    height: 24px;
+    margin-bottom: 1.25rem;
   }
 
   .dh-icon-light {
-    background: var(--accent-soft);
-    border: 1px solid var(--accent-border);
-    color: var(--accent);
+    background: rgba(15, 107, 122, 0.08);
+    border: 1px solid rgba(15, 107, 122, 0.16);
+    color: #0F6B7A;
   }
 
   .dh-icon-dark {
     background: rgba(20, 145, 155, 0.14);
-    border: 1px solid rgba(94, 234, 212, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.14);
     color: #5EEAD4;
   }
 </style>

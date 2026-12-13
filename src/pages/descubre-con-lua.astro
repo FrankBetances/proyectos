@@ -4,6 +4,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import ContactModal from '../components/ContactModal.astro';
 import HealthIcon from '../components/HealthIcon.astro';
+import { Check } from 'lucide-astro';
 
 const baseUrl = import.meta.env.BASE_URL.endsWith('/')
   ? import.meta.env.BASE_URL.slice(0, -1)
@@ -164,15 +165,15 @@ const descubreJsonLd = {
           <div class="dark-card">
             <ul class="spec-list spec-list-dark">
               <li>
-                <svg class="spec-check spec-check-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <Check size={18} stroke-width={1.75} class="spec-check spec-check-dark" aria-hidden="true" />
                 <span>Edición adaptada a Galicia y despliegue escalable para redes municipales y provinciales.</span>
               </li>
               <li>
-                <svg class="spec-check spec-check-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <Check size={18} stroke-width={1.75} class="spec-check spec-check-dark" aria-hidden="true" />
                 <span>Sin cuentas infantiles ni recogida de datos personales en el entorno escolar.</span>
               </li>
               <li>
-                <svg class="spec-check spec-check-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <Check size={18} stroke-width={1.75} class="spec-check spec-check-dark" aria-hidden="true" />
                 <span>Verificado mediante 24 pruebas automáticas de contenido, tempo, privacidad y compilación.</span>
               </li>
             </ul>

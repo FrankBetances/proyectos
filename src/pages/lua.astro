@@ -4,6 +4,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import ContactModal from '../components/ContactModal.astro';
 import HealthIcon from '../components/HealthIcon.astro';
+import { Check } from 'lucide-astro';
 
 const baseUrl = import.meta.env.BASE_URL.endsWith('/')
   ? import.meta.env.BASE_URL.slice(0, -1)
@@ -228,15 +229,15 @@ const badges = [
             <h3 style="font-size: 1.25rem; margin-bottom: 1rem;">Cabeza expresiva y silencio clínico</h3>
             <ul class="spec-list">
               <li>
-                <svg class="spec-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <Check size={18} stroke-width={1.75} class="spec-check" aria-hidden="true" />
                 <span>Pantalla circular dedicada que proyecta expresiones, pictogramas y turnos visuales.</span>
               </li>
               <li>
-                <svg class="spec-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <Check size={18} stroke-width={1.75} class="spec-check" aria-hidden="true" />
                 <span>Enlace local directo de bajo consumo con la tableta o móvil del adulto, sin wifi ni nube.</span>
               </li>
               <li>
-                <svg class="spec-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <Check size={18} stroke-width={1.75} class="spec-check" aria-hidden="true" />
                 <span>Silencio clínico automático: detiene estímulos visuales durante la escucha o respuesta oral del menor.</span>
               </li>
             </ul>
@@ -247,15 +248,15 @@ const badges = [
             <h3 style="font-size: 1.25rem; margin-bottom: 1rem;">Cuerpo sensorial, NFC y respeto háptico</h3>
             <ul class="spec-list">
               <li>
-                <svg class="spec-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <Check size={18} stroke-width={1.75} class="spec-check" aria-hidden="true" />
                 <span>Lector NFC integrado para reconocer los once escenarios de Construye con Lúa incluso sin tableta.</span>
               </li>
               <li>
-                <svg class="spec-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <Check size={18} stroke-width={1.75} class="spec-check" aria-hidden="true" />
                 <span>Error siempre neutro: jamás emplea luz roja ni vibración para señalar un fallo.</span>
               </li>
               <li>
-                <svg class="spec-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <Check size={18} stroke-width={1.75} class="spec-check" aria-hidden="true" />
                 <span>Vibración háptica desactivada por defecto por respeto sensorial; solo la activa un adulto.</span>
               </li>
             </ul>

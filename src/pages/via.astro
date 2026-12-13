@@ -4,6 +4,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import ContactModal from '../components/ContactModal.astro';
 import HealthIcon from '../components/HealthIcon.astro';
+import { Check, X } from 'lucide-astro';
 
 const baseUrl = import.meta.env.BASE_URL.endsWith('/')
   ? import.meta.env.BASE_URL.slice(0, -1)
@@ -161,19 +162,19 @@ const modules = [
             <h3 style="color: #FFFFFF; font-size: 1.25rem; margin-bottom: 1rem;">Trazabilidad determinista</h3>
             <ul class="spec-list spec-list-dark">
               <li>
-                <svg class="spec-check spec-check-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <Check size={18} stroke-width={1.75} class="spec-check spec-check-dark" aria-hidden="true" />
                 <span>Motor de redacción basado en reglas explícitas y cortes clínicos centralizados.</span>
               </li>
               <li>
-                <svg class="spec-check spec-check-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <Check size={18} stroke-width={1.75} class="spec-check spec-check-dark" aria-hidden="true" />
                 <span>Detección automática de ruido ambiente excesivo o datos incompletos antes de sintetizar.</span>
               </li>
               <li>
-                <svg class="spec-check spec-check-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <Check size={18} stroke-width={1.75} class="spec-check spec-check-dark" aria-hidden="true" />
                 <span>Base de datos local sin servicios remotos ni envío de grabaciones fuera del equipo.</span>
               </li>
               <li>
-                <svg class="spec-check spec-check-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <Check size={18} stroke-width={1.75} class="spec-check spec-check-dark" aria-hidden="true" />
                 <span>Fuera del ámbito del Reglamento Europeo de IA (UE 2024/1689) por diseño sin inferencia IA.</span>
               </li>
             </ul>
@@ -184,19 +185,19 @@ const modules = [
             <h3 style="color: #FFFFFF; font-size: 1.25rem; margin-bottom: 1rem;">El criterio siempre es médico</h3>
             <ul class="spec-list spec-list-dark">
               <li>
-                <svg class="spec-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                <X size={18} stroke-width={1.75} class="spec-x" aria-hidden="true" />
                 <span>Nunca emite diagnósticos cerrados ni sustituye la decisión del facultativo colegiado.</span>
               </li>
               <li>
-                <svg class="spec-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                <X size={18} stroke-width={1.75} class="spec-x" aria-hidden="true" />
                 <span>No clasifica un hallazgo como «normal» o «patológico» de forma autónoma.</span>
               </li>
               <li>
-                <svg class="spec-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                <X size={18} stroke-width={1.75} class="spec-x" aria-hidden="true" />
                 <span>No prescribe tratamientos ni funciona sin supervisión presencial en consulta.</span>
               </li>
               <li>
-                <svg class="spec-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                <X size={18} stroke-width={1.75} class="spec-x" aria-hidden="true" />
                 <span>Sin comercialización clínica previa a la obtención del marcado CE Clase IIa.</span>
               </li>
             </ul>
