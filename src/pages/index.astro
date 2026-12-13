@@ -11,7 +11,7 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
   : import.meta.env.BASE_URL;
 
 const pageTitle = "Earlify Health Technologies, precisión clínica en audición y lenguaje infantil";
-const pageDescription = "Cinco tecnologías coordinadas para conectar la consulta clínica, la escuela infantil y el hogar sin servidores: VIA+, Valeria+, Descubre con Lúa, Construye con Lúa y Lúa.";
+const pageDescription = "Cinco tecnologías coordinadas para conectar la consulta clínica, la escuela infantil y el hogar sin servidores: VIA+, Valeria+, Descubre con Lúa, Lúa y Construye con Lúa.";
 
 const homeJsonLd = {
   "@context": "https://schema.org",
@@ -74,7 +74,7 @@ const indicators = [
   title={pageTitle}
   description={pageDescription}
   image="https://earlifyhealth.com/assets/earlify-logo.png"
-  keywords="Earlify Health Technologies, VIA+, Valeria+, Descubre con Lúa, Construye con Lúa, Lúa, salud digital pediátrica, audiología infantil, rehabilitación del lenguaje, MDR, RGPD"
+  keywords="Earlify Health Technologies, VIA+, Valeria+, Descubre con Lúa, Lúa, Construye con Lúa, salud digital pediátrica, audiología infantil, rehabilitación del lenguaje, MDR, RGPD"
   jsonLd={homeJsonLd}
 >
   <Header activeTab="earlify" />
@@ -377,22 +377,6 @@ const indicators = [
             <span class="bento-link"><span>Explorar Descubre con Lúa</span><ArrowUpRight size={18} stroke-width={1.75} aria-hidden="true" /></span>
           </a>
 
-          <!-- CONSTRUYE CON LÚA -->
-          <a href={`${baseUrl}/construye-con-lua`} class="bento-card bento-half">
-            <div class="bento-meta-row">
-              <img src={`${baseUrl}/assets/valeria_lua.png`} alt="Construye con Lúa" class="bento-icon bento-icon-contain" loading="lazy" decoding="async" />
-              <span class="status-pill">Once sets manipulativos con NFC</span>
-            </div>
-            <h3>Construye con Lúa</h3>
-            <p class="bento-subtitle">
-              Escenarios modulares de construcción para montar un pequeño mundo sobre la mesa, provocar un fenómeno físico con las manos o el soplo y nombrarlo con el adulto.
-            </p>
-            <div class="bento-visual-box">
-              <img src={`${baseUrl}/assets/construye/portada.jpg`} alt="Escenario completo de piezas modulares de Construye con Lúa" loading="lazy" decoding="async" />
-            </div>
-            <span class="bento-link"><span>Explorar Construye con Lúa</span><ArrowUpRight size={18} stroke-width={1.75} aria-hidden="true" /></span>
-          </a>
-
           <!-- LÚA -->
           <a href={`${baseUrl}/lua`} class="bento-card bento-half">
             <div class="bento-meta-row">
@@ -407,6 +391,22 @@ const indicators = [
               <img src={`${baseUrl}/assets/lua/lua-estilizado-iso.jpg`} alt="Modelo físico de estudio del acompañante Lúa" loading="lazy" decoding="async" />
             </div>
             <span class="bento-link"><span>Explorar Lúa</span><ArrowUpRight size={18} stroke-width={1.75} aria-hidden="true" /></span>
+          </a>
+
+          <!-- CONSTRUYE CON LÚA -->
+          <a href={`${baseUrl}/construye-con-lua`} class="bento-card bento-half">
+            <div class="bento-meta-row">
+              <img src={`${baseUrl}/assets/valeria_lua.png`} alt="Construye con Lúa" class="bento-icon bento-icon-contain" loading="lazy" decoding="async" />
+              <span class="status-pill">Once sets manipulativos con NFC</span>
+            </div>
+            <h3>Construye con Lúa</h3>
+            <p class="bento-subtitle">
+              Escenarios modulares de construcción para montar un pequeño mundo sobre la mesa, provocar un fenómeno físico con las manos o el soplo y nombrarlo con el adulto.
+            </p>
+            <div class="bento-visual-box">
+              <img src={`${baseUrl}/assets/construye/portada.jpg`} alt="Escenario completo de piezas modulares de Construye con Lúa" loading="lazy" decoding="async" />
+            </div>
+            <span class="bento-link"><span>Explorar Construye con Lúa</span><ArrowUpRight size={18} stroke-width={1.75} aria-hidden="true" /></span>
           </a>
         </div>
       </div>
