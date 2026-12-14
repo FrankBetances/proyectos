@@ -175,8 +175,8 @@ const origenJsonLd = {
 
         {/* Nota de configuración: la denominación exacta del rol de cada miembro promotor se edita en src/i18n/origen.json -> team.members[*].role */}
         <div class="team-grid">
-          {t.team.members.map((member) => (
-            <article class={`team-card ${member.hasPortrait ? 'team-card-lead' : ''}`}>
+          {t.team.members.map((member, memberIdx) => (
+            <article class={`team-card ${memberIdx === 0 ? 'team-card-lead' : ''}`}>
               <div class="team-media-row">
                 {member.hasPortrait && member.portrait ? (
                   <div class="team-portrait-frame">
