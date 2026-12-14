@@ -1,0 +1,242 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import ContactModal from '../components/ContactModal.astro';
+import HealthIcon from '../components/HealthIcon.astro';
+import productsData from '../i18n/products.json';
+import { localizePath, normalizeBaseUrl, type Locale } from '../i18n/config';
+
+interface Props {
+  locale?: Locale;
+}
+
+const { locale = 'es' } = Astro.props;
+
+const baseUrl = normalizeBaseUrl(import.meta.env.BASE_URL);
+const t = productsData[locale].construye;
+
+const construyeJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Product",
+      "@id": "https://earlifyhealth.com/construye-con-lua#product",
+      "name": "Construye con Lúa",
+      "description": t.seo.description,
+      "brand": {
+        "@type": "Organization",
+        "name": "Earlify Health Technologies"
+      }
+    }
+  ]
+};
+---
+
+<Layout
+  locale={locale}
+  routeKey="construye-con-lua"
+  title={t.seo.title}
+  description={t.seo.description}
+  image="https://earlifyhealth.com/assets/construye/portada.jpg"
+  keywords={t.seo.keywords}
+  jsonLd={construyeJsonLd}
+>
+  <Header activeTab="construye-con-lua" locale={locale} routeKey="construye-con-lua" />
+
+  <main id="main-content">
+    <section class="hero-band" aria-labelledby="construye-heading">
+      <div class="container">
+        <div class="construye-hero-copy">
+          <div class="product-identity">
+            <img src={`${baseUrl}/assets/valeria_lua.png`} alt="Construye con Lúa" class="product-mark product-mark-contain" decoding="async" />
+            <span class="status-pill">{t.hero.badge}</span>
+          </div>
+
+          <h1 id="construye-heading" class="display-h1">
+            {t.hero.h1Main} <span class="muted-span">{t.hero.h1Muted}</span>
+          </h1>
+
+          <p class="section-lead" style="margin-top: 1.25rem; margin-left: auto; margin-right: auto;">{t.hero.lead}</p>
+
+          <div class="btn-row btn-row-center" style="margin-top: 2rem;">
+            <button type="button" data-open-contact class="btn btn-primary">{t.hero.ctaPrimary}</button>
+            <a href="#sets" class="btn btn-secondary">{t.hero.ctaSecondary}</a>
+          </div>
+        </div>
+
+        <div class="studio-frame construye-banner">
+          <img
+            src={`${baseUrl}/assets/construye/portada.jpg`}
+            alt={t.hero.imgAlt}
+            fetchpriority="high"
+            decoding="async"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section class="band-white" aria-label={t.metricsAria}>
+      <div class="container">
+        <div class="metrics-strip metrics-strip-3">
+          {t.metrics.map((m) => (
+            <div class="metric-cell">
+              <div class="metric-val">{m.val}</div>
+              <p class="metric-label">{m.label}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section id="sets" class="band band-soft" aria-labelledby="sets-heading">
+      <div class="container">
+        <div style="max-width: 680px; margin-bottom: 2.75rem;">
+          <span class="overline">{t.setsSection.overline}</span>
+          <h2 id="sets-heading" class="section-h2">{t.setsSection.h2}</h2>
+          <p class="section-lead" style="margin-top: 0.75rem;">{t.setsSection.lead}</p>
+        </div>
+
+        <div class="sets-gallery">
+          {t.setsSection.items.map((s) => (
+            <article class="set-card">
+              <div class="set-visual">
+                <img src={`${baseUrl}${s.img}`} alt={`${t.setsSection.altPrefix} ${s.name} ${t.setsSection.altSuffix}`} loading="lazy" decoding="async" />
+              </div>
+              <div class="set-body">
+                <span class="module-num">{s.num}</span>
+                <h3>{s.name}</h3>
+                <p>{s.desc}</p>
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-white" aria-labelledby="construye-eco-heading">
+      <div class="container">
+        <div style="max-width: 680px; margin-bottom: 2.5rem;">
+          <span class="overline">{t.ecosystem.overline}</span>
+          <h2 id="construye-eco-heading" class="section-h2">{t.ecosystem.h2}</h2>
+        </div>
+
+        <div class="grid-3">
+          {t.ecosystem.cards.map((card) => (
+            <article class="surface-card">
+              <HealthIcon name={card.icon as any} />
+              <h3>{card.title}</h3>
+              <p>{card.desc}</p>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-white" style="padding-top: 0;" aria-labelledby="construye-cta-heading">
+      <div class="container">
+        <div class="exec-cta">
+          <span class="overline overline-dark" style="margin-bottom: 1rem;">{t.cta.overline}</span>
+          <h2 id="construye-cta-heading">{t.cta.h2}</h2>
+          <p>{t.cta.desc}</p>
+          <div class="btn-row btn-row-center">
+            <button type="button" data-open-contact class="btn btn-white">{t.cta.primary}</button>
+            <a href={localizePath('lua', locale, baseUrl)} class="btn btn-ghost-dark">{t.cta.secondary}</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer locale={locale} />
+  <ContactModal locale={locale} />
+</Layout>
+
+<style>
+  .construye-hero-copy {
+    text-align: center;
+    max-width: 780px;
+    margin: 0 auto 3rem;
+  }
+
+  .construye-banner {
+    padding: 1rem;
+    max-width: 960px;
+    margin: 0 auto;
+  }
+
+  .metrics-strip-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .sets-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.4rem;
+  }
+
+  .set-card {
+    background: var(--bg-white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-card);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+  }
+
+  .set-card:hover {
+    transform: translateY(-2px);
+    border-color: var(--border-strong);
+  }
+
+  .set-visual {
+    background: #EAEDF1;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .set-visual img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .set-body {
+    padding: 1.25rem 1.35rem 1.45rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+  }
+
+  .set-body .module-num {
+    width: fit-content;
+  }
+
+  .set-body h3 {
+    font-size: 1.08rem;
+    font-weight: 700;
+    color: var(--ink);
+  }
+
+  .set-body p {
+    font-size: 0.88rem;
+    color: var(--ink-secondary);
+    line-height: 1.52;
+  }
+
+  @media (max-width: 1024px) {
+    .sets-gallery {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (max-width: 768px) {
+    .metrics-strip-3,
+    .sets-gallery {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

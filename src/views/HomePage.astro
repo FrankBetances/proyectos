@@ -1,0 +1,1433 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import ContactModal from '../components/ContactModal.astro';
+import HealthIcon from '../components/HealthIcon.astro';
+import ProblemSolutionMatrix from '../components/ProblemSolutionMatrix.astro';
+import { ArrowUpRight, Mail, Stethoscope, Building2 } from 'lucide-astro';
+import homeData from '../i18n/home.json';
+import commonData from '../i18n/common.json';
+import { localizePath, normalizeBaseUrl, type Locale } from '../i18n/config';
+
+interface Props {
+  locale?: Locale;
+}
+
+const { locale = 'es' } = Astro.props;
+
+const baseUrl = normalizeBaseUrl(import.meta.env.BASE_URL);
+const t = homeData[locale];
+const tagline = commonData[locale].footer.tagline;
+
+const homeJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://earlifyhealth.com/#organization",
+      "name": "Earlify Health Technologies",
+      "legalName": "Earlify Health S.L.",
+      "slogan": tagline,
+      "url": "https://earlifyhealth.com/",
+      "logo": "https://earlifyhealth.com/assets/earlify-logo.png",
+      "description": t.seo.description,
+      "email": "fbetances@earlifyhealth.com",
+      "award": [
+        "Business Factory Health&Care 2026",
+        "Sello de Calidad ITEMAS-ISCIII 2024",
+        "Premio Ennova Health 2023 y 2025",
+        "Premio Innovación en Salud SERGAS 2023",
+        "Maker Faire Galicia 2026"
+      ]
+    }
+  ]
+};
+---
+
+<Layout
+  locale={locale}
+  routeKey="home"
+  title={t.seo.title}
+  description={t.seo.description}
+  image="https://earlifyhealth.com/assets/earlify-logo.png"
+  keywords={t.seo.keywords}
+  jsonLd={homeJsonLd}
+>
+  <Header activeTab="earlify" locale={locale} routeKey="home" />
+
+  <main id="main-content">
+    <!-- 1. HERO EDITORIAL CON ONDA ACÚSTICA VECTORIAL -->
+    <section class="hero-band hero-editorial" aria-labelledby="hero-heading">
+      <div class="acoustic-backdrop" aria-hidden="true">
+        <svg viewBox="0 0 1440 340" fill="none" preserveAspectRatio="none" class="acoustic-svg">
+          <path d="M0 190 C 220 120, 380 260, 620 175 C 860 90, 1080 245, 1440 155" stroke="#0F6B7A" stroke-opacity="0.16" stroke-width="1.25" />
+          <path d="M0 215 C 260 150, 440 285, 700 185 C 960 85, 1180 230, 1440 175" stroke="#14919B" stroke-opacity="0.12" stroke-width="1.25" />
+          <path d="M0 165 C 240 220, 480 105, 740 195 C 1000 285, 1200 125, 1440 190" stroke="#0A1E2E" stroke-opacity="0.06" stroke-width="1.25" />
+        </svg>
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-center">
+          <div class="overline-pill">
+            <span class="overline-dot" aria-hidden="true"></span>
+            <span>{t.hero.pill}</span>
+          </div>
+
+          <h1 id="hero-heading" class="display-h1">
+            {t.hero.h1Main} <span class="muted-span">{t.hero.h1Muted}</span>
+          </h1>
+
+          <p class="hero-sub">{t.hero.sub}</p>
+
+          <div class="btn-row btn-row-center">
+            <button type="button" data-open-contact class="btn btn-primary">{t.hero.ctaPrimary}</button>
+            <a href="#productos" class="btn btn-secondary">{t.hero.ctaSecondary}</a>
+          </div>
+        </div>
+
+        <div class="hero-stage" aria-label={t.hero.stageAria}>
+          <div class="stage-grid">
+            <div class="stage-col stage-side">
+              <div class="device-phone stage-phone">
+                <img
+                  src={`${baseUrl}/assets/valeria-screen-bienvenida.png`}
+                  alt={t.hero.valeriaAlt}
+                  decoding="async"
+                />
+              </div>
+              <span class="stage-label"><strong>{t.hero.valeriaLabelStrong}</strong>{t.hero.valeriaLabelRest}</span>
+            </div>
+
+            <div class="stage-col stage-center">
+              <div class="device-tablet stage-tablet">
+                <img
+                  src={`${baseUrl}/assets/via-app-clean.png`}
+                  alt={t.hero.viaAlt}
+                  fetchpriority="high"
+                  decoding="async"
+                />
+              </div>
+              <span class="stage-label"><strong>{t.hero.viaLabelStrong}</strong>{t.hero.viaLabelRest}</span>
+            </div>
+
+            <div class="stage-col stage-side">
+              <div class="device-phone stage-phone">
+                <img
+                  src={`${baseUrl}/assets/descubre-con-lua/descubre-na-escola.jpg`}
+                  alt={t.hero.descubreAlt}
+                  decoding="async"
+                />
+              </div>
+              <span class="stage-label"><strong>{t.hero.descubreLabelStrong}</strong>{t.hero.descubreLabelRest}</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. RECONOCIMIENTOS Y CREDENCIALES INSTITUCIONALES DESTACADAS -->
+    <section class="credentials-band" aria-labelledby="credentials-title">
+      <div class="container">
+        <div class="credentials-header">
+          <div>
+            <span class="overline" style="margin-bottom: 0.55rem;">{t.credentials.overline}</span>
+            <h2 id="credentials-title" class="credentials-headline">{t.credentials.headline}</h2>
+          </div>
+          <span class="credentials-badge">{t.credentials.badge}</span>
+        </div>
+
+        <ul class="credentials-grid">
+          {t.credentials.items.map((item) => (
+            <li class="credential-card">
+              <div class="credential-top">
+                <span class="credential-year">{item.year}</span>
+                <span class="credential-tag">{item.tag}</span>
+              </div>
+              <h3 class="credential-name">{item.title}</h3>
+              <p class="credential-issuer">{item.issuer}</p>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+
+    <!-- 3. EVIDENCIA CIENTÍFICA -->
+    <section id="evidencia" class="band band-white" aria-labelledby="evidencia-heading">
+      <div class="container">
+        <div class="evidence-layout">
+          <div class="evidence-editorial">
+            <span class="overline">{t.evidence.overline}</span>
+            <h2 id="evidencia-heading" class="section-h2">
+              {t.evidence.h2Main} <span class="serif-italic">{t.evidence.h2Italic}</span>
+            </h2>
+            <p class="evidence-body">{t.evidence.body1}</p>
+            <p class="evidence-body">{t.evidence.body2}</p>
+            <p class="evidence-hint">{t.evidence.hint}</p>
+          </div>
+
+          <div class="evidence-indicators" role="list">
+            {t.evidence.indicators.map((ind, idx) => (
+              <button
+                type="button"
+                class={`indicator-card ${idx === 0 ? 'is-active' : ''}`}
+                data-indicator-btn
+                aria-expanded={idx === 0 ? 'true' : 'false'}
+              >
+                <div class="indicator-top">
+                  <span class="indicator-val">{ind.value}</span>
+                  <span class="indicator-pill">{t.evidence.pillLabel}</span>
+                </div>
+                <p class="indicator-label">{ind.label}</p>
+                <div class="indicator-citation-box">
+                  <span class="indicator-cite">{ind.citation}</span>
+                  <p class="indicator-detail">{ind.detail}</p>
+                </div>
+              </button>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PROBLEMAS Y SOLUCIONES -->
+    <ProblemSolutionMatrix locale={locale} />
+
+    <!-- 5. ARQUITECTURA Y PRIVACIDAD -->
+    <section id="arquitectura" class="band band-obsidian" aria-labelledby="arch-heading">
+      <div class="container">
+        <div class="arch-header">
+          <div>
+            <span class="overline overline-dark">{t.architecture.overline}</span>
+            <h2 id="arch-heading" class="section-h2 section-h2-dark">{t.architecture.h2}</h2>
+          </div>
+          <p class="section-lead section-lead-dark">{t.architecture.lead}</p>
+        </div>
+
+        <div class="arch-diagram-frame" aria-label={t.architecture.diagramAria}>
+          <div class="arch-frame-bar">
+            <span class="arch-frame-kicker">{t.architecture.frameKicker}</span>
+            <span class="arch-frame-pill">{t.architecture.framePill}</span>
+          </div>
+
+          <div class="arch-flow">
+            <div class="arch-node">
+              <div class="arch-node-head">
+                <span class="arch-node-num">01</span>
+                <span class="arch-node-eyebrow">{t.architecture.node1Eyebrow}</span>
+              </div>
+              <h3>{t.architecture.node1Title}</h3>
+              <p>{t.architecture.node1Desc}</p>
+              <span class="arch-node-meta">{t.architecture.node1Meta}</span>
+            </div>
+
+            <div class="arch-connector">
+              <div class="arch-lane arch-lane-forward">
+                <span class="arch-lane-pill">{t.architecture.conn1Forward}</span>
+                <svg viewBox="0 0 96 14" fill="none" class="arch-arrow-svg" aria-hidden="true">
+                  <line x1="2" y1="7" x2="88" y2="7" stroke="#5EEAD4" stroke-width="1.6" />
+                  <path d="M83 2.5L91 7L83 11.5" stroke="#5EEAD4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div class="arch-lane arch-lane-return">
+                <svg viewBox="0 0 96 14" fill="none" class="arch-arrow-svg" aria-hidden="true">
+                  <line x1="8" y1="7" x2="94" y2="7" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="4 4" />
+                  <path d="M13 2.5L5 7L13 11.5" stroke="#94A3B8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span class="arch-lane-pill arch-lane-pill-muted">{t.architecture.conn1Return}</span>
+              </div>
+            </div>
+
+            <div class="arch-node arch-node-center">
+              <div class="arch-node-head">
+                <span class="arch-node-num arch-node-num-accent">02</span>
+                <span class="arch-node-eyebrow">{t.architecture.node2Eyebrow}</span>
+              </div>
+              <h3>{t.architecture.node2Title}</h3>
+              <p>{t.architecture.node2Desc}</p>
+              <span class="arch-node-meta arch-node-meta-accent">{t.architecture.node2Meta}</span>
+            </div>
+
+            <div class="arch-connector">
+              <div class="arch-lane arch-lane-forward">
+                <span class="arch-lane-pill">{t.architecture.conn2Forward}</span>
+                <svg viewBox="0 0 96 14" fill="none" class="arch-arrow-svg" aria-hidden="true">
+                  <line x1="2" y1="7" x2="88" y2="7" stroke="#5EEAD4" stroke-width="1.6" />
+                  <path d="M83 2.5L91 7L83 11.5" stroke="#5EEAD4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div class="arch-lane arch-lane-return">
+                <svg viewBox="0 0 96 14" fill="none" class="arch-arrow-svg" aria-hidden="true">
+                  <line x1="8" y1="7" x2="94" y2="7" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="4 4" />
+                  <path d="M13 2.5L5 7L13 11.5" stroke="#94A3B8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span class="arch-lane-pill arch-lane-pill-muted">{t.architecture.conn2Return}</span>
+              </div>
+            </div>
+
+            <div class="arch-node">
+              <div class="arch-node-head">
+                <span class="arch-node-num">03</span>
+                <span class="arch-node-eyebrow">{t.architecture.node3Eyebrow}</span>
+              </div>
+              <h3>{t.architecture.node3Title}</h3>
+              <p>{t.architecture.node3Desc}</p>
+              <span class="arch-node-meta">{t.architecture.node3Meta}</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="obsidian-pillars">
+          {t.architecture.pillars.map((pillar) => (
+            <div class="obsidian-pillar">
+              <HealthIcon name={pillar.icon as any} tone="dark" />
+              <h3>{pillar.title}</h3>
+              <p>{pillar.desc}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. SUITE DE LOS 5 PRODUCTOS -->
+    <section id="productos" class="band band-soft" aria-labelledby="productos-heading">
+      <div class="container">
+        <div class="section-intro">
+          <span class="overline">{t.products.overline}</span>
+          <h2 id="productos-heading" class="section-h2">{t.products.h2}</h2>
+          <p class="section-lead" style="margin-top: 0.9rem;">{t.products.lead}</p>
+        </div>
+
+        <div class="bento-grid">
+          <a href={localizePath('via', locale, baseUrl)} class="bento-card bento-wide">
+            <div class="bento-wide-copy">
+              <div class="bento-meta-row">
+                <img src={`${baseUrl}/assets/via-logo.png`} alt="VIA+" class="bento-icon" loading="lazy" decoding="async" />
+                <span class="status-pill status-pill-teal">{t.products.via.badge}</span>
+              </div>
+              <h3>VIA+</h3>
+              <p class="bento-subtitle">{t.products.via.desc}</p>
+              <div class="bento-facts">
+                {t.products.via.facts.map((fact) => (
+                  <span>{fact}</span>
+                ))}
+              </div>
+              <span class="bento-link"><span>{t.products.via.cta}</span><ArrowUpRight size={18} stroke-width={1.75} aria-hidden="true" /></span>
+            </div>
+            <div class="bento-wide-visual">
+              <div class="device-tablet bento-tablet">
+                <img src={`${baseUrl}/assets/via-app-clean.png`} alt={t.products.via.alt} loading="lazy" decoding="async" />
+              </div>
+            </div>
+          </a>
+
+          <a href={localizePath('valeria', locale, baseUrl)} class="bento-card bento-half">
+            <div class="bento-meta-row">
+              <img src={`${baseUrl}/assets/valeria-logo.jpg`} alt="Valeria+" class="bento-icon" loading="lazy" decoding="async" />
+              <span class="status-pill status-pill-teal">{t.products.valeria.badge}</span>
+            </div>
+            <h3>Valeria+</h3>
+            <p class="bento-subtitle">{t.products.valeria.desc}</p>
+            <div class="bento-phone-stage">
+              <div class="device-phone bento-phone">
+                <img src={`${baseUrl}/assets/valeria-screen-bienvenida.png`} alt={t.products.valeria.alt1} loading="lazy" decoding="async" />
+              </div>
+              <div class="device-phone bento-phone bento-phone-offset">
+                <img src={`${baseUrl}/assets/valeria-screen-practica-mesa.jpg`} alt={t.products.valeria.alt2} loading="lazy" decoding="async" />
+              </div>
+            </div>
+            <span class="bento-link"><span>{t.products.valeria.cta}</span><ArrowUpRight size={18} stroke-width={1.75} aria-hidden="true" /></span>
+          </a>
+
+          <a href={localizePath('descubre-con-lua', locale, baseUrl)} class="bento-card bento-half">
+            <div class="bento-meta-row">
+              <img src={`${baseUrl}/assets/descubre-con-lua/app-icon.png`} alt="Descubre con Lúa" class="bento-icon" loading="lazy" decoding="async" />
+              <span class="status-pill status-pill-teal">{t.products.descubre.badge}</span>
+            </div>
+            <h3>Descubre con Lúa</h3>
+            <p class="bento-subtitle">{t.products.descubre.desc}</p>
+            <div class="bento-phone-stage">
+              <div class="device-phone bento-phone">
+                <img src={`${baseUrl}/assets/descubre-con-lua/descubre-bienvenida.jpg`} alt={t.products.descubre.alt1} loading="lazy" decoding="async" />
+              </div>
+              <div class="device-phone bento-phone bento-phone-offset">
+                <img src={`${baseUrl}/assets/descubre-con-lua/descubre-na-escola.jpg`} alt={t.products.descubre.alt2} loading="lazy" decoding="async" />
+              </div>
+            </div>
+            <span class="bento-link"><span>{t.products.descubre.cta}</span><ArrowUpRight size={18} stroke-width={1.75} aria-hidden="true" /></span>
+          </a>
+
+          <a href={localizePath('lua', locale, baseUrl)} class="bento-card bento-half">
+            <div class="bento-meta-row">
+              <img src={`${baseUrl}/assets/lua-mascota-valeria.png`} alt="Lúa" class="bento-icon bento-icon-contain" loading="lazy" decoding="async" />
+              <span class="status-pill">{t.products.lua.badge}</span>
+            </div>
+            <h3>Lúa</h3>
+            <p class="bento-subtitle">{t.products.lua.desc}</p>
+            <div class="bento-visual-box">
+              <img src={`${baseUrl}/assets/lua/lua-estilizado-iso.jpg`} alt={t.products.lua.alt} loading="lazy" decoding="async" />
+            </div>
+            <span class="bento-link"><span>{t.products.lua.cta}</span><ArrowUpRight size={18} stroke-width={1.75} aria-hidden="true" /></span>
+          </a>
+
+          <a href={localizePath('construye-con-lua', locale, baseUrl)} class="bento-card bento-half">
+            <div class="bento-meta-row">
+              <img src={`${baseUrl}/assets/valeria_lua.png`} alt="Construye con Lúa" class="bento-icon bento-icon-contain" loading="lazy" decoding="async" />
+              <span class="status-pill">{t.products.construye.badge}</span>
+            </div>
+            <h3>Construye con Lúa</h3>
+            <p class="bento-subtitle">{t.products.construye.desc}</p>
+            <div class="bento-visual-box">
+              <img src={`${baseUrl}/assets/construye/portada.jpg`} alt={t.products.construye.alt} loading="lazy" decoding="async" />
+            </div>
+            <span class="bento-link"><span>{t.products.construye.cta}</span><ArrowUpRight size={18} stroke-width={1.75} aria-hidden="true" /></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. SOLUCIONES INSTITUCIONALES -->
+    <section id="soluciones" class="band band-white" aria-labelledby="soluciones-heading">
+      <div class="container">
+        <div class="solutions-top">
+          <div>
+            <span class="overline">{t.solutions.overline}</span>
+            <h2 id="soluciones-heading" class="section-h2">{t.solutions.h2}</h2>
+          </div>
+
+          <div class="segmented" role="tablist" aria-label={t.solutions.tablistAria} data-tab-group="institutional">
+            <button type="button" role="tab" aria-selected="true" aria-controls="panel-clinico" id="tab-clinico" tabindex="0" class="seg-btn active">
+              <Stethoscope size={20} stroke-width={1.75} aria-hidden="true" />
+              <span>{t.solutions.tabClinical}</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" aria-controls="panel-educativo" id="tab-educativo" tabindex="-1" class="seg-btn">
+              <Building2 size={20} stroke-width={1.75} aria-hidden="true" />
+              <span>{t.solutions.tabEducational}</span>
+            </button>
+          </div>
+        </div>
+
+        <div id="panel-clinico" role="tabpanel" aria-labelledby="tab-clinico" data-tab-panel="institutional" class="sol-panel active">
+          <div class="grid-3">
+            {t.solutions.clinicalCards.map((card) => (
+              <article class="solution-card">
+                <HealthIcon name={card.icon as any} />
+                <h3>{card.title}</h3>
+                <p>{card.desc}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+
+        <div id="panel-educativo" role="tabpanel" aria-labelledby="tab-educativo" data-tab-panel="institutional" class="sol-panel" hidden>
+          <div class="grid-3">
+            {t.solutions.educationalCards.map((card) => (
+              <article class="solution-card">
+                <HealthIcon name={card.icon as any} />
+                <h3>{card.title}</h3>
+                <p>{card.desc}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. HOJA DE RUTA REGULATORIA Y TECNOLÓGICA -->
+    <section id="hoja-de-ruta" class="band band-soft" aria-labelledby="roadmap-heading">
+      <div class="container">
+        <div class="section-intro">
+          <span class="overline">{t.roadmap.overline}</span>
+          <h2 id="roadmap-heading" class="section-h2">{t.roadmap.h2}</h2>
+        </div>
+
+        <div class="timeline-grid">
+          {t.roadmap.steps.map((step) => (
+            <div class="timeline-item">
+              <span class={`timeline-year ${step.accent ? 'timeline-year-accent' : ''}`}>{step.year}</span>
+              <div class={`timeline-bar ${step.accent ? 'timeline-bar-accent' : ''}`}>
+                <span class={`timeline-dot ${step.accent ? 'timeline-dot-accent' : ''}`}></span>
+              </div>
+              <h3>{step.title}</h3>
+              <p>{step.desc}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. CIERRE EJECUTIVO -->
+    <section class="band band-soft" style="padding-top: 0;" aria-labelledby="cta-heading">
+      <div class="container">
+        <div class="exec-cta">
+          <span class="overline overline-dark" style="margin-bottom: 1rem;">{t.cta.overline}</span>
+          <h2 id="cta-heading">{t.cta.h2}</h2>
+          <p>{t.cta.desc}</p>
+          <div class="btn-row btn-row-center">
+            <button type="button" data-open-contact class="btn btn-white">{t.cta.primary}</button>
+            <a href={`mailto:fbetances@earlifyhealth.com?subject=${encodeURIComponent(t.cta.emailSubject)}`} class="btn btn-ghost-dark">
+              <Mail size={18} stroke-width={1.75} aria-hidden="true" />
+              <span>fbetances@earlifyhealth.com</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer locale={locale} />
+  <ContactModal locale={locale} />
+</Layout>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const tabGroups = document.querySelectorAll<HTMLElement>('[data-tab-group]');
+
+    tabGroups.forEach((groupEl) => {
+      const groupName = groupEl.getAttribute('data-tab-group');
+      const tabs = Array.from(groupEl.querySelectorAll<HTMLButtonElement>('[role="tab"]'));
+      const panels = Array.from(
+        document.querySelectorAll<HTMLElement>(`[data-tab-panel="${groupName}"]`)
+      );
+
+      const activateTab = (tab: HTMLButtonElement, moveFocus = false) => {
+        const targetId = tab.getAttribute('aria-controls');
+        tabs.forEach((t) => {
+          const isSelected = t === tab;
+          t.setAttribute('aria-selected', isSelected ? 'true' : 'false');
+          t.setAttribute('tabindex', isSelected ? '0' : '-1');
+          t.classList.toggle('active', isSelected);
+          t.classList.toggle('is-active', isSelected);
+        });
+        panels.forEach((p) => {
+          const match = p.id === targetId;
+          p.hidden = !match;
+          p.classList.toggle('active', match);
+          p.classList.toggle('is-active', match);
+        });
+        if (moveFocus) tab.focus();
+      };
+
+      tabs.forEach((tab, index) => {
+        tab.addEventListener('click', () => activateTab(tab));
+        tab.addEventListener('keydown', (event) => {
+          if (event.key === 'ArrowRight' || event.key === 'ArrowDown') {
+            event.preventDefault();
+            activateTab(tabs[(index + 1) % tabs.length], true);
+          } else if (event.key === 'ArrowLeft' || event.key === 'ArrowUp') {
+            event.preventDefault();
+            activateTab(tabs[(index - 1 + tabs.length) % tabs.length], true);
+          } else if (event.key === 'Home') {
+            event.preventDefault();
+            activateTab(tabs[0], true);
+          } else if (event.key === 'End') {
+            event.preventDefault();
+            activateTab(tabs[tabs.length - 1], true);
+          }
+        });
+      });
+    });
+
+    const indicatorCards = document.querySelectorAll<HTMLButtonElement>('[data-indicator-btn]');
+
+    const activateCard = (active: HTMLButtonElement) => {
+      indicatorCards.forEach((card) => {
+        const isTarget = card === active;
+        card.classList.toggle('is-active', isTarget);
+        card.setAttribute('aria-expanded', isTarget ? 'true' : 'false');
+      });
+    };
+
+    indicatorCards.forEach((card) => {
+      card.addEventListener('click', () => activateCard(card));
+      card.addEventListener('mouseenter', () => activateCard(card));
+      card.addEventListener('focus', () => activateCard(card));
+    });
+  });
+</script>
+
+<style>
+  .hero-editorial {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .acoustic-backdrop {
+    position: absolute;
+    top: 68px;
+    left: 0;
+    right: 0;
+    height: 360px;
+    pointer-events: none;
+    z-index: 0;
+    overflow: hidden;
+  }
+
+  .acoustic-svg {
+    width: 100%;
+    height: 100%;
+  }
+
+  .hero-container {
+    position: relative;
+    z-index: 1;
+  }
+
+  .hero-center {
+    text-align: center;
+    max-width: 840px;
+    margin: 0 auto 4rem;
+  }
+
+  .hero-sub {
+    font-size: clamp(1.04rem, 1.38vw, 1.16rem);
+    color: var(--ink-secondary);
+    line-height: 1.68;
+    max-width: 60ch;
+    margin: 1.5rem auto 2.25rem;
+  }
+
+  .hero-stage {
+    background: var(--bg-white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-xl);
+    padding: clamp(2.25rem, 4.5vw, 3.75rem) clamp(1.25rem, 3.5vw, 3rem) 2.5rem;
+    box-shadow: var(--shadow-elevated);
+  }
+
+  .stage-grid {
+    display: grid;
+    grid-template-columns: 0.72fr 1.35fr 0.72fr;
+    gap: clamp(1.25rem, 3vw, 2.5rem);
+    align-items: end;
+  }
+
+  .stage-col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.1rem;
+  }
+
+  .stage-phone {
+    max-width: 210px;
+    width: 100%;
+  }
+
+  .stage-tablet {
+    max-width: 440px;
+    width: 100%;
+  }
+
+  .stage-label {
+    font-size: 0.82rem;
+    color: var(--ink-muted);
+    text-align: center;
+  }
+
+  .stage-label strong {
+    color: var(--ink);
+    font-weight: 600;
+  }
+
+  .credentials-band {
+    background: var(--bg-white);
+    border-top: 1px solid var(--border);
+    padding: clamp(3rem, 5.5vw, 4.25rem) 0;
+  }
+
+  .credentials-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+  }
+
+  .credentials-headline {
+    font-family: var(--font-serif);
+    font-size: clamp(1.45rem, 2.4vw, 1.95rem);
+    font-weight: 500;
+    color: var(--ink);
+    letter-spacing: -0.025em;
+    line-height: 1.18;
+    max-width: 34ch;
+  }
+
+  .credentials-badge {
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    font-weight: 500;
+    color: var(--accent-dark);
+    background: var(--accent-soft);
+    border: 1px solid var(--accent-border);
+    padding: 0.42rem 0.9rem;
+    border-radius: var(--radius-full);
+    white-space: nowrap;
+  }
+
+  .credentials-grid {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1rem;
+  }
+
+  .credential-card {
+    background: var(--bg-alabaster);
+    border: 1px solid var(--border);
+    border-top: 2px solid var(--accent);
+    border-radius: var(--radius-md);
+    padding: 1.35rem 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
+  }
+
+  .credential-card:hover {
+    background: var(--bg-white);
+    border-color: var(--accent-border);
+    border-top-color: var(--ink);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-card);
+  }
+
+  .credential-top {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.5rem;
+  }
+
+  .credential-year {
+    font-family: var(--font-serif);
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: var(--accent-dark);
+    letter-spacing: -0.02em;
+    line-height: 1;
+  }
+
+  .credential-tag {
+    font-family: var(--font-mono);
+    font-size: 0.65rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--ink-muted);
+    background: var(--bg-white);
+    border: 1px solid var(--border);
+    padding: 0.16rem 0.48rem;
+    border-radius: var(--radius-full);
+    white-space: nowrap;
+  }
+
+  .credential-name {
+    font-family: var(--font-sans);
+    font-size: 0.96rem;
+    font-weight: 700;
+    color: var(--ink);
+    line-height: 1.28;
+  }
+
+  .credential-issuer {
+    margin-top: auto;
+    padding-top: 0.65rem;
+    border-top: 1px solid var(--border);
+    font-size: 0.78rem;
+    color: var(--ink-secondary);
+    line-height: 1.42;
+  }
+
+  .evidence-layout {
+    display: grid;
+    grid-template-columns: 0.92fr 1.08fr;
+    gap: clamp(2.5rem, 6vw, 5.5rem);
+    align-items: start;
+  }
+
+  .evidence-editorial {
+    position: sticky;
+    top: 104px;
+  }
+
+  .evidence-body {
+    margin-top: 1.35rem;
+    font-size: 1rem;
+    color: var(--ink-secondary);
+    line-height: 1.7;
+  }
+
+  .evidence-hint {
+    margin-top: 1.75rem;
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    color: var(--accent);
+  }
+
+  .evidence-indicators {
+    display: flex;
+    flex-direction: column;
+    border-top: 1px solid var(--border);
+  }
+
+  .indicator-card {
+    appearance: none;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid var(--border);
+    padding: 2rem 1.5rem;
+    text-align: left;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+    border-left: 2px solid transparent;
+  }
+
+  .indicator-card:hover,
+  .indicator-card:focus-visible,
+  .indicator-card.is-active {
+    background: var(--bg-alabaster);
+    border-left-color: var(--accent);
+    outline: none;
+  }
+
+  .indicator-top {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 0.65rem;
+    flex-wrap: wrap;
+  }
+
+  .indicator-val {
+    font-family: var(--font-serif);
+    font-size: clamp(2.6rem, 4.6vw, 3.8rem);
+    font-weight: 500;
+    letter-spacing: -0.03em;
+    line-height: 1;
+    color: var(--ink);
+    transition: color 0.2s ease;
+  }
+
+  .indicator-card.is-active .indicator-val,
+  .indicator-card:hover .indicator-val {
+    color: var(--accent);
+  }
+
+  .indicator-pill {
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--ink-muted);
+    background: var(--bg-white);
+    border: 1px solid var(--border);
+    padding: 0.24rem 0.65rem;
+    border-radius: var(--radius-full);
+  }
+
+  .indicator-card.is-active .indicator-pill {
+    color: var(--accent-dark);
+    border-color: var(--accent-border);
+    background: var(--accent-soft);
+  }
+
+  .indicator-label {
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--ink);
+    line-height: 1.58;
+  }
+
+  .indicator-citation-box {
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transition: max-height 0.28s ease, opacity 0.24s ease, margin-top 0.24s ease;
+  }
+
+  .indicator-card.is-active .indicator-citation-box {
+    max-height: 180px;
+    opacity: 1;
+    margin-top: 1rem;
+    padding-top: 0.9rem;
+    border-top: 1px dashed var(--border-strong);
+  }
+
+  .indicator-cite {
+    display: inline-block;
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    font-weight: 500;
+    color: var(--accent-dark);
+    margin-bottom: 0.35rem;
+  }
+
+  .indicator-detail {
+    font-size: 0.88rem;
+    color: var(--ink-secondary);
+    line-height: 1.58;
+  }
+
+  .arch-header {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 2.5rem;
+    align-items: end;
+    margin-bottom: 3.5rem;
+  }
+
+  .arch-diagram-frame {
+    background: #0A1824;
+    border: 1px solid var(--border-dark);
+    border-radius: var(--radius-xl);
+    padding: 1.75rem;
+    margin-bottom: 3.5rem;
+    background-image: radial-gradient(rgba(94, 234, 212, 0.08) 1px, transparent 1px);
+    background-size: 22px 22px;
+  }
+
+  .arch-frame-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+    padding-bottom: 1.25rem;
+    margin-bottom: 1.5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .arch-frame-kicker {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.09em;
+    color: #94A3B8;
+  }
+
+  .arch-frame-pill {
+    font-family: var(--font-mono);
+    font-size: 0.71rem;
+    color: #5EEAD4;
+    background: rgba(20, 145, 155, 0.15);
+    border: 1px solid rgba(94, 234, 212, 0.28);
+    padding: 0.28rem 0.78rem;
+    border-radius: var(--radius-full);
+  }
+
+  .arch-flow {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 152px minmax(0, 1fr) 152px minmax(0, 1fr);
+    gap: 0.75rem;
+    align-items: stretch;
+  }
+
+  .arch-node {
+    background: #0C1C2A;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: var(--radius-lg);
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+  }
+
+  .arch-node-center {
+    background: linear-gradient(160deg, #0F2638 0%, #0C1E2D 100%);
+    border-color: rgba(94, 234, 212, 0.45);
+    box-shadow: 0 18px 40px -22px rgba(20, 145, 155, 0.55);
+  }
+
+  .arch-node-head {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.2rem;
+  }
+
+  .arch-node-num {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    font-family: var(--font-serif);
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: #CBD5E1;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .arch-node-num-accent {
+    color: #07131D;
+    background: #5EEAD4;
+    border-color: #5EEAD4;
+  }
+
+  .arch-node-eyebrow {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #5EEAD4;
+  }
+
+  .arch-node h3 {
+    font-family: var(--font-sans);
+    font-size: 1.12rem;
+    font-weight: 700;
+    color: #FFFFFF;
+    line-height: 1.25;
+  }
+
+  .arch-node p {
+    font-size: 0.88rem;
+    color: #CBD5E1;
+    line-height: 1.56;
+  }
+
+  .arch-node-meta {
+    margin-top: auto;
+    padding-top: 0.75rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.09);
+    font-family: var(--font-mono);
+    font-size: 0.69rem;
+    color: #94A3B8;
+  }
+
+  .arch-node-meta-accent {
+    color: #5EEAD4;
+  }
+
+  .arch-connector {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1.15rem;
+    padding: 0 0.2rem;
+  }
+
+  .arch-lane {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.35rem;
+  }
+
+  .arch-lane-pill {
+    font-family: var(--font-mono);
+    font-size: 0.66rem;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #5EEAD4;
+    background: rgba(20, 145, 155, 0.16);
+    border: 1px solid rgba(94, 234, 212, 0.28);
+    padding: 0.24rem 0.58rem;
+    border-radius: var(--radius-full);
+    white-space: nowrap;
+  }
+
+  .arch-lane-pill-muted {
+    color: #CBD5E1;
+    background: rgba(255, 255, 255, 0.05);
+    border-color: rgba(255, 255, 255, 0.14);
+  }
+
+  .arch-arrow-svg {
+    width: 100%;
+    max-width: 112px;
+    height: 14px;
+  }
+
+  .obsidian-pillars {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    border-top: 1px solid var(--border-dark);
+  }
+
+  .obsidian-pillar {
+    padding: 2.25rem 1.75rem 0.5rem;
+    border-right: 1px solid var(--border-dark);
+  }
+
+  .obsidian-pillar:first-child {
+    padding-left: 0;
+  }
+
+  .obsidian-pillar:last-child {
+    border-right: none;
+    padding-right: 0;
+  }
+
+  .obsidian-pillar h3 {
+    font-size: 1.06rem;
+    font-weight: 600;
+    color: var(--ink-dark);
+    margin-bottom: 0.55rem;
+  }
+
+  .obsidian-pillar p {
+    font-size: 0.88rem;
+    color: var(--ink-dark-secondary);
+    line-height: 1.62;
+  }
+
+  .section-intro {
+    max-width: 680px;
+    margin-bottom: 3.25rem;
+  }
+
+  .bento-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+
+  .bento-card {
+    background: var(--bg-white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-xl);
+    padding: clamp(1.85rem, 3vw, 2.65rem);
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    box-shadow: var(--shadow-card);
+    transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    overflow: hidden;
+  }
+
+  .bento-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-elevated);
+  }
+
+  .bento-wide {
+    grid-column: span 2;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 2.75rem;
+    align-items: center;
+  }
+
+  .bento-wide-copy {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .bento-meta-row {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+    margin-bottom: 1.35rem;
+  }
+
+  .bento-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 11px;
+    object-fit: cover;
+    border: 1px solid var(--border);
+    background: var(--bg-white);
+  }
+
+  .bento-icon-contain {
+    object-fit: contain;
+    padding: 4px;
+  }
+
+  .bento-card h3 {
+    font-family: var(--font-serif);
+    font-size: clamp(1.65rem, 2.5vw, 2.2rem);
+    font-weight: 500;
+    color: var(--ink);
+    margin-bottom: 0.7rem;
+  }
+
+  .bento-subtitle {
+    font-size: 0.96rem;
+    color: var(--ink-secondary);
+    line-height: 1.65;
+    margin-bottom: 1.5rem;
+  }
+
+  .bento-facts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1.75rem;
+  }
+
+  .bento-facts span {
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    font-weight: 500;
+    color: var(--ink);
+    background: var(--bg-alabaster);
+    border: 1px solid var(--border);
+    padding: 0.34rem 0.78rem;
+    border-radius: var(--radius-full);
+  }
+
+  .bento-wide-visual {
+    display: flex;
+    justify-content: center;
+  }
+
+  .bento-tablet {
+    max-width: 390px;
+    width: 100%;
+  }
+
+  .bento-phone-stage {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    max-width: 360px;
+    margin: 0.5rem auto 1.75rem;
+    align-items: start;
+  }
+
+  .bento-phone {
+    border-radius: 22px;
+    padding: 6px;
+  }
+
+  .bento-phone img {
+    border-radius: 17px;
+  }
+
+  .bento-phone-offset {
+    margin-top: 1.25rem;
+  }
+
+  .bento-visual-box {
+    margin: 0.5rem 0 1.75rem;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    border: 1px solid var(--border);
+    background: var(--bg-alabaster);
+    aspect-ratio: 16 / 10;
+  }
+
+  .bento-visual-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .bento-link {
+    margin-top: auto;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--accent);
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .solutions-top {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin-bottom: 2.75rem;
+  }
+
+  .segmented {
+    display: inline-flex;
+    background: var(--bg-alabaster);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-full);
+    padding: 4px;
+    gap: 4px;
+  }
+
+  .seg-btn {
+    border: none;
+    background: transparent;
+    padding: 0.62rem 1.2rem;
+    border-radius: var(--radius-full);
+    font-family: var(--font-sans);
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--ink-secondary);
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: background-color 0.16s ease, color 0.16s ease;
+  }
+
+  .seg-btn:hover {
+    color: var(--ink);
+  }
+
+  .seg-btn.active {
+    background: var(--ink);
+    color: #FFFFFF;
+  }
+
+  .solution-card {
+    background: var(--bg-alabaster);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 2.15rem;
+  }
+
+  .solution-card h3 {
+    font-size: 1.12rem;
+    font-weight: 700;
+    margin-bottom: 0.6rem;
+  }
+
+  .solution-card p {
+    font-size: 0.93rem;
+    color: var(--ink-secondary);
+    line-height: 1.64;
+  }
+
+  .timeline-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+  }
+
+  .timeline-year {
+    display: block;
+    font-family: var(--font-serif);
+    font-size: 1.55rem;
+    font-weight: 500;
+    color: var(--ink);
+    margin-bottom: 0.7rem;
+  }
+
+  .timeline-year-accent {
+    color: var(--accent);
+  }
+
+  .timeline-bar {
+    position: relative;
+    height: 1px;
+    background: var(--border-strong);
+    margin-bottom: 1.35rem;
+  }
+
+  .timeline-bar-accent {
+    background: var(--accent);
+  }
+
+  .timeline-dot {
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--ink);
+  }
+
+  .timeline-dot-accent {
+    background: var(--accent-bright);
+  }
+
+  .timeline-item h3 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin-bottom: 0.45rem;
+  }
+
+  .timeline-item p {
+    font-size: 0.9rem;
+    color: var(--ink-secondary);
+    line-height: 1.62;
+  }
+
+  @media (max-width: 1024px) {
+    .stage-grid,
+    .evidence-layout,
+    .arch-header,
+    .bento-grid,
+    .bento-wide,
+    .obsidian-pillars,
+    .timeline-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .stage-side {
+      display: none;
+    }
+
+    .evidence-editorial {
+      position: static;
+    }
+
+    .bento-wide {
+      grid-column: span 1;
+    }
+
+    .obsidian-pillar {
+      border-right: none;
+      border-bottom: 1px solid var(--border-dark);
+      padding: 1.75rem 0;
+    }
+
+    .obsidian-pillar:last-child {
+      border-bottom: none;
+    }
+
+    .credentials-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .arch-flow {
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+
+    .arch-connector {
+      flex-direction: row;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      padding: 0.25rem 0;
+    }
+
+    .arch-arrow-svg {
+      display: none;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .credentials-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .segmented {
+      width: 100%;
+      flex-direction: column;
+      border-radius: var(--radius-md);
+    }
+
+    .seg-btn {
+      width: 100%;
+      text-align: center;
+    }
+
+    .indicator-card {
+      padding: 1.65rem 1rem;
+    }
+  }
+</style>

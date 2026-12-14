@@ -1,0 +1,446 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import ContactModal from '../components/ContactModal.astro';
+import HealthIcon from '../components/HealthIcon.astro';
+import { Check } from 'lucide-astro';
+import productsData from '../i18n/products.json';
+import { localizePath, normalizeBaseUrl, type Locale } from '../i18n/config';
+
+interface Props {
+  locale?: Locale;
+}
+
+const { locale = 'es' } = Astro.props;
+
+const baseUrl = normalizeBaseUrl(import.meta.env.BASE_URL);
+const t = productsData[locale].lua;
+
+const luaJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Product",
+      "@id": "https://earlifyhealth.com/lua#product",
+      "name": "Lúa",
+      "description": t.seo.description,
+      "brand": {
+        "@type": "Organization",
+        "name": "Earlify Health Technologies"
+      }
+    }
+  ]
+};
+---
+
+<Layout
+  locale={locale}
+  routeKey="lua"
+  title={t.seo.title}
+  description={t.seo.description}
+  image="https://earlifyhealth.com/assets/lua/lua-estilizado-iso.jpg"
+  keywords={t.seo.keywords}
+  jsonLd={luaJsonLd}
+>
+  <Header activeTab="lua" locale={locale} routeKey="lua" />
+
+  <main id="main-content">
+    <section class="hero-band" aria-labelledby="lua-heading">
+      <div class="container product-hero-grid">
+        <div>
+          <div class="product-identity">
+            <img src={`${baseUrl}/assets/lua-mascota-valeria.png`} alt="Lúa" class="product-mark product-mark-contain" decoding="async" />
+            <span class="status-pill">{t.hero.badge}</span>
+          </div>
+
+          <h1 id="lua-heading" class="display-h1">
+            {t.hero.h1Main} <span class="muted-span">{t.hero.h1Muted}</span>
+          </h1>
+
+          <p class="section-lead" style="margin-top: 1.25rem;" set:html={t.hero.lead} />
+
+          <div class="btn-row" style="margin-top: 2rem;">
+            <button type="button" data-open-contact class="btn btn-primary">{t.hero.ctaPrimary}</button>
+            <a href="#galeria-lua" class="btn btn-secondary">{t.hero.ctaSecondary}</a>
+          </div>
+        </div>
+
+        <div class="studio-frame lua-hero-frame">
+          <img
+            src={`${baseUrl}/assets/lua/lua-estilizado-iso.jpg`}
+            alt={t.hero.imgAlt}
+            class="lua-hero-photo"
+            fetchpriority="high"
+            decoding="async"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section class="band-white" aria-label={t.metricsAria}>
+      <div class="container">
+        <div class="metrics-strip">
+          {t.metrics.map((m) => (
+            <div class="metric-cell">
+              <div class="metric-val">{m.val}</div>
+              <p class="metric-label">{m.label}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section id="galeria-lua" class="band band-soft" aria-labelledby="galeria-lua-heading">
+      <div class="container">
+        <div style="max-width: 680px; margin-bottom: 2.75rem;">
+          <span class="overline">{t.gallery.overline}</span>
+          <h2 id="galeria-lua-heading" class="section-h2">{t.gallery.h2}</h2>
+          <p class="section-lead" style="margin-top: 0.75rem;">{t.gallery.lead}</p>
+        </div>
+
+        <div class="lua-gallery-grid">
+          {t.gallery.photos.map((photo) => (
+            <figure class="lua-photo-card">
+              <img src={`${baseUrl}${photo.img}`} alt={photo.alt} loading="lazy" decoding="async" />
+              <figcaption>
+                <strong>{photo.title}</strong>
+                <span>{photo.caption}</span>
+              </figcaption>
+            </figure>
+          ))}
+        </div>
+
+        <figure class="lua-rgb-banner">
+          <div class="lua-rgb-img-wrap">
+            <img src={`${baseUrl}/assets/lua-prototipo-bloques.jpg`} alt={t.gallery.rgbAlt} loading="lazy" decoding="async" />
+          </div>
+          <figcaption class="lua-rgb-caption">
+            <div>
+              <span class="overline" style="margin-bottom: 0.35rem;">{t.gallery.rgbOverline}</span>
+              <h3>{t.gallery.rgbTitle}</h3>
+            </div>
+            <p>{t.gallery.rgbDesc}</p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="band band-obsidian" aria-labelledby="expresiones-heading">
+      <div class="container">
+        <div style="max-width: 700px; margin-bottom: 3rem;">
+          <span class="overline overline-dark">{t.expressionsSection.overline}</span>
+          <h2 id="expresiones-heading" class="section-h2 section-h2-dark">{t.expressionsSection.h2}</h2>
+          <p class="section-lead section-lead-dark" style="margin-top: 0.9rem;">{t.expressionsSection.lead}</p>
+        </div>
+
+        <div class="faces-grid">
+          {t.expressionsSection.items.map((exp) => (
+            <div class="face-card">
+              <div class="face-bezel">
+                <img src={`${baseUrl}${exp.img}`} alt={`${t.expressionsSection.altPrefix} ${exp.name} ${t.expressionsSection.altSuffix}`} loading="lazy" decoding="async" />
+              </div>
+              <strong>{exp.name}</strong>
+              <span>{exp.caption}</span>
+            </div>
+          ))}
+        </div>
+
+        <div class="badges-panel">
+          <div class="badges-copy">
+            <span class="overline overline-dark" style="margin-bottom: 0.45rem;">{t.expressionsSection.badgesOverline}</span>
+            <h3>{t.expressionsSection.badgesTitle}</h3>
+            <p>{t.expressionsSection.badgesDesc}</p>
+          </div>
+          <div class="badges-row">
+            {t.expressionsSection.badges.map((badge) => (
+              <div class="badge-disc">
+                <img src={`${baseUrl}${badge.img}`} alt={`${t.expressionsSection.badgeAltPrefix} ${badge.name} ${t.expressionsSection.badgeAltSuffix}`} loading="lazy" decoding="async" />
+                <span>{badge.name}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="arquitectura-lua" class="band band-white" aria-labelledby="lua-arch-heading">
+      <div class="container">
+        <div style="max-width: 680px; margin-bottom: 2.75rem;">
+          <span class="overline">{t.hardware.overline}</span>
+          <h2 id="lua-arch-heading" class="section-h2">{t.hardware.h2}</h2>
+        </div>
+
+        <div class="grid-2">
+          <article class="surface-card">
+            <HealthIcon name="ear-accessibility" />
+            <h3 style="font-size: 1.25rem; margin-bottom: 1rem;">{t.hardware.leftTitle}</h3>
+            <ul class="spec-list">
+              {t.hardware.leftBullets.map((b) => (
+                <li>
+                  <Check size={18} stroke-width={1.75} class="spec-check" aria-hidden="true" />
+                  <span>{b}</span>
+                </li>
+              ))}
+            </ul>
+          </article>
+
+          <article class="surface-card">
+            <HealthIcon name="shield-clinical" />
+            <h3 style="font-size: 1.25rem; margin-bottom: 1rem;">{t.hardware.rightTitle}</h3>
+            <ul class="spec-list">
+              {t.hardware.rightBullets.map((b) => (
+                <li>
+                  <Check size={18} stroke-width={1.75} class="spec-check" aria-hidden="true" />
+                  <span>{b}</span>
+                </li>
+              ))}
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-white" style="padding-top: 0;" aria-labelledby="lua-cta-heading">
+      <div class="container">
+        <div class="exec-cta">
+          <span class="overline overline-dark" style="margin-bottom: 1rem;">{t.cta.overline}</span>
+          <h2 id="lua-cta-heading">{t.cta.h2}</h2>
+          <p>{t.cta.desc}</p>
+          <div class="btn-row btn-row-center">
+            <button type="button" data-open-contact class="btn btn-white">{t.cta.primary}</button>
+            <a href={localizePath('construye-con-lua', locale, baseUrl)} class="btn btn-ghost-dark">{t.cta.secondary}</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer locale={locale} />
+  <ContactModal locale={locale} />
+</Layout>
+
+<style>
+  .lua-hero-frame {
+    padding: 1.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .lua-hero-photo {
+    width: 100%;
+    max-width: 440px;
+    border-radius: var(--radius-md);
+    object-fit: cover;
+  }
+
+  .lua-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 1.75rem;
+  }
+
+  .lua-photo-card {
+    background: var(--bg-white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-card);
+    display: flex;
+    flex-direction: column;
+  }
+
+  .lua-photo-card img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .lua-photo-card figcaption {
+    padding: 1.2rem 1.35rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+  }
+
+  .lua-photo-card figcaption strong {
+    font-family: var(--font-display);
+    font-size: 1.02rem;
+    font-weight: 700;
+    color: var(--ink);
+  }
+
+  .lua-photo-card figcaption span {
+    font-size: 0.88rem;
+    color: var(--ink-secondary);
+    line-height: 1.5;
+  }
+
+  .lua-rgb-banner {
+    background: var(--bg-white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-xl);
+    overflow: hidden;
+    box-shadow: var(--shadow-card);
+  }
+
+  .lua-rgb-img-wrap {
+    background: #FDFBF7;
+    padding: 1.5rem 2rem;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .lua-rgb-img-wrap img {
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-md);
+  }
+
+  .lua-rgb-caption {
+    padding: 1.6rem 2rem;
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 1.5rem;
+    align-items: center;
+  }
+
+  .lua-rgb-caption h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--ink);
+  }
+
+  .lua-rgb-caption p {
+    font-size: 0.94rem;
+    color: var(--ink-secondary);
+    line-height: 1.6;
+  }
+
+  .faces-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.25rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .face-card {
+    background: var(--bg-obsidian-card);
+    border: 1px solid var(--border-dark);
+    border-radius: var(--radius-lg);
+    padding: 1.5rem 1.15rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 0.45rem;
+  }
+
+  .face-bezel {
+    width: 112px;
+    height: 112px;
+    border-radius: 50%;
+    padding: 6px;
+    background: #04060A;
+    border: 2px solid rgba(255, 255, 255, 0.14);
+    box-shadow: 0 12px 28px -8px rgba(0, 0, 0, 0.65);
+    margin-bottom: 0.65rem;
+    overflow: hidden;
+  }
+
+  .face-bezel img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    image-rendering: pixelated;
+  }
+
+  .face-card strong {
+    font-family: var(--font-display);
+    font-size: 0.98rem;
+    font-weight: 700;
+    color: #FFFFFF;
+  }
+
+  .face-card span {
+    font-size: 0.8rem;
+    color: var(--ink-dark-secondary);
+    line-height: 1.4;
+  }
+
+  .badges-panel {
+    background: var(--bg-obsidian-card);
+    border: 1px solid var(--border-dark);
+    border-radius: var(--radius-xl);
+    padding: 2rem 2.25rem;
+    display: grid;
+    grid-template-columns: 1fr 1.15fr;
+    gap: 2rem;
+    align-items: center;
+  }
+
+  .badges-copy h3 {
+    color: #FFFFFF;
+    font-size: 1.35rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+  }
+
+  .badges-copy p {
+    font-size: 0.92rem;
+    color: var(--ink-dark-secondary);
+    line-height: 1.6;
+  }
+
+  .badges-row {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 0.9rem;
+  }
+
+  .badge-disc {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.45rem;
+  }
+
+  .badge-disc img {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    border: 1px solid var(--border-dark-strong);
+    image-rendering: pixelated;
+  }
+
+  .badge-disc span {
+    font-size: 0.78rem;
+    color: var(--ink-dark-secondary);
+  }
+
+  @media (max-width: 1024px) {
+    .lua-gallery-grid,
+    .faces-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .lua-rgb-caption,
+    .badges-panel {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .lua-gallery-grid,
+    .faces-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .badges-row {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+</style>

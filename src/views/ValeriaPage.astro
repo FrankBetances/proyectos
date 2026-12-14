@@ -1,0 +1,198 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import ContactModal from '../components/ContactModal.astro';
+import HealthIcon from '../components/HealthIcon.astro';
+import productsData from '../i18n/products.json';
+import { normalizeBaseUrl, type Locale } from '../i18n/config';
+
+interface Props {
+  locale?: Locale;
+}
+
+const { locale = 'es' } = Astro.props;
+
+const baseUrl = normalizeBaseUrl(import.meta.env.BASE_URL);
+const t = productsData[locale].valeria;
+
+const valeriaJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://earlifyhealth.com/valeria#software",
+      "name": "Valeria+",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Android",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=eu.futureforkids.valeria",
+      "description": t.seo.description,
+      "provider": {
+        "@type": "Organization",
+        "name": "Earlify Health Technologies",
+        "url": "https://earlifyhealth.com/"
+      }
+    }
+  ]
+};
+---
+
+<Layout
+  locale={locale}
+  routeKey="valeria"
+  title={t.seo.title}
+  description={t.seo.description}
+  image="https://earlifyhealth.com/assets/valeria-screen-bienvenida.png"
+  keywords={t.seo.keywords}
+  jsonLd={valeriaJsonLd}
+>
+  <Header activeTab="valeria" locale={locale} routeKey="valeria" />
+
+  <main id="main-content">
+    <section class="hero-band" aria-labelledby="valeria-heading">
+      <div class="container product-hero-grid">
+        <div>
+          <div class="product-identity">
+            <img src={`${baseUrl}/assets/valeria-logo.jpg`} alt="Valeria+" class="product-mark" decoding="async" />
+            <span class="status-pill status-pill-teal">{t.hero.badge}</span>
+          </div>
+
+          <h1 id="valeria-heading" class="display-h1">
+            {t.hero.h1Main} <span class="muted-span">{t.hero.h1Muted}</span>
+          </h1>
+
+          <p class="section-lead" style="margin-top: 1.25rem;" set:html={t.hero.lead} />
+
+          <div class="btn-row" style="margin-top: 2rem;">
+            <button type="button" data-open-contact class="btn btn-primary">{t.hero.ctaPrimary}</button>
+            <a
+              href="https://play.google.com/store/apps/details?id=eu.futureforkids.valeria"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+            >
+              {t.hero.ctaSecondary}
+            </a>
+          </div>
+        </div>
+
+        <div class="studio-frame valeria-stage">
+          <div class="duo-devices">
+            <div class="device-phone">
+              <img
+                src={`${baseUrl}/assets/valeria-screen-bienvenida.png`}
+                alt={t.hero.imgAlt1}
+                fetchpriority="high"
+                decoding="async"
+              />
+            </div>
+            <div class="device-phone duo-offset">
+              <img
+                src={`${baseUrl}/assets/valeria-screen-practica-mesa.jpg`}
+                alt={t.hero.imgAlt2}
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band-white" aria-label={t.metricsAria}>
+      <div class="container">
+        <div class="metrics-strip">
+          {t.metrics.map((m) => (
+            <div class="metric-cell">
+              <div class="metric-val">{m.val}</div>
+              <p class="metric-label">{m.label}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-soft" aria-labelledby="valeria-flujo-heading">
+      <div class="container">
+        <div style="max-width: 680px; margin-bottom: 2.5rem;">
+          <span class="overline">{t.flow.overline}</span>
+          <h2 id="valeria-flujo-heading" class="section-h2">{t.flow.h2}</h2>
+        </div>
+
+        <div class="grid-3">
+          {t.flow.cards.map((card) => (
+            <article class="surface-card">
+              <HealthIcon name={card.icon as any} />
+              <h3>{card.title}</h3>
+              <p>{card.desc}</p>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-white" aria-labelledby="valeria-bloques-heading">
+      <div class="container">
+        <div style="max-width: 680px; margin-bottom: 2.5rem;">
+          <span class="overline">{t.blocksSection.overline}</span>
+          <h2 id="valeria-bloques-heading" class="section-h2">{t.blocksSection.h2}</h2>
+        </div>
+
+        <div class="module-grid">
+          {t.blocksSection.items.map((b) => (
+            <article class="module-item">
+              <span class="module-num">{b.num}</span>
+              <div>
+                <h3 class="module-name">{b.name}</h3>
+                <p class="module-desc">{b.desc}</p>
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-white" style="padding-top: 0;" aria-labelledby="valeria-cta-heading">
+      <div class="container">
+        <div class="exec-cta">
+          <span class="overline overline-dark" style="margin-bottom: 1rem;">{t.cta.overline}</span>
+          <h2 id="valeria-cta-heading">{t.cta.h2}</h2>
+          <p>{t.cta.desc}</p>
+          <div class="btn-row btn-row-center">
+            <button type="button" data-open-contact class="btn btn-white">{t.cta.primary}</button>
+            <a
+              href="https://play.google.com/store/apps/details?id=eu.futureforkids.valeria"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-ghost-dark"
+            >
+              {t.cta.secondary}
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer locale={locale} />
+  <ContactModal locale={locale} />
+</Layout>
+
+<style>
+  .valeria-stage {
+    padding: 2rem;
+  }
+
+  .duo-devices {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.1rem;
+    max-width: 400px;
+    margin: 0 auto;
+    align-items: start;
+  }
+
+  .duo-offset {
+    margin-top: 1.5rem;
+  }
+</style>

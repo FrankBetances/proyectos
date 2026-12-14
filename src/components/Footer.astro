@@ -1,66 +1,69 @@
 ---
 import { Mail, ArrowUpRight, ShieldCheck } from 'lucide-astro';
+import commonData from '../i18n/common.json';
+import { localizePath, normalizeBaseUrl, type Locale } from '../i18n/config';
 
-const baseUrl = import.meta.env.BASE_URL.endsWith('/')
-  ? import.meta.env.BASE_URL.slice(0, -1)
-  : import.meta.env.BASE_URL;
+interface Props {
+  locale?: Locale;
+}
 
+const { locale = 'es' } = Astro.props;
+
+const baseUrl = normalizeBaseUrl(import.meta.env.BASE_URL);
 const currentYear = new Date().getFullYear();
+const f = commonData[locale].footer;
 ---
 
 <footer class="site-footer print-hide">
   <div class="container footer-top">
     <div class="footer-brand">
-      <a href={`${baseUrl}/`} class="footer-logo">
+      <a href={localizePath('home', locale, baseUrl)} class="footer-logo">
         <img src={`${baseUrl}/assets/earlify-logo.png`} alt="Earlify Health Technologies" class="footer-logo-img" loading="lazy" decoding="async" />
         <span>
           <strong>Earlify Health Technologies</strong>
-          <em>Un mismo criterio. Mejor continuidad.</em>
+          <em>{f.tagline}</em>
         </span>
       </a>
-      <p class="footer-copy">
-        Plataforma clínica y educativa para la audición, el habla y el desarrollo infantil.
-        Arquitectura local sin servidores, sin cookies de terceros y sin analítica invasiva.
-      </p>
+      <p class="footer-copy">{f.copy}</p>
       <p class="footer-privacy-badge">
         <ShieldCheck size={18} stroke-width={1.75} aria-hidden="true" />
-        <span>Esta web no utiliza cookies de seguimiento ni peticiones a terceros.</span>
+        <span>{f.privacyBadge}</span>
       </p>
     </div>
 
     <div class="footer-col">
-      <h4>Productos</h4>
+      <h4>{f.colProducts}</h4>
       <ul>
-        <li><a href={`${baseUrl}/via`}>VIA+</a></li>
-        <li><a href={`${baseUrl}/valeria`}>Valeria+</a></li>
-        <li><a href={`${baseUrl}/descubre-con-lua`}>Descubre con Lúa</a></li>
-        <li><a href={`${baseUrl}/lua`}>Lúa</a></li>
-        <li><a href={`${baseUrl}/construye-con-lua`}>Construye con Lúa</a></li>
+        <li><a href={localizePath('via', locale, baseUrl)}>VIA+</a></li>
+        <li><a href={localizePath('valeria', locale, baseUrl)}>Valeria+</a></li>
+        <li><a href={localizePath('descubre-con-lua', locale, baseUrl)}>Descubre con Lúa</a></li>
+        <li><a href={localizePath('lua', locale, baseUrl)}>Lúa</a></li>
+        <li><a href={localizePath('construye-con-lua', locale, baseUrl)}>Construye con Lúa</a></li>
       </ul>
     </div>
 
     <div class="footer-col">
-      <h4>Plataforma</h4>
+      <h4>{f.colPlatform}</h4>
       <ul>
-        <li><a href={`${baseUrl}/#evidencia`}>Evidencia científica</a></li>
-        <li><a href={`${baseUrl}/#arquitectura`}>Arquitectura y privacidad</a></li>
-        <li><a href={`${baseUrl}/#soluciones`}>Hospitales y redes educativas</a></li>
-        <li><a href={`${baseUrl}/#hoja-de-ruta`}>Hoja de ruta regulatoria</a></li>
+        <li><a href={localizePath('home', locale, baseUrl, 'evidencia')}>{f.linkEvidence}</a></li>
+        <li><a href={localizePath('home', locale, baseUrl, 'arquitectura')}>{f.linkArchitecture}</a></li>
+        <li><a href={localizePath('home', locale, baseUrl, 'soluciones')}>{f.linkSolutions}</a></li>
+        <li><a href={localizePath('home', locale, baseUrl, 'hoja-de-ruta')}>{f.linkRoadmap}</a></li>
       </ul>
     </div>
 
     <div class="footer-col">
-      <h4>Gobierno y contacto</h4>
+      <h4>{f.colGovernance}</h4>
       <ul>
         <li>
           <a href="https://frankbetances.github.io/Valeria/privacidad.html" target="_blank" rel="noopener noreferrer" class="footer-icon-link">
-            <span>Privacidad de Valeria+</span>
+            <span>{f.privacyValeria}</span>
             <ArrowUpRight size={18} stroke-width={1.75} aria-hidden="true" />
           </a>
         </li>
         <li>
           <a href="https://frankbetances.github.io/Descubre-con-lua/privacy.html" target="_blank" rel="noopener noreferrer" class="footer-icon-link">
-            <span>Privacidad de Descubre con Lúa</span>
+            <span>{f.privacyDescubre}</span>
             <ArrowUpRight size={18} stroke-width={1.75} aria-hidden="true" />
           </a>
         </li>
@@ -70,16 +73,16 @@ const currentYear = new Date().getFullYear();
             <span>fbetances@earlifyhealth.com</span>
           </a>
         </li>
-        <li><button type="button" id="open-contact-modal-footer" class="footer-btn-link">Solicitar demostración</button></li>
+        <li><button type="button" id="open-contact-modal-footer" class="footer-btn-link">{f.cta}</button></li>
       </ul>
     </div>
   </div>
 
   <div class="footer-bottom">
     <div class="container footer-bottom-inner">
-      <p>&copy; {currentYear} Earlify Health Technologies (Earlify Health S.L.). Todos los derechos reservados.</p>
+      <p>&copy; {currentYear} {f.copyrightSuffix}</p>
       <p class="footer-legal">
-        Contacto corporativo y protección de datos: <a href="mailto:fbetances@earlifyhealth.com">fbetances@earlifyhealth.com</a>
+        {f.legalPrefix} <a href="mailto:fbetances@earlifyhealth.com">fbetances@earlifyhealth.com</a>
       </p>
     </div>
   </div>

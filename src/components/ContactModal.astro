@@ -1,57 +1,77 @@
 ---
 import { X, Mail, Copy, Check, ArrowUpRight } from 'lucide-astro';
+import commonData from '../i18n/common.json';
+import type { Locale } from '../i18n/config';
+
+interface Props {
+  locale?: Locale;
+}
+
+const { locale = 'es' } = Astro.props;
+const c = commonData[locale].contactModal;
 ---
 
 <div id="contact-modal" class="modal-overlay print-hide" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
   <div class="modal-card">
-    <button id="close-modal" type="button" class="close-btn" aria-label="Cerrar ventana de contacto">
+    <button id="close-modal" type="button" class="close-btn" aria-label={c.closeAria}>
       <X size={18} stroke-width={1.75} aria-hidden="true" />
     </button>
 
     <div class="modal-header">
-      <span class="overline" style="margin-bottom: 0.45rem;">Earlify Health Technologies</span>
-      <h3 id="contact-modal-title">Solicitar demostración</h3>
-      <p>Conecte con nuestro equipo para demostraciones clínicas, validación de VIA+ o implantación en centros y redes educativas.</p>
+      <span class="overline" style="margin-bottom: 0.45rem;">{c.overline}</span>
+      <h3 id="contact-modal-title">{c.title}</h3>
+      <p>{c.intro}</p>
     </div>
 
     <div class="direct-row">
-      <a href="mailto:fbetances@earlifyhealth.com?subject=Demostraci%C3%B3n%20Earlify%20Health%20Technologies" class="direct-pill">
+      <a href={`mailto:fbetances@earlifyhealth.com?subject=${encodeURIComponent(c.title + ' Earlify Health Technologies')}`} class="direct-pill">
         <span class="direct-pill-icon" aria-hidden="true">
           <Mail size={20} stroke-width={1.75} />
         </span>
         <span class="direct-pill-copy">
-          <span class="direct-pill-label">Contacto institucional</span>
+          <span class="direct-pill-label">{c.emailLabel}</span>
           <strong>fbetances@earlifyhealth.com</strong>
         </span>
       </a>
-      <button type="button" id="copy-email-btn" class="copy-btn" aria-label="Copiar correo corporativo">
+      <button
+        type="button"
+        id="copy-email-btn"
+        class="copy-btn"
+        aria-label={c.copyAria}
+        data-copy-label={c.copy}
+        data-copied-label={c.copied}
+      >
         <Copy size={18} stroke-width={1.75} class="copy-icon-default" aria-hidden="true" />
         <Check size={18} stroke-width={1.75} class="copy-icon-done" aria-hidden="true" />
-        <span id="copy-email-label">Copiar</span>
+        <span id="copy-email-label">{c.copy}</span>
       </button>
     </div>
 
-    <form class="contact-form" id="contact-direct-form">
+    <form
+      class="contact-form"
+      id="contact-direct-form"
+      data-subject-prefix={c.mailSubjectPrefix}
+      data-org-prefix={c.mailOrgPrefix}
+      data-topic-prefix={c.mailTopicPrefix}
+    >
       <div class="form-group">
-        <label for="contact-name">Nombre y organización</label>
-        <input type="text" id="contact-name" placeholder="Por ejemplo: dirección médica, servicio clínico o administración" required />
+        <label for="contact-name">{c.nameLabel}</label>
+        <input type="text" id="contact-name" placeholder={c.namePlaceholder} required />
       </div>
       <div class="form-group">
-        <label for="contact-topic">Área de interés</label>
+        <label for="contact-topic">{c.topicLabel}</label>
         <select id="contact-topic">
-          <option value="VIA+: programa de validación clínica">VIA+: programa de validación clínica</option>
-          <option value="Valeria+: hospitales y atención temprana">Valeria+: hospitales y atención temprana</option>
-          <option value="Descubre con Lúa: escuelas infantiles y colegios">Descubre con Lúa: escuelas infantiles y colegios</option>
-          <option value="Lúa y Construye con Lúa: hardware educativo">Lúa y Construye con Lúa: hardware educativo</option>
-          <option value="Ecosistema Earlify Health Technologies">Ecosistema completo Earlify Health</option>
+          {c.topics.map((topic) => (
+            <option value={topic.value}>{topic.label}</option>
+          ))}
         </select>
       </div>
       <div class="form-group">
-        <label for="contact-msg">Contexto</label>
-        <textarea id="contact-msg" rows="3" placeholder="Cuéntenos brevemente su entorno clínico o educativo para preparar una demostración adaptada." required></textarea>
+        <label for="contact-msg">{c.msgLabel}</label>
+        <textarea id="contact-msg" rows="3" placeholder={c.msgPlaceholder} required></textarea>
       </div>
       <button type="submit" class="btn btn-primary" style="width: 100%;">
-        <span>Continuar por correo</span>
+        <span>{c.submit}</span>
         <ArrowUpRight size={18} stroke-width={1.75} aria-hidden="true" />
       </button>
     </form>
@@ -63,7 +83,7 @@ import { X, Mail, Copy, Check, ArrowUpRight } from 'lucide-astro';
     const modal = document.getElementById('contact-modal');
     const openBtns = document.querySelectorAll('#open-contact-modal, #open-contact-modal-footer, [data-open-contact]');
     const closeBtn = document.getElementById('close-modal');
-    const copyBtn = document.getElementById('copy-email-btn');
+    const copyBtn = document.getElementById('copy-email-btn') as HTMLButtonElement | null;
     const copyLabel = document.getElementById('copy-email-label');
     const form = document.getElementById('contact-direct-form') as HTMLFormElement | null;
 
@@ -85,17 +105,19 @@ import { X, Mail, Copy, Check, ArrowUpRight } from 'lucide-astro';
     if (closeBtn) closeBtn.addEventListener('click', closeModal);
 
     if (copyBtn && copyLabel) {
+      const defaultText = copyBtn.dataset.copyLabel || 'Copy';
+      const copiedText = copyBtn.dataset.copiedLabel || 'Copied';
       copyBtn.addEventListener('click', async () => {
         try {
           await navigator.clipboard.writeText('fbetances@earlifyhealth.com');
           copyBtn.classList.add('copied');
-          copyLabel.textContent = 'Copiado';
+          copyLabel.textContent = copiedText;
           setTimeout(() => {
             copyBtn.classList.remove('copied');
-            copyLabel.textContent = 'Copiar';
+            copyLabel.textContent = defaultText;
           }, 2000);
         } catch {
-          // Sin acción si el portapapeles no está disponible
+          // Clipboard unavailable
         }
       });
     }
@@ -104,10 +126,13 @@ import { X, Mail, Copy, Check, ArrowUpRight } from 'lucide-astro';
       form.addEventListener('submit', (e) => {
         e.preventDefault();
         const name = (document.getElementById('contact-name') as HTMLInputElement)?.value.trim() || '';
-        const topic = (document.getElementById('contact-topic') as HTMLSelectElement)?.value || 'Demostración Earlify Health';
+        const topic = (document.getElementById('contact-topic') as HTMLSelectElement)?.value || 'Earlify Health';
         const msg = (document.getElementById('contact-msg') as HTMLTextAreaElement)?.value.trim() || '';
-        const subject = encodeURIComponent(`Earlify Health Technologies: ${topic}`);
-        const body = encodeURIComponent(`Organización y contacto: ${name}\nÁrea de interés: ${topic}\n\n${msg}`);
+        const subjectPrefix = form.dataset.subjectPrefix || 'Earlify Health Technologies:';
+        const orgPrefix = form.dataset.orgPrefix || 'Organization:';
+        const topicPrefix = form.dataset.topicPrefix || 'Topic:';
+        const subject = encodeURIComponent(`${subjectPrefix} ${topic}`);
+        const body = encodeURIComponent(`${orgPrefix} ${name}\n${topicPrefix} ${topic}\n\n${msg}`);
         window.location.href = `mailto:fbetances@earlifyhealth.com?subject=${subject}&body=${body}`;
         closeModal();
       });

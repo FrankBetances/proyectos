@@ -10,8 +10,18 @@ import '@fontsource/plus-jakarta-sans/700.css';
 import '@fontsource/jetbrains-mono/400.css';
 import '@fontsource/jetbrains-mono/500.css';
 import '../styles/global.css';
+import commonData from '../i18n/common.json';
+import {
+  LOCALE_META,
+  getAlternateUrls,
+  normalizeBaseUrl,
+  type Locale,
+  type RouteKey
+} from '../i18n/config';
 
 interface Props {
+  locale?: Locale;
+  routeKey?: RouteKey;
   title?: string;
   description?: string;
   image?: string;
@@ -21,20 +31,22 @@ interface Props {
 }
 
 const {
-  title = "Earlify Health Technologies, precisión clínica en audición y lenguaje infantil",
-  description = "Earlify Health Technologies desarrolla tecnología clínica y educativa sin servidores para la audición, el habla y el neurodesarrollo infantil: VIA+, Valeria+, Descubre con Lúa, Lúa y Construye con Lúa.",
+  locale = 'es',
+  routeKey,
+  title = commonData[locale].layoutDefaults.title,
+  description = commonData[locale].layoutDefaults.description,
   image = "https://earlifyhealth.com/assets/earlify-logo.png",
   type = "website",
-  keywords = "Earlify Health Technologies, VIA+, Valeria+, Descubre con Lúa, Lúa, Construye con Lúa, salud digital pediátrica, audiología infantil, rehabilitación del lenguaje",
+  keywords = commonData[locale].layoutDefaults.keywords,
   jsonLd
 } = Astro.props;
 
-const baseUrl = import.meta.env.BASE_URL.endsWith('/')
-  ? import.meta.env.BASE_URL.slice(0, -1)
-  : import.meta.env.BASE_URL;
+const baseUrl = normalizeBaseUrl(import.meta.env.BASE_URL);
+const meta = LOCALE_META[locale];
 
 const siteUrl = "https://earlifyhealth.com";
-const canonicalURL = new URL(Astro.url.pathname, siteUrl).href;
+const alternates = routeKey ? getAlternateUrls(routeKey, siteUrl) : null;
+const canonicalURL = alternates ? alternates[locale] : new URL(Astro.url.pathname, siteUrl).href;
 const cleanPath = image.startsWith('/') ? image : `/${image}`;
 const ogImage = image.startsWith('http') ? image : `${siteUrl}${cleanPath}`;
 
@@ -62,7 +74,7 @@ const defaultJsonLd = {
       "url": siteUrl,
       "name": "Earlify Health Technologies",
       "description": description,
-      "inLanguage": "es-ES",
+      "inLanguage": meta.htmlLang === 'es' ? 'es-ES' : meta.htmlLang === 'en' ? 'en-US' : 'de-DE',
       "publisher": {
         "@id": `${siteUrl}/#organization`
       }
@@ -74,7 +86,7 @@ const finalJsonLd = jsonLd || defaultJsonLd;
 ---
 
 <!doctype html>
-<html lang="es">
+<html lang={meta.htmlLang}>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
@@ -86,6 +98,14 @@ const finalJsonLd = jsonLd || defaultJsonLd;
     <meta name="author" content="Earlify Health Technologies" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     <link rel="canonical" href={canonicalURL} />
+    {alternates && (
+      <>
+        <link rel="alternate" hreflang="es" href={alternates.es} />
+        <link rel="alternate" hreflang="en" href={alternates.en} />
+        <link rel="alternate" hreflang="de" href={alternates.de} />
+        <link rel="alternate" hreflang="x-default" href={alternates.xDefault} />
+      </>
+    )}
 
     <link rel="icon" type="image/png" sizes="32x32" href={`${baseUrl}/favicon-32x32.png`} />
     <link rel="icon" type="image/png" href={`${baseUrl}/assets/lua-favicon.png`} />
@@ -95,7 +115,7 @@ const finalJsonLd = jsonLd || defaultJsonLd;
 
     <meta property="og:type" content={type} />
     <meta property="og:site_name" content="Earlify Health Technologies" />
-    <meta property="og:locale" content="es_ES" />
+    <meta property="og:locale" content={meta.ogLocale} />
     <meta property="og:url" content={canonicalURL} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />

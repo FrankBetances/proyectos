@@ -1,20 +1,31 @@
 ---
-import { Menu, X } from 'lucide-astro';
+import { Menu, X, Globe, ChevronDown, Check } from 'lucide-astro';
+import commonData from '../i18n/common.json';
+import {
+  LOCALES,
+  LOCALE_META,
+  localizePath,
+  normalizeBaseUrl,
+  type Locale,
+  type RouteKey
+} from '../i18n/config';
 
 interface Props {
   activeTab?: 'earlify' | 'via' | 'valeria' | 'descubre-con-lua' | 'construye-con-lua' | 'lua';
+  locale?: Locale;
+  routeKey?: RouteKey;
 }
 
-const { activeTab } = Astro.props;
+const { activeTab, locale = 'es', routeKey = 'home' } = Astro.props;
 
-const baseUrl = import.meta.env.BASE_URL.endsWith('/')
-  ? import.meta.env.BASE_URL.slice(0, -1)
-  : import.meta.env.BASE_URL;
+const baseUrl = normalizeBaseUrl(import.meta.env.BASE_URL);
+const t = commonData[locale].header;
+const currentMeta = LOCALE_META[locale];
 ---
 
 <header class="site-header print-hide">
   <div class="container header-inner">
-    <a href={`${baseUrl}/`} class="brand" aria-label="Earlify Health Technologies">
+    <a href={localizePath('home', locale, baseUrl)} class="brand" aria-label="Earlify Health Technologies">
       <img src={`${baseUrl}/assets/earlify-logo.png`} alt="Earlify Health Technologies" class="brand-mark" decoding="async" />
       <span class="brand-wordmark">
         <strong>Earlify Health</strong>
@@ -22,23 +33,61 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
       </span>
     </a>
 
-    <nav class="main-nav" id="main-navigation" aria-label="Navegación principal">
-      <a href={`${baseUrl}/`} class={activeTab === 'earlify' ? 'active' : ''}>Plataforma</a>
-      <a href={`${baseUrl}/via`} class={activeTab === 'via' ? 'active' : ''}>VIA+</a>
-      <a href={`${baseUrl}/valeria`} class={activeTab === 'valeria' ? 'active' : ''}>Valeria+</a>
-      <a href={`${baseUrl}/descubre-con-lua`} class={activeTab === 'descubre-con-lua' ? 'active' : ''}>Descubre con Lúa</a>
-      <a href={`${baseUrl}/lua`} class={activeTab === 'lua' ? 'active' : ''}>Lúa</a>
-      <a href={`${baseUrl}/construye-con-lua`} class={activeTab === 'construye-con-lua' ? 'active' : ''}>Construye con Lúa</a>
+    <nav class="main-nav" id="main-navigation" aria-label={t.navAria}>
+      <a href={localizePath('home', locale, baseUrl)} class={activeTab === 'earlify' ? 'active' : ''}>{t.platform}</a>
+      <a href={localizePath('via', locale, baseUrl)} class={activeTab === 'via' ? 'active' : ''}>{t.via}</a>
+      <a href={localizePath('valeria', locale, baseUrl)} class={activeTab === 'valeria' ? 'active' : ''}>{t.valeria}</a>
+      <a href={localizePath('descubre-con-lua', locale, baseUrl)} class={activeTab === 'descubre-con-lua' ? 'active' : ''}>{t.descubre}</a>
+      <a href={localizePath('lua', locale, baseUrl)} class={activeTab === 'lua' ? 'active' : ''}>{t.lua}</a>
+      <a href={localizePath('construye-con-lua', locale, baseUrl)} class={activeTab === 'construye-con-lua' ? 'active' : ''}>{t.construye}</a>
+
+      <button type="button" data-open-contact class="mobile-nav-cta">{t.cta}</button>
     </nav>
 
     <div class="header-actions">
-      <button type="button" data-open-contact class="header-cta">Solicitar demostración</button>
+      <button type="button" data-open-contact class="header-cta">{t.cta}</button>
+
+      <div class="lang-switcher" data-lang-switcher>
+        <button
+          type="button"
+          id="lang-menu-toggle"
+          class="lang-trigger"
+          aria-haspopup="menu"
+          aria-expanded="false"
+          aria-controls="lang-menu"
+          aria-label={t.langSwitcherAria}
+        >
+          <Globe size={15} stroke-width={1.85} aria-hidden="true" />
+          <span class="lang-trigger-code">{currentMeta.code}</span>
+          <ChevronDown size={14} stroke-width={2} class="lang-chevron" aria-hidden="true" />
+        </button>
+
+        <div id="lang-menu" class="lang-menu" role="menu" aria-labelledby="lang-menu-toggle" hidden>
+          {LOCALES.map((targetLocale) => {
+            const meta = LOCALE_META[targetLocale];
+            const isCurrent = targetLocale === locale;
+            return (
+              <a
+                href={localizePath(routeKey, targetLocale, baseUrl)}
+                hreflang={meta.htmlLang}
+                role="menuitemradio"
+                aria-checked={isCurrent ? 'true' : 'false'}
+                class={`lang-option ${isCurrent ? 'is-current' : ''}`}
+              >
+                <span class="lang-option-code">{meta.code}</span>
+                <span class="lang-option-label">{meta.label}</span>
+                {isCurrent && <Check size={14} stroke-width={2.2} class="lang-option-check" aria-hidden="true" />}
+              </a>
+            );
+          })}
+        </div>
+      </div>
 
       <button
         id="mobile-menu-toggle"
         type="button"
         class="mobile-toggle"
-        aria-label="Abrir menú de navegación"
+        aria-label={t.mobileMenuOpenAria}
         aria-expanded="false"
         aria-controls="main-navigation"
       >
@@ -53,18 +102,56 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
   document.addEventListener('DOMContentLoaded', () => {
     const toggle = document.getElementById('mobile-menu-toggle');
     const nav = document.getElementById('main-navigation');
+    const langToggle = document.getElementById('lang-menu-toggle');
+    const langMenu = document.getElementById('lang-menu');
+
+    const closeLangMenu = () => {
+      if (langMenu && langToggle) {
+        langMenu.hidden = true;
+        langToggle.setAttribute('aria-expanded', 'false');
+      }
+    };
+
+    const closeMobileNav = () => {
+      if (nav && toggle) {
+        nav.classList.remove('mobile-open');
+        toggle.setAttribute('aria-expanded', 'false');
+      }
+    };
+
+    if (langToggle && langMenu) {
+      langToggle.addEventListener('click', (event) => {
+        event.stopPropagation();
+        const willOpen = langMenu.hidden;
+        if (willOpen) closeMobileNav();
+        langMenu.hidden = !willOpen;
+        langToggle.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+      });
+
+      document.addEventListener('click', (event) => {
+        const target = event.target as Node | null;
+        if (target && !langMenu.contains(target) && !langToggle.contains(target)) {
+          closeLangMenu();
+        }
+      });
+
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && !langMenu.hidden) {
+          closeLangMenu();
+          langToggle.focus();
+        }
+      });
+    }
 
     if (toggle && nav) {
       toggle.addEventListener('click', () => {
+        closeLangMenu();
         const isOpen = nav.classList.toggle('mobile-open');
         toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
       });
 
-      nav.querySelectorAll('a').forEach((link) => {
-        link.addEventListener('click', () => {
-          nav.classList.remove('mobile-open');
-          toggle.setAttribute('aria-expanded', 'false');
-        });
+      nav.querySelectorAll('a, button').forEach((item) => {
+        item.addEventListener('click', () => closeMobileNav());
       });
     }
   });
@@ -91,7 +178,7 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
     align-items: center;
     justify-content: space-between;
     width: 100%;
-    gap: 1rem;
+    gap: 0.85rem;
   }
 
   .brand {
@@ -135,17 +222,18 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
   .main-nav {
     display: flex;
     align-items: center;
-    gap: 0.2rem;
+    gap: 0.15rem;
   }
 
   .main-nav a {
     text-decoration: none;
-    font-size: 0.86rem;
+    font-size: 0.84rem;
     font-weight: 500;
     color: var(--ink-secondary);
-    padding: 0.4rem 0.75rem;
+    padding: 0.4rem 0.68rem;
     border-radius: var(--radius-full);
     transition: color 0.16s ease, background-color 0.16s ease;
+    white-space: nowrap;
   }
 
   .main-nav a:hover {
@@ -160,22 +248,28 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
     box-shadow: var(--shadow-subtle);
   }
 
+  .mobile-nav-cta {
+    display: none;
+  }
+
   .header-actions {
     display: flex;
     align-items: center;
     gap: 0.5rem;
+    flex-shrink: 0;
   }
 
   .header-cta {
-    padding: 0.52rem 1.15rem;
+    padding: 0.52rem 1.05rem;
     border-radius: var(--radius-full);
     background: var(--ink);
     color: #FFFFFF;
     border: 1px solid var(--ink);
     font-family: var(--font-sans);
-    font-size: 0.82rem;
+    font-size: 0.81rem;
     font-weight: 600;
     cursor: pointer;
+    white-space: nowrap;
     transition: background-color 0.16s ease, border-color 0.16s ease, transform 0.16s ease;
   }
 
@@ -185,6 +279,131 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
     transform: translateY(-1px);
   }
 
+  /* Language Switcher Button & Dropdown */
+  .lang-switcher {
+    position: relative;
+  }
+
+  .lang-trigger {
+    appearance: none;
+    height: 38px;
+    padding: 0 0.72rem;
+    border-radius: var(--radius-full);
+    background: var(--bg-white);
+    border: 1px solid var(--border-strong);
+    color: var(--ink);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.38rem;
+    cursor: pointer;
+    box-shadow: var(--shadow-subtle);
+    transition: border-color 0.16s ease, background-color 0.16s ease, color 0.16s ease;
+  }
+
+  .lang-trigger:hover {
+    border-color: var(--accent);
+    color: var(--accent-dark);
+  }
+
+  .lang-trigger:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  .lang-trigger-code {
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+  }
+
+  .lang-chevron {
+    color: var(--ink-muted);
+    transition: transform 0.18s ease;
+  }
+
+  .lang-trigger[aria-expanded="true"] {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+    color: var(--accent-dark);
+  }
+
+  .lang-trigger[aria-expanded="true"] .lang-chevron {
+    transform: rotate(180deg);
+    color: var(--accent-dark);
+  }
+
+  .lang-menu {
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 0;
+    min-width: 176px;
+    background: var(--bg-white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 6px;
+    box-shadow: var(--shadow-elevated);
+    z-index: 150;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .lang-menu[hidden] {
+    display: none;
+  }
+
+  .lang-option {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    padding: 0.56rem 0.75rem;
+    border-radius: var(--radius-sm);
+    text-decoration: none;
+    color: var(--ink-secondary);
+    font-size: 0.86rem;
+    font-weight: 500;
+    transition: background-color 0.14s ease, color 0.14s ease;
+  }
+
+  .lang-option:hover {
+    background: var(--bg-alabaster);
+    color: var(--ink);
+  }
+
+  .lang-option.is-current {
+    background: var(--accent-soft);
+    color: var(--accent-dark);
+    font-weight: 600;
+  }
+
+  .lang-option-code {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    padding: 0.14rem 0.42rem;
+    border-radius: 6px;
+    background: var(--bg-alabaster);
+    border: 1px solid var(--border);
+    color: var(--ink-muted);
+  }
+
+  .lang-option.is-current .lang-option-code {
+    background: var(--bg-white);
+    border-color: var(--accent-border);
+    color: var(--accent-dark);
+  }
+
+  .lang-option-label {
+    flex: 1;
+  }
+
+  .lang-option-check {
+    color: var(--accent);
+    flex-shrink: 0;
+  }
+
   .mobile-toggle {
     display: none;
     background: var(--bg-white);
@@ -192,8 +411,8 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
     border-radius: 9px;
     color: var(--ink);
     cursor: pointer;
-    width: 40px;
-    height: 40px;
+    width: 38px;
+    height: 38px;
     align-items: center;
     justify-content: center;
     flex-shrink: 0;
@@ -203,7 +422,7 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
     display: none;
   }
 
-  @media (max-width: 1024px) {
+  @media (max-width: 1120px) {
     .mobile-toggle {
       display: inline-flex;
     }
@@ -244,10 +463,25 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
     }
   }
 
-  @media (max-width: 480px) {
+  @media (max-width: 640px) {
     .header-cta {
-      padding: 0.46rem 0.85rem;
-      font-size: 0.76rem;
+      display: none;
+    }
+
+    .mobile-nav-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 0.6rem;
+      padding: 0.8rem 1.25rem;
+      border-radius: var(--radius-full);
+      background: var(--ink);
+      color: #FFFFFF;
+      border: 1px solid var(--ink);
+      font-family: var(--font-sans);
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
     }
   }
 </style>

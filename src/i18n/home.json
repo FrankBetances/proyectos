@@ -1,0 +1,506 @@
+{
+  "es": {
+    "seo": {
+      "title": "Earlify Health Technologies, precisión clínica en audición y lenguaje infantil",
+      "description": "Cinco tecnologías coordinadas para conectar la consulta clínica, la escuela infantil y el hogar sin servidores: VIA+, Valeria+, Descubre con Lúa, Lúa y Construye con Lúa.",
+      "keywords": "Earlify Health Technologies, VIA+, Valeria+, Descubre con Lúa, Lúa, Construye con Lúa, salud digital pediátrica, audiología infantil, rehabilitación del lenguaje, MDR, RGPD"
+    },
+    "hero": {
+      "pill": "Earlify Health Technologies, un mismo criterio y mejor continuidad",
+      "h1Main": "Precisión clínica y educativa",
+      "h1Muted": "para el lenguaje infantil.",
+      "sub": "Cinco tecnologías coordinadas que unen la consulta, la escuela infantil y el hogar. Operan en local, sin servidores externos, sin exposición de datos del menor y con la persona adulta siempre al mando.",
+      "ctaPrimary": "Solicitar demostración",
+      "ctaSecondary": "Explorar los cinco productos",
+      "stageAria": "Vista conjunta de Valeria+, VIA+ y Descubre con Lúa",
+      "valeriaAlt": "Interfaz móvil de Valeria+",
+      "valeriaLabelStrong": "Valeria+",
+      "valeriaLabelRest": ", consulta, casa y aula",
+      "viaAlt": "Interfaz clínica de VIA+ en tableta",
+      "viaLabelStrong": "VIA+",
+      "viaLabelRest": ", valoración clínica pediátrica en tableta",
+      "descubreAlt": "Portal docente de Descubre con Lúa",
+      "descubreLabelStrong": "Descubre con Lúa",
+      "descubreLabelRest": ", escuelas infantiles de 0 a 6 años"
+    },
+    "credentials": {
+      "overline": "Reconocimientos clínicos e institucionales verificados",
+      "headline": "Avalados por el sistema sanitario público y la transferencia biomédica.",
+      "badge": "5 distinciones · 2023—2026",
+      "items": [
+        { "year": "2026", "tag": "Incubación", "title": "Business Factory Health&Care", "issuer": "Igape · XesGalicia · Clúster Saúde de Galicia" },
+        { "year": "2024", "tag": "Sello ISCIII", "title": "Sello de Calidad ITEMAS", "issuer": "Instituto de Salud Carlos III" },
+        { "year": "2023 · 2025", "tag": "2× Premio", "title": "Premio Ennova Health", "issuer": "Diario Médico y Correo Farmacéutico" },
+        { "year": "2023", "tag": "1.er Premio", "title": "Innovación en Salud", "issuer": "Servizo Galego de Saúde (SERGAS)" },
+        { "year": "2026", "tag": "1.er Premio", "title": "Maker Faire Galicia", "issuer": "Jornada de la Industria · Valeria+" }
+      ]
+    },
+    "evidence": {
+      "overline": "01. El reto clínico",
+      "h2Main": "La consulta dura quince minutos.",
+      "h2Italic": "El lenguaje se aprende en casa.",
+      "body1": "En pediatría, otorrinolaringología y logopedia, el diagnóstico y la pauta ocurren en consulta, pero la consolidación del habla sucede durante cientos de horas cotidianas entre la escuela infantil y el hogar.",
+      "body2": "Cuando las recomendaciones salen en papel, la familia duda sobre cómo aplicarlas, el centro educativo trabaja desconectado del servicio clínico y en la siguiente revisión nadie dispone de un registro fiable de continuidad.",
+      "hint": "Pase el cursor o pulse sobre cada indicador para inspeccionar su fuente científica.",
+      "pillLabel": "Referencia científica",
+      "indicators": [
+        {
+          "value": "9,92 %",
+          "label": "Prevalencia del trastorno del lenguaje al inicio de la escolarización, cerca de dos niños por aula.",
+          "citation": "Norbury y cols., J Child Psychol Psychiatry, 2016",
+          "detail": "Estudio poblacional de referencia que demuestra que casi uno de cada diez menores inicia la etapa escolar con dificultades clínicas del lenguaje, con frecuencia infradiagnosticadas."
+        },
+        {
+          "value": "88 %",
+          "label": "De esos niños no alcanza el progreso académico esperado cuando falta continuidad adecuada.",
+          "citation": "Norbury y cols., 2016",
+          "detail": "Sin coordinación sostenida entre la consulta, la escuela infantil y la rutina familiar, la brecha inicial del lenguaje repercute directamente en lectura, comprensión y rendimiento escolar."
+        },
+        {
+          "value": "14 a 27 %",
+          "label": "Varianza del cociente intelectual y el vocabulario a los 10 años explicada por los turnos conversacionales entre adulto y niño de los 18 a los 24 meses.",
+          "citation": "Gilkerson y cols., Pediatrics, 2018",
+          "detail": "La evidencia longitudinal confirma que la calidad y regularidad de la conversación cotidiana con el adulto resulta más determinante que la exposición pasiva a estímulos digitales."
+        }
+      ]
+    },
+    "architecture": {
+      "overline": "03. Arquitectura y privacidad",
+      "h2": "Continuidad entre entornos sin servidores, sin nube y sin caja negra.",
+      "lead": "Cada pieza del ecosistema intercambia información únicamente en local mediante códigos QR cifrados y resúmenes controlados por el adulto. Cumplimiento estricto del RGPD por arquitectura y separación total respecto al marco MDR.",
+      "diagramAria": "Diagrama de continuidad local sin servidores entre consulta, hogar y escuela",
+      "frameKicker": "FLUJO LOCAL DE CONFIANZA CERO",
+      "framePill": "0 servidores externos · Intercambio directo cifrado",
+      "node1Eyebrow": "Consulta clínica",
+      "node1Title": "Especialista y servicio",
+      "node1Desc": "Valoración en tableta con VIA+ y cartera local en Valeria+ únicamente con alias y edad.",
+      "node1Meta": "Sin integración HIS obligatoria",
+      "conn1Forward": "Pase QR local",
+      "conn1Return": "Informe cifrado",
+      "node2Eyebrow": "Hogar",
+      "node2Title": "Familia al mando",
+      "node2Desc": "Datos cifrados en el móvil familiar, sin cuentas infantiles y sin ceder la pantalla al menor.",
+      "node2Meta": "Control exclusivo del adulto",
+      "conn2Forward": "Pauta y lección",
+      "conn2Return": "Código anónimo",
+      "node3Eyebrow": "Escuela y aula",
+      "node3Title": "Docente y apoyo",
+      "node3Desc": "Descubre con Lúa sin cobertura y Modo Aula en Valeria+ con cero datos nominales.",
+      "node3Meta": "Sin permiso de red",
+      "pillars": [
+        { "icon": "server-off", "title": "Privacidad local sin nube", "desc": "Cifrado íntegro en el propio aparato, sin cuentas de menores, sin permisos de red en el aula y sin transferencia externa de biometría vocal." },
+        { "icon": "waveform-audit", "title": "Motor determinista, cero IA", "desc": "En consulta, cada frase del informe PDF de VIA+ responde a una regla explícita y un parámetro acústico medido, auditable por el facultativo." },
+        { "icon": "layers-mdr", "title": "Gobierno regulatorio europeo", "desc": "Frontera técnica estricta entre software sanitario en validación hacia MDR 2017/745 Clase IIa (VIA+) y herramientas educativas." },
+        { "icon": "ear-accessibility", "title": "Accesibilidad auditiva nativa", "desc": "La pantalla siempre la opera un adulto; el pulso musical es exclusivamente visual y Lúa carece de altavoz y micrófono para audífono e implante coclear." }
+      ]
+    },
+    "products": {
+      "overline": "04. Ecosistema de productos",
+      "h2": "Cinco soluciones diseñadas para trabajar juntas",
+      "lead": "Cada producto resuelve una fase concreta del recorrido auditivo y lingüístico del menor, conservando un único lenguaje entre especialistas, educadores y familias.",
+      "via": {
+        "badge": "En validación clínica hacia MDR Clase IIa",
+        "desc": "Valoración pediátrica de audición, voz, habla, deglución y neurodesarrollo en una tableta calibrada de fábrica, con informe PDF determinista listo para firma médica.",
+        "facts": ["13 módulos clínicos", "90 sobre 100 en usabilidad (SGORL)", "Informe por reglas, sin IA"],
+        "cta": "Explorar VIA+",
+        "alt": "Selección de pruebas en VIA+"
+      },
+      "valeria": {
+        "badge": "Disponible en Google Play",
+        "desc": "Continuidad asistencial entre consultas y modo aula. Cartera local, pase QR, diez plantillas de pauta, Academy y diez bloques en seis variedades lingüísticas.",
+        "cta": "Explorar Valeria+",
+        "alt1": "Bienvenida de Valeria+",
+        "alt2": "Práctica guiada en Valeria+"
+      },
+      "descubre": {
+        "badge": "De 0 a 6 años en gallego, castellano e inglés",
+        "desc": "Portal docente y portal familiar con la misma lección semanal sin cobertura. 4.000 palabras de inglés, 100 cuentos, 50 experimentos y 43.439 locuciones integradas.",
+        "cta": "Explorar Descubre con Lúa",
+        "alt1": "Inicio de Descubre con Lúa",
+        "alt2": "Portal docente de Descubre con Lúa"
+      },
+      "lua": {
+        "badge": "Acompañante físico silencioso",
+        "desc": "La gata negra del ecosistema convertida en acompañante físico de mesa: pantalla circular con 28 expresiones, luz suave, háptica opcional y lector NFC sin altavoz ni micrófono.",
+        "cta": "Explorar Lúa",
+        "alt": "Modelo físico de estudio del acompañante Lúa"
+      },
+      "construye": {
+        "badge": "Once sets manipulativos con NFC",
+        "desc": "Escenarios modulares de construcción para montar un pequeño mundo sobre la mesa, provocar un fenómeno físico con las manos o el soplo y nombrarlo con el adulto.",
+        "cta": "Explorar Construye con Lúa",
+        "alt": "Escenario completo de piezas modulares de Construye con Lúa"
+      }
+    },
+    "solutions": {
+      "overline": "05. Despliegue institucional",
+      "h2": "Integración inmediata en entornos reales",
+      "tablistAria": "Seleccionar ámbito institucional",
+      "tabClinical": "Hospitales y atención temprana",
+      "tabEducational": "Administraciones y centros educativos",
+      "clinicalCards": [
+        { "icon": "shield-clinical", "title": "Autonomía frente a informática hospitalaria", "desc": "Opera sin abrir puertos de red ni exigir integración previa con la historia clínica electrónica. Los informes de VIA+ se incorporan como documento PDF firmado." },
+        { "icon": "qr-continuity", "title": "Criterio homogéneo entre revisiones", "desc": "Diez plantillas clínicas y de transición entre atención temprana y escuela aplicables en segundos, con trazabilidad objetiva de la práctica realizada en casa antes de cada revisión." },
+        { "icon": "stethoscope-trial", "title": "Programa de validación multicéntrica", "desc": "Colaboramos con servicios de otorrinolaringología, foniatría y rehabilitación en el diseño y ejecución del protocolo clínico de VIA+ bajo comité de ética." }
+      ],
+      "educationalCards": [
+        { "icon": "server-off", "title": "Cobertura urbana y rural sin internet", "desc": "Las 43.439 locuciones en gallego, castellano e inglés residen en el propio dispositivo, garantizando igualdad de acceso incluso en escuelas rurales sin conectividad." },
+        { "icon": "shield-clinical", "title": "Privacidad verificada en el aula", "desc": "En el entorno escolar no se registra ningún dato nominal de ningún alumno y el paquete Android carece de permisos de red o analítica de terceros." },
+        { "icon": "classroom-sync", "title": "Implantación guiada y escalable", "desc": "Acompañamos la formación del profesorado, la adaptación léxica local y la activación coordinada de redes municipales o provinciales de escuelas infantiles." }
+      ]
+    },
+    "roadmap": {
+      "overline": "06. Hoja de ruta",
+      "h2": "Validación clínica y despliegue progresivo",
+      "steps": [
+        { "year": "2027", "accent": false, "title": "Primeros servicios y centros", "desc": "Implantación de Valeria+ en servicios clínicos y atención temprana, y de Descubre con Lúa en escuelas infantiles urbanas y rurales." },
+        { "year": "2028", "accent": false, "title": "Hardware y protocolo VIA+", "desc": "Disponibilidad de Lúa y Construye con Lúa para aulas y consultas; puesta en marcha del protocolo clínico de VIA+ con hospitales colaboradores." },
+        { "year": "2029 y 2030", "accent": false, "title": "Validación multicéntrica", "desc": "Ejecución del estudio clínico de sensibilidad, especificidad y concordancia de VIA+ junto a los centros colaboradores." },
+        { "year": "2031", "accent": true, "title": "Marcado CE Clase IIa", "desc": "Certificación MDR de VIA+ como software sanitario de apoyo a la decisión clínica e implantación en sistemas hospitalarios." }
+      ]
+    },
+    "cta": {
+      "overline": "Earlify Health Technologies",
+      "h2": "Lleve la continuidad clínica y educativa a su institución",
+      "desc": "Organizamos una demostración técnica de 20 minutos para direcciones médicas, servicios de otorrinolaringología y atención temprana, administraciones públicas y centros educativos.",
+      "primary": "Solicitar demostración",
+      "emailSubject": "Reunión Earlify Health Technologies"
+    }
+  },
+  "en": {
+    "seo": {
+      "title": "Earlify Health Technologies, clinical precision in pediatric hearing and language",
+      "description": "Five coordinated, server-free technologies connecting the clinic, preschool, and home: VIA+, Valeria+, Descubre con Lúa, Lúa, and Construye con Lúa.",
+      "keywords": "Earlify Health Technologies, VIA+, Valeria+, Descubre con Lúa, Lúa, Construye con Lúa, pediatric digital health, pediatric audiology, speech therapy, EU MDR, GDPR"
+    },
+    "hero": {
+      "pill": "Earlify Health Technologies — one shared standard, stronger continuity",
+      "h1Main": "Clinical and educational precision",
+      "h1Muted": "for childhood language.",
+      "sub": "Five coordinated technologies linking the clinic, preschool, and home. Built to run locally with zero external servers, zero child data exposure, and an adult always in control.",
+      "ctaPrimary": "Request a demo",
+      "ctaSecondary": "Explore all five products",
+      "stageAria": "Joint showcase of Valeria+, VIA+, and Descubre con Lúa",
+      "valeriaAlt": "Valeria+ mobile interface",
+      "valeriaLabelStrong": "Valeria+",
+      "valeriaLabelRest": ", clinic, home, and classroom",
+      "viaAlt": "VIA+ clinical interface on tablet",
+      "viaLabelStrong": "VIA+",
+      "viaLabelRest": ", pediatric clinical assessment tablet",
+      "descubreAlt": "Descubre con Lúa educator portal",
+      "descubreLabelStrong": "Descubre con Lúa",
+      "descubreLabelRest": ", early education ages 0 to 6"
+    },
+    "credentials": {
+      "overline": "Verified clinical and institutional recognition",
+      "headline": "Backed by public healthcare systems and biomedical innovation programs.",
+      "badge": "5 honors · 2023—2026",
+      "items": [
+        { "year": "2026", "tag": "Incubation", "title": "Business Factory Health&Care", "issuer": "Igape · XesGalicia · Galician Health Cluster" },
+        { "year": "2024", "tag": "ISCIII Seal", "title": "ITEMAS Quality Seal", "issuer": "Carlos III Health Institute (ISCIII)" },
+        { "year": "2023 · 2025", "tag": "2× Award", "title": "Ennova Health Award", "issuer": "Diario Médico & Correo Farmacéutico" },
+        { "year": "2023", "tag": "1st Prize", "title": "Health Innovation Award", "issuer": "Galician Health Service (SERGAS)" },
+        { "year": "2026", "tag": "1st Prize", "title": "Maker Faire Galicia", "issuer": "Industry Track · Valeria+" }
+      ]
+    },
+    "evidence": {
+      "overline": "01. The clinical challenge",
+      "h2Main": "The clinic visit lasts fifteen minutes.",
+      "h2Italic": "Language is learned at home.",
+      "body1": "In pediatrics, ENT, and speech therapy, evaluation and guidance happen in the clinic—but speech consolidation unfolds across hundreds of everyday hours between preschool and home.",
+      "body2": "When recommendations leave on paper, families are unsure how to apply them, schools operate disconnected from the clinical team, and at the follow-up visit nobody has reliable continuity data.",
+      "hint": "Hover or select each indicator to inspect its peer-reviewed scientific source.",
+      "pillLabel": "Scientific reference",
+      "indicators": [
+        {
+          "value": "9.92%",
+          "label": "Prevalence of language disorder at school entry—nearly two children in every classroom.",
+          "citation": "Norbury et al., J Child Psychol Psychiatry, 2016",
+          "detail": "Landmark population study showing that nearly one in ten children starts formal schooling with clinically significant language difficulties, often under-identified."
+        },
+        {
+          "value": "88%",
+          "label": "Of those children fail to reach expected academic progress when structured continuity is missing.",
+          "citation": "Norbury et al., 2016",
+          "detail": "Without sustained alignment across clinic, preschool, and home routines, early language gaps directly affect reading, comprehension, and academic outcomes."
+        },
+        {
+          "value": "14 to 27%",
+          "label": "Variance in IQ and vocabulary at age 10 explained by adult-child conversational turns between 18 and 24 months.",
+          "citation": "Gilkerson et al., Pediatrics, 2018",
+          "detail": "Longitudinal evidence proves that regular, responsive adult-child conversation outweighs passive exposure to digital screens."
+        }
+      ]
+    },
+    "architecture": {
+      "overline": "03. Architecture & privacy",
+      "h2": "Cross-setting continuity without servers, cloud, or black boxes.",
+      "lead": "Every component exchanges data strictly locally through encrypted QR passes and adult-controlled summaries. Full GDPR compliance by architecture and strict separation from the MDR medical perimeter.",
+      "diagramAria": "Server-free local continuity diagram linking clinic, home, and school",
+      "frameKicker": "ZERO-TRUST LOCAL WORKFLOW",
+      "framePill": "0 external servers · Direct encrypted exchange",
+      "node1Eyebrow": "Clinical setting",
+      "node1Title": "Specialist & service",
+      "node1Desc": "Tablet assessment with VIA+ and local Valeria+ wallet storing only an alias and age.",
+      "node1Meta": "No mandatory EHR integration",
+      "conn1Forward": "Local QR pass",
+      "conn1Return": "Encrypted report",
+      "node2Eyebrow": "Home",
+      "node2Title": "Family in control",
+      "node2Desc": "Encrypted storage on the family phone, zero child accounts, and screens never handed to the child.",
+      "node2Meta": "Exclusive adult control",
+      "conn2Forward": "Plan & lesson",
+      "conn2Return": "Anonymous code",
+      "node3Eyebrow": "School & classroom",
+      "node3Title": "Educator & support",
+      "node3Desc": "Offline Descubre con Lúa and Valeria+ Classroom Mode with zero nominal pupil records.",
+      "node3Meta": "No network permission",
+      "pillars": [
+        { "icon": "server-off", "title": "Local-only privacy, zero cloud", "desc": "End-to-end encryption on the device itself, zero child accounts, zero network permissions in classrooms, and zero external transfer of voice biometrics." },
+        { "icon": "waveform-audit", "title": "Deterministic engine, zero AI", "desc": "In clinic, every sentence in the VIA+ PDF draft stems from an explicit rule and a measured acoustic parameter, fully auditable by the physician." },
+        { "icon": "layers-mdr", "title": "European regulatory boundary", "desc": "Strict technical separation between medical software in validation toward EU MDR 2017/745 Class IIa (VIA+) and educational tools." },
+        { "icon": "ear-accessibility", "title": "Native hearing accessibility", "desc": "The screen is always operated by an adult; musical beat cues are strictly visual, and Lúa omits speaker and microphone to protect hearing-aid and cochlear-implant users." }
+      ]
+    },
+    "products": {
+      "overline": "04. Product ecosystem",
+      "h2": "Five solutions engineered to work together",
+      "lead": "Each product addresses a specific stage of a child's auditory and linguistic pathway while preserving a single shared framework across clinicians, educators, and families.",
+      "via": {
+        "badge": "In clinical validation toward MDR Class IIa",
+        "desc": "Pediatric assessment of hearing, voice, speech, swallowing, and neurodevelopment on a factory-calibrated tablet, generating a deterministic rule-based PDF draft for physician sign-off.",
+        "facts": ["13 clinical modules", "90/100 usability score (SGORL)", "Rule-based report, zero AI"],
+        "cta": "Explore VIA+",
+        "alt": "Test selection interface in VIA+"
+      },
+      "valeria": {
+        "badge": "Available on Google Play",
+        "desc": "Care continuity between clinic visits and classroom support. Local wallet, QR pass, ten care-plan templates, Academy capsules, and ten practice blocks in six language varieties.",
+        "cta": "Explore Valeria+",
+        "alt1": "Valeria+ welcome screen",
+        "alt2": "Guided tabletop practice in Valeria+"
+      },
+      "descubre": {
+        "badge": "Ages 0 to 6 in Galician, Spanish & English",
+        "desc": "Educator and family portals sharing the same weekly lesson without internet coverage. 4,000 English words, 100 stories, 50 science experiments, and 43,439 embedded audio prompts.",
+        "cta": "Explore Descubre con Lúa",
+        "alt1": "Descubre con Lúa home screen",
+        "alt2": "Descubre con Lúa Educator Portal"
+      },
+      "lua": {
+        "badge": "Silent physical companion",
+        "desc": "Earlify's black cat mascot brought to the tabletop: circular display with 28 expressions, soft tri-state lighting, optional haptics, and an NFC reader—with no microphone or speaker.",
+        "cta": "Explore Lúa",
+        "alt": "Studio model of the Lúa tabletop companion"
+      },
+      "construye": {
+        "badge": "Eleven NFC manipulative sets",
+        "desc": "Modular building worlds that invite children to build on the table, trigger a physical phenomenon by hand or breath, and put it into words alongside an adult.",
+        "cta": "Explore Construye con Lúa",
+        "alt": "Complete modular building sets from Construye con Lúa"
+      }
+    },
+    "solutions": {
+      "overline": "05. Institutional deployment",
+      "h2": "Immediate adoption in real-world settings",
+      "tablistAria": "Select institutional setting",
+      "tabClinical": "Hospitals & early intervention",
+      "tabEducational": "Public authorities & schools",
+      "clinicalCards": [
+        { "icon": "shield-clinical", "title": "Independence from hospital IT queues", "desc": "Operates without opening network ports or requiring prior EHR integration. Signed VIA+ PDF reports attach like any standard clinical document." },
+        { "icon": "qr-continuity", "title": "Consistent standards across follow-ups", "desc": "Ten clinical and early-intervention-to-school transition templates applied in seconds, with objective visibility into home practice before each review." },
+        { "icon": "stethoscope-trial", "title": "Multicenter validation program", "desc": "We partner with ENT, phoniatrics, and rehabilitation departments to co-design and execute ethics-approved clinical validation protocols for VIA+." }
+      ],
+      "educationalCards": [
+        { "icon": "server-off", "title": "Urban and rural equity without internet", "desc": "All 43,439 voice prompts in Galician, Spanish, and English reside locally on the device, guaranteeing identical quality even in rural schools with no signal." },
+        { "icon": "shield-clinical", "title": "Verified privacy in every classroom", "desc": "No nominal pupil data is ever stored at school, and the Android package declares zero network permissions and zero third-party analytics." },
+        { "icon": "classroom-sync", "title": "Guided, scalable rollout", "desc": "We support educator onboarding, regional vocabulary adaptation, and coordinated deployment across municipal or provincial preschool networks." }
+      ]
+    },
+    "roadmap": {
+      "overline": "06. Regulatory & product roadmap",
+      "h2": "Clinical validation and staged rollout",
+      "steps": [
+        { "year": "2027", "accent": false, "title": "First clinics and schools", "desc": "Deployment of Valeria+ in clinical and early intervention services, and Descubre con Lúa across urban and rural preschools." },
+        { "year": "2028", "accent": false, "title": "Hardware & VIA+ protocol", "desc": "Institutional release of Lúa and Construye con Lúa for classrooms and clinics; launch of the VIA+ clinical protocol with partner hospitals." },
+        { "year": "2029 & 2030", "accent": false, "title": "Multicenter clinical trial", "desc": "Execution of the sensitivity, specificity, and inter-rater agreement clinical study for VIA+ with collaborating centers." },
+        { "year": "2031", "accent": true, "title": "CE Marking Class IIa", "desc": "EU MDR certification of VIA+ as Class IIa clinical decision-support medical software and full hospital-system deployment." }
+      ]
+    },
+    "cta": {
+      "overline": "Earlify Health Technologies",
+      "h2": "Bring clinical and educational continuity to your institution",
+      "desc": "Book a focused 20-minute technical walkthrough for medical directorates, ENT and early intervention services, public education authorities, and schools.",
+      "primary": "Request a demo",
+      "emailSubject": "Meeting Earlify Health Technologies"
+    }
+  },
+  "de": {
+    "seo": {
+      "title": "Earlify Health Technologies, klinische Präzision für Hören und Sprache im Kindesalter",
+      "description": "Fünf abgestimmte, serverlose Technologien verbinden Klinik, Kita und Elternhaus: VIA+, Valeria+, Descubre con Lúa, Lúa und Construye con Lúa.",
+      "keywords": "Earlify Health Technologies, VIA+, Valeria+, Descubre con Lúa, Lúa, Construye con Lúa, pädiatrische digitale Gesundheit, Kinder-Audiologie, Sprachtherapie, MDR, DSGVO"
+    },
+    "hero": {
+      "pill": "Earlify Health Technologies — ein Maßstab, verlässliche Kontinuität",
+      "h1Main": "Klinische und pädagogische Präzision",
+      "h1Muted": "für kindliche Sprache.",
+      "sub": "Fünf abgestimmte Technologien verbinden Sprechstunde, Kindergarten und Zuhause. Lokal ausgeführt ohne externe Server, ohne Offenlegung von Kinderdaten und stets unter Leitung einer erwachsenen Person.",
+      "ctaPrimary": "Demo anfragen",
+      "ctaSecondary": "Alle fünf Produkte entdecken",
+      "stageAria": "Gemeinsame Ansicht von Valeria+, VIA+ und Descubre con Lúa",
+      "valeriaAlt": "Mobile Oberfläche von Valeria+",
+      "valeriaLabelStrong": "Valeria+",
+      "valeriaLabelRest": ", Sprechstunde, Zuhause und Klasse",
+      "viaAlt": "Klinische Oberfläche von VIA+ auf dem Tablet",
+      "viaLabelStrong": "VIA+",
+      "viaLabelRest": ", pädiatrische Befundung auf dem Tablet",
+      "descubreAlt": "Fachkräfte-Portal von Descubre con Lúa",
+      "descubreLabelStrong": "Descubre con Lúa",
+      "descubreLabelRest": ", Frühpädagogik von 0 bis 6 Jahren"
+    },
+    "credentials": {
+      "overline": "Verifizierte klinische und institutionelle Auszeichnungen",
+      "headline": "Anerkannt durch das öffentliche Gesundheitswesen und biomedizinische Transferprogramme.",
+      "badge": "5 Auszeichnungen · 2023—2026",
+      "items": [
+        { "year": "2026", "tag": "Inkubation", "title": "Business Factory Health&Care", "issuer": "Igape · XesGalicia · Clúster Saúde de Galicia" },
+        { "year": "2024", "tag": "ISCIII-Siegel", "title": "Qualitätssiegel ITEMAS", "issuer": "Gesundheitsinstitut Carlos III (ISCIII)" },
+        { "year": "2023 · 2025", "tag": "2× Preis", "title": "Ennova Health Award", "issuer": "Diario Médico & Correo Farmacéutico" },
+        { "year": "2023", "tag": "1. Preis", "title": "Gesundheitsinnovation", "issuer": "Servizo Galego de Saúde (SERGAS)" },
+        { "year": "2026", "tag": "1. Preis", "title": "Maker Faire Galicia", "issuer": "Industrieforum · Valeria+" }
+      ]
+    },
+    "evidence": {
+      "overline": "01. Die klinische Herausforderung",
+      "h2Main": "Der Termin dauert fünfzehn Minuten.",
+      "h2Italic": "Sprache entsteht zu Hause.",
+      "body1": "In Pädiatrie, HNO-Heilkunde und Logopädie erfolgen Diagnose und Empfehlung in der Praxis — die Festigung von Sprache geschieht jedoch über Hunderte Alltagsstunden zwischen Kita und Familie.",
+      "body2": "Verlassen Empfehlungen die Klinik auf Papier, sind Eltern unsicher bei der Umsetzung, Kitas arbeiten abgekoppelt vom Fachteam und beim Kontrolltermin fehlen verlässliche Verlaufsdaten.",
+      "hint": "Fahren Sie über einen Indikator oder klicken Sie ihn an, um die wissenschaftliche Quelle zu prüfen.",
+      "pillLabel": "Wissenschaftliche Referenz",
+      "indicators": [
+        {
+          "value": "9,92 %",
+          "label": "Prävalenz von Sprachentwicklungsstörungen bei Einschulung — rund zwei Kinder pro Klasse.",
+          "citation": "Norbury et al., J Child Psychol Psychiatry, 2016",
+          "detail": "Referenz-Populationsstudie, die belegt, dass fast jedes zehnte Kind die Schule mit klinisch relevanten Sprachschwierigkeiten beginnt, oft lange unerkannt."
+        },
+        {
+          "value": "88 %",
+          "label": "Dieser Kinder erreichen ohne strukturierte Kontinuität nicht den erwarteten schulischen Fortschritt.",
+          "citation": "Norbury et al., 2016",
+          "detail": "Ohne abgestimmte Begleitung zwischen Klinik, Kita und Familienalltag wirken sich frühe Sprachdefizite direkt auf Lesen, Textverständnis und Schulerfolg aus."
+        },
+        {
+          "value": "14 bis 27 %",
+          "label": "Varianz von IQ und Wortschatz mit 10 Jahren, erklärt durch Dialogwechsel zwischen Erwachsenem und Kind im Alter von 18 bis 24 Monaten.",
+          "citation": "Gilkerson et al., Pediatrics, 2018",
+          "detail": "Langzeitdaten bestätigen, dass regelmäßige, zugewandte Alltagsgespräche mit Erwachsenen wirksamer sind als passiver Medienkonsum."
+        }
+      ]
+    },
+    "architecture": {
+      "overline": "03. Architektur & Datenschutz",
+      "h2": "Kontinuität über alle Bereiche ohne Server, ohne Cloud und ohne Blackbox.",
+      "lead": "Jede Komponente tauscht Informationen ausschließlich lokal über verschlüsselte QR-Pässe und erwachsenengesteuerte Berichte aus. Strikte DSGVO-Konformität per Architektur und klare Trennung zum MDR-Bereich.",
+      "diagramAria": "Serverloses lokales Kontinuitätsdiagramm zwischen Klinik, Zuhause und Kita",
+      "frameKicker": "LOKALER ZERO-TRUST-WORKFLOW",
+      "framePill": "0 externe Server · Direkt verschlüsselter Austausch",
+      "node1Eyebrow": "Sprechstunde",
+      "node1Title": "Fachkraft & Abteilung",
+      "node1Desc": "Tablet-Diagnostik mit VIA+ und lokales Valeria+-Portfolio ausschließlich mit Alias und Alter.",
+      "node1Meta": "Keine KIS-Integration nötig",
+      "conn1Forward": "Lokaler QR-Pass",
+      "conn1Return": "Verschlüsselter Bericht",
+      "node2Eyebrow": "Zuhause",
+      "node2Title": "Familie steuert",
+      "node2Desc": "Verschlüsselt auf dem Telefon der Eltern, ohne Kinderkonten und ohne Bildschirmübergabe ans Kind.",
+      "node2Meta": "Alleinige Steuerung durch Erwachsene",
+      "conn2Forward": "Plan & Lektion",
+      "conn2Return": "Anonymer Code",
+      "node3Eyebrow": "Kita & Schule",
+      "node3Title": "Lehrkraft & Förderung",
+      "node3Desc": "Descubre con Lúa ohne Netz und Valeria+ Klassenmodus ganz ohne Klarnamen.",
+      "node3Meta": "Ohne Netzwerkberechtigung",
+      "pillars": [
+        { "icon": "server-off", "title": "Lokaler Datenschutz ohne Cloud", "desc": "Vollständige Verschlüsselung auf dem Endgerät, keine Kinderkonten, keine Netzwerkberechtigungen im Klassenraum und keine Übertragung von Stimmbiometrie." },
+        { "icon": "waveform-audit", "title": "Deterministische Engine, null KI", "desc": "In der Klinik entsteht jeder Satz des VIA+-PDF-Entwurfs aus einer expliziten Regel und einem gemessenen Akustikwert — ärztlich voll nachprüfbar." },
+        { "icon": "layers-mdr", "title": "Europäischer Regulierungsrahmen", "desc": "Strikte technische Trennung zwischen Medizinprodukte-Software in Validierung nach EU MDR 2017/745 Klasse IIa (VIA+) und pädagogischen Werkzeugen." },
+        { "icon": "ear-accessibility", "title": "Native Hör-Barrierefreiheit", "desc": "Bedienung ausschließlich durch Erwachsene; der Musiktakt ist rein visuell und Lúa verzichtet auf Lautsprecher und Mikrofon für Hörgeräte- und CI-Träger." }
+      ]
+    },
+    "products": {
+      "overline": "04. Produkt-Ökosystem",
+      "h2": "Fünf Lösungen, die nahtlos zusammenspielen",
+      "lead": "Jedes Produkt deckt eine konkrete Phase der Hör- und Sprachentwicklung ab und bewahrt dabei eine einheitliche Sprache zwischen Fachärzten, Pädagogen und Familien.",
+      "via": {
+        "badge": "In klinischer Validierung nach MDR Klasse IIa",
+        "desc": "Pädiatrische Beurteilung von Hören, Stimme, Sprechen, Schlucken und Neuroentwicklung auf einem werksseitig kalibrierten Tablet mit regelbasiertem PDF-Bericht zur ärztlichen Signatur.",
+        "facts": ["13 klinische Module", "90/100 Usability (SGORL)", "Regelbasiert, null KI"],
+        "cta": "VIA+ entdecken",
+        "alt": "Testauswahl in VIA+"
+      },
+      "valeria": {
+        "badge": "Verfügbar bei Google Play",
+        "desc": "Kontinuität zwischen Konsultationen und Klassenmodus. Lokales Portfolio, QR-Pass, zehn Verordnungsvorlagen, Academy und zehn Übungsblöcke in sechs Sprachvarietäten.",
+        "cta": "Valeria+ entdecken",
+        "alt1": "Startbildschirm von Valeria+",
+        "alt2": "Geführte Tischübung in Valeria+"
+      },
+      "descubre": {
+        "badge": "0 bis 6 Jahre auf Galicisch, Spanisch & Englisch",
+        "desc": "Fachkräfte- und Familienportal mit derselben Wochenlektion ohne Internetempfang. 4.000 englische Wörter, 100 Geschichten, 50 Experimente und 43.439 integrierte Sprachaufnahmen.",
+        "cta": "Descubre con Lúa entdecken",
+        "alt1": "Startansicht von Descubre con Lúa",
+        "alt2": "Fachkräfte-Portal von Descubre con Lúa"
+      },
+      "lua": {
+        "badge": "Stiller physischer Begleiter",
+        "desc": "Die schwarze Katze des Ökosystems als greifbarer Tischbegleiter: rundes Display mit 28 Ausdrücken, sanftes Licht in drei Zuständen, optionale Haptik und NFC-Leser ohne Mikrofon oder Lautsprecher.",
+        "cta": "Lúa entdecken",
+        "alt": "Industriemodell des physischen Begleiters Lúa"
+      },
+      "construye": {
+        "badge": "Elf haptische Sets mit NFC",
+        "desc": "Modulare Spielwelten für den Tisch: Kinder bauen mit den Händen, lösen physikalische Phänomene durch Bewegung oder Pusten aus und benennen sie im Dialog mit Erwachsenen.",
+        "cta": "Construye con Lúa entdecken",
+        "alt": "Modulare Bausets von Construye con Lúa"
+      }
+    },
+    "solutions": {
+      "overline": "05. Institutionelle Einführung",
+      "h2": "Sofortiger Einsatz in realen Einrichtungen",
+      "tablistAria": "Institutionellen Bereich wählen",
+      "tabClinical": "Kliniken & Frühförderung",
+      "tabEducational": "Kommunen & Bildungsträger",
+      "clinicalCards": [
+        { "icon": "shield-clinical", "title": "Unabhängig von der Klinik-IT", "desc": "Funktioniert ohne geöffnete Netzwerkports und ohne vorherige KIS-Anbindung. Signierte VIA+-PDF-Berichte werden wie gewohnte Befunddokumente abgelegt." },
+        { "icon": "qr-continuity", "title": "Einheitlicher Standard zwischen Terminen", "desc": "Zehn Vorlagen für Klinik und Übergabe an die Kita in Sekunden anwendbar, mit objektiver Sichtbarkeit der häuslichen Praxis vor jeder Kontrolle." },
+        { "icon": "stethoscope-trial", "title": "Multizentrisches Validierungsprogramm", "desc": "Wir entwickeln und begleiten mit HNO-, Phoniatrie- und Reha-Abteilungen ethikgeprüfte klinische Validierungsprotokolle für VIA+." }
+      ],
+      "educationalCards": [
+        { "icon": "server-off", "title": "Stadt und Land ohne Internet gleichgestellt", "desc": "Alle 43.439 Sprachaufnahmen auf Galicisch, Spanisch und Englisch liegen lokal auf dem Gerät — gleiche Qualität auch in ländlichen Kitas ohne Empfang." },
+        { "icon": "shield-clinical", "title": "Geprüfter Datenschutz im Gruppenraum", "desc": "Im schulischen Umfeld werden keinerlei Klarnamen gespeichert, und das Android-Paket besitzt weder Netzwerkberechtigungen noch Drittanbieter-Analytik." },
+        { "icon": "classroom-sync", "title": "Begleitete, skalierbare Einführung", "desc": "Wir unterstützen Fortbildungen für pädagogische Teams, regionale Wortschatzanpassung und den koordinierten Rollout in kommunalen Kita-Verbünden." }
+      ]
+    },
+    "roadmap": {
+      "overline": "06. Fahrplan",
+      "h2": "Klinische Validierung und schrittweise Einführung",
+      "steps": [
+        { "year": "2027", "accent": false, "title": "Erste Kliniken und Kitas", "desc": "Einführung von Valeria+ in Kliniken und Frühförderstellen sowie von Descubre con Lúa in städtischen und ländlichen Kindergärten." },
+        { "year": "2028", "accent": false, "title": "Hardware & VIA+-Protokoll", "desc": "Verfügbarkeit von Lúa und Construye con Lúa für Gruppenräume und Praxen; Start des klinischen VIA+-Protokolls mit Partnerkliniken." },
+        { "year": "2029 & 2030", "accent": false, "title": "Multizentrische Studie", "desc": "Durchführung der klinischen Studie zu Sensitivität, Spezifität und Inter-Rater-Übereinstimmung von VIA+ mit den Partnerzentren." },
+        { "year": "2031", "accent": true, "title": "CE-Kennzeichnung Klasse IIa", "desc": "MDR-Zertifizierung von VIA+ als Medizinprodukte-Software zur klinischen Entscheidungsunterstützung und breiter Klinikeinsatz." }
+      ]
+    },
+    "cta": {
+      "overline": "Earlify Health Technologies",
+      "h2": "Bringen Sie klinische und pädagogische Kontinuität in Ihre Einrichtung",
+      "desc": "Wir bieten eine kompakte 20-minütige Fachdemonstration für ärztliche Leitungen, HNO- und Frühförderstellen, Kommunen und Bildungsträger.",
+      "primary": "Demo anfragen",
+      "emailSubject": "Gespräch Earlify Health Technologies"
+    }
+  }
+}

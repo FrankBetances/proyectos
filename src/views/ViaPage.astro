@@ -1,0 +1,196 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import ContactModal from '../components/ContactModal.astro';
+import HealthIcon from '../components/HealthIcon.astro';
+import { Check, X } from 'lucide-astro';
+import productsData from '../i18n/products.json';
+import { localizePath, normalizeBaseUrl, type Locale } from '../i18n/config';
+
+interface Props {
+  locale?: Locale;
+}
+
+const { locale = 'es' } = Astro.props;
+
+const baseUrl = normalizeBaseUrl(import.meta.env.BASE_URL);
+const t = productsData[locale].via;
+
+const viaJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://earlifyhealth.com/via#software",
+      "name": "VIA+",
+      "applicationCategory": "MedicalApplication",
+      "operatingSystem": "Android",
+      "description": t.seo.description,
+      "provider": {
+        "@type": "Organization",
+        "name": "Earlify Health Technologies",
+        "url": "https://earlifyhealth.com/"
+      }
+    }
+  ]
+};
+---
+
+<Layout
+  locale={locale}
+  routeKey="via"
+  title={t.seo.title}
+  description={t.seo.description}
+  image="https://earlifyhealth.com/assets/via-app-clean.png"
+  keywords={t.seo.keywords}
+  jsonLd={viaJsonLd}
+>
+  <Header activeTab="via" locale={locale} routeKey="via" />
+
+  <main id="main-content">
+    <section class="hero-band" aria-labelledby="via-heading">
+      <div class="container product-hero-grid">
+        <div>
+          <div class="product-identity">
+            <img src={`${baseUrl}/assets/via-logo.png`} alt="VIA+" class="product-mark" decoding="async" />
+            <span class="status-pill status-pill-cobalt">{t.hero.badge}</span>
+          </div>
+
+          <h1 id="via-heading" class="display-h1">
+            {t.hero.h1Main} <span class="muted-span">{t.hero.h1Muted}</span>
+          </h1>
+
+          <p class="section-lead" style="margin-top: 1.25rem;" set:html={t.hero.lead} />
+
+          <p class="via-reg-note">{t.hero.regNote}</p>
+
+          <div class="btn-row" style="margin-top: 1.75rem;">
+            <button type="button" data-open-contact class="btn btn-primary">{t.hero.ctaPrimary}</button>
+            <a href="#modulos" class="btn btn-secondary">{t.hero.ctaSecondary}</a>
+          </div>
+        </div>
+
+        <div class="studio-frame via-stage">
+          <div class="device-tablet via-tablet">
+            <img
+              src={`${baseUrl}/assets/via-app-clean.png`}
+              alt={t.hero.imgAlt}
+              fetchpriority="high"
+              decoding="async"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band-white" aria-label={t.metricsAria}>
+      <div class="container">
+        <div class="metrics-strip">
+          {t.metrics.map((m) => (
+            <div class="metric-cell">
+              <div class="metric-val">{m.val}</div>
+              <p class="metric-label">{m.label}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section id="modulos" class="band band-soft" aria-labelledby="via-modulos-heading">
+      <div class="container">
+        <div style="max-width: 680px; margin-bottom: 2.5rem;">
+          <span class="overline">{t.modulesSection.overline}</span>
+          <h2 id="via-modulos-heading" class="section-h2">{t.modulesSection.h2}</h2>
+          <p class="section-lead" style="margin-top: 0.75rem;">{t.modulesSection.lead}</p>
+        </div>
+
+        <div class="module-grid">
+          {t.modulesSection.items.map((m) => (
+            <article class="module-item">
+              <span class="module-num">{m.num}</span>
+              <div>
+                <h3 class="module-name">{m.name}</h3>
+                <p class="module-desc">{m.desc}</p>
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-obsidian" aria-labelledby="via-seguridad-heading">
+      <div class="container">
+        <div style="max-width: 680px; margin-bottom: 3rem;">
+          <span class="overline overline-dark">{t.governance.overline}</span>
+          <h2 id="via-seguridad-heading" class="section-h2 section-h2-dark">{t.governance.h2}</h2>
+        </div>
+
+        <div class="grid-2">
+          <article class="dark-card">
+            <HealthIcon name="waveform-audit" tone="dark" />
+            <h3 style="color: #FFFFFF; font-size: 1.25rem; margin-bottom: 1rem;">{t.governance.leftTitle}</h3>
+            <ul class="spec-list spec-list-dark">
+              {t.governance.leftBullets.map((b) => (
+                <li>
+                  <Check size={18} stroke-width={1.75} class="spec-check spec-check-dark" aria-hidden="true" />
+                  <span>{b}</span>
+                </li>
+              ))}
+            </ul>
+          </article>
+
+          <article class="dark-card">
+            <HealthIcon name="shield-clinical" tone="dark" />
+            <h3 style="color: #FFFFFF; font-size: 1.25rem; margin-bottom: 1rem;">{t.governance.rightTitle}</h3>
+            <ul class="spec-list spec-list-dark">
+              {t.governance.rightBullets.map((b) => (
+                <li>
+                  <X size={18} stroke-width={1.75} class="spec-x" aria-hidden="true" />
+                  <span>{b}</span>
+                </li>
+              ))}
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-white" aria-labelledby="via-cta-heading">
+      <div class="container">
+        <div class="exec-cta">
+          <span class="overline overline-dark" style="margin-bottom: 1rem;">{t.cta.overline}</span>
+          <h2 id="via-cta-heading">{t.cta.h2}</h2>
+          <p>{t.cta.desc}</p>
+          <div class="btn-row btn-row-center">
+            <button type="button" data-open-contact class="btn btn-white">{t.cta.primary}</button>
+            <a href={localizePath('valeria', locale, baseUrl)} class="btn btn-ghost-dark">{t.cta.secondary}</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer locale={locale} />
+  <ContactModal locale={locale} />
+</Layout>
+
+<style>
+  .via-stage {
+    display: flex;
+    justify-content: center;
+    padding: 2rem;
+  }
+
+  .via-tablet {
+    max-width: 410px;
+    width: 100%;
+  }
+
+  .via-reg-note {
+    margin-top: 1rem;
+    font-size: 0.86rem;
+    color: var(--ink-muted);
+    max-width: 56ch;
+  }
+</style>

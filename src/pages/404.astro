@@ -9,8 +9,8 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
   : import.meta.env.BASE_URL;
 ---
 
-<Layout title="Página no encontrada (404), Earlify Health Technologies">
-  <Header />
+<Layout locale="es" title="Página no encontrada (404), Earlify Health Technologies">
+  <Header locale="es" routeKey="home" />
   <main class="error-page">
     <div class="container">
       <div class="surface-card error-card">
@@ -20,7 +20,9 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
           La dirección solicitada no está disponible. Acceda directamente a la plataforma o a cualquiera de los cinco productos de Earlify Health Technologies.
         </p>
         <div class="btn-row">
-          <a href={`${baseUrl}/`} class="btn btn-primary">Plataforma</a>
+          <a href={`${baseUrl}/`} class="btn btn-primary">Plataforma (ES)</a>
+          <a href={`${baseUrl}/en/`} class="btn btn-secondary">English (/en/)</a>
+          <a href={`${baseUrl}/de/`} class="btn btn-secondary">Deutsch (/de/)</a>
           <a href={`${baseUrl}/via`} class="btn btn-secondary">VIA+</a>
           <a href={`${baseUrl}/valeria`} class="btn btn-secondary">Valeria+</a>
           <a href={`${baseUrl}/descubre-con-lua`} class="btn btn-secondary">Descubre con Lúa</a>
@@ -30,8 +32,8 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
       </div>
     </div>
   </main>
-  <Footer />
-  <ContactModal />
+  <Footer locale="es" />
+  <ContactModal locale="es" />
 </Layout>
 
 <style>

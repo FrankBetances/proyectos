@@ -5,7 +5,7 @@ export default defineConfig({
   site: 'https://earlifyhealth.com',
   output: 'static',
   build: {
-    format: 'file'
+    format: 'directory'
   },
   vite: {
     build: {

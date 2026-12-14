@@ -2,31 +2,38 @@
 import { ArrowLeft, ArrowRight, ArrowUpRight, Stethoscope, Building2 } from 'lucide-astro';
 import HealthIcon from './HealthIcon.astro';
 import problemSolutionsData from '../data/problemSolutions.json';
+import {
+  localizePath,
+  normalizeBaseUrl,
+  type Locale,
+  type RouteKey
+} from '../i18n/config';
 
-const baseUrl = import.meta.env.BASE_URL.endsWith('/')
-  ? import.meta.env.BASE_URL.slice(0, -1)
-  : import.meta.env.BASE_URL;
+interface Props {
+  locale?: Locale;
+}
 
-const { groups } = problemSolutionsData;
+const { locale = 'es' } = Astro.props;
+
+const baseUrl = normalizeBaseUrl(import.meta.env.BASE_URL);
+const { ui, groups } = problemSolutionsData[locale];
 ---
 
 <section id="problemas-soluciones" class="band band-soft" aria-labelledby="ps-heading">
   <div class="container">
     <div class="ps-header">
       <div class="ps-intro">
-        <span class="overline">02. Problemas y soluciones</span>
+        <span class="overline">{ui.overline}</span>
         <h2 id="ps-heading" class="section-h2">
-          A cada reto, <span class="serif-italic">una respuesta a medida.</span>
+          {ui.headingMain} <span class="serif-italic">{ui.headingAccent}</span>
         </h2>
-        <p class="section-lead ps-lead">
-          Explora cada situación real en el selector: el esquema visual muestra qué se rompe hoy y cómo lo resuelve el ecosistema sin servidores ni fricción.
-        </p>
+        <p class="section-lead ps-lead">{ui.lead}</p>
       </div>
 
       <div
         class="ps-switcher"
         role="tablist"
-        aria-label="Seleccionar ámbito de problemas y soluciones"
+        aria-label={ui.tablistLabel}
         data-tab-group="problem-solution"
       >
         {groups.map((group, idx) => (
@@ -61,7 +68,6 @@ const { groups } = problemSolutionsData;
         class={`ps-studio ${groupIdx === 0 ? 'is-active' : ''}`}
         hidden={groupIdx !== 0}
       >
-        <!-- Left Rail: Tactile Challenge Selector with Editorial Display Numerals -->
         <div class="ps-rail" role="listbox" aria-label={group.countLabel}>
           {group.items.map((item, itemIdx) => (
             <button
@@ -83,7 +89,6 @@ const { groups } = problemSolutionsData;
           ))}
         </div>
 
-        <!-- Right Stage: Creative Visual Blueprint Canvas -->
         <div class="ps-stage">
           {group.items.map((item, itemIdx) => (
             <article
@@ -91,19 +96,17 @@ const { groups } = problemSolutionsData;
               class={`ps-blueprint-card ${itemIdx === 0 ? 'is-visible' : ''}`}
               hidden={itemIdx !== 0}
             >
-              <!-- Creative Architectural Flow Graphic -->
-              <div class="ps-canvas" aria-label={`Transformación de ${item.beforeState} a ${item.afterState} mediante ${item.bridgeProtocol}`}>
+              <div class="ps-canvas" aria-label={`${item.beforeState} -> ${item.afterState} (${item.bridgeProtocol})`}>
                 <div class="ps-canvas-grid-bg" aria-hidden="true"></div>
 
                 <div class="ps-canvas-topbar">
-                  <span class="ps-canvas-kicker">ESQUEMA OPERATIVO · RETO {item.index} / {group.count}</span>
+                  <span class="ps-canvas-kicker">{ui.canvasKickerPrefix} {item.index} / {group.count}</span>
                   <span class="ps-canvas-tag">{item.product}{item.badge ? ` · ${item.badge}` : ''}</span>
                 </div>
 
                 <div class="ps-flow-diagram">
-                  <!-- Node A: Broken Current State -->
                   <div class="ps-flow-node ps-flow-node-before">
-                    <span class="ps-node-badge ps-node-badge-muted">Hoy</span>
+                    <span class="ps-node-badge ps-node-badge-muted">{ui.todayBadge}</span>
                     <div class="ps-node-glyph ps-node-glyph-muted" aria-hidden="true">
                       <svg viewBox="0 0 28 28" fill="none">
                         <circle cx="14" cy="14" r="10.5" stroke="currentColor" stroke-width="1.6" stroke-dasharray="3 3" />
@@ -113,7 +116,6 @@ const { groups } = problemSolutionsData;
                     <strong class="ps-node-label">{item.beforeState}</strong>
                   </div>
 
-                  <!-- Center Directional Signal Beam -->
                   <div class="ps-flow-beam" aria-hidden="true">
                     <span class="ps-beam-pill">{item.bridgeProtocol}</span>
                     <div class="ps-beam-line">
@@ -131,9 +133,8 @@ const { groups } = problemSolutionsData;
                     </div>
                   </div>
 
-                  <!-- Node B: Resolved Earlify State -->
                   <div class="ps-flow-node ps-flow-node-after">
-                    <span class="ps-node-badge ps-node-badge-teal">Con {item.product}</span>
+                    <span class="ps-node-badge ps-node-badge-teal">{ui.withPrefix} {item.product}</span>
                     <div class="ps-node-icon-wrap">
                       <HealthIcon name={item.icon as any} tone="dark" />
                     </div>
@@ -142,10 +143,9 @@ const { groups } = problemSolutionsData;
                 </div>
               </div>
 
-              <!-- Editorial Narrative Resolution -->
               <div class="ps-detail-body">
                 <div class="ps-detail-block ps-detail-problem">
-                  <span class="ps-detail-label">Qué ocurre hoy</span>
+                  <span class="ps-detail-label">{ui.whatHappensToday}</span>
                   <p>{item.today}</p>
                 </div>
 
@@ -153,9 +153,9 @@ const { groups } = problemSolutionsData;
 
                 <div class="ps-detail-block ps-detail-solution">
                   <div class="ps-detail-solution-head">
-                    <span class="ps-detail-label ps-detail-label-teal">Respuesta a medida</span>
-                    <a href={`${baseUrl}${item.productHref}`} class="ps-product-link">
-                      <span>Explorar {item.product}</span>
+                    <span class="ps-detail-label ps-detail-label-teal">{ui.tailoredResponse}</span>
+                    <a href={localizePath(item.productRouteKey as RouteKey, locale, baseUrl)} class="ps-product-link">
+                      <span>{ui.explorePrefix} {item.product}</span>
                       <ArrowUpRight size={14} stroke-width={2} aria-hidden="true" />
                     </a>
                   </div>
@@ -165,21 +165,20 @@ const { groups } = problemSolutionsData;
             </article>
           ))}
 
-          <!-- Interactive Stage Controls -->
           <div class="ps-stage-foot">
             <div class="ps-step-controls">
-              <button type="button" class="ps-step-btn" data-case-prev aria-label="Reto anterior">
+              <button type="button" class="ps-step-btn" data-case-prev aria-label={ui.prevAria}>
                 <ArrowLeft size={16} stroke-width={1.9} aria-hidden="true" />
-                <span>Anterior</span>
+                <span>{ui.prevLabel}</span>
               </button>
-              <button type="button" class="ps-step-btn" data-case-next aria-label="Siguiente reto">
-                <span>Siguiente</span>
+              <button type="button" class="ps-step-btn" data-case-next aria-label={ui.nextAria}>
+                <span>{ui.nextLabel}</span>
                 <ArrowRight size={16} stroke-width={1.9} aria-hidden="true" />
               </button>
             </div>
 
             <button type="button" data-open-contact class="ps-foot-cta">
-              <span>Verlo en una demostración</span>
+              <span>{ui.demoCta}</span>
               <ArrowUpRight size={15} stroke-width={1.9} aria-hidden="true" />
             </button>
           </div>
@@ -257,7 +256,6 @@ const { groups } = problemSolutionsData;
     margin-top: 0.9rem;
   }
 
-  /* Segmented Control */
   .ps-switcher {
     display: inline-flex;
     align-items: center;
@@ -314,7 +312,6 @@ const { groups } = problemSolutionsData;
     color: #5EEAD4;
   }
 
-  /* Split-Stage Interactive Studio Grid */
   .ps-studio {
     display: grid;
     grid-template-columns: 0.86fr 1.14fr;
@@ -326,7 +323,6 @@ const { groups } = problemSolutionsData;
     display: none;
   }
 
-  /* Left Interactive Rail */
   .ps-rail {
     display: flex;
     flex-direction: column;
@@ -364,7 +360,6 @@ const { groups } = problemSolutionsData;
     box-shadow: var(--shadow-card);
   }
 
-  /* Oversized Editorial Studio Numeral Emblem */
   .ps-num-emblem {
     width: 44px;
     height: 44px;
@@ -428,7 +423,6 @@ const { groups } = problemSolutionsData;
     transform: translateX(3px);
   }
 
-  /* Right Stage: Visual Blueprint Surface */
   .ps-stage {
     background: var(--bg-white);
     border: 1px solid var(--border);
@@ -465,7 +459,6 @@ const { groups } = problemSolutionsData;
     }
   }
 
-  /* Creative Dark Blueprint Canvas */
   .ps-canvas {
     position: relative;
     background: linear-gradient(155deg, #07131D 0%, #0C2030 100%);
@@ -598,7 +591,6 @@ const { groups } = problemSolutionsData;
     color: #FFFFFF;
   }
 
-  /* Directional Beam */
   .ps-flow-beam {
     display: flex;
     flex-direction: column;
@@ -629,7 +621,6 @@ const { groups } = problemSolutionsData;
     height: 20px;
   }
 
-  /* Narrative Resolution Area */
   .ps-detail-body {
     padding: 1.85rem 2rem;
     display: flex;
@@ -704,7 +695,6 @@ const { groups } = problemSolutionsData;
     color: #FFFFFF;
   }
 
-  /* Stage Footer */
   .ps-stage-foot {
     display: flex;
     align-items: center;
