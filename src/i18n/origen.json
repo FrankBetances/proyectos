@@ -1,0 +1,802 @@
+{
+  "es": {
+    "seo": {
+      "title": "Origen clínico y evolución del ecosistema, Earlify Health Technologies",
+      "description": "Cómo evolucionó Earlify Health desde la consulta de otorrinolaringología y audiología infantil hasta conectar VIA+, Valeria+, Descubre con Lúa, Lúa y Construye con Lúa sin servidores.",
+      "keywords": "Earlify Health Technologies, origen clínico, Dr. Frank Alberto Betances Reinoso, Tania López Montes, Carlos Miguel Chiesa Estomba, VIA+, Valeria+, Descubre con Lúa, Lúa, Construye con Lúa, MDR, EN 71"
+    },
+    "hero": {
+      "overline": "ORIGEN Y EVOLUCIÓN",
+      "h1Main": "De una necesidad en consulta",
+      "h1Muted": "a un criterio común para el lenguaje infantil",
+      "subtitle": "Cómo evolucionó Earlify Health desde la evaluación clínica hasta conectar consulta, aula, hogar y juego físico sin servidores ni exposición de datos del menor.",
+      "backLink": "Volver a la plataforma",
+      "ctaPrimary": "Solicitar demostración",
+      "ctaSecondary": "Colaborar en la validación clínica de VIA+"
+    },
+    "evolution": {
+      "overline": "01. Evolución en cuatro fases",
+      "h2": "Cada tecnología nació para resolver una rotura real del proceso asistencial y educativo",
+      "lead": "El ecosistema no surgió como una colección aislada de aplicaciones, sino como una secuencia clínica: medir bien en consulta, ordenar lo que ocurre entre citas, alinear la escuela infantil y devolver el lenguaje al juego físico frente a un adulto.",
+      "problemLabel": "El problema",
+      "solutionLabel": "La solución",
+      "exploreLabel": "Explorar",
+      "phases": [
+        {
+          "num": "01",
+          "eyebrow": "Fase 1 · El punto de partida en consulta",
+          "product": "VIA+",
+          "routeKey": "via",
+          "secondProduct": null,
+          "secondRouteKey": null,
+          "status": "En validación clínica hacia SaMD Clase IIa",
+          "problem": "Cada profesional evaluaba con pruebas dispersas en papel y equipos aislados, dificultando comparar la evolución del niño entre visitas.",
+          "solution": "Una batería de 13 módulos pediátricos en tableta con informe determinista por reglas bajo supervisión profesional (actualmente en desarrollo y validación clínica hacia el marcado CE como SaMD Clase IIa)."
+        },
+        {
+          "num": "02",
+          "eyebrow": "Fase 2 · El vacío entre citas",
+          "product": "Valeria+",
+          "routeKey": "valeria",
+          "secondProduct": null,
+          "secondRouteKey": null,
+          "status": "App educativa · Google Play (no es producto sanitario)",
+          "problem": "Las familias salían de consulta con pautas verbales o en papel difíciles de sostener durante semanas, y en la siguiente cita no había registro de lo trabajado en casa.",
+          "solution": "Una aplicación educativa (publicada en Google Play; no es producto sanitario) que forma primero al adulto con cápsulas breves (Academy) y ordena la práctica diaria en casa y su coordinación con el aula sin servidores externos."
+        },
+        {
+          "num": "03",
+          "eyebrow": "Fase 3 · La escuela infantil",
+          "product": "Descubre con Lúa",
+          "routeKey": "descubre-con-lua",
+          "secondProduct": null,
+          "secondRouteKey": null,
+          "status": "App educativa · 0 a 6 años",
+          "problem": "El desarrollo del lenguaje de 0 a 6 años no se detiene en el aula, pero escuela y familia rara vez comparten una misma programación semanal.",
+          "solution": "Una aplicación educativa que alinea a docentes y familias sobre la misma lección semanal, con inglés escuchado, exploración científica con las manos y accesibilidad con pulso visual para niños con audífono o implante coclear."
+        },
+        {
+          "num": "04",
+          "eyebrow": "Fase 4 · Salir de la pantalla",
+          "product": "Lúa",
+          "routeKey": "lua",
+          "secondProduct": "Construye con Lúa",
+          "secondRouteKey": "construye-con-lua",
+          "status": "Prototipo técnico · Ensayos EN 71 previstos en 2027",
+          "problem": "El lenguaje infantil nace mirando a un adulto y manipulando objetos reales, no mirando una pantalla en solitario.",
+          "solution": "Un robot de construcción con pantalla expresiva, luces y vibración —sin micrófono, sin altavoz y sin captura de datos del menor— junto a once sets encajables (en fase de prototipo técnico, con ensayos de seguridad de juguetes EN 71 previstos en 2027 antes de su comercialización)."
+        }
+      ]
+    },
+    "team": {
+      "overline": "02. Quién está detrás",
+      "h2": "Liderazgo clínico y equipo promotor médico",
+      "lead": "Earlify Health combina práctica asistencial directa en hospitales públicos, investigación doctoral y capacidad de ingeniería propia e integración vertical desde la arquitectura hasta el hardware de mesa.",
+      "members": [
+        {
+          "name": "Dr. Frank Alberto Betances Reinoso",
+          "role": "Fundador y CEO",
+          "hasPortrait": true,
+          "portrait": "/assets/dr-frank-betances.jpg",
+          "portraitAlt": "Retrato clínico del Dr. Frank Alberto Betances Reinoso, fundador y CEO de Earlify Health Technologies",
+          "initials": "FB",
+          "bio": "Especialista en Otorrinolaringología y Cirugía de Cabeza y Cuello con dedicación a audiología infantil (>15 años de práctica clínica), doctorando en rehabilitación digital del lenguaje en la Universidade de Santiago de Compostela (USC) y MBA.",
+          "orcidLabel": "ORCID 0000-0002-6349-9537",
+          "orcidUrl": "https://orcid.org/0000-0002-6349-9537"
+        },
+        {
+          "name": "Dra. Tania López Montes",
+          "role": "Cofundadora · Equipo promotor médico",
+          "hasPortrait": false,
+          "portrait": null,
+          "portraitAlt": "",
+          "initials": "TL",
+          "bio": "Especialista en Oftalmología e investigadora biomédica; sus aportaciones clínicas y pedagógicas han dado forma al diseño de Descubre con Lúa.",
+          "orcidLabel": null,
+          "orcidUrl": null
+        },
+        {
+          "name": "Dr. Carlos Miguel Chiesa Estomba",
+          "role": "Cofundador · Equipo promotor médico",
+          "hasPortrait": false,
+          "portrait": null,
+          "portraitAlt": "",
+          "initials": "CC",
+          "bio": "Especialista en Otorrinolaringología, doctor en Medicina e investigador en innovación clínica.",
+          "orcidLabel": null,
+          "orcidUrl": null
+        }
+      ],
+      "backingOverline": "Respaldo institucional e investigación",
+      "backingCards": [
+        {
+          "tag": "2026 · Incubación institucional",
+          "title": "Business Factory Health&Care (BFHC)",
+          "desc": "Proyecto seleccionado en el Itinerario de Incubación de la Business Factory Health&Care (2026), iniciativa impulsada por la Xunta de Galicia (IGAPE y XesGalicia) y el Clúster Saúde de Galicia (CSG)."
+        },
+        {
+          "tag": "FONDOCYT · 2024-3-4A2-0922",
+          "title": "Investigación internacional Quisqueya Habla",
+          "desc": "Vinculado a investigación internacional sobre adaptación lingüística y aceptabilidad domiciliaria (Quisqueya Habla, proyecto FONDOCYT 2024-3-4A2-0922)."
+        }
+      ]
+    },
+    "timeline": {
+      "overline": "03. Cronología verificada",
+      "h2": "Hitos clínicos, académicos e institucionales (2023–2026)",
+      "items": [
+        {
+          "year": "2023",
+          "accent": false,
+          "title": "Validación inicial en el sistema de salud",
+          "points": [
+            "Primer Premio de Innovación en Salud (Servizo Galego de Saúde · SERGAS).",
+            "Premio Ennova Health (Transformación Digital)."
+          ]
+        },
+        {
+          "year": "2024",
+          "accent": false,
+          "title": "Sello de calidad biomédica y transferencia",
+          "points": [
+            "Sello de Calidad ITEMAS (Instituto de Salud Carlos III).",
+            "Premios Argos (USC) e IDeaLugo."
+          ]
+        },
+        {
+          "year": "2025",
+          "accent": false,
+          "title": "Incubación universitaria e investigación aplicada",
+          "points": [
+            "Programa USC-Integra.",
+            "Premio Ennova Health.",
+            "Inicio de investigación Quisqueya Habla (FONDOCYT 2024-3-4A2-0922)."
+          ]
+        },
+        {
+          "year": "2026",
+          "accent": true,
+          "title": "Despliegue público y evidencia de usabilidad",
+          "points": [
+            "Publicación de Valeria+ en Google Play.",
+            "Presentación de resultados de usabilidad de VIA+ (puntuación SUS 90/100) en el 52.º Congreso de la SGORL.",
+            "Primer Premio Jornada de la Industria en Maker Faire Galicia.",
+            "Selección e inicio de incubación en Business Factory Health&Care."
+          ]
+        }
+      ]
+    },
+    "regulatory": {
+      "overline": "04. Transparencia regulatoria",
+      "title": "Estado regulatorio y alcance de cada tecnología",
+      "lead": "Earlify Health mantiene una frontera técnica y legal explícita entre sus herramientas educativas, sus prototipos físicos en ensayo y el software clínico en validación.",
+      "items": [
+        {
+          "icon": "academy-guide",
+          "tag": "Finalidad educativa · Sin carácter sanitario",
+          "title": "Aplicaciones educativas (Valeria+ y Descubre con Lúa)",
+          "desc": "Tienen finalidad exclusivamente educativa. No diagnostican, no evalúan clínicamente ni sustituyen el criterio del profesional sanitario o educativo."
+        },
+        {
+          "icon": "blocks",
+          "tag": "Prototipo técnico · EN 71 previsto en 2027",
+          "title": "Hardware educativo en validación (Lúa y Construye con Lúa)",
+          "desc": "Se encuentran en fase de prototipo técnico. Sus ensayos de seguridad conforme a las normas europeas de juguetes (EN 71) están previstos en 2027 antes de su comercialización."
+        },
+        {
+          "icon": "layers-mdr",
+          "tag": "SaMD Clase IIa MDR 2017/745 · Sin marcado CE vigente",
+          "title": "Software clínico en desarrollo (VIA+)",
+          "desc": "Se desarrolla como Software como Producto Sanitario (SaMD) de Clase IIa conforme al Reglamento (UE) 2017/745. Actualmente no dispone de marcado CE ni está comercializado; su validación clínica está planificada con centros colaboradores antes de su salida al mercado (horizonte 2031)."
+        }
+      ]
+    },
+    "cta": {
+      "overline": "Earlify Health Technologies",
+      "h2": "¿Quieres conocer cómo encaja en tu servicio, centro educativo o municipio?",
+      "desc": "Organizamos sesiones técnicas de 20 minutos para direcciones médicas, servicios de otorrinolaringología y atención temprana, ayuntamientos y centros educativos.",
+      "primary": "Solicitar demostración",
+      "secondary": "Colaborar en la validación clínica de VIA+"
+    }
+  },
+  "en": {
+    "seo": {
+      "title": "Clinical origin & ecosystem evolution, Earlify Health Technologies",
+      "description": "How Earlify Health evolved from pediatric ENT and audiology consultation to align VIA+, Valeria+, Descubre con Lúa, Lúa, and Construye con Lúa without servers.",
+      "keywords": "Earlify Health Technologies, clinical origin, Dr. Frank Alberto Betances Reinoso, Tania López Montes, Carlos Miguel Chiesa Estomba, VIA+, Valeria+, Descubre con Lúa, Lúa, Construye con Lúa, EU MDR, EN 71"
+    },
+    "hero": {
+      "overline": "ORIGIN & EVOLUTION",
+      "h1Main": "From a daily clinical need",
+      "h1Muted": "to a shared standard for childhood language",
+      "subtitle": "How Earlify Health evolved from clinical assessment to connect the clinic, preschool, home, and hands-on tabletop play without servers or child data exposure.",
+      "backLink": "Back to platform",
+      "ctaPrimary": "Request a demo",
+      "ctaSecondary": "Collaborate on VIA+ clinical validation"
+    },
+    "evolution": {
+      "overline": "01. Four-stage evolution",
+      "h2": "Each technology emerged to bridge a concrete breakdown in care and early education",
+      "lead": "The ecosystem was never built as disconnected apps, but as a clinical progression: measure consistently in consultation, structure what happens between visits, align preschools, and bring language back to face-to-face play.",
+      "problemLabel": "The bottleneck",
+      "solutionLabel": "The response",
+      "exploreLabel": "Explore",
+      "phases": [
+        {
+          "num": "01",
+          "eyebrow": "Stage 1 · Starting in the clinic",
+          "product": "VIA+",
+          "routeKey": "via",
+          "secondProduct": null,
+          "secondRouteKey": null,
+          "status": "In clinical validation toward Class IIa SaMD",
+          "problem": "Clinicians assessed children with scattered paper forms and standalone equipment, making longitudinal comparison across visits difficult.",
+          "solution": "A 13-module pediatric tablet battery with a deterministic, rule-based report under specialist supervision (currently under development and clinical validation toward Class IIa SaMD CE marking)."
+        },
+        {
+          "num": "02",
+          "eyebrow": "Stage 2 · The gap between visits",
+          "product": "Valeria+",
+          "routeKey": "valeria",
+          "secondProduct": null,
+          "secondRouteKey": null,
+          "status": "Educational app · Google Play (not a medical device)",
+          "problem": "Families left consultations with verbal or paper advice that was hard to sustain over weeks, and follow-up visits lacked any record of home practice.",
+          "solution": "An educational application (published on Google Play; not a medical device) that trains the adult first with concise capsules (Academy) and structures daily home practice and classroom coordination without external servers."
+        },
+        {
+          "num": "03",
+          "eyebrow": "Stage 3 · Early childhood classrooms",
+          "product": "Descubre con Lúa",
+          "routeKey": "descubre-con-lua",
+          "secondProduct": null,
+          "secondRouteKey": null,
+          "status": "Educational app · Ages 0 to 6",
+          "problem": "Language development from ages 0 to 6 continues outside the classroom, yet preschools and families rarely follow the same weekly plan.",
+          "solution": "An educational application aligning teachers and families on the same weekly lesson—combining spoken English, hands-on science exploration, and visual-beat accessibility for children with hearing aids or cochlear implants."
+        },
+        {
+          "num": "04",
+          "eyebrow": "Stage 4 · Stepping off the screen",
+          "product": "Lúa",
+          "routeKey": "lua",
+          "secondProduct": "Construye con Lúa",
+          "secondRouteKey": "construye-con-lua",
+          "status": "Technical prototype · EN 71 testing planned for 2027",
+          "problem": "Childhood language grows by looking at a responsive adult and handling real objects—not by staring at a screen alone.",
+          "solution": "A modular companion with an expressive circular display, soft lighting, and optional haptics—zero microphone, zero speaker, zero child data capture—paired with eleven interlocking building sets (currently a technical prototype, with EN 71 toy safety testing scheduled for 2027 ahead of commercialization)."
+        }
+      ]
+    },
+    "team": {
+      "overline": "02. Who is behind it",
+      "h2": "Clinical leadership and founding medical team",
+      "lead": "Earlify Health combines frontline public-hospital practice, doctoral research, and proprietary engineering with vertical integration from local software architecture to tabletop hardware.",
+      "members": [
+        {
+          "name": "Dr. Frank Alberto Betances Reinoso",
+          "role": "Founder & CEO",
+          "hasPortrait": true,
+          "portrait": "/assets/dr-frank-betances.jpg",
+          "portraitAlt": "Clinical portrait of Dr. Frank Alberto Betances Reinoso, Founder & CEO of Earlify Health Technologies",
+          "initials": "FB",
+          "bio": "ENT and Head & Neck Surgery specialist focused on pediatric audiology (>15 years of clinical practice), PhD candidate in digital language rehabilitation at the University of Santiago de Compostela (USC), and MBA.",
+          "orcidLabel": "ORCID 0000-0002-6349-9537",
+          "orcidUrl": "https://orcid.org/0000-0002-6349-9537"
+        },
+        {
+          "name": "Dra. Tania López Montes",
+          "role": "Co-founder · Medical founding team",
+          "hasPortrait": false,
+          "portrait": null,
+          "portraitAlt": "",
+          "initials": "TL",
+          "bio": "Ophthalmology specialist and biomedical researcher; her clinical and pedagogical contributions shaped the design of Descubre con Lúa.",
+          "orcidLabel": null,
+          "orcidUrl": null
+        },
+        {
+          "name": "Dr. Carlos Miguel Chiesa Estomba",
+          "role": "Co-founder · Medical founding team",
+          "hasPortrait": false,
+          "portrait": null,
+          "portraitAlt": "",
+          "initials": "CC",
+          "bio": "Otolaryngology specialist, Doctor of Medicine (MD, PhD), and clinical innovation researcher.",
+          "orcidLabel": null,
+          "orcidUrl": null
+        }
+      ],
+      "backingOverline": "Institutional backing & research",
+      "backingCards": [
+        {
+          "tag": "2026 · Institutional incubation",
+          "title": "Business Factory Health&Care (BFHC)",
+          "desc": "Selected for the 2026 Business Factory Health&Care Incubation Track, driven by the Regional Government of Galicia (IGAPE and XesGalicia) and the Galician Health Cluster (CSG)."
+        },
+        {
+          "tag": "FONDOCYT · 2024-3-4A2-0922",
+          "title": "Quisqueya Habla international research",
+          "desc": "Linked to international research on linguistic adaptation and home acceptability (Quisqueya Habla, FONDOCYT grant 2024-3-4A2-0922)."
+        }
+      ]
+    },
+    "timeline": {
+      "overline": "03. Verified timeline",
+      "h2": "Clinical, academic, and institutional milestones (2023–2026)",
+      "items": [
+        {
+          "year": "2023",
+          "accent": false,
+          "title": "Early public-health recognition",
+          "points": [
+            "First Prize for Health Innovation (Galician Health Service · SERGAS).",
+            "Ennova Health Award (Digital Transformation)."
+          ]
+        },
+        {
+          "year": "2024",
+          "accent": false,
+          "title": "Biomedical quality & transfer",
+          "points": [
+            "ITEMAS Quality Seal (Carlos III Health Institute · ISCIII).",
+            "Argos Award (USC) and IDeaLugo Award."
+          ]
+        },
+        {
+          "year": "2025",
+          "accent": false,
+          "title": "University incubation & applied research",
+          "points": [
+            "USC-Integra incubation program.",
+            "Ennova Health Award.",
+            "Launch of Quisqueya Habla research study (FONDOCYT 2024-3-4A2-0922)."
+          ]
+        },
+        {
+          "year": "2026",
+          "accent": true,
+          "title": "Public launch & clinical usability evidence",
+          "points": [
+            "Release of Valeria+ on Google Play.",
+            "Presentation of VIA+ usability results (SUS score 90/100) at the 52nd SGORL Congress.",
+            "First Prize in the Industry Track at Maker Faire Galicia.",
+            "Selection and onboarding into Business Factory Health&Care."
+          ]
+        }
+      ]
+    },
+    "regulatory": {
+      "overline": "04. Regulatory transparency",
+      "title": "Regulatory status and scope of each technology",
+      "lead": "Earlify Health maintains an explicit technical and legal separation between its educational tools, physical prototypes under safety testing, and clinical software in validation.",
+      "items": [
+        {
+          "icon": "academy-guide",
+          "tag": "Educational purpose · Non-medical",
+          "title": "Educational applications (Valeria+ and Descubre con Lúa)",
+          "desc": "Strictly educational in purpose. They do not diagnose, perform clinical evaluations, or replace the judgment of healthcare or education professionals."
+        },
+        {
+          "icon": "blocks",
+          "tag": "Technical prototype · EN 71 scheduled 2027",
+          "title": "Educational hardware in validation (Lúa and Construye con Lúa)",
+          "desc": "Currently in technical prototype stage. Safety testing under European toy safety standards (EN 71) is scheduled for 2027 prior to commercialization."
+        },
+        {
+          "icon": "layers-mdr",
+          "tag": "Class IIa SaMD EU MDR 2017/745 · Not yet CE-marked",
+          "title": "Clinical software in development (VIA+)",
+          "desc": "Developed as Class IIa Software as a Medical Device (SaMD) under Regulation (EU) 2017/745. Currently not CE-marked and not commercially marketed; clinical validation with partner centers is planned prior to market release (2031 horizon)."
+        }
+      ]
+    },
+    "cta": {
+      "overline": "Earlify Health Technologies",
+      "h2": "See how it fits your clinical service, school, or municipality",
+      "desc": "We host focused 20-minute technical walkthroughs for medical directorates, ENT and early intervention services, municipal authorities, and school networks.",
+      "primary": "Request a demo",
+      "secondary": "Collaborate on VIA+ clinical validation"
+    }
+  },
+  "de": {
+    "seo": {
+      "title": "Klinischer Ursprung & Ökosystem-Entwicklung, Earlify Health Technologies",
+      "description": "Wie sich Earlify Health aus der pädiatrischen HNO- und Audiologie-Sprechstunde entwickelte, um VIA+, Valeria+, Descubre con Lúa, Lúa und Construye con Lúa ohne Server zu verbinden.",
+      "keywords": "Earlify Health Technologies, klinischer Ursprung, Dr. Frank Alberto Betances Reinoso, Tania López Montes, Carlos Miguel Chiesa Estomba, VIA+, Valeria+, Descubre con Lúa, Lúa, Construye con Lúa, MDR, EN 71"
+    },
+    "hero": {
+      "overline": "URSPRUNG & ENTWICKLUNG",
+      "h1Main": "Aus einem Praxisbedarf",
+      "h1Muted": "zu einem gemeinsamen Maßstab für kindliche Sprache",
+      "subtitle": "Wie sich Earlify Health von der klinischen Befundung bis zur Verbindung von Sprechstunde, Kita, Zuhause und haptischem Spiel ohne Server und ohne Offenlegung von Kinderdaten entwickelt hat.",
+      "backLink": "Zurück zur Plattform",
+      "ctaPrimary": "Demo anfragen",
+      "ctaSecondary": "Bei der klinischen Validierung von VIA+ mitwirken"
+    },
+    "evolution": {
+      "overline": "01. Entwicklung in vier Phasen",
+      "h2": "Jede Technologie löste einen realen Bruch im Versorgungs- und Bildungsalltag",
+      "lead": "Das Ökosystem entstand nicht als lose Sammlung einzelner Apps, sondern als klinische Abfolge: sauber in der Sprechstunde messen, die Zeit zwischen Terminen ordnen, Kita einbinden und Sprache ins gemeinsame Spiel zurückholen.",
+      "problemLabel": "Das Problem",
+      "solutionLabel": "Die Lösung",
+      "exploreLabel": "Mehr zu",
+      "phases": [
+        {
+          "num": "01",
+          "eyebrow": "Phase 1 · Ausgangspunkt Sprechstunde",
+          "product": "VIA+",
+          "routeKey": "via",
+          "secondProduct": null,
+          "secondRouteKey": null,
+          "status": "In klinischer Validierung als Klasse-IIa-SaMD",
+          "problem": "Fachkräfte untersuchten mit verstreuten Papierbögen und Einzelgeräten, was den Vergleich über Folgetermine hinweg erschwerte.",
+          "solution": "Eine Tablet-Batterie mit 13 pädiatrischen Modulen und regelbasiertem deterministischem Bericht unter fachärztlicher Aufsicht (derzeit in Entwicklung und klinischer Validierung für die CE-Kennzeichnung als SaMD Klasse IIa)."
+        },
+        {
+          "num": "02",
+          "eyebrow": "Phase 2 · Die Lücke zwischen Terminen",
+          "product": "Valeria+",
+          "routeKey": "valeria",
+          "secondProduct": null,
+          "secondRouteKey": null,
+          "status": "Pädagogische App · Google Play (kein Medizinprodukt)",
+          "problem": "Familien verließen Termine mit mündlichen oder gedruckten Hinweisen, die über Wochen schwer durchzuhalten waren, und beim nächsten Termin fehlte jeder Nachweis über die Praxis zu Hause.",
+          "solution": "Eine pädagogische Anwendung (bei Google Play veröffentlicht; kein Medizinprodukt), die zuerst Erwachsene mit kurzen Modulen (Academy) schult und die tägliche Praxis sowie Kita-Abstimmung ohne externe Server strukturiert."
+        },
+        {
+          "num": "03",
+          "eyebrow": "Phase 3 · Die Kindertagesstätte",
+          "product": "Descubre con Lúa",
+          "routeKey": "descubre-con-lua",
+          "secondProduct": null,
+          "secondRouteKey": null,
+          "status": "Pädagogische App · 0 bis 6 Jahre",
+          "problem": "Sprachentwicklung von 0 bis 6 Jahren endet nicht in der Kita, doch Einrichtung und Elternhaus teilen selten denselben Wochenplan.",
+          "solution": "Eine pädagogische Anwendung, die Fachkräfte und Familien auf dieselbe Wochenlektion abstimmt — mit gesprochenem Englisch, haptischem Experimentieren und visuellem Takt für Kinder mit Hörgerät oder Cochlea-Implantat."
+        },
+        {
+          "num": "04",
+          "eyebrow": "Phase 4 · Weg vom Bildschirm",
+          "product": "Lúa",
+          "routeKey": "lua",
+          "secondProduct": "Construye con Lúa",
+          "secondRouteKey": "construye-con-lua",
+          "status": "Technischer Prototyp · EN-71-Prüfungen für 2027 geplant",
+          "problem": "Kindliche Sprache entsteht im Blickkontakt mit Erwachsenen und beim Hantieren mit realen Dingen — nicht vor einem Bildschirm allein.",
+          "solution": "Ein modularer Begleiter mit ausdrucksstarkem Runddisplay, sanftem Licht und optionaler Haptik — ohne Mikrofon, ohne Lautsprecher und ohne Datenerfassung — zusammen mit elf steckbaren Bausets (technischer Prototyp; Spielzeugsicherheitsprüfungen nach EN 71 für 2027 vor Vermarktung geplant)."
+        }
+      ]
+    },
+    "team": {
+      "overline": "02. Wer dahintersteht",
+      "h2": "Klinische Leitung und ärztliches Gründungsteam",
+      "lead": "Earlify Health verbindet klinische Praxis in öffentlichen Krankenhäusern, Promotionsforschung sowie eigene Ingenieurskompetenz und vertikale Integration von der lokalen Software-Architektur bis zur Tisch-Hardware.",
+      "members": [
+        {
+          "name": "Dr. Frank Alberto Betances Reinoso",
+          "role": "Gründer und CEO",
+          "hasPortrait": true,
+          "portrait": "/assets/dr-frank-betances.jpg",
+          "portraitAlt": "Klinisches Porträt von Dr. Frank Alberto Betances Reinoso, Gründer und CEO von Earlify Health Technologies",
+          "initials": "FB",
+          "bio": "Facharzt für HNO-Heilkunde und Kopf-Hals-Chirurgie mit Schwerpunkt Kinder-Audiologie (>15 Jahre klinische Praxis), Doktorand in digitaler Sprachrehabilitation an der Universität Santiago de Compostela (USC) und MBA.",
+          "orcidLabel": "ORCID 0000-0002-6349-9537",
+          "orcidUrl": "https://orcid.org/0000-0002-6349-9537"
+        },
+        {
+          "name": "Dra. Tania López Montes",
+          "role": "Mitgründerin · Ärztliches Gründungsteam",
+          "hasPortrait": false,
+          "portrait": null,
+          "portraitAlt": "",
+          "initials": "TL",
+          "bio": "Fachärztin für Augenheilkunde und biomedizinische Forscherin; ihre klinischen und pädagogischen Impulse haben das Design von Descubre con Lúa geprägt.",
+          "orcidLabel": null,
+          "orcidUrl": null
+        },
+        {
+          "name": "Dr. Carlos Miguel Chiesa Estomba",
+          "role": "Mitgründer · Ärztliches Gründungsteam",
+          "hasPortrait": false,
+          "portrait": null,
+          "portraitAlt": "",
+          "initials": "CC",
+          "bio": "Facharzt für HNO-Heilkunde, Doktor der Medizin und Forscher für klinische Innovation.",
+          "orcidLabel": null,
+          "orcidUrl": null
+        }
+      ],
+      "backingOverline": "Institutionelle Unterstützung & Forschung",
+      "backingCards": [
+        {
+          "tag": "2026 · Institutionelle Inkubation",
+          "title": "Business Factory Health&Care (BFHC)",
+          "desc": "Ausgewählt für den Inkubationspfad 2026 der Business Factory Health&Care, getragen von der Xunta de Galicia (IGAPE und XesGalicia) sowie dem Clúster Saúde de Galicia (CSG)."
+        },
+        {
+          "tag": "FONDOCYT · 2024-3-4A2-0922",
+          "title": "Internationale Forschung Quisqueya Habla",
+          "desc": "Verknüpft mit internationaler Forschung zu sprachlicher Anpassung und Akzeptanz im häuslichen Alltag (Quisqueya Habla, FONDOCYT-Projekt 2024-3-4A2-0922)."
+        }
+      ]
+    },
+    "timeline": {
+      "overline": "03. Verifizierte Chronologie",
+      "h2": "Klinische, akademische und institutionelle Meilensteine (2023–2026)",
+      "items": [
+        {
+          "year": "2023",
+          "accent": false,
+          "title": "Erste Auszeichnungen im Gesundheitssystem",
+          "points": [
+            "1. Preis für Gesundheitsinnovation (Servizo Galego de Saúde · SERGAS).",
+            "Ennova Health Award (Digitale Transformation)."
+          ]
+        },
+        {
+          "year": "2024",
+          "accent": false,
+          "title": "Biomedizinisches Qualitätssiegel & Transfer",
+          "points": [
+            "Qualitätssiegel ITEMAS (Gesundheitsinstitut Carlos III).",
+            "Argos-Preis (USC) und IDeaLugo."
+          ]
+        },
+        {
+          "year": "2025",
+          "accent": false,
+          "title": "Hochschul-Inkubation & angewandte Forschung",
+          "points": [
+            "Programm USC-Integra.",
+            "Ennova Health Award.",
+            "Start der Studie Quisqueya Habla (FONDOCYT 2024-3-4A2-0922)."
+          ]
+        },
+        {
+          "year": "2026",
+          "accent": true,
+          "title": "Veröffentlichung & Usability-Evidenz",
+          "points": [
+            "Veröffentlichung von Valeria+ bei Google Play.",
+            "Vorstellung der Usability-Ergebnisse von VIA+ (SUS 90/100) auf dem 52. SGORL-Kongress.",
+            "1. Preis beim Industrieforum der Maker Faire Galicia.",
+            "Aufnahme und Start der Inkubation in der Business Factory Health&Care."
+          ]
+        }
+      ]
+    },
+    "regulatory": {
+      "overline": "04. Regulatorische Transparenz",
+      "title": "Regulatorischer Status und Anwendungsbereich jeder Technologie",
+      "lead": "Earlify Health wahrt eine strikte technische und rechtliche Trennung zwischen pädagogischen Werkzeugen, physischen Prototypen in Prüfung und klinischer Software in Validierung.",
+      "items": [
+        {
+          "icon": "academy-guide",
+          "tag": "Rein pädagogisch · Kein Medizinprodukt",
+          "title": "Pädagogische Anwendungen (Valeria+ und Descubre con Lúa)",
+          "desc": "Verfolgen ausschließlich pädagogische Zwecke. Sie stellen keine Diagnosen, führen keine klinische Bewertung durch und ersetzen niemals die Beurteilung von Fachpersonal."
+        },
+        {
+          "icon": "blocks",
+          "tag": "Technischer Prototyp · EN 71 für 2027 geplant",
+          "title": "Pädagogische Hardware in Validierung (Lúa und Construye con Lúa)",
+          "desc": "Befinden sich im Stadium des technischen Prototyps. Sicherheitsprüfungen nach den europäischen Spielzeugnormen (EN 71) sind für 2027 vor dem Marktstart vorgesehen."
+        },
+        {
+          "icon": "layers-mdr",
+          "tag": "SaMD Klasse IIa MDR 2017/745 · Noch ohne CE-Kennzeichnung",
+          "title": "Klinische Software in Entwicklung (VIA+)",
+          "desc": "Wird als Software als Medizinprodukt (SaMD) der Klasse IIa gemäß Verordnung (EU) 2017/745 entwickelt. Verfügt derzeit noch über keine CE-Kennzeichnung und wird nicht vermarktet; die klinische Validierung mit Partnerkliniken ist vor Markteintritt geplant (Horizont 2031)."
+        }
+      ]
+    },
+    "cta": {
+      "overline": "Earlify Health Technologies",
+      "h2": "Möchten Sie sehen, wie es zu Ihrer Klinik, Kita oder Kommune passt?",
+      "desc": "Wir bieten kompakte 20-minütige Fachdemonstrationen für ärztliche Leitungen, HNO- und Frühförderstellen, Kommunen und Bildungsträger.",
+      "primary": "Demo anfragen",
+      "secondary": "Bei der klinischen Validierung von VIA+ mitwirken"
+    }
+  },
+  "pt": {
+    "seo": {
+      "title": "Origem clínica e evolução do ecossistema, Earlify Health Technologies",
+      "description": "Como evoluiu a Earlify Health desde a consulta de otorrinolaringologia e audiologia infantil até ligar VIA+, Valeria+, Descubre con Lúa, Lúa e Construye con Lúa sem servidores.",
+      "keywords": "Earlify Health Technologies, origem clínica, Dr. Frank Alberto Betances Reinoso, Tania López Montes, Carlos Miguel Chiesa Estomba, VIA+, Valeria+, Descubre con Lúa, Lúa, Construye con Lúa, MDR, EN 71"
+    },
+    "hero": {
+      "overline": "ORIGEM E EVOLUÇÃO",
+      "h1Main": "De uma necessidade em consulta",
+      "h1Muted": "a um critério comum para a linguagem infantil",
+      "subtitle": "Como a Earlify Health evoluiu desde a avaliação clínica até ligar consulta, sala, casa e jogo físico sem servidores nem exposição de dados da criança.",
+      "backLink": "Voltar à plataforma",
+      "ctaPrimary": "Solicitar demonstração",
+      "ctaSecondary": "Colaborar na validação clínica do VIA+"
+    },
+    "evolution": {
+      "overline": "01. Evolução em quatro fases",
+      "h2": "Cada tecnologia nasceu para resolver uma rutura real do processo assistencial e educativo",
+      "lead": "O ecossistema não surgiu como uma coleção isolada de aplicações, mas sim como uma sequência clínica: medir bem em consulta, ordenar o que acontece entre sessões, alinhar o jardim de infância e devolver a linguagem ao jogo físico com um adulto.",
+      "problemLabel": "O problema",
+      "solutionLabel": "A solução",
+      "exploreLabel": "Explorar",
+      "phases": [
+        {
+          "num": "01",
+          "eyebrow": "Fase 1 · O ponto de partida em consulta",
+          "product": "VIA+",
+          "routeKey": "via",
+          "secondProduct": null,
+          "secondRouteKey": null,
+          "status": "Em validação clínica para SaMD Classe IIa",
+          "problem": "Cada profissional avaliava com provas dispersas em papel e equipamentos isolados, dificultando comparar a evolução da criança entre consultas.",
+          "solution": "Uma bateria de 13 módulos pediátricos em tablet com relatório determinístico por regras sob supervisão profissional (atualmente em desenvolvimento e validação clínica para marcação CE como SaMD Classe IIa)."
+        },
+        {
+          "num": "02",
+          "eyebrow": "Fase 2 · O vazio entre consultas",
+          "product": "Valeria+",
+          "routeKey": "valeria",
+          "secondProduct": null,
+          "secondRouteKey": null,
+          "status": "App educativa · Google Play (não é dispositivo médico)",
+          "problem": "As famílias saíam da consulta com orientações verbais ou em papel difíceis de manter durante semanas, e na consulta seguinte não havia registo do trabalho feito em casa.",
+          "solution": "Uma aplicação educativa (publicada no Google Play; não é dispositivo médico) que forma primeiro o adulto com cápsulas breves (Academy) e organiza a prática diária em casa e a coordenação com a escola sem servidores externos."
+        },
+        {
+          "num": "03",
+          "eyebrow": "Fase 3 · O jardim de infância",
+          "product": "Descubre con Lúa",
+          "routeKey": "descubre-con-lua",
+          "secondProduct": null,
+          "secondRouteKey": null,
+          "status": "App educativa · 0 aos 6 anos",
+          "problem": "O desenvolvimento da linguagem dos 0 aos 6 anos não pára na sala, mas escola e família raramente partilham uma mesma programação semanal.",
+          "solution": "Uma aplicação educativa que alinha docentes e famílias na mesma lição semanal, com inglês falado, exploração científica com as mãos e acessibilidade por pulso visual para crianças com prótese auditiva ou implante coclear."
+        },
+        {
+          "num": "04",
+          "eyebrow": "Fase 4 · Sair do ecrã",
+          "product": "Lúa",
+          "routeKey": "lua",
+          "secondProduct": "Construye con Lúa",
+          "secondRouteKey": "construye-con-lua",
+          "status": "Protótipo técnico · Ensaios EN 71 previstos em 2027",
+          "problem": "A linguagem infantil nasce a olhar para um adulto e a manipular objetos reais, não a olhar para um ecrã isolado.",
+          "solution": "Um robô de construção com ecrã expressivo, luzes e vibração — sem microfone, sem altifalante e sem recolha de dados da criança — aliado a onze conjuntos encaixáveis (em fase de protótipo técnico, com ensaios de segurança de brinquedos EN 71 previstos em 2027 antes da comercialização)."
+        }
+      ]
+    },
+    "team": {
+      "overline": "02. Quem está por trás",
+      "h2": "Liderança clínica e equipa promotora médica",
+      "lead": "A Earlify Health combina prática assistencial direta em hospitais públicos, investigação doutoral e engenharia própria com integração vertical desde a arquitetura local até ao hardware de mesa.",
+      "members": [
+        {
+          "name": "Dr. Frank Alberto Betances Reinoso",
+          "role": "Fundador e CEO",
+          "hasPortrait": true,
+          "portrait": "/assets/dr-frank-betances.jpg",
+          "portraitAlt": "Retrato clínico do Dr. Frank Alberto Betances Reinoso, fundador e CEO da Earlify Health Technologies",
+          "initials": "FB",
+          "bio": "Especialista em Otorrinolaringologia e Cirurgia de Cabeça e Pescoço com dedicação à audiologia infantil (>15 anos de prática clínica), doutorando em reabilitação digital da linguagem na Universidade de Santiago de Compostela (USC) e MBA.",
+          "orcidLabel": "ORCID 0000-0002-6349-9537",
+          "orcidUrl": "https://orcid.org/0000-0002-6349-9537"
+        },
+        {
+          "name": "Dra. Tania López Montes",
+          "role": "Cofundadora · Equipa promotora médica",
+          "hasPortrait": false,
+          "portrait": null,
+          "portraitAlt": "",
+          "initials": "TL",
+          "bio": "Especialista em Oftalmologia e investigadora biomédica; os seus contributos clínicos e pedagógicos deram forma ao desenho de Descubre con Lúa.",
+          "orcidLabel": null,
+          "orcidUrl": null
+        },
+        {
+          "name": "Dr. Carlos Miguel Chiesa Estomba",
+          "role": "Cofundador · Equipa promotora médica",
+          "hasPortrait": false,
+          "portrait": null,
+          "portraitAlt": "",
+          "initials": "CC",
+          "bio": "Especialista em Otorrinolaringologia, doutor em Medicina e investigador em inovação clínica.",
+          "orcidLabel": null,
+          "orcidUrl": null
+        }
+      ],
+      "backingOverline": "Apoio institucional e investigação",
+      "backingCards": [
+        {
+          "tag": "2026 · Incubação institucional",
+          "title": "Business Factory Health&Care (BFHC)",
+          "desc": "Projeto selecionado no Itinerário de Incubação da Business Factory Health&Care (2026), iniciativa promovida pela Xunta de Galicia (IGAPE e XesGalicia) e pelo Clúster Saúde de Galicia (CSG)."
+        },
+        {
+          "tag": "FONDOCYT · 2024-3-4A2-0922",
+          "title": "Investigação internacional Quisqueya Habla",
+          "desc": "Associado a investigação internacional sobre adaptação linguística e aceitabilidade domiciliária (Quisqueya Habla, projeto FONDOCYT 2024-3-4A2-0922)."
+        }
+      ]
+    },
+    "timeline": {
+      "overline": "03. Cronologia verificada",
+      "h2": "Marcos clínicos, académicos e institucionais (2023–2026)",
+      "items": [
+        {
+          "year": "2023",
+          "accent": false,
+          "title": "Validação inicial no sistema público de saúde",
+          "points": [
+            "Primeiro Prémio de Inovação em Saúde (Servizo Galego de Saúde · SERGAS).",
+            "Prémio Ennova Health (Transformação Digital)."
+          ]
+        },
+        {
+          "year": "2024",
+          "accent": false,
+          "title": "Selo de qualidade biomédica e transferência",
+          "points": [
+            "Selo de Qualidade ITEMAS (Instituto de Salud Carlos III).",
+            "Prémios Argos (USC) e IDeaLugo."
+          ]
+        },
+        {
+          "year": "2025",
+          "accent": false,
+          "title": "Incubação universitária e investigação aplicada",
+          "points": [
+            "Programa USC-Integra.",
+            "Prémio Ennova Health.",
+            "Arranque da investigação Quisqueya Habla (FONDOCYT 2024-3-4A2-0922)."
+          ]
+        },
+        {
+          "year": "2026",
+          "accent": true,
+          "title": "Lançamento público e evidência de usabilidade",
+          "points": [
+            "Publicação de Valeria+ no Google Play.",
+            "Apresentação dos resultados de usabilidade do VIA+ (pontuação SUS 90/100) no 52.º Congresso da SGORL.",
+            "Primeiro Prémio da Jornada da Indústria na Maker Faire Galicia.",
+            "Seleção e início de incubação na Business Factory Health&Care."
+          ]
+        }
+      ]
+    },
+    "regulatory": {
+      "overline": "04. Transparência regulatória",
+      "title": "Estado regulatório e alcance de cada tecnologia",
+      "lead": "A Earlify Health mantém uma fronteira técnica e legal explícita entre as suas ferramentas educativas, os seus protótipos físicos em ensaio e o software clínico em validação.",
+      "items": [
+        {
+          "icon": "academy-guide",
+          "tag": "Finalidade educativa · Sem caráter médico",
+          "title": "Aplicações educativas (Valeria+ e Descubre con Lúa)",
+          "desc": "Têm finalidade exclusivamente educativa. Não diagnosticam, não avaliam clinicamente nem substituem o critério do profissional de saúde ou de educação."
+        },
+        {
+          "icon": "blocks",
+          "tag": "Protótipo técnico · EN 71 previsto em 2027",
+          "title": "Hardware educativo em validação (Lúa e Construye con Lúa)",
+          "desc": "Encontram-se em fase de protótipo técnico. Os ensaios de segurança ao abrigo das normas europeias de brinquedos (EN 71) estão previstos para 2027 antes da comercialização."
+        },
+        {
+          "icon": "layers-mdr",
+          "tag": "SaMD Classe IIa MDR 2017/745 · Ainda sem marcação CE",
+          "title": "Software clínico em desenvolvimento (VIA+)",
+          "desc": "Desenvolvido como Software como Dispositivo Médico (SaMD) de Classe IIa ao abrigo do Regulamento (UE) 2017/745. Atualmente não dispõe de marcação CE nem está comercializado; a validação clínica com centros colaboradores está planeada antes da entrada no mercado (horizonte 2031)."
+        }
+      ]
+    },
+    "cta": {
+      "overline": "Earlify Health Technologies",
+      "h2": "Quer saber como se integra no seu serviço, escola ou município?",
+      "desc": "Organizamos demonstrações técnicas de 20 minutos para direções clínicas, serviços de otorrinolaringologia e intervenção precoce, autarquias e agrupamentos escolares.",
+      "primary": "Solicitar demonstração",
+      "secondary": "Colaborar na validação clínica do VIA+"
+    }
+  }
+}

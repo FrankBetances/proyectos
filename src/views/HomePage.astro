@@ -5,7 +5,7 @@ import Footer from '../components/Footer.astro';
 import ContactModal from '../components/ContactModal.astro';
 import HealthIcon from '../components/HealthIcon.astro';
 import ProblemSolutionMatrix from '../components/ProblemSolutionMatrix.astro';
-import { ArrowUpRight, Mail, Stethoscope, Building2 } from 'lucide-astro';
+import { ArrowUpRight, ArrowRight, Mail, Stethoscope, Building2 } from 'lucide-astro';
 import homeData from '../i18n/home.json';
 import commonData from '../i18n/common.json';
 import { localizePath, normalizeBaseUrl, type Locale } from '../i18n/config';
@@ -33,12 +33,27 @@ const homeJsonLd = {
       "logo": "https://earlifyhealth.com/assets/earlify-logo.png",
       "description": t.seo.description,
       "email": "fbetances@earlifyhealth.com",
+      "founder": {
+        "@id": "https://earlifyhealth.com/#founder"
+      },
       "award": [
         "Business Factory Health&Care 2026",
         "Sello de Calidad ITEMAS-ISCIII 2024",
         "Premio Ennova Health 2023 y 2025",
         "Premio Innovación en Salud SERGAS 2023",
         "Maker Faire Galicia 2026"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://earlifyhealth.com/#founder",
+      "name": "Dr. Frank Alberto Betances Reinoso",
+      "jobTitle": "Fundador y CEO",
+      "worksFor": {
+        "@id": "https://earlifyhealth.com/#organization"
+      },
+      "sameAs": [
+        "https://orcid.org/0000-0002-6349-9537"
       ]
     }
   ]
@@ -456,8 +471,39 @@ const homeJsonLd = {
       </div>
     </section>
 
-    <!-- 9. CIERRE EJECUTIVO -->
-    <section class="band band-soft" style="padding-top: 0;" aria-labelledby="cta-heading">
+    <!-- 9. NIVEL 1: QUIÉN ESTÁ DETRÁS (BLOQUE COMPACTO DE ORIGEN Y RESPALDO) -->
+    <section id="origen" class="band band-white" aria-labelledby="origin-preview-heading">
+      <div class="container">
+        <div class="origin-preview-layout">
+          <div class="origin-preview-copy">
+            <span class="overline">{t.originPreview.overline}</span>
+            <h2 id="origin-preview-heading" class="section-h2">{t.originPreview.h2}</h2>
+            <p class="origin-preview-p">{t.originPreview.p1}</p>
+            <p class="origin-preview-p">{t.originPreview.p2}</p>
+            <div class="origin-preview-actions">
+              <a href={localizePath('origen', locale, baseUrl)} class="btn btn-secondary">
+                <span>{t.originPreview.cta}</span>
+                <ArrowRight size={17} stroke-width={1.85} aria-hidden="true" />
+              </a>
+            </div>
+          </div>
+
+          <div class="origin-preview-rail">
+            <ol class="origin-milestone-list">
+              {t.originPreview.milestones.map((m) => (
+                <li class="origin-milestone-item">
+                  <span class="origin-milestone-year">{m.year}</span>
+                  <span class="origin-milestone-text">{m.text}</span>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. CIERRE EJECUTIVO -->
+    <section class="band band-soft" aria-labelledby="cta-heading">
       <div class="container">
         <div class="exec-cta">
           <span class="overline overline-dark" style="margin-bottom: 1rem;">{t.cta.overline}</span>
@@ -1355,6 +1401,74 @@ const homeJsonLd = {
     line-height: 1.62;
   }
 
+  /* Nivel 1: Bloque compacto Quién está detrás */
+  .origin-preview-layout {
+    display: grid;
+    grid-template-columns: 1.12fr 0.88fr;
+    gap: clamp(2.25rem, 5vw, 4.75rem);
+    align-items: start;
+  }
+
+  .origin-preview-copy .section-h2 {
+    margin-bottom: 1.4rem;
+    text-wrap: balance;
+  }
+
+  .origin-preview-p {
+    font-size: 1rem;
+    color: var(--ink-secondary);
+    line-height: 1.72;
+    max-width: 60ch;
+  }
+
+  .origin-preview-p + .origin-preview-p {
+    margin-top: 1rem;
+  }
+
+  .origin-preview-actions {
+    margin-top: 2rem;
+  }
+
+  .origin-preview-rail {
+    background: var(--bg-alabaster);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-xl);
+    padding: 0.35rem 1.75rem;
+  }
+
+  .origin-milestone-list {
+    list-style: none;
+  }
+
+  .origin-milestone-item {
+    display: grid;
+    grid-template-columns: 4.5rem minmax(0, 1fr);
+    gap: 1rem;
+    align-items: baseline;
+    padding: 1.1rem 0;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .origin-milestone-item:last-child {
+    border-bottom: none;
+  }
+
+  .origin-milestone-year {
+    font-family: var(--font-serif);
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: var(--accent-dark);
+    letter-spacing: -0.02em;
+    line-height: 1;
+  }
+
+  .origin-milestone-text {
+    font-size: 0.91rem;
+    font-weight: 500;
+    color: var(--ink);
+    line-height: 1.5;
+  }
+
   @media (max-width: 1024px) {
     .stage-grid,
     .evidence-layout,
@@ -1362,7 +1476,8 @@ const homeJsonLd = {
     .bento-grid,
     .bento-wide,
     .obsidian-pillars,
-    .timeline-grid {
+    .timeline-grid,
+    .origin-preview-layout {
       grid-template-columns: 1fr;
     }
 

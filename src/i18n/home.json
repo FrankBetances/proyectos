@@ -159,6 +159,20 @@
         { "year": "2031", "accent": true, "title": "Marcado CE Clase IIa", "desc": "Certificación MDR de VIA+ como software sanitario de apoyo a la decisión clínica e implantación en sistemas hospitalarios." }
       ]
     },
+    "originPreview": {
+      "overline": "QUIÉN ESTÁ DETRÁS",
+      "h2": "Conocemos el problema porque lo vemos cada día en consulta",
+      "p1": "Earlify Health nace de la práctica clínica en otorrinolaringología y audiología infantil para resolver una brecha cotidiana: la desconexión entre la consulta, la escuela infantil y el hogar durante los primeros seis años de vida.",
+      "p2": "El proyecto está liderado por el Dr. Frank Alberto Betances Reinoso (otorrinolaringólogo infantil con más de 15 años de experiencia asistencial y doctorando en la Universidade de Santiago de Compostela), junto a un equipo promotor médico integrado por la Dra. Tania López Montes y el Dr. Carlos Miguel Chiesa Estomba.",
+      "milestones": [
+        { "year": "2023", "text": "Primer Premio de Innovación en Salud (SERGAS)" },
+        { "year": "2024", "text": "Sello de Calidad ITEMAS (Instituto de Salud Carlos III)" },
+        { "year": "2025", "text": "Premio Ennova Health" },
+        { "year": "2026", "text": "Primer Premio Jornada de la Industria (Maker Faire Galicia)" },
+        { "year": "2026", "text": "Itinerario de Incubación Business Factory Health&Care (IGAPE, XesGalicia y Clúster Saúde de Galicia)" }
+      ],
+      "cta": "Conocer el origen, equipo y evolución"
+    },
     "cta": {
       "overline": "Earlify Health Technologies",
       "h2": "Lleve la continuidad clínica y educativa a su institución",
@@ -326,6 +340,20 @@
         { "year": "2029 & 2030", "accent": false, "title": "Multicenter clinical trial", "desc": "Execution of the sensitivity, specificity, and inter-rater agreement clinical study for VIA+ with collaborating centers." },
         { "year": "2031", "accent": true, "title": "CE Marking Class IIa", "desc": "EU MDR certification of VIA+ as Class IIa clinical decision-support medical software and full hospital-system deployment." }
       ]
+    },
+    "originPreview": {
+      "overline": "WHO IS BEHIND IT",
+      "h2": "We know the problem because we see it every day in clinic",
+      "p1": "Earlify Health grew out of clinical practice in pediatric otolaryngology and audiology to close an everyday gap: the disconnect between the clinic, preschool, and home during the first six years of life.",
+      "p2": "The project is led by Dr. Frank Alberto Betances Reinoso (pediatric ENT specialist with over 15 years of clinical practice and PhD candidate at the University of Santiago de Compostela), together with a medical founding team comprising Dra. Tania López Montes and Dr. Carlos Miguel Chiesa Estomba.",
+      "milestones": [
+        { "year": "2023", "text": "First Prize for Health Innovation (SERGAS)" },
+        { "year": "2024", "text": "ITEMAS Quality Seal (Carlos III Health Institute)" },
+        { "year": "2025", "text": "Ennova Health Award" },
+        { "year": "2026", "text": "First Prize Industry Track (Maker Faire Galicia)" },
+        { "year": "2026", "text": "Business Factory Health&Care Incubation Track (IGAPE, XesGalicia & Galician Health Cluster)" }
+      ],
+      "cta": "Explore our origin, team & evolution"
     },
     "cta": {
       "overline": "Earlify Health Technologies",
@@ -495,6 +523,20 @@
         { "year": "2031", "accent": true, "title": "CE-Kennzeichnung Klasse IIa", "desc": "MDR-Zertifizierung von VIA+ als Medizinprodukte-Software zur klinischen Entscheidungsunterstützung und breiter Klinikeinsatz." }
       ]
     },
+    "originPreview": {
+      "overline": "WER DAHINTERSTEHT",
+      "h2": "Wir kennen das Problem, weil wir es täglich in der Sprechstunde erleben",
+      "p1": "Earlify Health entstand aus der klinischen Praxis der Kinder-HNO-Heilkunde und Pädaudiologie, um eine alltägliche Lücke zu schließen: die fehlende Verbindung zwischen Klinik, Kita und Zuhause in den ersten sechs Lebensjahren.",
+      "p2": "Geleitet wird das Projekt von Dr. Frank Alberto Betances Reinoso (Facharzt für Kinder-HNO mit über 15 Jahren klinischer Erfahrung und Doktorand an der Universität Santiago de Compostela), gemeinsam mit einem ärztlichen Gründungsteam aus Dra. Tania López Montes und Dr. Carlos Miguel Chiesa Estomba.",
+      "milestones": [
+        { "year": "2023", "text": "1. Preis für Gesundheitsinnovation (SERGAS)" },
+        { "year": "2024", "text": "Qualitätssiegel ITEMAS (Gesundheitsinstitut Carlos III)" },
+        { "year": "2025", "text": "Ennova Health Award" },
+        { "year": "2026", "text": "1. Preis Industrieforum (Maker Faire Galicia)" },
+        { "year": "2026", "text": "Inkubationspfad Business Factory Health&Care (IGAPE, XesGalicia & Clúster Saúde de Galicia)" }
+      ],
+      "cta": "Ursprung, Team & Entwicklung ansehen"
+    },
     "cta": {
       "overline": "Earlify Health Technologies",
       "h2": "Bringen Sie klinische und pädagogische Kontinuität in Ihre Einrichtung",
@@ -662,6 +704,20 @@
         { "year": "2029 e 2030", "accent": false, "title": "Validação multicêntrica", "desc": "Execução do estudo clínico de sensibilidade, especificidade e concordância entre avaliadores do VIA+ com os centros colaboradores." },
         { "year": "2031", "accent": true, "title": "Marcação CE Classe IIa", "desc": "Certificação MDR do VIA+ como software médico de apoio à decisão clínica e adoção em redes hospitalares." }
       ]
+    },
+    "originPreview": {
+      "overline": "QUEM ESTÁ POR TRÁS",
+      "h2": "Conhecemos o problema porque o vemos todos os dias em consulta",
+      "p1": "A Earlify Health nasce da prática clínica em otorrinolaringologia e audiologia infantil para resolver uma lacuna quotidiana: a desconexão entre a consulta, o jardim de infância e o lar durante os primeiros seis anos de vida.",
+      "p2": "O projeto é liderado pelo Dr. Frank Alberto Betances Reinoso (otorrinolaringologista infantil com mais de 15 anos de experiência assistencial e doutorando na Universidade de Santiago de Compostela), em conjunto com uma equipa promotora médica integrada pela Dra. Tania López Montes e pelo Dr. Carlos Miguel Chiesa Estomba.",
+      "milestones": [
+        { "year": "2023", "text": "Primeiro Prémio de Inovação em Saúde (SERGAS)" },
+        { "year": "2024", "text": "Selo de Qualidade ITEMAS (Instituto de Salud Carlos III)" },
+        { "year": "2025", "text": "Prémio Ennova Health" },
+        { "year": "2026", "text": "Primeiro Prémio Jornada da Indústria (Maker Faire Galicia)" },
+        { "year": "2026", "text": "Itinerário de Incubação Business Factory Health&Care (IGAPE, XesGalicia e Clúster Saúde de Galicia)" }
+      ],
+      "cta": "Conhecer a origem, equipa e evolução"
     },
     "cta": {
       "overline": "Earlify Health Technologies",

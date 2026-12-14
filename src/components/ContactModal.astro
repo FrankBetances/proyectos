@@ -101,7 +101,19 @@ const c = commonData[locale].contactModal;
       }
     }
 
-    openBtns.forEach((btn) => btn.addEventListener('click', openModal));
+    openBtns.forEach((btn) =>
+      btn.addEventListener('click', () => {
+        const topicIndexAttr = btn.getAttribute('data-contact-topic-index');
+        const topicSelect = document.getElementById('contact-topic') as HTMLSelectElement | null;
+        if (topicSelect && topicIndexAttr !== null) {
+          const idx = Number(topicIndexAttr);
+          if (!Number.isNaN(idx) && idx >= 0 && idx < topicSelect.options.length) {
+            topicSelect.selectedIndex = idx;
+          }
+        }
+        openModal();
+      })
+    );
     if (closeBtn) closeBtn.addEventListener('click', closeModal);
 
     if (copyBtn && copyLabel) {

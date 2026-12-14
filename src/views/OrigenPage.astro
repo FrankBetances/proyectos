@@ -1,0 +1,760 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import ContactModal from '../components/ContactModal.astro';
+import HealthIcon from '../components/HealthIcon.astro';
+import { ArrowLeft, ArrowUpRight, ExternalLink, ShieldAlert } from 'lucide-astro';
+import origenData from '../i18n/origen.json';
+import commonData from '../i18n/common.json';
+import {
+  localizePath,
+  normalizeBaseUrl,
+  type Locale,
+  type RouteKey
+} from '../i18n/config';
+
+interface Props {
+  locale?: Locale;
+}
+
+const { locale = 'es' } = Astro.props;
+
+const baseUrl = normalizeBaseUrl(import.meta.env.BASE_URL);
+const t = origenData[locale];
+const tagline = commonData[locale].footer.tagline;
+const siteUrl = 'https://earlifyhealth.com';
+const pagePath = localizePath('origen', locale, '');
+
+const origenJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": `${siteUrl}/#organization`,
+      "name": "Earlify Health Technologies",
+      "legalName": "Earlify Health S.L.",
+      "slogan": tagline,
+      "url": `${siteUrl}/`,
+      "logo": `${siteUrl}/assets/earlify-logo.png`,
+      "email": "fbetances@earlifyhealth.com",
+      "founder": {
+        "@id": `${siteUrl}/#founder`
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": `${siteUrl}/#founder`,
+      "name": "Dr. Frank Alberto Betances Reinoso",
+      "jobTitle": t.team.members[0].role,
+      "worksFor": {
+        "@id": `${siteUrl}/#organization`
+      },
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Universidade de Santiago de Compostela"
+      },
+      "sameAs": [
+        "https://orcid.org/0000-0002-6349-9537"
+      ]
+    },
+    {
+      "@type": "AboutPage",
+      "@id": `${siteUrl}${pagePath}#aboutpage`,
+      "url": `${siteUrl}${pagePath}`,
+      "name": t.seo.title,
+      "description": t.seo.description,
+      "about": {
+        "@id": `${siteUrl}/#organization`
+      },
+      "mainEntity": {
+        "@id": `${siteUrl}/#founder`
+      }
+    }
+  ]
+};
+---
+
+<Layout
+  locale={locale}
+  routeKey="origen"
+  title={t.seo.title}
+  description={t.seo.description}
+  image="https://earlifyhealth.com/assets/dr-frank-betances.jpg"
+  keywords={t.seo.keywords}
+  jsonLd={origenJsonLd}
+>
+  <Header locale={locale} routeKey="origen" />
+
+  <main id="main-content">
+    <!-- 1. CABECERA EDITORIAL -->
+    <section class="hero-band origen-hero" aria-labelledby="origen-heading">
+      <div class="container">
+        <div class="origen-hero-inner">
+          <a href={localizePath('home', locale, baseUrl)} class="origen-back-link">
+            <ArrowLeft size={15} stroke-width={1.9} aria-hidden="true" />
+            <span>{t.hero.backLink}</span>
+          </a>
+
+          <div class="overline-pill" style="margin-bottom: 1.4rem;">
+            <span class="overline-dot" aria-hidden="true"></span>
+            <span>{t.hero.overline}</span>
+          </div>
+
+          <h1 id="origen-heading" class="display-h1">
+            {t.hero.h1Main} <span class="muted-span">{t.hero.h1Muted}</span>
+          </h1>
+
+          <p class="section-lead origen-hero-sub">{t.hero.subtitle}</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. EVOLUCIÓN DEL ECOSISTEMA EN 4 FASES LÓGICAS -->
+    <section id="evolucion" class="band band-white" aria-labelledby="evolucion-heading">
+      <div class="container">
+        <div class="section-intro">
+          <span class="overline">{t.evolution.overline}</span>
+          <h2 id="evolucion-heading" class="section-h2">{t.evolution.h2}</h2>
+          <p class="section-lead" style="margin-top: 0.9rem;">{t.evolution.lead}</p>
+        </div>
+
+        <div class="evolution-list">
+          {t.evolution.phases.map((phase) => (
+            <article class="phase-card">
+              <div class="phase-head">
+                <div class="phase-head-left">
+                  <span class="module-num">{phase.num}</span>
+                  <div>
+                    <span class="phase-eyebrow">{phase.eyebrow}</span>
+                    <h3 class="phase-product-title">
+                      {phase.product}{phase.secondProduct ? ` & ${phase.secondProduct}` : ''}
+                    </h3>
+                  </div>
+                </div>
+                <span class="status-pill status-pill-teal">{phase.status}</span>
+              </div>
+
+              <div class="phase-grid">
+                <div class="phase-block phase-problem">
+                  <span class="phase-label">{t.evolution.problemLabel}</span>
+                  <p>{phase.problem}</p>
+                </div>
+
+                <div class="phase-block phase-solution">
+                  <span class="phase-label phase-label-teal">{t.evolution.solutionLabel}</span>
+                  <p>{phase.solution}</p>
+                  <div class="phase-links">
+                    <a href={localizePath(phase.routeKey as RouteKey, locale, baseUrl)} class="phase-link">
+                      <span>{t.evolution.exploreLabel} {phase.product}</span>
+                      <ArrowUpRight size={15} stroke-width={1.9} aria-hidden="true" />
+                    </a>
+                    {phase.secondProduct && phase.secondRouteKey && (
+                      <a href={localizePath(phase.secondRouteKey as RouteKey, locale, baseUrl)} class="phase-link">
+                        <span>{t.evolution.exploreLabel} {phase.secondProduct}</span>
+                        <ArrowUpRight size={15} stroke-width={1.9} aria-hidden="true" />
+                      </a>
+                    )}
+                  </div>
+                </div>
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. QUIÉN ESTÁ DETRÁS (EQUIPO PROMOTOR Y RESPALDO INSTITUCIONAL) -->
+    <section id="equipo" class="band band-soft" aria-labelledby="equipo-heading">
+      <div class="container">
+        <div class="section-intro">
+          <span class="overline">{t.team.overline}</span>
+          <h2 id="equipo-heading" class="section-h2">{t.team.h2}</h2>
+          <p class="section-lead" style="margin-top: 0.9rem;">{t.team.lead}</p>
+        </div>
+
+        {/* Nota de configuración: la denominación exacta del rol de cada miembro promotor se edita en src/i18n/origen.json -> team.members[*].role */}
+        <div class="team-grid">
+          {t.team.members.map((member) => (
+            <article class={`team-card ${member.hasPortrait ? 'team-card-lead' : ''}`}>
+              <div class="team-media-row">
+                {member.hasPortrait && member.portrait ? (
+                  <div class="team-portrait-frame">
+                    <img
+                      src={`${baseUrl}${member.portrait}`}
+                      alt={member.portraitAlt}
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </div>
+                ) : (
+                  <div class="team-monogram" aria-hidden="true">
+                    <span>{member.initials}</span>
+                  </div>
+                )}
+                <div class="team-identity">
+                  <span class="team-role">{member.role}</span>
+                  <h3>{member.name}</h3>
+                </div>
+              </div>
+
+              <p class="team-bio">{member.bio}</p>
+
+              {member.orcidUrl && member.orcidLabel && (
+                <div class="team-links">
+                  <a
+                    href={member.orcidUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="orcid-link"
+                  >
+                    <span>{member.orcidLabel}</span>
+                    <ExternalLink size={14} stroke-width={1.9} aria-hidden="true" />
+                  </a>
+                </div>
+              )}
+            </article>
+          ))}
+        </div>
+
+        <div class="backing-wrap">
+          <span class="overline" style="margin-bottom: 1rem;">{t.team.backingOverline}</span>
+          <div class="grid-2">
+            {t.team.backingCards.map((card) => (
+              <article class="backing-card">
+                <span class="backing-tag">{card.tag}</span>
+                <h3>{card.title}</h3>
+                <p>{card.desc}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. CRONOLOGÍA DE HITOS VERIFICADOS (2023–2026) -->
+    <section id="hitos" class="band band-white" aria-labelledby="hitos-heading">
+      <div class="container">
+        <div class="section-intro">
+          <span class="overline">{t.timeline.overline}</span>
+          <h2 id="hitos-heading" class="section-h2">{t.timeline.h2}</h2>
+        </div>
+
+        <div class="origen-timeline-grid">
+          {t.timeline.items.map((item) => (
+            <article class="origen-timeline-card">
+              <span class={`origen-year ${item.accent ? 'origen-year-accent' : ''}`}>{item.year}</span>
+              <div class={`origen-bar ${item.accent ? 'origen-bar-accent' : ''}`}>
+                <span class={`origen-dot ${item.accent ? 'origen-dot-accent' : ''}`}></span>
+              </div>
+              <h3>{item.title}</h3>
+              <ul class="origen-points">
+                {item.points.map((pt) => (
+                  <li>{pt}</li>
+                ))}
+              </ul>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CAJA DE TRANSPARENCIA REGULATORIA (OBLIGATORIA) -->
+    <section id="transparencia-regulatoria" class="band band-obsidian" aria-labelledby="reg-heading">
+      <div class="container">
+        <div class="reg-header">
+          <div class="reg-title-row">
+            <span class="reg-shield-badge" aria-hidden="true">
+              <ShieldAlert size={22} stroke-width={1.85} />
+            </span>
+            <span class="overline overline-dark" style="margin-bottom: 0;">{t.regulatory.overline}</span>
+          </div>
+          <h2 id="reg-heading" class="section-h2 section-h2-dark">{t.regulatory.title}</h2>
+          <p class="section-lead section-lead-dark" style="margin-top: 0.9rem;">{t.regulatory.lead}</p>
+        </div>
+
+        <div class="grid-3">
+          {t.regulatory.items.map((item) => (
+            <article class="dark-card reg-card">
+              <HealthIcon name={item.icon as any} tone="dark" />
+              <span class="reg-tag">{item.tag}</span>
+              <h3>{item.title}</h3>
+              <p>{item.desc}</p>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CIERRE DE CONVERSIÓN -->
+    <section class="band band-soft" aria-labelledby="origen-cta-heading">
+      <div class="container">
+        <div class="exec-cta">
+          <span class="overline overline-dark" style="margin-bottom: 1rem;">{t.cta.overline}</span>
+          <h2 id="origen-cta-heading">{t.cta.h2}</h2>
+          <p>{t.cta.desc}</p>
+          <div class="btn-row btn-row-center">
+            <button type="button" data-open-contact data-contact-topic-index="4" class="btn btn-white">
+              {t.cta.primary}
+            </button>
+            <button type="button" data-open-contact data-contact-topic-index="0" class="btn btn-ghost-dark">
+              {t.cta.secondary}
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer locale={locale} />
+  <ContactModal locale={locale} />
+</Layout>
+
+<style>
+  .origen-hero {
+    padding-bottom: clamp(3.5rem, 6.5vw, 5.25rem);
+  }
+
+  .origen-hero-inner {
+    max-width: 860px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .origen-back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    font-weight: 500;
+    color: var(--ink-secondary);
+    text-decoration: none;
+    margin-bottom: 1.5rem;
+    transition: color 0.16s ease;
+  }
+
+  .origen-back-link:hover {
+    color: var(--accent);
+  }
+
+  .origen-hero-sub {
+    margin-top: 1.35rem;
+    max-width: 62ch;
+  }
+
+  .section-intro {
+    max-width: 700px;
+    margin-bottom: 2.75rem;
+  }
+
+  /* 4 Fases Lógicas */
+  .evolution-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.35rem;
+  }
+
+  .phase-card {
+    background: var(--bg-alabaster);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-xl);
+    padding: clamp(1.5rem, 3vw, 2.25rem);
+  }
+
+  .phase-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+    padding-bottom: 1.35rem;
+    margin-bottom: 1.35rem;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .phase-head-left {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .phase-eyebrow {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--accent-dark);
+    margin-bottom: 0.2rem;
+  }
+
+  .phase-product-title {
+    font-family: var(--font-serif);
+    font-size: clamp(1.35rem, 2.1vw, 1.7rem);
+    font-weight: 500;
+    color: var(--ink);
+    line-height: 1.15;
+  }
+
+  .phase-grid {
+    display: grid;
+    grid-template-columns: 0.92fr 1.08fr;
+    gap: clamp(1.25rem, 3.5vw, 2.75rem);
+    align-items: start;
+  }
+
+  .phase-label {
+    display: inline-block;
+    font-family: var(--font-mono);
+    font-size: 0.69rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--ink-muted);
+    margin-bottom: 0.45rem;
+  }
+
+  .phase-label-teal {
+    color: var(--accent-dark);
+  }
+
+  .phase-block p {
+    font-size: 0.96rem;
+    line-height: 1.65;
+  }
+
+  .phase-problem p {
+    color: var(--ink-secondary);
+  }
+
+  .phase-solution {
+    background: var(--bg-white);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+    border-radius: var(--radius-md);
+    padding: 1.15rem 1.3rem;
+  }
+
+  .phase-solution p {
+    color: var(--ink);
+  }
+
+  .phase-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem 1.25rem;
+    margin-top: 0.95rem;
+  }
+
+  .phase-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    font-weight: 500;
+    color: var(--accent-dark);
+    text-decoration: none;
+  }
+
+  .phase-link:hover {
+    color: var(--ink);
+    text-decoration: underline;
+  }
+
+  /* Equipo promotor */
+  .team-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    align-items: stretch;
+  }
+
+  .team-card {
+    background: var(--bg-white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-xl);
+    padding: 1.85rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.1rem;
+    box-shadow: var(--shadow-card);
+  }
+
+  .team-card-lead {
+    border-top: 3px solid var(--accent);
+  }
+
+  .team-media-row {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .team-portrait-frame {
+    width: 76px;
+    height: 76px;
+    border-radius: 18px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    background: var(--bg-alabaster);
+    flex-shrink: 0;
+  }
+
+  .team-portrait-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+  }
+
+  .team-monogram {
+    width: 76px;
+    height: 76px;
+    border-radius: 18px;
+    background: linear-gradient(145deg, #FFFFFF 0%, var(--accent-soft) 100%);
+    border: 1px solid var(--accent-border);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .team-monogram span {
+    font-family: var(--font-serif);
+    font-size: 1.65rem;
+    font-weight: 500;
+    color: var(--accent-dark);
+    letter-spacing: -0.02em;
+  }
+
+  .team-role {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 0.69rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--accent-dark);
+    margin-bottom: 0.25rem;
+  }
+
+  .team-identity h3 {
+    font-family: var(--font-serif);
+    font-size: 1.28rem;
+    font-weight: 500;
+    color: var(--ink);
+    line-height: 1.18;
+  }
+
+  .team-bio {
+    font-size: 0.92rem;
+    color: var(--ink-secondary);
+    line-height: 1.64;
+  }
+
+  .team-links {
+    margin-top: auto;
+    padding-top: 0.85rem;
+    border-top: 1px solid var(--border);
+  }
+
+  .orcid-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    font-weight: 500;
+    color: var(--accent-dark);
+    background: var(--accent-soft);
+    border: 1px solid var(--accent-border);
+    padding: 0.34rem 0.78rem;
+    border-radius: var(--radius-full);
+    text-decoration: none;
+    transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+  }
+
+  .orcid-link:hover {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #FFFFFF;
+  }
+
+  /* Respaldo institucional sin logotipos de terceros */
+  .backing-wrap {
+    margin-top: 3rem;
+  }
+
+  .backing-card {
+    background: var(--bg-white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 1.65rem 1.75rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .backing-tag {
+    font-family: var(--font-mono);
+    font-size: 0.71rem;
+    font-weight: 500;
+    color: var(--accent-dark);
+  }
+
+  .backing-card h3 {
+    font-size: 1.12rem;
+    font-weight: 700;
+    color: var(--ink);
+  }
+
+  .backing-card p {
+    font-size: 0.92rem;
+    color: var(--ink-secondary);
+    line-height: 1.62;
+  }
+
+  /* Cronología 2023-2026 */
+  .origen-timeline-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.75rem;
+  }
+
+  .origen-year {
+    display: block;
+    font-family: var(--font-serif);
+    font-size: 1.75rem;
+    font-weight: 500;
+    color: var(--ink);
+    margin-bottom: 0.7rem;
+    line-height: 1;
+  }
+
+  .origen-year-accent {
+    color: var(--accent);
+  }
+
+  .origen-bar {
+    position: relative;
+    height: 1px;
+    background: var(--border-strong);
+    margin-bottom: 1.25rem;
+  }
+
+  .origen-bar-accent {
+    background: var(--accent);
+  }
+
+  .origen-dot {
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--ink);
+  }
+
+  .origen-dot-accent {
+    background: var(--accent-bright);
+  }
+
+  .origen-timeline-card h3 {
+    font-size: 1.04rem;
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 0.75rem;
+  }
+
+  .origen-points {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+
+  .origen-points li {
+    position: relative;
+    padding-left: 0.95rem;
+    font-size: 0.88rem;
+    color: var(--ink-secondary);
+    line-height: 1.56;
+  }
+
+  .origen-points li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0.56rem;
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background: var(--accent);
+  }
+
+  /* Transparencia regulatoria */
+  .reg-header {
+    max-width: 720px;
+    margin-bottom: 2.75rem;
+  }
+
+  .reg-title-row {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    margin-bottom: 1rem;
+  }
+
+  .reg-shield-badge {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    background: rgba(20, 145, 155, 0.16);
+    border: 1px solid rgba(94, 234, 212, 0.28);
+    color: #5EEAD4;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .reg-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+  }
+
+  .reg-tag {
+    font-family: var(--font-mono);
+    font-size: 0.71rem;
+    font-weight: 500;
+    color: #5EEAD4;
+    line-height: 1.4;
+  }
+
+  .reg-card h3 {
+    font-size: 1.12rem;
+    font-weight: 700;
+    color: #FFFFFF;
+    line-height: 1.3;
+  }
+
+  .reg-card p {
+    font-size: 0.91rem;
+    color: var(--ink-dark-secondary);
+    line-height: 1.64;
+  }
+
+  @media (max-width: 1024px) {
+    .phase-grid,
+    .team-grid,
+    .origen-timeline-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

@@ -6,7 +6,8 @@ export type RouteKey =
   | 'valeria'
   | 'descubre-con-lua'
   | 'lua'
-  | 'construye-con-lua';
+  | 'construye-con-lua'
+  | 'origen';
 
 export const LOCALES: readonly Locale[] = ['es', 'en', 'de', 'pt'] as const;
 
