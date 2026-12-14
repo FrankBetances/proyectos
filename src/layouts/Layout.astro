@@ -74,7 +74,7 @@ const defaultJsonLd = {
       "url": siteUrl,
       "name": "Earlify Health Technologies",
       "description": description,
-      "inLanguage": meta.htmlLang === 'es' ? 'es-ES' : meta.htmlLang === 'en' ? 'en-US' : 'de-DE',
+      "inLanguage": meta.htmlLang === 'es' ? 'es-ES' : meta.htmlLang === 'en' ? 'en-US' : meta.htmlLang === 'de' ? 'de-DE' : 'pt-PT',
       "publisher": {
         "@id": `${siteUrl}/#organization`
       }
@@ -103,6 +103,7 @@ const finalJsonLd = jsonLd || defaultJsonLd;
         <link rel="alternate" hreflang="es" href={alternates.es} />
         <link rel="alternate" hreflang="en" href={alternates.en} />
         <link rel="alternate" hreflang="de" href={alternates.de} />
+        <link rel="alternate" hreflang="pt" href={alternates.pt} />
         <link rel="alternate" hreflang="x-default" href={alternates.xDefault} />
       </>
     )}

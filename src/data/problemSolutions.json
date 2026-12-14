@@ -592,5 +592,203 @@
         ]
       }
     ]
+  },
+  "pt": {
+    "ui": {
+      "overline": "02. Desafios e soluções",
+      "headingMain": "Para cada desafio,",
+      "headingAccent": "uma resposta à medida.",
+      "lead": "Explore cada situação real no seletor: o esquema visual mostra o que falha hoje na prática diária e como o ecossistema o resolve sem servidores nem atrito técnico.",
+      "tablistLabel": "Selecionar contexto de desafios e soluções",
+      "canvasKickerPrefix": "ESQUEMA OPERATIVO · DESAFIO",
+      "todayBadge": "Hoje",
+      "withPrefix": "Com",
+      "whatHappensToday": "O que acontece hoje",
+      "tailoredResponse": "Resposta à medida",
+      "explorePrefix": "Explorar",
+      "prevLabel": "Anterior",
+      "prevAria": "Desafio anterior",
+      "nextLabel": "Seguinte",
+      "nextAria": "Desafio seguinte",
+      "demoCta": "Ver numa demonstração"
+    },
+    "groups": [
+      {
+        "id": "clinico",
+        "tabLabel": "Serviços clínicos",
+        "shortTitle": "Hospitais e intervenção precoce",
+        "count": "05",
+        "countLabel": "5 desafios do serviço clínico",
+        "summary": "Continuidade entre consulta, casa e escola sem projetos informáticos nem nuvem.",
+        "items": [
+          {
+            "index": "01",
+            "shortLabel": "Orientações em papel sem guia em casa",
+            "beforeState": "Papel solto sem método",
+            "bridgeProtocol": "Passe QR local",
+            "afterState": "Plano claro + Academy",
+            "icon": "qr-continuity",
+            "today": "A família sai da consulta com orientações em papel e sem saber como aplicá-las em casa.",
+            "product": "Valeria+",
+            "productRouteKey": "valeria",
+            "badge": null,
+            "solution": "O profissional entrega um passe em QR com a frequência semanal, a data de revisão e uma nota; antes de começar, a família forma-se com cápsulas breves."
+          },
+          {
+            "index": "02",
+            "shortLabel": "Revisão sem registo do que foi feito",
+            "beforeState": "Consulta sem histórico real",
+            "bridgeProtocol": "Relatório local cifrado",
+            "afterState": "Prática visível em consulta",
+            "icon": "academy-guide",
+            "today": "Na consulta seguinte ninguém sabe o que foi praticado em casa entre uma sessão e outra.",
+            "product": "Valeria+",
+            "productRouteKey": "valeria",
+            "badge": null,
+            "solution": "A família envia o seu relatório local cifrado e a carteira mostra o que foi praticado face ao recomendado antes de decidir o passo seguinte."
+          },
+          {
+            "index": "03",
+            "shortLabel": "Critérios dispersos na equipa",
+            "beforeState": "Recomendações desiguais",
+            "bridgeProtocol": "10 modelos clínicos",
+            "afterState": "Protocolo homogéneo",
+            "icon": "layers-mdr",
+            "today": "Cada profissional orienta à sua maneira e o critério muda com a rotatividade da equipa.",
+            "product": "Valeria+",
+            "productRouteKey": "valeria",
+            "badge": null,
+            "solution": "Dez modelos de orientação aplicáveis com um toque, expansíveis com os protocolos próprios do serviço."
+          },
+          {
+            "index": "04",
+            "shortLabel": "Consulta e escola desligadas",
+            "beforeState": "Silos sem comunicação",
+            "bridgeProtocol": "Código anónimo de sala",
+            "afterState": "Casa e sala alinhadas",
+            "icon": "classroom-sync",
+            "today": "A consulta hospitalar e a escola trabalham sem um canal comum.",
+            "product": "Valeria+",
+            "productRouteKey": "valeria",
+            "badge": null,
+            "solution": "O passe indica o que pertence a casa, à sala ou a ambos os contextos; o docente devolve o seu código anónimo e a carteira compara casa e sala."
+          },
+          {
+            "index": "05",
+            "shortLabel": "Avaliação fragmentada e morosa",
+            "beforeState": "Equipamentos soltos e papel",
+            "bridgeProtocol": "13 módulos + regras",
+            "afterState": "PDF auditável e assinado",
+            "icon": "waveform-audit",
+            "today": "A avaliação pediátrica reparte-se por vários aparelhos, folhas em papel e dias de redação de relatório.",
+            "product": "VIA+",
+            "productRouteKey": "via",
+            "badge": "Em validação",
+            "solution": "Treze módulos clínicos num tablet calibrado de fábrica e um relatório redigido por regras auditáveis que o especialista revê e assina."
+          }
+        ]
+      },
+      {
+        "id": "territorio",
+        "tabLabel": "Escolas e território",
+        "shortTitle": "Creches, municípios e redes educativas",
+        "count": "07",
+        "countLabel": "7 desafios de escola e território",
+        "summary": "Mesmo currículo na sala e em casa, sem cobertura de rede e ligado à intervenção precoce.",
+        "items": [
+          {
+            "index": "01",
+            "shortLabel": "Jardim de infância e casa separados",
+            "beforeState": "Dois mundos sem ligação",
+            "bridgeProtocol": "Nota e código escolar",
+            "afterState": "Mesma lição semanal",
+            "icon": "classroom-sync",
+            "today": "O jardim de infância e a família trabalham cada um por si.",
+            "product": "Descubre con Lúa",
+            "productRouteKey": "descubre-con-lua",
+            "badge": null,
+            "solution": "A mesma lição semanal surge no portal docente e no portal familiar, ligados pela nota da sala e pelo respetivo código para casa."
+          },
+          {
+            "index": "02",
+            "shortLabel": "Falta de tempo para preparar sessões",
+            "beforeState": "Sobrecarga de preparação",
+            "bridgeProtocol": "Sessão pronta num toque",
+            "afterState": "Acolhimento e 45 min prontos",
+            "icon": "academy-guide",
+            "today": "A educadora não dispõe de tempo para preparar sessões completas todas as semanas.",
+            "product": "Descubre con Lúa",
+            "productRouteKey": "descubre-con-lua",
+            "badge": null,
+            "solution": "A sessão de 45 minutos, o momento diário de acolhimento e a lição da semana abrem-se preparados com um único toque."
+          },
+          {
+            "index": "03",
+            "shortLabel": "Inglês precoce dependente da pronúncia",
+            "beforeState": "Pronúncia desigual",
+            "bridgeProtocol": "4.000 vozes gravadas",
+            "afterState": "Modelo fiel e gestual",
+            "icon": "ear-accessibility",
+            "today": "O inglês precoce depende da forma como cada educadora pronuncia o vocabulário.",
+            "product": "Descubre con Lúa",
+            "productRouteKey": "descubre-con-lua",
+            "badge": null,
+            "solution": "4.000 palavras com voz gravada, gesto associado e significado bilingue integrados no próprio dispositivo."
+          },
+          {
+            "index": "04",
+            "shortLabel": "Escolas rurais sem cobertura",
+            "beforeState": "Salas sem ligação",
+            "bridgeProtocol": "100 % local sem rede",
+            "afterState": "Igualdade urbana e rural",
+            "icon": "server-off",
+            "today": "Muitas escolas rurais não dispõem de boa cobertura de rede na sala.",
+            "product": "Descubre con Lúa",
+            "productRouteKey": "descubre-con-lua",
+            "badge": null,
+            "solution": "Tudo funciona sem ligação à internet, sem contas de utilizador e sem servidores externos."
+          },
+          {
+            "index": "05",
+            "shortLabel": "Espera entre sessões de precoce",
+            "beforeState": "Vazio entre consultas",
+            "bridgeProtocol": "Carteira local + passe",
+            "afterState": "Guia claro cada semana",
+            "icon": "qr-continuity",
+            "today": "A família em intervenção precoce aguarda sem orientação estruturada entre uma sessão e a seguinte.",
+            "product": "Valeria+",
+            "productRouteKey": "valeria",
+            "badge": null,
+            "solution": "O profissional prescreve a partir da sua carteira local e consulta o realizado em casa; a família sabe o que trabalhar cada semana."
+          },
+          {
+            "index": "06",
+            "shortLabel": "Transição para a escola sem plano",
+            "beforeState": "Perda na mudança de etapa",
+            "bridgeProtocol": "5 modelos de ligação",
+            "afterState": "Apoios que acompanham",
+            "icon": "layers-mdr",
+            "today": "Ao entrar no jardim de infância, a orientação da intervenção precoce não acompanha a criança.",
+            "product": "Valeria+",
+            "productRouteKey": "valeria",
+            "badge": null,
+            "solution": "Os modelos de coordenação levam o plano e os apoios para a sala, e o docente devolve a evolução sem dados nominais."
+          },
+          {
+            "index": "07",
+            "shortLabel": "Registo de apoios em Educação Especial",
+            "beforeState": "Registo manual moroso",
+            "bridgeProtocol": "Registo num toque",
+            "afterState": "Curva de apoios clara",
+            "icon": "aula-support",
+            "today": "Nas salas de apoio educativo, terapia da fala ou PEA custa registar que ajuda cada aluno necessitou.",
+            "product": "Valeria+",
+            "productRouteKey": "valeria",
+            "badge": null,
+            "solution": "Agenda visual, registo de apoios num toque e curva de evolução das ajudas por aluno."
+          }
+        ]
+      }
+    ]
   }
 }

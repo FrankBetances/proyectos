@@ -1,4 +1,4 @@
-export type Locale = 'es' | 'en' | 'de';
+export type Locale = 'es' | 'en' | 'de' | 'pt';
 
 export type RouteKey =
   | 'home'
@@ -8,7 +8,7 @@ export type RouteKey =
   | 'lua'
   | 'construye-con-lua';
 
-export const LOCALES: readonly Locale[] = ['es', 'en', 'de'] as const;
+export const LOCALES: readonly Locale[] = ['es', 'en', 'de', 'pt'] as const;
 
 export const LOCALE_META: Record<
   Locale,
@@ -36,6 +36,12 @@ export const LOCALE_META: Record<
     label: 'Deutsch',
     htmlLang: 'de',
     ogLocale: 'de_DE'
+  },
+  pt: {
+    code: 'PT',
+    label: 'Português',
+    htmlLang: 'pt',
+    ogLocale: 'pt_PT'
   }
 };
 
@@ -65,9 +71,10 @@ export function localizePath(
 export function getAlternateUrls(
   routeKey: RouteKey,
   siteUrl = 'https://earlifyhealth.com'
-): { es: string; en: string; de: string; xDefault: string } {
+): { es: string; en: string; de: string; pt: string; xDefault: string } {
   const es = `${siteUrl}${localizePath(routeKey, 'es', '')}`;
   const en = `${siteUrl}${localizePath(routeKey, 'en', '')}`;
   const de = `${siteUrl}${localizePath(routeKey, 'de', '')}`;
-  return { es, en, de, xDefault: es };
+  const pt = `${siteUrl}${localizePath(routeKey, 'pt', '')}`;
+  return { es, en, de, pt, xDefault: es };
 }

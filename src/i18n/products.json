@@ -970,5 +970,329 @@
         "secondary": "Begleiter Lúa kennenlernen"
       }
     }
+  },
+  "pt": {
+    "via": {
+      "seo": {
+        "title": "VIA+, avaliação clínica pediátrica em tablet da Earlify Health Technologies",
+        "description": "Bateria de 13 módulos de audição, voz, fala, deglutição e neurodesenvolvimento em tablet calibrado de fábrica, com relatório PDF determinístico por regras e zero IA no dispositivo.",
+        "keywords": "VIA+, avaliação clínica pediátrica, audiometria infantil, análise acústica da voz, SaMD Classe IIa MDR, SGORL, Earlify Health Technologies"
+      },
+      "hero": {
+        "badge": "Em validação clínica para MDR Classe IIa",
+        "h1Main": "Avaliação clínica pediátrica",
+        "h1Muted": "num único tablet.",
+        "lead": "O <strong>VIA+</strong> integra treze módulos de audição, voz, fala, deglutição e neurodesenvolvimento em hardware calibrado de fábrica, gerando um rascunho PDF determinístico por regras que o especialista revê e assina.",
+        "regNote": "Atualmente em fase de validação clínica para dispositivo médico SaMD Classe IIa (MDR 2017/745, ainda sem marcação CE).",
+        "ctaPrimary": "Integrar o programa de validação",
+        "ctaSecondary": "Ver os 13 módulos",
+        "imgAlt": "Seleção de provas clínicas no VIA+"
+      },
+      "metricsAria": "Indicadores clínicos do VIA+",
+      "metrics": [
+        { "val": "13", "label": "Módulos pediátricos de audição, voz, fala, deglutição e neurodesenvolvimento." },
+        { "val": "90 / 100", "label": "Pontuação na escala de usabilidade clínica apresentada no 52.º Congresso da SGORL." },
+        { "val": "0 IA", "label": "Processamento acústico e motor de relatórios 100 % determinísticos e auditáveis." },
+        { "val": "7", "label": "Variedades linguísticas com calibração acústica fixada de fábrica e operação sem rede." }
+      ],
+      "modulesSection": {
+        "overline": "Bateria modular",
+        "h2": "Da aptidão acústica da sala ao relatório assinado",
+        "lead": "Cada módulo regista medições locais rastreáveis e consolida o relatório clínico sem depender de integrações invasivas com o sistema informático hospitalar.",
+        "items": [
+          { "num": "01", "name": "Avaliação clínica prévia", "desc": "Contexto estruturado da consulta e registo de consentimento." },
+          { "num": "02", "name": "Questionário M-CHAT-R", "desc": "Rastreio estandardizado do neurodesenvolvimento precoce." },
+          { "num": "03", "name": "Sonómetro de sala", "desc": "Certificado de aptidão acústica em dB(A) antes de explorar." },
+          { "num": "04", "name": "Audiometria tonal infantil", "desc": "Avaliação de limiares adaptada à consulta pediátrica." },
+          { "num": "05", "name": "O Comboio do Som", "desc": "Audiometria condicionada por jogo visual para manter a atenção." },
+          { "num": "06", "name": "Análise acústica da voz", "desc": "Parâmetros F0, jitter, shimmer, HNR, formantes e escala GRBAS." },
+          { "num": "07", "name": "Exploração da disfagia", "desc": "Protocolo estruturado MECV-V em sessão supervisionada." },
+          { "num": "08", "name": "Rastreio de SAOS infantil", "desc": "Avaliação estruturada de risco respiratório noturno." },
+          { "num": "09", "name": "Articulação (T.A.R.)", "desc": "Registo fonético e fonológico com suporte guiado local." },
+          { "num": "10", "name": "Audiometria verbal", "desc": "Discriminação da fala com locuções calibradas sem rede." },
+          { "num": "11", "name": "Funções executivas", "desc": "Provas breves de controlo atencional e flexibilidade cognitiva." },
+          { "num": "12", "name": "Análise prosódica", "desc": "Medição objetiva de entoação, ritmo e dinâmica vocal." },
+          { "num": "13", "name": "Marcos da linguagem (ASHA)", "desc": "Referência estruturada por faixas de desenvolvimento infantil." }
+        ]
+      },
+      "governance": {
+        "overline": "Governação clínica e segurança",
+        "h2": "Transparência absoluta em cada frase do relatório",
+        "leftTitle": "Rastreabilidade determinística",
+        "leftBullets": [
+          "Motor de redação baseado em regras explícitas e limiares clínicos centralizados.",
+          "Deteção automática de ruído ambiente excessivo ou dados incompletos antes de sintetizar.",
+          "Base de dados local sem serviços remotos nem envio de gravações para fora do equipamento.",
+          "Fora do âmbito do Regulamento Europeu de IA (UE 2024/1689) por conceção sem inferência de IA."
+        ],
+        "rightTitle": "O critério é sempre médico",
+        "rightBullets": [
+          "Nunca emite diagnósticos fechados nem substitui a decisão do clínico inscrito.",
+          "Não classifica autonomamente um achado como «normal» ou «patológico».",
+          "Não prescreve tratamentos nem funciona sem supervisão presencial em consulta.",
+          "Sem comercialização clínica prévia à obtenção da marcação CE Classe IIa."
+        ]
+      },
+      "cta": {
+        "overline": "Programa de centros colaboradores",
+        "h2": "Desenhe o estudo clínico do VIA+ em conjunto com o seu serviço",
+        "desc": "Colaboramos com serviços hospitalares de otorrinolaringologia, foniatria e reabilitação na validação de sensibilidade, especificidade e concordância clínica sob protocolo aprovado por comissão de ética.",
+        "primary": "Solicitar demonstração clínica",
+        "secondary": "Ver Valeria+"
+      }
+    },
+    "valeria": {
+      "seo": {
+        "title": "Valeria+, continuidade entre consulta, lar e escola da Earlify Health Technologies",
+        "description": "Plataforma sem servidores que liga serviços clínicos, famílias e docentes de apoio através de carteira local, passe QR, dez modelos de orientação e rastreabilidade objetiva entre consultas.",
+        "keywords": "Valeria+, continuidade terapia da fala, intervenção precoce, hipoacusia, implante coclear, PEA, dislexia, modo sala, Earlify Health Technologies"
+      },
+      "hero": {
+        "badge": "Disponível no Google Play",
+        "h1Main": "O que acontece entre consultas,",
+        "h1Muted": "finalmente mensurável e organizado.",
+        "lead": "A <strong>Valeria+</strong> liga o profissional, a família e o docente de apoio com um mesmo critério. Dados cifrados no próprio telemóvel, zero contas infantis e zero servidores externos.",
+        "ctaPrimary": "Solicitar demonstração institucional",
+        "ctaSecondary": "Ver no Google Play",
+        "imgAlt1": "Ecrã de boas-vindas de Valeria+",
+        "imgAlt2": "Instrução guiada para o adulto em Valeria+"
+      },
+      "metricsAria": "Dimensão do desafio clínico e resposta de Valeria+",
+      "metrics": [
+        { "val": "9,92 %", "label": "Quase duas crianças por turma iniciam a escola com uma perturbação da linguagem e elevado risco de subdiagnóstico (Norbury et al., 2016)." },
+        { "val": "88 %", "label": "Não alcança o progresso académico esperado quando falta continuidade guiada entre a consulta e casa (Norbury et al., 2016)." },
+        { "val": "10 blocos", "label": "De prática estruturada e dez modelos clínicos aplicáveis num toque em seis variedades linguísticas." },
+        { "val": "0 dados", "label": "Em servidores externos: cifragem local no telemóvel familiar, sem contas infantis nem exposição clínica." }
+      ],
+      "flow": {
+        "overline": "Fluxo assistencial e educativo",
+        "h2": "Consulta, lar e sala sincronizados sem nuvem",
+        "cards": [
+          { "icon": "qr-continuity", "title": "A minha carteira e passe QR", "desc": "O profissional gere a sua carteira local apenas com pseudónimo e idade, seleciona um modelo ou ajusta frequências semanais e entrega o plano por código QR ou ligação." },
+          { "icon": "academy-guide", "title": "Academy e prática em casa", "desc": "A família forma-se primeiro em cápsulas breves antes de jogar, orienta cada sessão sem ceder o ecrã à criança e envia o relatório local para a consulta seguinte." },
+          { "icon": "aula-support", "title": "Modo sala (EE, TF e PEA)", "desc": "Agenda visual, registo de apoios num toque e curva de ajudas por aluno ou grupo; devolve um código anónimo ou folha A4 de transição entre etapas." }
+        ]
+      },
+      "blocksSection": {
+        "overline": "Blocos incluídos",
+        "h2": "Dez áreas de acompanhamento estruturado",
+        "items": [
+          { "num": "01", "name": "Aventuras com a Lúa", "desc": "Jogos, histórias e canções estruturados por etapa de desenvolvimento." },
+          { "num": "02", "name": "Audição e Teste de Ling", "desc": "Verificação prévia adaptada para utilizadores de prótese auditiva ou implante coclear." },
+          { "num": "03", "name": "Linguagem", "desc": "Atenção conjunta, imitação, compreensão e expressão guiada." },
+          { "num": "04", "name": "PEA", "desc": "Rotinas previsíveis, espera estruturada e apoio à comunicação aumentativa." },
+          { "num": "05", "name": "Dislexia", "desc": "Consciência fonológica, acesso lexical e trabalho de orientação de grafemas." },
+          { "num": "06", "name": "Pares mínimos", "desc": "Contraste fonológico com validação direta do adulto." },
+          { "num": "07", "name": "Expansão semântica", "desc": "Relação estruturada entre imagem, locução e ação quotidiana." },
+          { "num": "08", "name": "Integração sensorial auditiva", "desc": "Estímulo acústico normalizado onde pausar nunca penaliza." },
+          { "num": "09", "name": "Quadro mágico", "desc": "Traços guiados de apoio visomotor com acompanhamento adulto." },
+          { "num": "10", "name": "Realidade aumentada", "desc": "Extensão espacial integrada com os conjuntos físicos de Construye con Lúa." }
+        ]
+      },
+      "cta": {
+        "overline": "Implementação em serviços e escolas",
+        "h2": "Estandardize o acompanhamento entre consultas no seu serviço",
+        "desc": "Apresentamos Valeria+ a serviços de otorrinolaringologia, unidades de intervenção precoce, equipas de reabilitação e escolas para alinhar consulta, família e sala.",
+        "primary": "Solicitar demonstração",
+        "secondary": "Abrir no Google Play"
+      }
+    },
+    "descubre": {
+      "seo": {
+        "title": "Descubre con Lúa, linguagem e pensamento dos 0 aos 6 anos da Earlify Health Technologies",
+        "description": "Plataforma educativa offline para os dois ciclos da educação de infância (0 aos 6 anos) em galego, espanhol e inglês. Portal docente e portal familiar sincronizados, com pulsação visual e zero permissões de rede.",
+        "keywords": "Descubre con Lúa, educação de infância 0 a 6 anos, creches, bilingue, inglês precoce, metrónomo visual, Earlify Health Technologies"
+      },
+      "hero": {
+        "badge": "Dos 0 aos 6 anos em galego, espanhol e inglês",
+        "h1Main": "Jardim de infância e lar",
+        "h1Muted": "na mesma lição cada semana.",
+        "lead": "Dois ciclos completos de educação de infância preparados para operar <strong>sem cobertura nem wi-fi</strong>, sem guardar dados pessoais na sala e concebidos exclusivamente para o adulto que acompanha.",
+        "ctaPrimary": "Solicitar piloto institucional",
+        "ctaSecondary": "Como se estrutura",
+        "imgAlt1": "Seleção inicial em Descubre con Lúa",
+        "imgAlt2": "Portal Docentes em Descubre con Lúa"
+      },
+      "metricsAria": "Inventário pedagógico e de locução",
+      "metrics": [
+        { "val": "43.439", "label": "Locuções integradas em galego, espanhol e inglês para operar sem internet." },
+        { "val": "4.000", "label": "Palavras em inglês com voz gravada, gesto associado e equivalência bilingue." },
+        { "val": "100", "label": "Histórias para leitura dialogada, além de 40 microcontos e 50 experiências de ciência." },
+        { "val": "0 rede", "label": "Sem permissões de rede no pacote Android e sem registo nominal na sala." }
+      ],
+      "portals": {
+        "overline": "Metodologia e portais",
+        "h2": "Um calendário partilhado entre sala e família",
+        "cards": [
+          { "icon": "classroom-sync", "title": "Portal Docentes", "desc": "Acolhimento diário em quatro fases, sessão semanal de 45 minutos pronta num toque, guia prévio de 2 minutos e doze cápsulas de formação docente." },
+          { "icon": "academy-guide", "title": "Portal Famílias", "desc": "Abre a mesma lição da semana com o código da nota escolar para jogar três minutos em casa, com suporte para vários irmãos e módulo <em>Põe-te em dia</em>." },
+          { "icon": "ear-accessibility", "title": "Deslumbramento, quatro caminhos e pulso visual", "desc": "Cada mês parte de uma experiência real para imitação, comunicação expressiva, recetiva e jogo simbólico — com dez canções de pulso estritamente visual acessível para hipoacusia." }
+        ]
+      },
+      "rural": {
+        "overline": "Implementação territorial e privacidade",
+        "h2": "Igualdade de acesso desde a cidade até à escola rural",
+        "lead": "Ao integrar a totalidade das vozes e recursos no pacote local, qualquer escola infantil opera com a mesma qualidade independentemente da cobertura de rede.",
+        "bullets": [
+          "Edição adaptada à Galiza e escalável para redes municipais e regionais.",
+          "Sem contas infantis nem recolha de dados pessoais no contexto escolar.",
+          "Verificado através de 24 testes automáticos de conteúdo, tempo, privacidade e compilação."
+        ]
+      },
+      "cta": {
+        "overline": "Redes educativas e autarquias",
+        "h2": "Leve Descubre con Lúa às suas creches, jardins de infância e escolas",
+        "desc": "Acompanhamos a ativação inicial, a formação das equipas docentes e a adaptação local para centros individuais ou redes municipais.",
+        "primary": "Solicitar demonstração",
+        "secondary": "Ver Lúa"
+      }
+    },
+    "lua": {
+      "seo": {
+        "title": "Lúa, companheira física silenciosa da Earlify Health Technologies",
+        "description": "A gata preta da Earlify Health transformada em companheira física de mesa com ecrã circular de 28 expressões, luz suave em três estados, háptica opcional e leitor NFC, sem microfone nem altifalante.",
+        "keywords": "Lúa, companheira educativa silenciosa, silêncio clínico, sem microfone nem altifalante, hipoacusia, implante coclear, NFC, Earlify Health Technologies"
+      },
+      "hero": {
+        "badge": "Companheira física sem microfone nem altifalante",
+        "h1Main": "Presença física na mesa",
+        "h1Muted": "sem competir com a voz humana.",
+        "lead": "A <strong>Lúa</strong> retira a atenção infantil do tablet e leva-a para um objeto físico expressivo com ecrã circular, iluminação suave, háptica opcional e leitor NFC — concebida especificamente para proteger a audição infantil e a privacidade em consulta, sala e casa.",
+        "ctaPrimary": "Consultar para o seu centro",
+        "ctaSecondary": "Ver galeria e expressões",
+        "imgAlt": "Vista isométrica de estúdio da companheira física Lúa"
+      },
+      "metricsAria": "Princípios de hardware da Lúa",
+      "metrics": [
+        { "val": "0 mic", "label": "Sem microfone na placa: privacidade acústica garantida ao nível do circuito." },
+        { "val": "0 áudio", "label": "Sem altifalante para não mascarar a voz humana em crianças com prótese ou implante." },
+        { "val": "28", "label": "Expressões faciais e insígnias desenhadas para o ecrã circular de 240 píxeis." },
+        { "val": "0 dados", "label": "Sem armazenamento pessoal: recebe apenas estados efémeros a partir da aplicação do adulto." }
+      ],
+      "gallery": {
+        "overline": "Design industrial e prototipagem",
+        "h2": "Cada pormenor pensado para o olhar infantil e o silêncio clínico",
+        "lead": "Duas linhas evolutivas num mesmo ecossistema: a companheira social estilizada de mesa e o módulo compacto compatível com os onze conjuntos de Construye con Lúa.",
+        "photos": [
+          { "img": "/assets/lua/lua-estilizado-frente.jpg", "alt": "Vista frontal da Lúa com ecrã circular e emblema no peito", "title": "Vista frontal de mesa", "caption": "Cabeça expressiva com ecrã circular e silhueta suave sem arestas." },
+          { "img": "/assets/lua/lua-cabeza-detalle.jpg", "alt": "Detalhe do ecrã circular integrado na cabeça da Lúa", "title": "Ótica circular integrada", "caption": "Mostra expressões, turnos e insígnias que guiam a atenção sem luz invasiva." },
+          { "img": "/assets/lua/lua-pecho-detalle.jpg", "alt": "Detalhe do emblema frontal e acabamento sem parafusos da Lúa", "title": "Acabamento limpo sem ferragens", "caption": "Montagem mecânica fechada, sem parafusos expostos nem peças soltas." }
+        ],
+        "rgbAlt": "Protótipo modular da Lúa iluminado em âmbar, azul e verde",
+        "rgbOverline": "Versão modular para mesa de jogo",
+        "rgbTitle": "Iluminação suave em três estados e leitor NFC integrado",
+        "rgbDesc": "O corpo translúcido acompanha os turnos e as conquistas através de luz quente, fria ou verde, sem nunca utilizar tons punitivos nem sons que tapem a voz do adulto."
+      },
+      "expressionsSection": {
+        "overline": "Linguagem visual em ecrã circular",
+        "h2": "Expressões que acompanham sem julgar nem penalizar",
+        "lead": "Cada gesto responde a uma fase concreta da sessão controlada pelo adulto. Nunca existe cara triste nem alerta de erro: a comunicação visual sustenta sempre a intenção comunicativa da criança.",
+        "altPrefix": "Expressão",
+        "altSuffix": "no ecrã circular da Lúa",
+        "items": [
+          { "name": "Neutra", "caption": "Repouso tranquilo na mesa", "img": "/assets/lua/caras/neutra.png" },
+          { "name": "Atenta", "caption": "Escuta visual ativa", "img": "/assets/lua/caras/atenta.png" },
+          { "name": "Alegria", "caption": "Reforço visual positivo", "img": "/assets/lua/caras/alegria.png" },
+          { "name": "Celebração", "caption": "Fecho de conquista na sessão", "img": "/assets/lua/caras/celebracion.png" },
+          { "name": "Calma", "caption": "Transição e pausa serena", "img": "/assets/lua/caras/calma.png" },
+          { "name": "Afeto", "caption": "Vínculo caloroso com o jogo", "img": "/assets/lua/caras/amor.png" },
+          { "name": "Ronronar", "caption": "Resposta háptica suave", "img": "/assets/lua/caras/ronroneo.png" },
+          { "name": "Descanso", "caption": "Fim de sessão sem ecrãs", "img": "/assets/lua/caras/dormida.png" }
+        ],
+        "badgesOverline": "Insígnias visuais de progresso",
+        "badgesTitle": "Reconhecimento sereno no ecrã",
+        "badgesDesc": "Ao concluir rotinas com Valeria+ ou Construye con Lúa, o ecrã circular celebra o marco com insígnias próprias sem emitir apitos nem estridências.",
+        "badgeAltPrefix": "Insígnia",
+        "badgeAltSuffix": "da Lúa",
+        "badges": [
+          { "name": "Pegada", "img": "/assets/lua/insignias/huella.png" },
+          { "name": "Estrela", "img": "/assets/lua/insignias/estrella.png" },
+          { "name": "Lua", "img": "/assets/lua/insignias/luna.png" },
+          { "name": "Coração", "img": "/assets/lua/insignias/corazon.png" },
+          { "name": "Coroa", "img": "/assets/lua/insignias/corona.png" }
+        ]
+      },
+      "hardware": {
+        "overline": "Engenharia embebida determinística",
+        "h2": "Dois módulos independentes desenhados para o silêncio clínico",
+        "leftTitle": "Cabeça expressiva e silêncio clínico",
+        "leftBullets": [
+          "Ecrã circular dedicado que projeta expressões, pictogramas e turnos visuais.",
+          "Ligação local direta de baixo consumo com o tablet ou telemóvel do adulto, sem wi-fi nem nuvem.",
+          "Silêncio clínico automático: suspende estímulos visuais durante a escuta ou resposta oral da criança."
+        ],
+        "rightTitle": "Corpo sensorial, NFC e respeito háptico",
+        "rightBullets": [
+          "Leitor NFC integrado para reconhecer os onze cenários de Construye con Lúa mesmo sem tablet.",
+          "Erro sempre neutro: nunca utiliza luz vermelha nem vibração para assinalar uma falha.",
+          "Vibração háptica desativada por defeito por respeito sensorial; apenas um adulto a pode ativar."
+        ]
+      },
+      "cta": {
+        "overline": "Disponibilidade 2028",
+        "h2": "Integre a Lúa na sua consulta, sala ou unidade de intervenção precoce",
+        "desc": "Trabalhamos com centros clínicos, escolas de infância e parceiros de engenharia para o lançamento da primeira série institucional da Lúa em conjunto com Valeria+ e Construye con Lúa.",
+        "primary": "Solicitar informação",
+        "secondary": "Ver Construye con Lúa"
+      }
+    },
+    "construye": {
+      "seo": {
+        "title": "Construye con Lúa, onze conjuntos manipulativos com NFC da Earlify Health Technologies",
+        "description": "Onze cenários modulares de construção com etiqueta NFC passiva para provocar fenómenos físicos com as mãos ou o sopro e transformá-los em linguagem junto do adulto.",
+        "keywords": "Construye con Lúa, conjuntos construção infantil NFC, intervenção precoce, jardins de infância, linguagem manipulativa, Earlify Health Technologies"
+      },
+      "hero": {
+        "badge": "Onze cenários manipulativos com reconhecimento NFC",
+        "h1Main": "Primeiro as mãos,",
+        "h1Muted": "depois a palavra.",
+        "lead": "Onze conjuntos de construção para montar um pequeno mundo sobre a mesa, provocar um fenómeno físico com as mãos ou o sopro e nomeá-lo em diálogo com o adulto.",
+        "ctaPrimary": "Solicitar informação para centros",
+        "ctaSecondary": "Ver os 11 conjuntos",
+        "imgAlt": "Conjunto completo de cenários modulares de Construye con Lúa"
+      },
+      "metricsAria": "Características principais de Construye con Lúa",
+      "metrics": [
+        { "val": "11", "label": "Mundos temáticos de física quotidiana e jogo simbólico com manuais visuais passo a passo." },
+        { "val": "NFC", "label": "Identificador passivo sem bateria integrado em cada conjunto que a Lúa reconhece de imediato." },
+        { "val": "0 ecrãs", "label": "A criança manipula, encaixa e experimenta sobre a mesa enquanto o adulto medeia a linguagem." }
+      ],
+      "setsSection": {
+        "overline": "Catálogo visual de cenários",
+        "h2": "Onze mundos desenhados para provocar conversa real",
+        "lead": "Cada cenário parte de uma ação concreta sobre a mesa para que o vocabulário nasça daquilo que a criança acabou de construir e observar.",
+        "altPrefix": "Render de estúdio de",
+        "altSuffix": "em Construye con Lúa",
+        "items": [
+          { "num": "01", "name": "Kit Lúa", "desc": "Base modular de iniciação para a mesa de trabalho e primeiros encaixes.", "img": "/assets/construye/s0-kit-lua.jpg" },
+          { "num": "02", "name": "O Caminho da Lúa", "desc": "Percursos espaciais, turnos de jogo e vocabulário de direcionalidade.", "img": "/assets/construye/s1-camino.jpg" },
+          { "num": "03", "name": "A Estação de Som", "desc": "Relação causa e efeito entre ação manual e resposta visual.", "img": "/assets/construye/s2-sonido.jpg" },
+          { "num": "04", "name": "O Laboratório de Rampas", "desc": "Velocidade, inclinação e descrição do movimento com objetos reais.", "img": "/assets/construye/s3-rampas.jpg" },
+          { "num": "05", "name": "A Máquina de Sopro", "desc": "Controlo respiratório guiado com bocais higiénicos individuais.", "img": "/assets/construye/s4-soplo.jpg" },
+          { "num": "06", "name": "A Ponte do Equilíbrio", "desc": "Peso, estabilidade e conversa comparativa sobre o equilíbrio.", "img": "/assets/construye/s5-puente.jpg" },
+          { "num": "07", "name": "O Jardim", "desc": "Jogo simbólico sobre natureza, cores, formas e ações quotidianas.", "img": "/assets/construye/s6-jardin.jpg" },
+          { "num": "08", "name": "A Esquadra", "desc": "Papéis sociais, turnos de diálogo e normas partilhadas à mesa.", "img": "/assets/construye/s8-comisaria.jpg" },
+          { "num": "09", "name": "O Quartel de Bombeiros", "desc": "Sequências de ação rápida, narração e vocabulário de profissões.", "img": "/assets/construye/s9-bomberos.jpg" },
+          { "num": "10", "name": "O Hospital", "desc": "Antecipação de rotinas de saúde, cuidado e vocabulário corporal.", "img": "/assets/construye/s10-hospital.jpg" },
+          { "num": "11", "name": "Os Comboios", "desc": "Encadeamento de peças, ritmo e expansão progressiva de frases.", "img": "/assets/construye/s11-trenes.jpg" }
+        ]
+      },
+      "ecosystem": {
+        "overline": "Ligação ao ecossistema",
+        "h2": "Do jogo manipulativo à continuidade com a Lúa e Valeria+",
+        "cards": [
+          { "icon": "classroom-sync", "title": "Reconhecimento automático com a Lúa", "desc": "Ao colocar a companheira física Lúa sobre qualquer cenário, lê a respetiva etiqueta NFC sem cabos nem wi-fi e ativa o desafio correspondente." },
+          { "icon": "academy-guide", "title": "Guia e realidade aumentada em Valeria+", "desc": "O adulto dispõe no tablet de instruções breves, locuções em seis variedades e atividades de realidade aumentada ligadas a cada conjunto." },
+          { "icon": "shield-clinical", "title": "Concebido para sala e consulta", "desc": "Desenho modular orientado para a norma EN 71-1 (> 31,75 mm de proteção) e uso intensivo, com bocais individuais de sopro no conjunto 05." }
+        ]
+      },
+      "cta": {
+        "overline": "Disponibilidade 2028",
+        "h2": "Leve o jogo manipulativo estruturado à sua sala ou consulta",
+        "desc": "Coordenamos programas de avaliação precoce com jardins de infância, unidades de intervenção precoce e gabinetes interessados em integrar Construye con Lúa e Lúa.",
+        "primary": "Falar com a nossa equipa",
+        "secondary": "Conhecer a companheira Lúa"
+      }
+    }
   }
 }

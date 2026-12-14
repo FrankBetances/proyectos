@@ -184,5 +184,67 @@
       "description": "Earlify Health Technologies entwickelt serverlose klinische und pädagogische Technologie für Hören, Sprache und Neuroentwicklung im Kindesalter: VIA+, Valeria+, Descubre con Lúa, Lúa und Construye con Lúa.",
       "keywords": "Earlify Health Technologies, VIA+, Valeria+, Descubre con Lúa, Lúa, Construye con Lúa, pädiatrische digitale Gesundheit, Kinder-Audiologie, Sprachtherapie, MDR, DSGVO"
     }
+  },
+  "pt": {
+    "header": {
+      "navAria": "Navegação principal",
+      "platform": "Plataforma",
+      "via": "VIA+",
+      "valeria": "Valeria+",
+      "descubre": "Descubre con Lúa",
+      "lua": "Lúa",
+      "construye": "Construye con Lúa",
+      "cta": "Solicitar demonstração",
+      "langSwitcherAria": "Mudar idioma",
+      "mobileMenuOpenAria": "Abrir menu de navegação"
+    },
+    "footer": {
+      "tagline": "Um mesmo critério. Melhor continuidade.",
+      "copy": "Plataforma clínica e educativa para a audição, a fala e o desenvolvimento infantil. Arquitetura local sem servidores, sem cookies de terceiros e sem analítica invasiva.",
+      "privacyBadge": "Este sítio web não utiliza cookies de rastreio nem pedidos a terceiros.",
+      "colProducts": "Produtos",
+      "colPlatform": "Plataforma",
+      "colGovernance": "Governação e contacto",
+      "linkEvidence": "Evidência científica",
+      "linkArchitecture": "Arquitetura e privacidade",
+      "linkSolutions": "Hospitais e redes educativas",
+      "linkRoadmap": "Roteiro regulatório",
+      "privacyValeria": "Privacidade de Valeria+",
+      "privacyDescubre": "Privacidade de Descubre con Lúa",
+      "cta": "Solicitar demonstração",
+      "copyrightSuffix": "Earlify Health Technologies (Earlify Health S.L.). Todos os direitos reservados.",
+      "legalPrefix": "Contacto institucional e proteção de dados:"
+    },
+    "contactModal": {
+      "closeAria": "Fechar janela de contacto",
+      "overline": "Earlify Health Technologies",
+      "title": "Solicitar demonstração",
+      "intro": "Contacte a nossa equipa para demonstrações clínicas, validação do VIA+ ou implementação em unidades de saúde e redes educativas.",
+      "emailLabel": "Contacto institucional",
+      "copyAria": "Copiar correio institucional",
+      "copy": "Copiar",
+      "copied": "Copiado",
+      "nameLabel": "Nome e organização",
+      "namePlaceholder": "Por exemplo: direção clínica, serviço hospitalar ou autarquia",
+      "topicLabel": "Área de interesse",
+      "topics": [
+        { "value": "VIA+: programa de validação clínica", "label": "VIA+: programa de validação clínica" },
+        { "value": "Valeria+: hospitais e intervenção precoce", "label": "Valeria+: hospitais e intervenção precoce" },
+        { "value": "Descubre con Lúa: creches e jardins de infância", "label": "Descubre con Lúa: creches e jardins de infância" },
+        { "value": "Lúa e Construye con Lúa: hardware educativo", "label": "Lúa e Construye con Lúa: hardware educativo" },
+        { "value": "Ecossistema completo Earlify Health", "label": "Ecossistema completo Earlify Health" }
+      ],
+      "msgLabel": "Contexto",
+      "msgPlaceholder": "Descreva brevemente o seu contexto clínico ou educativo para prepararmos uma demonstração ajustada.",
+      "submit": "Continuar por correio",
+      "mailSubjectPrefix": "Earlify Health Technologies:",
+      "mailOrgPrefix": "Organização e contacto:",
+      "mailTopicPrefix": "Área de interesse:"
+    },
+    "layoutDefaults": {
+      "title": "Earlify Health Technologies, precisão clínica na audição e linguagem infantil",
+      "description": "A Earlify Health Technologies desenvolve tecnologia clínica e educativa sem servidores para a audição, a fala e o neurodesenvolvimento infantil: VIA+, Valeria+, Descubre con Lúa, Lúa e Construye con Lúa.",
+      "keywords": "Earlify Health Technologies, VIA+, Valeria+, Descubre con Lúa, Lúa, Construye con Lúa, saúde digital pediátrica, audiologia infantil, terapia da fala, MDR, RGPD"
+    }
   }
 }
