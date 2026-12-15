@@ -43,11 +43,26 @@
       "namePlaceholder": "Por ejemplo: dirección médica, servicio clínico o administración",
       "topicLabel": "Área de interés",
       "topics": [
-        { "value": "VIA+: programa de validación clínica", "label": "VIA+: programa de validación clínica" },
-        { "value": "Valeria+: hospitales y atención temprana", "label": "Valeria+: hospitales y atención temprana" },
-        { "value": "Descubre con Lúa: escuelas infantiles y colegios", "label": "Descubre con Lúa: escuelas infantiles y colegios" },
-        { "value": "Lúa y Construye con Lúa: hardware educativo", "label": "Lúa y Construye con Lúa: hardware educativo" },
-        { "value": "Ecosistema completo Earlify Health", "label": "Ecosistema completo Earlify Health" }
+        {
+          "value": "VIA+: programa de validación clínica",
+          "label": "VIA+: programa de validación clínica"
+        },
+        {
+          "value": "Valeria+: hospitales y atención temprana",
+          "label": "Valeria+: hospitales y atención temprana"
+        },
+        {
+          "value": "Descubre con Lúa: escuelas infantiles y colegios",
+          "label": "Descubre con Lúa: escuelas infantiles y colegios"
+        },
+        {
+          "value": "Lúa y Construye con Lúa: hardware educativo",
+          "label": "Lúa y Construye con Lúa: hardware educativo"
+        },
+        {
+          "value": "Ecosistema completo Earlify Health",
+          "label": "Ecosistema completo Earlify Health"
+        }
       ],
       "msgLabel": "Contexto",
       "msgPlaceholder": "Cuéntenos brevemente su entorno clínico o educativo para preparar una demostración adaptada.",
@@ -106,11 +121,26 @@
       "namePlaceholder": "For example: medical directorate, clinical department, or school authority",
       "topicLabel": "Area of interest",
       "topics": [
-        { "value": "VIA+: clinical validation program", "label": "VIA+: clinical validation program" },
-        { "value": "Valeria+: hospitals and early intervention", "label": "Valeria+: hospitals and early intervention" },
-        { "value": "Descubre con Lúa: preschools and primary schools", "label": "Descubre con Lúa: preschools and primary schools" },
-        { "value": "Lúa & Construye con Lúa: educational hardware", "label": "Lúa & Construye con Lúa: educational hardware" },
-        { "value": "Complete Earlify Health ecosystem", "label": "Complete Earlify Health ecosystem" }
+        {
+          "value": "VIA+: clinical validation program",
+          "label": "VIA+: clinical validation program"
+        },
+        {
+          "value": "Valeria+: hospitals and early intervention",
+          "label": "Valeria+: hospitals and early intervention"
+        },
+        {
+          "value": "Descubre con Lúa: preschools and primary schools",
+          "label": "Descubre con Lúa: preschools and primary schools"
+        },
+        {
+          "value": "Lúa & Construye con Lúa: educational hardware",
+          "label": "Lúa & Construye con Lúa: educational hardware"
+        },
+        {
+          "value": "Complete Earlify Health ecosystem",
+          "label": "Complete Earlify Health ecosystem"
+        }
       ],
       "msgLabel": "Context",
       "msgPlaceholder": "Briefly describe your clinical or educational setting so we can tailor a 20-minute walkthrough.",
@@ -169,11 +199,26 @@
       "namePlaceholder": "Zum Beispiel: ärztliche Leitung, Fachabteilung oder Schulträger",
       "topicLabel": "Interessensbereich",
       "topics": [
-        { "value": "VIA+: klinisches Validierungsprogramm", "label": "VIA+: klinisches Validierungsprogramm" },
-        { "value": "Valeria+: Kliniken und Frühförderung", "label": "Valeria+: Kliniken und Frühförderung" },
-        { "value": "Descubre con Lúa: Kitas und Grundschulen", "label": "Descubre con Lúa: Kitas und Grundschulen" },
-        { "value": "Lúa & Construye con Lúa: pädagogische Hardware", "label": "Lúa & Construye con Lúa: pädagogische Hardware" },
-        { "value": "Gesamtes Earlify-Health-Ökosystem", "label": "Gesamtes Earlify-Health-Ökosystem" }
+        {
+          "value": "VIA+: klinisches Validierungsprogramm",
+          "label": "VIA+: klinisches Validierungsprogramm"
+        },
+        {
+          "value": "Valeria+: Kliniken und Frühförderung",
+          "label": "Valeria+: Kliniken und Frühförderung"
+        },
+        {
+          "value": "Descubre con Lúa: Kitas und Grundschulen",
+          "label": "Descubre con Lúa: Kitas und Grundschulen"
+        },
+        {
+          "value": "Lúa & Construye con Lúa: pädagogische Hardware",
+          "label": "Lúa & Construye con Lúa: pädagogische Hardware"
+        },
+        {
+          "value": "Gesamtes Earlify-Health-Ökosystem",
+          "label": "Gesamtes Earlify-Health-Ökosystem"
+        }
       ],
       "msgLabel": "Kontext",
       "msgPlaceholder": "Beschreiben Sie kurz Ihr klinisches oder pädagogisches Umfeld für eine passende 20-minütige Demonstration.",
@@ -232,11 +277,26 @@
       "namePlaceholder": "Por exemplo: direção clínica, serviço hospitalar ou autarquia",
       "topicLabel": "Área de interesse",
       "topics": [
-        { "value": "VIA+: programa de validação clínica", "label": "VIA+: programa de validação clínica" },
-        { "value": "Valeria+: hospitais e intervenção precoce", "label": "Valeria+: hospitais e intervenção precoce" },
-        { "value": "Descubre con Lúa: creches e jardins de infância", "label": "Descubre con Lúa: creches e jardins de infância" },
-        { "value": "Lúa e Construye con Lúa: hardware educativo", "label": "Lúa e Construye con Lúa: hardware educativo" },
-        { "value": "Ecossistema completo Earlify Health", "label": "Ecossistema completo Earlify Health" }
+        {
+          "value": "VIA+: programa de validação clínica",
+          "label": "VIA+: programa de validação clínica"
+        },
+        {
+          "value": "Valeria+: hospitais e intervenção precoce",
+          "label": "Valeria+: hospitais e intervenção precoce"
+        },
+        {
+          "value": "Descubre con Lúa: creches e jardins de infância",
+          "label": "Descubre con Lúa: creches e jardins de infância"
+        },
+        {
+          "value": "Lúa e Construye con Lúa: hardware educativo",
+          "label": "Lúa e Construye con Lúa: hardware educativo"
+        },
+        {
+          "value": "Ecossistema completo Earlify Health",
+          "label": "Ecossistema completo Earlify Health"
+        }
       ],
       "msgLabel": "Contexto",
       "msgPlaceholder": "Descreva brevemente o seu contexto clínico ou educativo para prepararmos uma demonstração ajustada.",
@@ -249,6 +309,84 @@
       "title": "Earlify Health Technologies, precisão clínica na audição e linguagem infantil",
       "description": "A Earlify Health Technologies desenvolve tecnologia clínica e educativa sem servidores para a audição, a fala e o neurodesenvolvimento infantil: VIA+, Valeria+, Descubre con Lúa, Lúa e Construye con Lúa.",
       "keywords": "Earlify Health Technologies, VIA+, Valeria+, Descubre con Lúa, Lúa, Construye con Lúa, saúde digital pediátrica, audiologia infantil, terapia da fala, MDR, RGPD"
+    }
+  },
+  "zh": {
+    "header": {
+      "navAria": "主导航",
+      "platform": "平台总览",
+      "via": "VIA+",
+      "valeria": "Valeria+",
+      "descubre": "Descubre con Lúa",
+      "lua": "Lúa",
+      "construye": "Construye con Lúa",
+      "cta": "预约演示",
+      "langSwitcherAria": "切换语言",
+      "mobileMenuOpenAria": "打开导航菜单"
+    },
+    "footer": {
+      "tagline": "统一标准，延续守护。",
+      "copy": "面向儿童听力、言语与早期发展的临床与教育平台。全本地无服务器架构，无第三方 Cookie，无侵入式追踪分析。",
+      "privacyBadge": "本网站不使用追踪 Cookie，亦不向第三方发起请求。",
+      "colProducts": "产品矩阵",
+      "colPlatform": "平台体系",
+      "colGovernance": "合规与联系",
+      "linkEvidence": "科学证据",
+      "linkArchitecture": "架构与隐私",
+      "linkSolutions": "医院与教育网络",
+      "linkRoadmap": "监管路线图",
+      "linkOrigin": "临床缘起与演进",
+      "privacyValeria": "Valeria+ 隐私政策",
+      "privacyDescubre": "Descubre con Lúa 隐私政策",
+      "cta": "预约演示",
+      "copyrightSuffix": "Earlify Health Technologies (Earlify Health S.L.)。保留所有权利。",
+      "legalPrefix": "机构联络与数据保护："
+    },
+    "contactModal": {
+      "closeAria": "关闭联系窗口",
+      "overline": "Earlify Health Technologies",
+      "title": "预约演示",
+      "intro": "联系我们的团队，安排临床演示、VIA+ 临床验证合作，或了解在医院与教育网络中的部署方案。",
+      "emailLabel": "机构联络邮箱",
+      "copyAria": "复制机构邮箱",
+      "copy": "复制",
+      "copied": "已复制",
+      "nameLabel": "姓名与机构",
+      "namePlaceholder": "例如：医务主管、临床科室、早期干预中心或教育主管部门",
+      "topicLabel": "关注领域",
+      "topics": [
+        {
+          "value": "VIA+: programa de validación clínica",
+          "label": "VIA+：临床验证合作项目"
+        },
+        {
+          "value": "Valeria+: hospitales y atención temprana",
+          "label": "Valeria+：医院与儿童早期干预"
+        },
+        {
+          "value": "Descubre con Lúa: escuelas infantiles y colegios",
+          "label": "Descubre con Lúa：托幼机构与学前教育"
+        },
+        {
+          "value": "Lúa y Construye con Lúa: hardware educativo",
+          "label": "Lúa 与 Construye con Lúa：教育交互硬件"
+        },
+        {
+          "value": "Ecosistema completo Earlify Health",
+          "label": "Earlify Health 完整生态系统"
+        }
+      ],
+      "msgLabel": "场景说明",
+      "msgPlaceholder": "请简要介绍您的临床或教育场景，以便我们准备有针对性的技术演示。",
+      "submit": "通过邮件继续",
+      "mailSubjectPrefix": "Earlify Health Technologies:",
+      "mailOrgPrefix": "机构与联系人：",
+      "mailTopicPrefix": "关注领域："
+    },
+    "layoutDefaults": {
+      "title": "Earlify Health Technologies｜儿童听力与语言发展的临床精准体系",
+      "description": "Earlify Health Technologies 研发无服务器本地架构的儿童听力、言语与神经发育临床及教育技术：VIA+、Valeria+、Descubre con Lúa、Lúa 与 Construye con Lúa。",
+      "keywords": "Earlify Health Technologies, VIA+, Valeria+, Descubre con Lúa, Lúa, Construye con Lúa, 儿童数字健康, 小儿听力学, 言语语言康复"
     }
   }
 }

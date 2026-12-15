@@ -790,5 +790,203 @@
         ]
       }
     ]
+  },
+  "zh": {
+    "ui": {
+      "overline": "02. 痛点与方案",
+      "headingMain": "面对每项挑战，",
+      "headingAccent": "皆有量身方案。",
+      "lead": "在左侧选择真实业务瓶颈：架构蓝图直观呈现当前流程的断点，以及生态系统如何在无服务器、零 IT 摩擦下逐一化解。",
+      "tablistLabel": "选择痛点与方案所属场景",
+      "canvasKickerPrefix": "运行架构图 · 挑战",
+      "todayBadge": "现状",
+      "withPrefix": "采用",
+      "whatHappensToday": "当前痛点",
+      "tailoredResponse": "量身应对方案",
+      "explorePrefix": "深入了解",
+      "prevLabel": "上一项",
+      "prevAria": "上一项挑战",
+      "nextLabel": "下一项",
+      "nextAria": "下一项挑战",
+      "demoCta": "预约演示亲身体验"
+    },
+    "groups": [
+      {
+        "id": "clinico",
+        "tabLabel": "临床科室",
+        "shortTitle": "医院与儿童早期干预",
+        "count": "05",
+        "countLabel": "临床科室的 5 大挑战",
+        "summary": "无需医院 IT 改造或云端部署，打通诊室、家庭与学校之间的延续性。",
+        "items": [
+          {
+            "index": "01",
+            "shortLabel": "纸质医嘱在家难以落实",
+            "beforeState": "零散纸单缺乏方法",
+            "bridgeProtocol": "本地二维码通行卡",
+            "afterState": "清晰计划 + Academy 微课",
+            "icon": "qr-continuity",
+            "today": "家长仅拿着纸质建议离开诊室，回到家中无从下手。",
+            "product": "Valeria+",
+            "productRouteKey": "valeria",
+            "badge": null,
+            "solution": "临床医师交付含每周频率、复诊日期与备注的本地二维码通行卡；家长在开始前先通过简短微课掌握正确互动方法。"
+          },
+          {
+            "index": "02",
+            "shortLabel": "复诊缺乏家庭练习记录",
+            "beforeState": "复诊缺乏真实轨迹",
+            "bridgeProtocol": "本地加密随访报告",
+            "afterState": "家庭实践一目了然",
+            "icon": "academy-guide",
+            "today": "到了下一次复诊，谁也不清楚两次门诊之间在家究竟练了什么。",
+            "product": "Valeria+",
+            "productRouteKey": "valeria",
+            "badge": null,
+            "solution": "家长提交本地加密报告，医师在制定下一步方案前即可在个案库中对照查看实际练习与原定计划。"
+          },
+          {
+            "index": "03",
+            "shortLabel": "团队内部指导标准不一",
+            "beforeState": "方案因人而异",
+            "bridgeProtocol": "10 套临床模板",
+            "afterState": "科室标准高度统一",
+            "icon": "layers-mdr",
+            "today": "每位治疗师按各自习惯布置练习，团队轮岗时指导口径随之变化。",
+            "product": "Valeria+",
+            "productRouteKey": "valeria",
+            "badge": null,
+            "solution": "内置十套临床指导模板，一键套用，并支持扩展沉淀本科室专属协议。"
+          },
+          {
+            "index": "04",
+            "shortLabel": "医院诊室与学校彼此割裂",
+            "beforeState": "信息孤岛各自为战",
+            "bridgeProtocol": "课堂匿名协同码",
+            "afterState": "家校与诊室同步",
+            "icon": "classroom-sync",
+            "today": "医院门诊与学校课堂之间缺乏有效衔接，工作各自独立。",
+            "product": "Valeria+",
+            "productRouteKey": "valeria",
+            "badge": null,
+            "solution": "通行卡清晰标明家庭、课堂或双场景各自任务；教师回传匿名进度码，医师在个案库中即可对比家庭与课堂表现。"
+          },
+          {
+            "index": "05",
+            "shortLabel": "儿童评估分散且报告耗时",
+            "beforeState": "设备分散与手工录入",
+            "bridgeProtocol": "13 模块 + 确定性规则",
+            "afterState": "可审计签名 PDF",
+            "icon": "waveform-audit",
+            "today": "儿童评估分散在多台仪器与纸质表格中，撰写完整报告往往耗费数日。",
+            "product": "VIA+",
+            "productRouteKey": "via",
+            "badge": "临床验证中",
+            "solution": "在出厂校准平板上集成十三个临床模块，依据可审计显式规则自动生成报告草稿，由医生审核并签署。"
+          }
+        ]
+      },
+      {
+        "id": "territorio",
+        "tabLabel": "学校与区域网络",
+        "shortTitle": "托幼机构、市政与区域教育网络",
+        "count": "07",
+        "countLabel": "校园与区域的 7 大挑战",
+        "summary": "课堂与家庭共享同一套离线课程，并与儿童早期干预无缝衔接。",
+        "items": [
+          {
+            "index": "01",
+            "shortLabel": "幼儿园与家庭各自为政",
+            "beforeState": "两个场景毫无衔接",
+            "bridgeProtocol": "课堂便签与家庭码",
+            "afterState": "同步同一周课程",
+            "icon": "classroom-sync",
+            "today": "幼儿园课堂教学与家庭日常互动彼此独立，步调难以一致。",
+            "product": "Descubre con Lúa",
+            "productRouteKey": "descubre-con-lua",
+            "badge": null,
+            "solution": "教师端门户与家庭端门户同步呈现同一周课程，通过课堂便签及对应家庭码轻松衔接。"
+          },
+          {
+            "index": "02",
+            "shortLabel": "教师缺少每周备课时间",
+            "beforeState": "备课负担过重",
+            "bridgeProtocol": "一键开启完整课堂",
+            "afterState": "晨会与 45 分钟课程就绪",
+            "icon": "academy-guide",
+            "today": "幼教老师每周难以抽出充裕时间从零准备完整的语言主题课程。",
+            "product": "Descubre con Lúa",
+            "productRouteKey": "descubre-con-lua",
+            "badge": null,
+            "solution": "45 分钟完整课时、每日晨会流程与每周主题课程均已就绪，轻点一下即可开课。"
+          },
+          {
+            "index": "03",
+            "shortLabel": "早期英语发音参差不齐",
+            "beforeState": "依赖个体发音水平",
+            "bridgeProtocol": "4,000 条标准原声",
+            "afterState": "纯正语音配套手势",
+            "icon": "ear-accessibility",
+            "today": "幼儿英语启蒙的质量高度受限于每位带班教师的个人发音条件。",
+            "product": "Descubre con Lúa",
+            "productRouteKey": "descubre-con-lua",
+            "badge": null,
+            "solution": "内置 4,000 个英语词汇的原声录音、配套手势动作以及加利西亚语和西班牙语双语释义。"
+          },
+          {
+            "index": "04",
+            "shortLabel": "乡村园所缺乏稳定网络",
+            "beforeState": "教室断网受限",
+            "bridgeProtocol": "100% 全本地离线",
+            "afterState": "城乡教育品质平等",
+            "icon": "server-off",
+            "today": "许多乡村幼儿园教室内网络信号薄弱，难以依赖云端教学平台。",
+            "product": "Descubre con Lúa",
+            "productRouteKey": "descubre-con-lua",
+            "badge": null,
+            "solution": "所有功能与语音资源完全离线运行，无需互联网连接、无需注册账户，亦无外部服务器。"
+          },
+          {
+            "index": "05",
+            "shortLabel": "早教干预复诊间隙缺乏指引",
+            "beforeState": "两次会面之间断档",
+            "bridgeProtocol": "本地个案库 + 通行卡",
+            "afterState": "每周指引清晰明确",
+            "icon": "qr-continuity",
+            "today": "处于早期干预阶段的家庭在两次会面之间常陷入漫长而盲目的等待。",
+            "product": "Valeria+",
+            "productRouteKey": "valeria",
+            "badge": null,
+            "solution": "专业人员在本地个案库中布置方案并查看家庭反馈；家长每周都明确知道该做什么以及如何互动。"
+          },
+          {
+            "index": "06",
+            "shortLabel": "升入幼儿园后方案中断",
+            "beforeState": "幼小/早教衔接丢失",
+            "bridgeProtocol": "5 套衔接协调模板",
+            "afterState": "支持方案无缝随行",
+            "icon": "layers-mdr",
+            "today": "儿童进入幼儿园后，原先在早期干预中建立的支持方案往往未能同步至新课堂。",
+            "product": "Valeria+",
+            "productRouteKey": "valeria",
+            "badge": null,
+            "solution": "衔接模板将指导策略与辅助要求平稳移交至课堂，教师则以零实名数据的方式回传进展。"
+          },
+          {
+            "index": "07",
+            "shortLabel": "特教及孤独症课堂记录繁琐",
+            "beforeState": "人工记录耗时低效",
+            "bridgeProtocol": "一键记录辅助等级",
+            "afterState": "支持退撤曲线清晰",
+            "icon": "aula-support",
+            "today": "在特教 (PT)、言语支持 (AL) 或孤独症 (TEA) 课堂中，逐一记录每位孩子所需的辅助程度非常耗时。",
+            "product": "Valeria+",
+            "productRouteKey": "valeria",
+            "badge": null,
+            "solution": "提供可视化日程、一键辅助等级登记，以及按学生自动生成的支持退撤演变曲线。"
+          }
+        ]
+      }
+    ]
   }
 }

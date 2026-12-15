@@ -798,5 +798,205 @@
       "primary": "Solicitar demonstração",
       "secondary": "Colaborar na validação clínica do VIA+"
     }
+  },
+  "zh": {
+    "seo": {
+      "title": "临床缘起与生态演进｜Earlify Health Technologies",
+      "description": "了解 Earlify Health 如何从儿童耳鼻喉科与听力学诊室出发，逐步构建无服务器连接 VIA+、Valeria+、Descubre con Lúa、Lúa 与 Construye con Lúa 的完整生态。",
+      "keywords": "Earlify Health Technologies, 临床缘起, Dr. Frank Alberto Betances Reinoso, Tania López Montes, Carlos Miguel Chiesa Estomba, VIA+, Valeria+, Descubre con Lúa, Lúa, Construye con Lúa, MDR, EN 71"
+    },
+    "hero": {
+      "overline": "缘起与演进",
+      "h1Main": "源于诊室的一线临床需求，",
+      "h1Muted": "走向儿童语言发展的统一标准",
+      "subtitle": "Earlify Health 如何从临床评估出发，在零服务器、零儿童数据暴露的前提下，逐步打通诊室、课堂、家庭与实体桌游。",
+      "backLink": "返回平台总览",
+      "ctaPrimary": "预约演示",
+      "ctaSecondary": "参与 VIA+ 临床验证合作"
+    },
+    "evolution": {
+      "overline": "01. 四阶段演进逻辑",
+      "h2": "每一项技术，都为修复真实诊疗与教育流程中的一处断点而生",
+      "lead": "这一生态并非零散应用的简单堆砌，而是一条严密的临床递进路径：先在诊室实现标准化测量，再理顺复诊间隙的家庭实践，继而对齐托幼课堂，最终让语言回归面对面成人陪伴下的实体操作。",
+      "problemLabel": "现实痛点",
+      "solutionLabel": "解决方案",
+      "exploreLabel": "探索",
+      "phases": [
+        {
+          "num": "01",
+          "eyebrow": "阶段一 · 从诊室评估出发",
+          "product": "VIA+",
+          "routeKey": "via",
+          "secondProduct": null,
+          "secondRouteKey": null,
+          "status": "正面向 IIa 类 SaMD 推进临床验证",
+          "problem": "临床医生长期依赖分散的纸质表单和独立仪器开展评估，难以在历次复诊之间客观对比儿童的纵向进展。",
+          "solution": "在平板端集成 13 个儿童临床模块，由专业医师监督并基于显式规则生成确定性评估报告（目前处于研发与临床验证阶段，面向欧盟 IIa 类 SaMD CE 认证推进）。"
+        },
+        {
+          "num": "02",
+          "eyebrow": "阶段二 · 填补复诊间隙的空白",
+          "product": "Valeria+",
+          "routeKey": "valeria",
+          "secondProduct": null,
+          "secondRouteKey": null,
+          "status": "教育类应用 · Google Play（非医疗器械）",
+          "problem": "家长离开诊室时仅带走口头叮嘱或纸质说明，数周内难以坚持执行；再次复诊时也缺乏家庭练习的客观记录。",
+          "solution": "一款已上线 Google Play 的教育应用（非医疗器械），先通过简短微课（Academy）培训成人，再在无需外部服务器的情况下，有序衔接家庭日常练习与课堂协同。"
+        },
+        {
+          "num": "03",
+          "eyebrow": "阶段三 · 延伸至托幼课堂",
+          "product": "Descubre con Lúa",
+          "routeKey": "descubre-con-lua",
+          "secondProduct": null,
+          "secondRouteKey": null,
+          "status": "教育类应用 · 0 至 6 岁",
+          "problem": "0 至 6 岁的语言发育不会在放学后停止，但幼儿园与家庭极少共享同一套每周教学节奏。",
+          "solution": "一款让教师与家长围绕同一周课程协同配合的教育应用，融合听觉英语启蒙、动手科学探索，以及专为助听器与人工耳蜗儿童设计的纯视觉节拍无障碍方案。"
+        },
+        {
+          "num": "04",
+          "eyebrow": "阶段四 · 走出电子屏幕",
+          "product": "Lúa",
+          "routeKey": "lua",
+          "secondProduct": "Construye con Lúa",
+          "secondRouteKey": "construye-con-lua",
+          "status": "工程原型阶段 · 计划 2027 年开展 EN 71 检测",
+          "problem": "儿童语言源于注视成人的眼神交流与对真实物体的双手操作，而非独自凝视电子屏幕。",
+          "solution": "配备表情圆屏、柔光与触觉反馈的模块化建构伙伴——不设麦克风、不设扬声器、不采集任何儿童数据——搭配十一套拼插教具（目前处于工程原型阶段，计划于 2027 年上市前完成欧盟 EN 71 玩具安全检测）。"
+        }
+      ]
+    },
+    "team": {
+      "overline": "02. 创立团队与背景",
+      "h2": "临床领衔与医学联合创始团队",
+      "lead": "Earlify Health 融合公立医院一线诊疗经验、博士课题研究以及自主研发与垂直整合能力，覆盖从本地软件架构到桌面交互硬件的全栈环节。",
+      "members": [
+        {
+          "name": "Dr. Frank Alberto Betances Reinoso",
+          "role": "创始人兼首席执行官 (CEO)",
+          "hasPortrait": true,
+          "portrait": "/assets/dr-frank-betances.jpg",
+          "portraitAlt": "Earlify Health Technologies 创始人兼首席执行官 Frank Alberto Betances Reinoso 博士临床肖像",
+          "initials": "FB",
+          "bio": "耳鼻咽喉与头颈外科专科医师，专注小儿听力学（超过 15 年临床实践），圣地亚哥德孔波斯特拉大学 (USC) 数字语言康复方向在读博士，工商管理硕士 (MBA)。",
+          "orcidLabel": "ORCID 0000-0002-6349-9537",
+          "orcidUrl": "https://orcid.org/0000-0002-6349-9537"
+        },
+        {
+          "name": "Dra. Tania López Montes",
+          "role": "联合创始人 · 医学创始团队",
+          "hasPortrait": true,
+          "portrait": "/assets/dra-tania-lopez.jpg",
+          "portraitAlt": "Earlify Health Technologies 联合创始人及医学创始团队成员 Tania López Montes 博士肖像",
+          "initials": "TL",
+          "bio": "眼科专科医师兼生物医学研究员，其临床与教育学洞见深度塑造了 Descubre con Lúa 的产品设计。",
+          "orcidLabel": null,
+          "orcidUrl": null
+        },
+        {
+          "name": "Dr. Carlos Miguel Chiesa Estomba",
+          "role": "联合创始人 · 医学创始团队",
+          "hasPortrait": true,
+          "portrait": "/assets/dr-carlos-chiesa.png",
+          "portraitAlt": "Earlify Health Technologies 联合创始人及医学创始团队成员 Carlos Miguel Chiesa Estomba 博士临床肖像",
+          "initials": "CC",
+          "bio": "耳鼻咽喉科专科医师、医学博士及临床创新研究员。",
+          "orcidLabel": null,
+          "orcidUrl": null
+        }
+      ],
+      "backingOverline": "机构支持与科研合作",
+      "backingCards": [
+        {
+          "tag": "2026 · 官方孵化",
+          "title": "Business Factory Health&Care (BFHC)",
+          "desc": "入选 2026 年 Business Factory Health&Care 官方孵化路径，该项目由西班牙加利西亚自治区政府（IGAPE 与 XesGalicia）及加利西亚健康产业集群 (CSG) 联合推动。"
+        },
+        {
+          "tag": "FONDOCYT · 2024-3-4A2-0922",
+          "title": "Quisqueya Habla 国际科研项目",
+          "desc": "紧密关联关于语言本土化适配与家庭端可接受度的国际科研项目（Quisqueya Habla，FONDOCYT 资助编号 2024-3-4A2-0922）。"
+        }
+      ]
+    },
+    "timeline": {
+      "overline": "03. 核验里程碑",
+      "h2": "临床、学术与机构进展（2023—2026）",
+      "items": [
+        {
+          "year": "2023",
+          "accent": false,
+          "title": "公立医疗体系初步认可",
+          "points": [
+            "加利西亚公共卫生服务局 (SERGAS) 医疗健康创新一等奖。",
+            "Ennova Health 医疗创新奖（数字化转型类别）。"
+          ]
+        },
+        {
+          "year": "2024",
+          "accent": false,
+          "title": "生物医学质量认证与成果转化",
+          "points": [
+            "获西班牙卡洛斯三世健康研究所 ITEMAS 质量印章。",
+            "获圣地亚哥德孔波斯特拉大学 (USC) Argos 奖与 IDeaLugo 奖。"
+          ]
+        },
+        {
+          "year": "2025",
+          "accent": false,
+          "title": "高校孵化与应用研究启动",
+          "points": [
+            "入选 USC-Integra 高校孵化计划。",
+            "再获 Ennova Health 医疗创新奖。",
+            "启动 Quisqueya Habla 国际研究（FONDOCYT 2024-3-4A2-0922）。"
+          ]
+        },
+        {
+          "year": "2026",
+          "accent": true,
+          "title": "产品公开发布与可用性临床证据",
+          "points": [
+            "Valeria+ 正式上线 Google Play。",
+            "在第 52 届西班牙加利西亚耳鼻喉学会 (SGORL) 年会上发表 VIA+ 临床可用性结果（SUS 评分 90/100）。",
+            "获 Maker Faire Galicia 产业专题日一等奖。",
+            "入选并正式启动 Business Factory Health&Care 官方孵化。"
+          ]
+        }
+      ]
+    },
+    "regulatory": {
+      "overline": "04. 监管透明度声明",
+      "title": "各项技术的监管状态与适用边界",
+      "lead": "Earlify Health 在技术架构与法律合规上严格划分教育类工具、待检实体硬件原型以及处于临床验证阶段的医疗软件。",
+      "items": [
+        {
+          "icon": "academy-guide",
+          "tag": "纯教育用途 · 非医疗器械",
+          "title": "教育类应用程序（Valeria+ 与 Descubre con Lúa）",
+          "desc": "仅限教育用途。不执行疾病诊断、不替代临床评估，亦不取代医疗或教育专业人员的独立判断。"
+        },
+        {
+          "icon": "blocks",
+          "tag": "工程原型 · 计划 2027 年开展 EN 71 检测",
+          "title": "验证中的教育硬件（Lúa 与 Construye con Lúa）",
+          "desc": "目前处于工程原型阶段。依据欧盟玩具安全标准（EN 71）开展的安全检测计划于 2027 年商业化上市前完成。"
+        },
+        {
+          "icon": "layers-mdr",
+          "tag": "欧盟 MDR 2017/745 IIa 类 SaMD · 尚未获 CE 认证",
+          "title": "研发中的临床软件（VIA+）",
+          "desc": "依据欧盟条例 (EU) 2017/745 按 IIa 类独立软件医疗器械 (SaMD) 标准研发。目前尚未获得 CE 标志，亦未开展商业销售；计划在上市前（2031 年周期目标）与合作医疗中心完成临床验证。"
+        }
+      ]
+    },
+    "cta": {
+      "overline": "Earlify Health Technologies",
+      "h2": "了解它如何契合您的临床科室、学校或市政体系？",
+      "desc": "我们为医院管理层、耳鼻喉科与儿童早期干预团队、地方政府及教育机构安排 20 分钟专项技术演示。",
+      "primary": "预约演示",
+      "secondary": "参与 VIA+ 临床验证合作"
+    }
   }
 }

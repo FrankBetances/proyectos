@@ -28,11 +28,36 @@
       "headline": "Avalados por el sistema sanitario público y la transferencia biomédica.",
       "badge": "5 distinciones · 2023—2026",
       "items": [
-        { "year": "2026", "tag": "Incubación", "title": "Business Factory Health&Care", "issuer": "Igape · XesGalicia · Clúster Saúde de Galicia" },
-        { "year": "2024", "tag": "Sello ISCIII", "title": "Sello de Calidad ITEMAS", "issuer": "Instituto de Salud Carlos III" },
-        { "year": "2023 · 2025", "tag": "2× Premio", "title": "Premio Ennova Health", "issuer": "Diario Médico y Correo Farmacéutico" },
-        { "year": "2023", "tag": "1.er Premio", "title": "Innovación en Salud", "issuer": "Servizo Galego de Saúde (SERGAS)" },
-        { "year": "2026", "tag": "1.er Premio", "title": "Maker Faire Galicia", "issuer": "Jornada de la Industria · Valeria+" }
+        {
+          "year": "2026",
+          "tag": "Incubación",
+          "title": "Business Factory Health&Care",
+          "issuer": "Igape · XesGalicia · Clúster Saúde de Galicia"
+        },
+        {
+          "year": "2024",
+          "tag": "Sello ISCIII",
+          "title": "Sello de Calidad ITEMAS",
+          "issuer": "Instituto de Salud Carlos III"
+        },
+        {
+          "year": "2023 · 2025",
+          "tag": "2× Premio",
+          "title": "Premio Ennova Health",
+          "issuer": "Diario Médico y Correo Farmacéutico"
+        },
+        {
+          "year": "2023",
+          "tag": "1.er Premio",
+          "title": "Innovación en Salud",
+          "issuer": "Servizo Galego de Saúde (SERGAS)"
+        },
+        {
+          "year": "2026",
+          "tag": "1.er Premio",
+          "title": "Maker Faire Galicia",
+          "issuer": "Jornada de la Industria · Valeria+"
+        }
       ]
     },
     "evidence": {
@@ -88,10 +113,26 @@
       "node3Desc": "Descubre con Lúa sin cobertura y Modo Aula en Valeria+ con cero datos nominales.",
       "node3Meta": "Sin permiso de red",
       "pillars": [
-        { "icon": "server-off", "title": "Privacidad local sin nube", "desc": "Cifrado íntegro en el propio aparato, sin cuentas de menores, sin permisos de red en el aula y sin transferencia externa de biometría vocal." },
-        { "icon": "waveform-audit", "title": "Motor determinista, cero IA", "desc": "En consulta, cada frase del informe PDF de VIA+ responde a una regla explícita y un parámetro acústico medido, auditable por el facultativo." },
-        { "icon": "layers-mdr", "title": "Gobierno regulatorio europeo", "desc": "Frontera técnica estricta entre software sanitario en validación hacia MDR 2017/745 Clase IIa (VIA+) y herramientas educativas." },
-        { "icon": "ear-accessibility", "title": "Accesibilidad auditiva nativa", "desc": "La pantalla siempre la opera un adulto; el pulso musical es exclusivamente visual y Lúa carece de altavoz y micrófono para audífono e implante coclear." }
+        {
+          "icon": "server-off",
+          "title": "Privacidad local sin nube",
+          "desc": "Cifrado íntegro en el propio aparato, sin cuentas de menores, sin permisos de red en el aula y sin transferencia externa de biometría vocal."
+        },
+        {
+          "icon": "waveform-audit",
+          "title": "Motor determinista, cero IA",
+          "desc": "En consulta, cada frase del informe PDF de VIA+ responde a una regla explícita y un parámetro acústico medido, auditable por el facultativo."
+        },
+        {
+          "icon": "layers-mdr",
+          "title": "Gobierno regulatorio europeo",
+          "desc": "Frontera técnica estricta entre software sanitario en validación hacia MDR 2017/745 Clase IIa (VIA+) y herramientas educativas."
+        },
+        {
+          "icon": "ear-accessibility",
+          "title": "Accesibilidad auditiva nativa",
+          "desc": "La pantalla siempre la opera un adulto; el pulso musical es exclusivamente visual y Lúa carece de altavoz y micrófono para audífono e implante coclear."
+        }
       ]
     },
     "products": {
@@ -101,7 +142,11 @@
       "via": {
         "badge": "En validación clínica hacia MDR Clase IIa",
         "desc": "Valoración pediátrica de audición, voz, habla, deglución y neurodesarrollo en una tableta calibrada de fábrica, con informe PDF determinista listo para firma médica.",
-        "facts": ["13 módulos clínicos", "90 sobre 100 en usabilidad (SGORL)", "Informe por reglas, sin IA"],
+        "facts": [
+          "13 módulos clínicos",
+          "90 sobre 100 en usabilidad (SGORL)",
+          "Informe por reglas, sin IA"
+        ],
         "cta": "Explorar VIA+",
         "alt": "Selección de pruebas en VIA+"
       },
@@ -139,24 +184,68 @@
       "tabClinical": "Hospitales y atención temprana",
       "tabEducational": "Administraciones y centros educativos",
       "clinicalCards": [
-        { "icon": "shield-clinical", "title": "Autonomía frente a informática hospitalaria", "desc": "Opera sin abrir puertos de red ni exigir integración previa con la historia clínica electrónica. Los informes de VIA+ se incorporan como documento PDF firmado." },
-        { "icon": "qr-continuity", "title": "Criterio homogéneo entre revisiones", "desc": "Diez plantillas clínicas y de transición entre atención temprana y escuela aplicables en segundos, con trazabilidad objetiva de la práctica realizada en casa antes de cada revisión." },
-        { "icon": "stethoscope-trial", "title": "Programa de validación multicéntrica", "desc": "Colaboramos con servicios de otorrinolaringología, foniatría y rehabilitación en el diseño y ejecución del protocolo clínico de VIA+ bajo comité de ética." }
+        {
+          "icon": "shield-clinical",
+          "title": "Autonomía frente a informática hospitalaria",
+          "desc": "Opera sin abrir puertos de red ni exigir integración previa con la historia clínica electrónica. Los informes de VIA+ se incorporan como documento PDF firmado."
+        },
+        {
+          "icon": "qr-continuity",
+          "title": "Criterio homogéneo entre revisiones",
+          "desc": "Diez plantillas clínicas y de transición entre atención temprana y escuela aplicables en segundos, con trazabilidad objetiva de la práctica realizada en casa antes de cada revisión."
+        },
+        {
+          "icon": "stethoscope-trial",
+          "title": "Programa de validación multicéntrica",
+          "desc": "Colaboramos con servicios de otorrinolaringología, foniatría y rehabilitación en el diseño y ejecución del protocolo clínico de VIA+ bajo comité de ética."
+        }
       ],
       "educationalCards": [
-        { "icon": "server-off", "title": "Cobertura urbana y rural sin internet", "desc": "Las 43.439 locuciones en gallego, castellano e inglés residen en el propio dispositivo, garantizando igualdad de acceso incluso en escuelas rurales sin conectividad." },
-        { "icon": "shield-clinical", "title": "Privacidad verificada en el aula", "desc": "En el entorno escolar no se registra ningún dato nominal de ningún alumno y el paquete Android carece de permisos de red o analítica de terceros." },
-        { "icon": "classroom-sync", "title": "Implantación guiada y escalable", "desc": "Acompañamos la formación del profesorado, la adaptación léxica local y la activación coordinada de redes municipales o provinciales de escuelas infantiles." }
+        {
+          "icon": "server-off",
+          "title": "Cobertura urbana y rural sin internet",
+          "desc": "Las 43.439 locuciones en gallego, castellano e inglés residen en el propio dispositivo, garantizando igualdad de acceso incluso en escuelas rurales sin conectividad."
+        },
+        {
+          "icon": "shield-clinical",
+          "title": "Privacidad verificada en el aula",
+          "desc": "En el entorno escolar no se registra ningún dato nominal de ningún alumno y el paquete Android carece de permisos de red o analítica de terceros."
+        },
+        {
+          "icon": "classroom-sync",
+          "title": "Implantación guiada y escalable",
+          "desc": "Acompañamos la formación del profesorado, la adaptación léxica local y la activación coordinada de redes municipales o provinciales de escuelas infantiles."
+        }
       ]
     },
     "roadmap": {
       "overline": "06. Hoja de ruta",
       "h2": "Validación clínica y despliegue progresivo",
       "steps": [
-        { "year": "2027", "accent": false, "title": "Primeros servicios y centros", "desc": "Implantación de Valeria+ en servicios clínicos y atención temprana, y de Descubre con Lúa en escuelas infantiles urbanas y rurales." },
-        { "year": "2028", "accent": false, "title": "Hardware y protocolo VIA+", "desc": "Disponibilidad de Lúa y Construye con Lúa para aulas y consultas; puesta en marcha del protocolo clínico de VIA+ con hospitales colaboradores." },
-        { "year": "2029 y 2030", "accent": false, "title": "Validación multicéntrica", "desc": "Ejecución del estudio clínico de sensibilidad, especificidad y concordancia de VIA+ junto a los centros colaboradores." },
-        { "year": "2031", "accent": true, "title": "Marcado CE Clase IIa", "desc": "Certificación MDR de VIA+ como software sanitario de apoyo a la decisión clínica e implantación en sistemas hospitalarios." }
+        {
+          "year": "2027",
+          "accent": false,
+          "title": "Primeros servicios y centros",
+          "desc": "Implantación de Valeria+ en servicios clínicos y atención temprana, y de Descubre con Lúa en escuelas infantiles urbanas y rurales."
+        },
+        {
+          "year": "2028",
+          "accent": false,
+          "title": "Hardware y protocolo VIA+",
+          "desc": "Disponibilidad de Lúa y Construye con Lúa para aulas y consultas; puesta en marcha del protocolo clínico de VIA+ con hospitales colaboradores."
+        },
+        {
+          "year": "2029 y 2030",
+          "accent": false,
+          "title": "Validación multicéntrica",
+          "desc": "Ejecución del estudio clínico de sensibilidad, especificidad y concordancia de VIA+ junto a los centros colaboradores."
+        },
+        {
+          "year": "2031",
+          "accent": true,
+          "title": "Marcado CE Clase IIa",
+          "desc": "Certificación MDR de VIA+ como software sanitario de apoyo a la decisión clínica e implantación en sistemas hospitalarios."
+        }
       ]
     },
     "originPreview": {
@@ -165,11 +254,26 @@
       "p1": "Earlify Health nace de la práctica clínica en otorrinolaringología y audiología infantil para resolver una brecha cotidiana: la desconexión entre la consulta, la escuela infantil y el hogar durante los primeros seis años de vida.",
       "p2": "El proyecto está liderado por el Dr. Frank Alberto Betances Reinoso (otorrinolaringólogo infantil con más de 15 años de experiencia asistencial y doctorando en la Universidade de Santiago de Compostela), junto a un equipo promotor médico integrado por la Dra. Tania López Montes y el Dr. Carlos Miguel Chiesa Estomba.",
       "milestones": [
-        { "year": "2023", "text": "Primer Premio de Innovación en Salud (SERGAS)" },
-        { "year": "2024", "text": "Sello de Calidad ITEMAS (Instituto de Salud Carlos III)" },
-        { "year": "2025", "text": "Premio Ennova Health" },
-        { "year": "2026", "text": "Primer Premio Jornada de la Industria (Maker Faire Galicia)" },
-        { "year": "2026", "text": "Itinerario de Incubación Business Factory Health&Care (IGAPE, XesGalicia y Clúster Saúde de Galicia)" }
+        {
+          "year": "2023",
+          "text": "Primer Premio de Innovación en Salud (SERGAS)"
+        },
+        {
+          "year": "2024",
+          "text": "Sello de Calidad ITEMAS (Instituto de Salud Carlos III)"
+        },
+        {
+          "year": "2025",
+          "text": "Premio Ennova Health"
+        },
+        {
+          "year": "2026",
+          "text": "Primer Premio Jornada de la Industria (Maker Faire Galicia)"
+        },
+        {
+          "year": "2026",
+          "text": "Itinerario de Incubación Business Factory Health&Care (IGAPE, XesGalicia y Clúster Saúde de Galicia)"
+        }
       ],
       "cta": "Conocer el origen, equipo y evolución"
     },
@@ -210,11 +314,36 @@
       "headline": "Backed by public healthcare systems and biomedical innovation programs.",
       "badge": "5 honors · 2023—2026",
       "items": [
-        { "year": "2026", "tag": "Incubation", "title": "Business Factory Health&Care", "issuer": "Igape · XesGalicia · Galician Health Cluster" },
-        { "year": "2024", "tag": "ISCIII Seal", "title": "ITEMAS Quality Seal", "issuer": "Carlos III Health Institute (ISCIII)" },
-        { "year": "2023 · 2025", "tag": "2× Award", "title": "Ennova Health Award", "issuer": "Diario Médico & Correo Farmacéutico" },
-        { "year": "2023", "tag": "1st Prize", "title": "Health Innovation Award", "issuer": "Galician Health Service (SERGAS)" },
-        { "year": "2026", "tag": "1st Prize", "title": "Maker Faire Galicia", "issuer": "Industry Track · Valeria+" }
+        {
+          "year": "2026",
+          "tag": "Incubation",
+          "title": "Business Factory Health&Care",
+          "issuer": "Igape · XesGalicia · Galician Health Cluster"
+        },
+        {
+          "year": "2024",
+          "tag": "ISCIII Seal",
+          "title": "ITEMAS Quality Seal",
+          "issuer": "Carlos III Health Institute (ISCIII)"
+        },
+        {
+          "year": "2023 · 2025",
+          "tag": "2× Award",
+          "title": "Ennova Health Award",
+          "issuer": "Diario Médico & Correo Farmacéutico"
+        },
+        {
+          "year": "2023",
+          "tag": "1st Prize",
+          "title": "Health Innovation Award",
+          "issuer": "Galician Health Service (SERGAS)"
+        },
+        {
+          "year": "2026",
+          "tag": "1st Prize",
+          "title": "Maker Faire Galicia",
+          "issuer": "Industry Track · Valeria+"
+        }
       ]
     },
     "evidence": {
@@ -270,10 +399,26 @@
       "node3Desc": "Offline Descubre con Lúa and Valeria+ Classroom Mode with zero nominal pupil records.",
       "node3Meta": "No network permission",
       "pillars": [
-        { "icon": "server-off", "title": "Local-only privacy, zero cloud", "desc": "End-to-end encryption on the device itself, zero child accounts, zero network permissions in classrooms, and zero external transfer of voice biometrics." },
-        { "icon": "waveform-audit", "title": "Deterministic engine, zero AI", "desc": "In clinic, every sentence in the VIA+ PDF draft stems from an explicit rule and a measured acoustic parameter, fully auditable by the physician." },
-        { "icon": "layers-mdr", "title": "European regulatory boundary", "desc": "Strict technical separation between medical software in validation toward EU MDR 2017/745 Class IIa (VIA+) and educational tools." },
-        { "icon": "ear-accessibility", "title": "Native hearing accessibility", "desc": "The screen is always operated by an adult; musical beat cues are strictly visual, and Lúa omits speaker and microphone to protect hearing-aid and cochlear-implant users." }
+        {
+          "icon": "server-off",
+          "title": "Local-only privacy, zero cloud",
+          "desc": "End-to-end encryption on the device itself, zero child accounts, zero network permissions in classrooms, and zero external transfer of voice biometrics."
+        },
+        {
+          "icon": "waveform-audit",
+          "title": "Deterministic engine, zero AI",
+          "desc": "In clinic, every sentence in the VIA+ PDF draft stems from an explicit rule and a measured acoustic parameter, fully auditable by the physician."
+        },
+        {
+          "icon": "layers-mdr",
+          "title": "European regulatory boundary",
+          "desc": "Strict technical separation between medical software in validation toward EU MDR 2017/745 Class IIa (VIA+) and educational tools."
+        },
+        {
+          "icon": "ear-accessibility",
+          "title": "Native hearing accessibility",
+          "desc": "The screen is always operated by an adult; musical beat cues are strictly visual, and Lúa omits speaker and microphone to protect hearing-aid and cochlear-implant users."
+        }
       ]
     },
     "products": {
@@ -283,7 +428,11 @@
       "via": {
         "badge": "In clinical validation toward MDR Class IIa",
         "desc": "Pediatric assessment of hearing, voice, speech, swallowing, and neurodevelopment on a factory-calibrated tablet, generating a deterministic rule-based PDF draft for physician sign-off.",
-        "facts": ["13 clinical modules", "90/100 usability score (SGORL)", "Rule-based report, zero AI"],
+        "facts": [
+          "13 clinical modules",
+          "90/100 usability score (SGORL)",
+          "Rule-based report, zero AI"
+        ],
         "cta": "Explore VIA+",
         "alt": "Test selection interface in VIA+"
       },
@@ -321,24 +470,68 @@
       "tabClinical": "Hospitals & early intervention",
       "tabEducational": "Public authorities & schools",
       "clinicalCards": [
-        { "icon": "shield-clinical", "title": "Independence from hospital IT queues", "desc": "Operates without opening network ports or requiring prior EHR integration. Signed VIA+ PDF reports attach like any standard clinical document." },
-        { "icon": "qr-continuity", "title": "Consistent standards across follow-ups", "desc": "Ten clinical and early-intervention-to-school transition templates applied in seconds, with objective visibility into home practice before each review." },
-        { "icon": "stethoscope-trial", "title": "Multicenter validation program", "desc": "We partner with ENT, phoniatrics, and rehabilitation departments to co-design and execute ethics-approved clinical validation protocols for VIA+." }
+        {
+          "icon": "shield-clinical",
+          "title": "Independence from hospital IT queues",
+          "desc": "Operates without opening network ports or requiring prior EHR integration. Signed VIA+ PDF reports attach like any standard clinical document."
+        },
+        {
+          "icon": "qr-continuity",
+          "title": "Consistent standards across follow-ups",
+          "desc": "Ten clinical and early-intervention-to-school transition templates applied in seconds, with objective visibility into home practice before each review."
+        },
+        {
+          "icon": "stethoscope-trial",
+          "title": "Multicenter validation program",
+          "desc": "We partner with ENT, phoniatrics, and rehabilitation departments to co-design and execute ethics-approved clinical validation protocols for VIA+."
+        }
       ],
       "educationalCards": [
-        { "icon": "server-off", "title": "Urban and rural equity without internet", "desc": "All 43,439 voice prompts in Galician, Spanish, and English reside locally on the device, guaranteeing identical quality even in rural schools with no signal." },
-        { "icon": "shield-clinical", "title": "Verified privacy in every classroom", "desc": "No nominal pupil data is ever stored at school, and the Android package declares zero network permissions and zero third-party analytics." },
-        { "icon": "classroom-sync", "title": "Guided, scalable rollout", "desc": "We support educator onboarding, regional vocabulary adaptation, and coordinated deployment across municipal or provincial preschool networks." }
+        {
+          "icon": "server-off",
+          "title": "Urban and rural equity without internet",
+          "desc": "All 43,439 voice prompts in Galician, Spanish, and English reside locally on the device, guaranteeing identical quality even in rural schools with no signal."
+        },
+        {
+          "icon": "shield-clinical",
+          "title": "Verified privacy in every classroom",
+          "desc": "No nominal pupil data is ever stored at school, and the Android package declares zero network permissions and zero third-party analytics."
+        },
+        {
+          "icon": "classroom-sync",
+          "title": "Guided, scalable rollout",
+          "desc": "We support educator onboarding, regional vocabulary adaptation, and coordinated deployment across municipal or provincial preschool networks."
+        }
       ]
     },
     "roadmap": {
       "overline": "06. Regulatory & product roadmap",
       "h2": "Clinical validation and staged rollout",
       "steps": [
-        { "year": "2027", "accent": false, "title": "First clinics and schools", "desc": "Deployment of Valeria+ in clinical and early intervention services, and Descubre con Lúa across urban and rural preschools." },
-        { "year": "2028", "accent": false, "title": "Hardware & VIA+ protocol", "desc": "Institutional release of Lúa and Construye con Lúa for classrooms and clinics; launch of the VIA+ clinical protocol with partner hospitals." },
-        { "year": "2029 & 2030", "accent": false, "title": "Multicenter clinical trial", "desc": "Execution of the sensitivity, specificity, and inter-rater agreement clinical study for VIA+ with collaborating centers." },
-        { "year": "2031", "accent": true, "title": "CE Marking Class IIa", "desc": "EU MDR certification of VIA+ as Class IIa clinical decision-support medical software and full hospital-system deployment." }
+        {
+          "year": "2027",
+          "accent": false,
+          "title": "First clinics and schools",
+          "desc": "Deployment of Valeria+ in clinical and early intervention services, and Descubre con Lúa across urban and rural preschools."
+        },
+        {
+          "year": "2028",
+          "accent": false,
+          "title": "Hardware & VIA+ protocol",
+          "desc": "Institutional release of Lúa and Construye con Lúa for classrooms and clinics; launch of the VIA+ clinical protocol with partner hospitals."
+        },
+        {
+          "year": "2029 & 2030",
+          "accent": false,
+          "title": "Multicenter clinical trial",
+          "desc": "Execution of the sensitivity, specificity, and inter-rater agreement clinical study for VIA+ with collaborating centers."
+        },
+        {
+          "year": "2031",
+          "accent": true,
+          "title": "CE Marking Class IIa",
+          "desc": "EU MDR certification of VIA+ as Class IIa clinical decision-support medical software and full hospital-system deployment."
+        }
       ]
     },
     "originPreview": {
@@ -347,11 +540,26 @@
       "p1": "Earlify Health grew out of clinical practice in pediatric otolaryngology and audiology to close an everyday gap: the disconnect between the clinic, preschool, and home during the first six years of life.",
       "p2": "The project is led by Dr. Frank Alberto Betances Reinoso (pediatric ENT specialist with over 15 years of clinical practice and PhD candidate at the University of Santiago de Compostela), together with a medical founding team comprising Dra. Tania López Montes and Dr. Carlos Miguel Chiesa Estomba.",
       "milestones": [
-        { "year": "2023", "text": "First Prize for Health Innovation (SERGAS)" },
-        { "year": "2024", "text": "ITEMAS Quality Seal (Carlos III Health Institute)" },
-        { "year": "2025", "text": "Ennova Health Award" },
-        { "year": "2026", "text": "First Prize Industry Track (Maker Faire Galicia)" },
-        { "year": "2026", "text": "Business Factory Health&Care Incubation Track (IGAPE, XesGalicia & Galician Health Cluster)" }
+        {
+          "year": "2023",
+          "text": "First Prize for Health Innovation (SERGAS)"
+        },
+        {
+          "year": "2024",
+          "text": "ITEMAS Quality Seal (Carlos III Health Institute)"
+        },
+        {
+          "year": "2025",
+          "text": "Ennova Health Award"
+        },
+        {
+          "year": "2026",
+          "text": "First Prize Industry Track (Maker Faire Galicia)"
+        },
+        {
+          "year": "2026",
+          "text": "Business Factory Health&Care Incubation Track (IGAPE, XesGalicia & Galician Health Cluster)"
+        }
       ],
       "cta": "Explore our origin, team & evolution"
     },
@@ -392,11 +600,36 @@
       "headline": "Anerkannt durch das öffentliche Gesundheitswesen und biomedizinische Transferprogramme.",
       "badge": "5 Auszeichnungen · 2023—2026",
       "items": [
-        { "year": "2026", "tag": "Inkubation", "title": "Business Factory Health&Care", "issuer": "Igape · XesGalicia · Clúster Saúde de Galicia" },
-        { "year": "2024", "tag": "ISCIII-Siegel", "title": "Qualitätssiegel ITEMAS", "issuer": "Gesundheitsinstitut Carlos III (ISCIII)" },
-        { "year": "2023 · 2025", "tag": "2× Preis", "title": "Ennova Health Award", "issuer": "Diario Médico & Correo Farmacéutico" },
-        { "year": "2023", "tag": "1. Preis", "title": "Gesundheitsinnovation", "issuer": "Servizo Galego de Saúde (SERGAS)" },
-        { "year": "2026", "tag": "1. Preis", "title": "Maker Faire Galicia", "issuer": "Industrieforum · Valeria+" }
+        {
+          "year": "2026",
+          "tag": "Inkubation",
+          "title": "Business Factory Health&Care",
+          "issuer": "Igape · XesGalicia · Clúster Saúde de Galicia"
+        },
+        {
+          "year": "2024",
+          "tag": "ISCIII-Siegel",
+          "title": "Qualitätssiegel ITEMAS",
+          "issuer": "Gesundheitsinstitut Carlos III (ISCIII)"
+        },
+        {
+          "year": "2023 · 2025",
+          "tag": "2× Preis",
+          "title": "Ennova Health Award",
+          "issuer": "Diario Médico & Correo Farmacéutico"
+        },
+        {
+          "year": "2023",
+          "tag": "1. Preis",
+          "title": "Gesundheitsinnovation",
+          "issuer": "Servizo Galego de Saúde (SERGAS)"
+        },
+        {
+          "year": "2026",
+          "tag": "1. Preis",
+          "title": "Maker Faire Galicia",
+          "issuer": "Industrieforum · Valeria+"
+        }
       ]
     },
     "evidence": {
@@ -452,10 +685,26 @@
       "node3Desc": "Descubre con Lúa ohne Netz und Valeria+ Klassenmodus ganz ohne Klarnamen.",
       "node3Meta": "Ohne Netzwerkberechtigung",
       "pillars": [
-        { "icon": "server-off", "title": "Lokaler Datenschutz ohne Cloud", "desc": "Vollständige Verschlüsselung auf dem Endgerät, keine Kinderkonten, keine Netzwerkberechtigungen im Klassenraum und keine Übertragung von Stimmbiometrie." },
-        { "icon": "waveform-audit", "title": "Deterministische Engine, null KI", "desc": "In der Klinik entsteht jeder Satz des VIA+-PDF-Entwurfs aus einer expliziten Regel und einem gemessenen Akustikwert — ärztlich voll nachprüfbar." },
-        { "icon": "layers-mdr", "title": "Europäischer Regulierungsrahmen", "desc": "Strikte technische Trennung zwischen Medizinprodukte-Software in Validierung nach EU MDR 2017/745 Klasse IIa (VIA+) und pädagogischen Werkzeugen." },
-        { "icon": "ear-accessibility", "title": "Native Hör-Barrierefreiheit", "desc": "Bedienung ausschließlich durch Erwachsene; der Musiktakt ist rein visuell und Lúa verzichtet auf Lautsprecher und Mikrofon für Hörgeräte- und CI-Träger." }
+        {
+          "icon": "server-off",
+          "title": "Lokaler Datenschutz ohne Cloud",
+          "desc": "Vollständige Verschlüsselung auf dem Endgerät, keine Kinderkonten, keine Netzwerkberechtigungen im Klassenraum und keine Übertragung von Stimmbiometrie."
+        },
+        {
+          "icon": "waveform-audit",
+          "title": "Deterministische Engine, null KI",
+          "desc": "In der Klinik entsteht jeder Satz des VIA+-PDF-Entwurfs aus einer expliziten Regel und einem gemessenen Akustikwert — ärztlich voll nachprüfbar."
+        },
+        {
+          "icon": "layers-mdr",
+          "title": "Europäischer Regulierungsrahmen",
+          "desc": "Strikte technische Trennung zwischen Medizinprodukte-Software in Validierung nach EU MDR 2017/745 Klasse IIa (VIA+) und pädagogischen Werkzeugen."
+        },
+        {
+          "icon": "ear-accessibility",
+          "title": "Native Hör-Barrierefreiheit",
+          "desc": "Bedienung ausschließlich durch Erwachsene; der Musiktakt ist rein visuell und Lúa verzichtet auf Lautsprecher und Mikrofon für Hörgeräte- und CI-Träger."
+        }
       ]
     },
     "products": {
@@ -465,7 +714,11 @@
       "via": {
         "badge": "In klinischer Validierung nach MDR Klasse IIa",
         "desc": "Pädiatrische Beurteilung von Hören, Stimme, Sprechen, Schlucken und Neuroentwicklung auf einem werksseitig kalibrierten Tablet mit regelbasiertem PDF-Bericht zur ärztlichen Signatur.",
-        "facts": ["13 klinische Module", "90/100 Usability (SGORL)", "Regelbasiert, null KI"],
+        "facts": [
+          "13 klinische Module",
+          "90/100 Usability (SGORL)",
+          "Regelbasiert, null KI"
+        ],
         "cta": "VIA+ entdecken",
         "alt": "Testauswahl in VIA+"
       },
@@ -503,24 +756,68 @@
       "tabClinical": "Kliniken & Frühförderung",
       "tabEducational": "Kommunen & Bildungsträger",
       "clinicalCards": [
-        { "icon": "shield-clinical", "title": "Unabhängig von der Klinik-IT", "desc": "Funktioniert ohne geöffnete Netzwerkports und ohne vorherige KIS-Anbindung. Signierte VIA+-PDF-Berichte werden wie gewohnte Befunddokumente abgelegt." },
-        { "icon": "qr-continuity", "title": "Einheitlicher Standard zwischen Terminen", "desc": "Zehn Vorlagen für Klinik und Übergabe an die Kita in Sekunden anwendbar, mit objektiver Sichtbarkeit der häuslichen Praxis vor jeder Kontrolle." },
-        { "icon": "stethoscope-trial", "title": "Multizentrisches Validierungsprogramm", "desc": "Wir entwickeln und begleiten mit HNO-, Phoniatrie- und Reha-Abteilungen ethikgeprüfte klinische Validierungsprotokolle für VIA+." }
+        {
+          "icon": "shield-clinical",
+          "title": "Unabhängig von der Klinik-IT",
+          "desc": "Funktioniert ohne geöffnete Netzwerkports und ohne vorherige KIS-Anbindung. Signierte VIA+-PDF-Berichte werden wie gewohnte Befunddokumente abgelegt."
+        },
+        {
+          "icon": "qr-continuity",
+          "title": "Einheitlicher Standard zwischen Terminen",
+          "desc": "Zehn Vorlagen für Klinik und Übergabe an die Kita in Sekunden anwendbar, mit objektiver Sichtbarkeit der häuslichen Praxis vor jeder Kontrolle."
+        },
+        {
+          "icon": "stethoscope-trial",
+          "title": "Multizentrisches Validierungsprogramm",
+          "desc": "Wir entwickeln und begleiten mit HNO-, Phoniatrie- und Reha-Abteilungen ethikgeprüfte klinische Validierungsprotokolle für VIA+."
+        }
       ],
       "educationalCards": [
-        { "icon": "server-off", "title": "Stadt und Land ohne Internet gleichgestellt", "desc": "Alle 43.439 Sprachaufnahmen auf Galicisch, Spanisch und Englisch liegen lokal auf dem Gerät — gleiche Qualität auch in ländlichen Kitas ohne Empfang." },
-        { "icon": "shield-clinical", "title": "Geprüfter Datenschutz im Gruppenraum", "desc": "Im schulischen Umfeld werden keinerlei Klarnamen gespeichert, und das Android-Paket besitzt weder Netzwerkberechtigungen noch Drittanbieter-Analytik." },
-        { "icon": "classroom-sync", "title": "Begleitete, skalierbare Einführung", "desc": "Wir unterstützen Fortbildungen für pädagogische Teams, regionale Wortschatzanpassung und den koordinierten Rollout in kommunalen Kita-Verbünden." }
+        {
+          "icon": "server-off",
+          "title": "Stadt und Land ohne Internet gleichgestellt",
+          "desc": "Alle 43.439 Sprachaufnahmen auf Galicisch, Spanisch und Englisch liegen lokal auf dem Gerät — gleiche Qualität auch in ländlichen Kitas ohne Empfang."
+        },
+        {
+          "icon": "shield-clinical",
+          "title": "Geprüfter Datenschutz im Gruppenraum",
+          "desc": "Im schulischen Umfeld werden keinerlei Klarnamen gespeichert, und das Android-Paket besitzt weder Netzwerkberechtigungen noch Drittanbieter-Analytik."
+        },
+        {
+          "icon": "classroom-sync",
+          "title": "Begleitete, skalierbare Einführung",
+          "desc": "Wir unterstützen Fortbildungen für pädagogische Teams, regionale Wortschatzanpassung und den koordinierten Rollout in kommunalen Kita-Verbünden."
+        }
       ]
     },
     "roadmap": {
       "overline": "06. Fahrplan",
       "h2": "Klinische Validierung und schrittweise Einführung",
       "steps": [
-        { "year": "2027", "accent": false, "title": "Erste Kliniken und Kitas", "desc": "Einführung von Valeria+ in Kliniken und Frühförderstellen sowie von Descubre con Lúa in städtischen und ländlichen Kindergärten." },
-        { "year": "2028", "accent": false, "title": "Hardware & VIA+-Protokoll", "desc": "Verfügbarkeit von Lúa und Construye con Lúa für Gruppenräume und Praxen; Start des klinischen VIA+-Protokolls mit Partnerkliniken." },
-        { "year": "2029 & 2030", "accent": false, "title": "Multizentrische Studie", "desc": "Durchführung der klinischen Studie zu Sensitivität, Spezifität und Inter-Rater-Übereinstimmung von VIA+ mit den Partnerzentren." },
-        { "year": "2031", "accent": true, "title": "CE-Kennzeichnung Klasse IIa", "desc": "MDR-Zertifizierung von VIA+ als Medizinprodukte-Software zur klinischen Entscheidungsunterstützung und breiter Klinikeinsatz." }
+        {
+          "year": "2027",
+          "accent": false,
+          "title": "Erste Kliniken und Kitas",
+          "desc": "Einführung von Valeria+ in Kliniken und Frühförderstellen sowie von Descubre con Lúa in städtischen und ländlichen Kindergärten."
+        },
+        {
+          "year": "2028",
+          "accent": false,
+          "title": "Hardware & VIA+-Protokoll",
+          "desc": "Verfügbarkeit von Lúa und Construye con Lúa für Gruppenräume und Praxen; Start des klinischen VIA+-Protokolls mit Partnerkliniken."
+        },
+        {
+          "year": "2029 & 2030",
+          "accent": false,
+          "title": "Multizentrische Studie",
+          "desc": "Durchführung der klinischen Studie zu Sensitivität, Spezifität und Inter-Rater-Übereinstimmung von VIA+ mit den Partnerzentren."
+        },
+        {
+          "year": "2031",
+          "accent": true,
+          "title": "CE-Kennzeichnung Klasse IIa",
+          "desc": "MDR-Zertifizierung von VIA+ als Medizinprodukte-Software zur klinischen Entscheidungsunterstützung und breiter Klinikeinsatz."
+        }
       ]
     },
     "originPreview": {
@@ -529,11 +826,26 @@
       "p1": "Earlify Health entstand aus der klinischen Praxis der Kinder-HNO-Heilkunde und Pädaudiologie, um eine alltägliche Lücke zu schließen: die fehlende Verbindung zwischen Klinik, Kita und Zuhause in den ersten sechs Lebensjahren.",
       "p2": "Geleitet wird das Projekt von Dr. Frank Alberto Betances Reinoso (Facharzt für Kinder-HNO mit über 15 Jahren klinischer Erfahrung und Doktorand an der Universität Santiago de Compostela), gemeinsam mit einem ärztlichen Gründungsteam aus Dra. Tania López Montes und Dr. Carlos Miguel Chiesa Estomba.",
       "milestones": [
-        { "year": "2023", "text": "1. Preis für Gesundheitsinnovation (SERGAS)" },
-        { "year": "2024", "text": "Qualitätssiegel ITEMAS (Gesundheitsinstitut Carlos III)" },
-        { "year": "2025", "text": "Ennova Health Award" },
-        { "year": "2026", "text": "1. Preis Industrieforum (Maker Faire Galicia)" },
-        { "year": "2026", "text": "Inkubationspfad Business Factory Health&Care (IGAPE, XesGalicia & Clúster Saúde de Galicia)" }
+        {
+          "year": "2023",
+          "text": "1. Preis für Gesundheitsinnovation (SERGAS)"
+        },
+        {
+          "year": "2024",
+          "text": "Qualitätssiegel ITEMAS (Gesundheitsinstitut Carlos III)"
+        },
+        {
+          "year": "2025",
+          "text": "Ennova Health Award"
+        },
+        {
+          "year": "2026",
+          "text": "1. Preis Industrieforum (Maker Faire Galicia)"
+        },
+        {
+          "year": "2026",
+          "text": "Inkubationspfad Business Factory Health&Care (IGAPE, XesGalicia & Clúster Saúde de Galicia)"
+        }
       ],
       "cta": "Ursprung, Team & Entwicklung ansehen"
     },
@@ -574,11 +886,36 @@
       "headline": "Apoiados pelo sistema público de saúde e pela transferência biomédica.",
       "badge": "5 distinções · 2023—2026",
       "items": [
-        { "year": "2026", "tag": "Incubação", "title": "Business Factory Health&Care", "issuer": "Igape · XesGalicia · Clúster Saúde de Galicia" },
-        { "year": "2024", "tag": "Selo ISCIII", "title": "Selo de Qualidade ITEMAS", "issuer": "Instituto de Salud Carlos III" },
-        { "year": "2023 · 2025", "tag": "2× Prémio", "title": "Prémio Ennova Health", "issuer": "Diario Médico e Correo Farmacéutico" },
-        { "year": "2023", "tag": "1.º Prémio", "title": "Inovação em Saúde", "issuer": "Servizo Galego de Saúde (SERGAS)" },
-        { "year": "2026", "tag": "1.º Prémio", "title": "Maker Faire Galicia", "issuer": "Jornada da Indústria · Valeria+" }
+        {
+          "year": "2026",
+          "tag": "Incubação",
+          "title": "Business Factory Health&Care",
+          "issuer": "Igape · XesGalicia · Clúster Saúde de Galicia"
+        },
+        {
+          "year": "2024",
+          "tag": "Selo ISCIII",
+          "title": "Selo de Qualidade ITEMAS",
+          "issuer": "Instituto de Salud Carlos III"
+        },
+        {
+          "year": "2023 · 2025",
+          "tag": "2× Prémio",
+          "title": "Prémio Ennova Health",
+          "issuer": "Diario Médico e Correo Farmacéutico"
+        },
+        {
+          "year": "2023",
+          "tag": "1.º Prémio",
+          "title": "Inovação em Saúde",
+          "issuer": "Servizo Galego de Saúde (SERGAS)"
+        },
+        {
+          "year": "2026",
+          "tag": "1.º Prémio",
+          "title": "Maker Faire Galicia",
+          "issuer": "Jornada da Indústria · Valeria+"
+        }
       ]
     },
     "evidence": {
@@ -634,10 +971,26 @@
       "node3Desc": "Descubre con Lúa sem cobertura e Modo Sala no Valeria+ com zero dados nominais.",
       "node3Meta": "Sem permissão de rede",
       "pillars": [
-        { "icon": "server-off", "title": "Privacidade local sem nuvem", "desc": "Cifragem integral no próprio dispositivo, sem contas de menores, sem permissões de rede na sala e sem transferência externa de biometria vocal." },
-        { "icon": "waveform-audit", "title": "Motor determinístico, zero IA", "desc": "Em consulta, cada frase do relatório PDF do VIA+ responde a uma regra explícita e a um parâmetro acústico medido, auditável pelo médico." },
-        { "icon": "layers-mdr", "title": "Governação regulatória europeia", "desc": "Fronteira técnica estrita entre software clínico em validação para MDR 2017/745 Classe IIa (VIA+) e ferramentas educativas." },
-        { "icon": "ear-accessibility", "title": "Acessibilidade auditiva nativa", "desc": "O ecrã é sempre operado por um adulto; a pulsação musical é estritamente visual e a Lúa dispensa altifalante e microfone para proteger utilizadores de prótese ou implante coclear." }
+        {
+          "icon": "server-off",
+          "title": "Privacidade local sem nuvem",
+          "desc": "Cifragem integral no próprio dispositivo, sem contas de menores, sem permissões de rede na sala e sem transferência externa de biometria vocal."
+        },
+        {
+          "icon": "waveform-audit",
+          "title": "Motor determinístico, zero IA",
+          "desc": "Em consulta, cada frase do relatório PDF do VIA+ responde a uma regra explícita e a um parâmetro acústico medido, auditável pelo médico."
+        },
+        {
+          "icon": "layers-mdr",
+          "title": "Governação regulatória europeia",
+          "desc": "Fronteira técnica estrita entre software clínico em validação para MDR 2017/745 Classe IIa (VIA+) e ferramentas educativas."
+        },
+        {
+          "icon": "ear-accessibility",
+          "title": "Acessibilidade auditiva nativa",
+          "desc": "O ecrã é sempre operado por um adulto; a pulsação musical é estritamente visual e a Lúa dispensa altifalante e microfone para proteger utilizadores de prótese ou implante coclear."
+        }
       ]
     },
     "products": {
@@ -647,7 +1000,11 @@
       "via": {
         "badge": "Em validação clínica para MDR Classe IIa",
         "desc": "Avaliação pediátrica de audição, voz, fala, deglutição e neurodesenvolvimento num tablet calibrado de fábrica, com relatório PDF determinístico pronto para assinatura médica.",
-        "facts": ["13 módulos clínicos", "90/100 em usabilidade (SGORL)", "Relatório por regras, sem IA"],
+        "facts": [
+          "13 módulos clínicos",
+          "90/100 em usabilidade (SGORL)",
+          "Relatório por regras, sem IA"
+        ],
         "cta": "Explorar VIA+",
         "alt": "Seleção de provas no VIA+"
       },
@@ -685,24 +1042,68 @@
       "tabClinical": "Hospitais e intervenção precoce",
       "tabEducational": "Autarquias e estabelecimentos de ensino",
       "clinicalCards": [
-        { "icon": "shield-clinical", "title": "Autonomia face à informática hospitalar", "desc": "Opera sem abrir portas de rede nem exigir integração prévia com o processo clínico eletrónico. Os relatórios do VIA+ integram-se como documento PDF assinado." },
-        { "icon": "qr-continuity", "title": "Critério homogéneo entre revisões", "desc": "Dez modelos clínicos e de transição entre intervenção precoce e escola aplicáveis em segundos, com rastreabilidade objetiva da prática realizada em casa antes de cada revisão." },
-        { "icon": "stethoscope-trial", "title": "Programa de validação multicêntrica", "desc": "Colaboramos com serviços de otorrinolaringologia, foniatria e reabilitação no desenho e execução do protocolo clínico do VIA+ sob comissão de ética." }
+        {
+          "icon": "shield-clinical",
+          "title": "Autonomia face à informática hospitalar",
+          "desc": "Opera sem abrir portas de rede nem exigir integração prévia com o processo clínico eletrónico. Os relatórios do VIA+ integram-se como documento PDF assinado."
+        },
+        {
+          "icon": "qr-continuity",
+          "title": "Critério homogéneo entre revisões",
+          "desc": "Dez modelos clínicos e de transição entre intervenção precoce e escola aplicáveis em segundos, com rastreabilidade objetiva da prática realizada em casa antes de cada revisão."
+        },
+        {
+          "icon": "stethoscope-trial",
+          "title": "Programa de validação multicêntrica",
+          "desc": "Colaboramos com serviços de otorrinolaringologia, foniatria e reabilitação no desenho e execução do protocolo clínico do VIA+ sob comissão de ética."
+        }
       ],
       "educationalCards": [
-        { "icon": "server-off", "title": "Cobertura urbana e rural sem internet", "desc": "Todas as 43.439 locuções em galego, espanhol e inglês residem no próprio dispositivo, garantindo igualdade de acesso mesmo em escolas rurais sem conectividade." },
-        { "icon": "shield-clinical", "title": "Privacidade verificada na sala", "desc": "No contexto escolar não é registado qualquer dado nominal de alunos e o pacote Android não declara permissões de rede nem analítica de terceiros." },
-        { "icon": "classroom-sync", "title": "Implementação guiada e escalável", "desc": "Acompanhamos a formação dos docentes, a adaptação lexical local e a ativação coordenada de redes municipais ou regionais de educação de infância." }
+        {
+          "icon": "server-off",
+          "title": "Cobertura urbana e rural sem internet",
+          "desc": "Todas as 43.439 locuções em galego, espanhol e inglês residem no próprio dispositivo, garantindo igualdade de acesso mesmo em escolas rurais sem conectividade."
+        },
+        {
+          "icon": "shield-clinical",
+          "title": "Privacidade verificada na sala",
+          "desc": "No contexto escolar não é registado qualquer dado nominal de alunos e o pacote Android não declara permissões de rede nem analítica de terceiros."
+        },
+        {
+          "icon": "classroom-sync",
+          "title": "Implementação guiada e escalável",
+          "desc": "Acompanhamos a formação dos docentes, a adaptação lexical local e a ativação coordenada de redes municipais ou regionais de educação de infância."
+        }
       ]
     },
     "roadmap": {
       "overline": "06. Roteiro",
       "h2": "Validação clínica e implementação progressiva",
       "steps": [
-        { "year": "2027", "accent": false, "title": "Primeiros serviços e escolas", "desc": "Implementação de Valeria+ em serviços clínicos e intervenção precoce, e de Descubre con Lúa em creches e jardins de infância urbanos e rurais." },
-        { "year": "2028", "accent": false, "title": "Hardware e protocolo VIA+", "desc": "Disponibilidade de Lúa e Construye con Lúa para salas e consultas; arranque do protocolo clínico do VIA+ com hospitais parceiros." },
-        { "year": "2029 e 2030", "accent": false, "title": "Validação multicêntrica", "desc": "Execução do estudo clínico de sensibilidade, especificidade e concordância entre avaliadores do VIA+ com os centros colaboradores." },
-        { "year": "2031", "accent": true, "title": "Marcação CE Classe IIa", "desc": "Certificação MDR do VIA+ como software médico de apoio à decisão clínica e adoção em redes hospitalares." }
+        {
+          "year": "2027",
+          "accent": false,
+          "title": "Primeiros serviços e escolas",
+          "desc": "Implementação de Valeria+ em serviços clínicos e intervenção precoce, e de Descubre con Lúa em creches e jardins de infância urbanos e rurais."
+        },
+        {
+          "year": "2028",
+          "accent": false,
+          "title": "Hardware e protocolo VIA+",
+          "desc": "Disponibilidade de Lúa e Construye con Lúa para salas e consultas; arranque do protocolo clínico do VIA+ com hospitais parceiros."
+        },
+        {
+          "year": "2029 e 2030",
+          "accent": false,
+          "title": "Validação multicêntrica",
+          "desc": "Execução do estudo clínico de sensibilidade, especificidade e concordância entre avaliadores do VIA+ com os centros colaboradores."
+        },
+        {
+          "year": "2031",
+          "accent": true,
+          "title": "Marcação CE Classe IIa",
+          "desc": "Certificação MDR do VIA+ como software médico de apoio à decisão clínica e adoção em redes hospitalares."
+        }
       ]
     },
     "originPreview": {
@@ -711,11 +1112,26 @@
       "p1": "A Earlify Health nasce da prática clínica em otorrinolaringologia e audiologia infantil para resolver uma lacuna quotidiana: a desconexão entre a consulta, o jardim de infância e o lar durante os primeiros seis anos de vida.",
       "p2": "O projeto é liderado pelo Dr. Frank Alberto Betances Reinoso (otorrinolaringologista infantil com mais de 15 anos de experiência assistencial e doutorando na Universidade de Santiago de Compostela), em conjunto com uma equipa promotora médica integrada pela Dra. Tania López Montes e pelo Dr. Carlos Miguel Chiesa Estomba.",
       "milestones": [
-        { "year": "2023", "text": "Primeiro Prémio de Inovação em Saúde (SERGAS)" },
-        { "year": "2024", "text": "Selo de Qualidade ITEMAS (Instituto de Salud Carlos III)" },
-        { "year": "2025", "text": "Prémio Ennova Health" },
-        { "year": "2026", "text": "Primeiro Prémio Jornada da Indústria (Maker Faire Galicia)" },
-        { "year": "2026", "text": "Itinerário de Incubação Business Factory Health&Care (IGAPE, XesGalicia e Clúster Saúde de Galicia)" }
+        {
+          "year": "2023",
+          "text": "Primeiro Prémio de Inovação em Saúde (SERGAS)"
+        },
+        {
+          "year": "2024",
+          "text": "Selo de Qualidade ITEMAS (Instituto de Salud Carlos III)"
+        },
+        {
+          "year": "2025",
+          "text": "Prémio Ennova Health"
+        },
+        {
+          "year": "2026",
+          "text": "Primeiro Prémio Jornada da Indústria (Maker Faire Galicia)"
+        },
+        {
+          "year": "2026",
+          "text": "Itinerário de Incubação Business Factory Health&Care (IGAPE, XesGalicia e Clúster Saúde de Galicia)"
+        }
       ],
       "cta": "Conhecer a origem, equipa e evolução"
     },
@@ -725,6 +1141,292 @@
       "desc": "Organizamos uma demonstração técnica de 20 minutos para direções clínicas, serviços de otorrinolaringologia e intervenção precoce, autarquias e agrupamentos escolares.",
       "primary": "Solicitar demonstração",
       "emailSubject": "Reunião Earlify Health Technologies"
+    }
+  },
+  "zh": {
+    "seo": {
+      "title": "Earlify Health Technologies｜儿童听力与语言发展的临床精准体系",
+      "description": "五项协同技术无缝连接临床诊室、幼儿园与家庭，全程无需外部服务器：VIA+、Valeria+、Descubre con Lúa、Lúa 与 Construye con Lúa。",
+      "keywords": "Earlify Health Technologies, VIA+, Valeria+, Descubre con Lúa, Lúa, Construye con Lúa, 儿童数字健康, 小儿听力学, 语言康复, 欧盟 MDR, GDPR"
+    },
+    "hero": {
+      "pill": "Earlify Health Technologies · 统一标准，延续守护",
+      "h1Main": "临床与教育级精准体系，",
+      "h1Muted": "守护儿童语言发展。",
+      "sub": "五项协同技术打通临床诊室、托幼课堂与家庭日常。全部运行于本地设备，无需外部服务器，不暴露儿童个人数据，始终由成人主导操作。",
+      "ctaPrimary": "预约演示",
+      "ctaSecondary": "探索五大产品",
+      "stageAria": "Valeria+、VIA+ 与 Descubre con Lúa 联合界面展示",
+      "valeriaAlt": "Valeria+ 移动端界面",
+      "valeriaLabelStrong": "Valeria+",
+      "valeriaLabelRest": "，连接诊室、家庭与课堂",
+      "viaAlt": "VIA+ 临床平板评估界面",
+      "viaLabelStrong": "VIA+",
+      "viaLabelRest": "，平板端儿童临床评估系统",
+      "descubreAlt": "Descubre con Lúa 教师端门户",
+      "descubreLabelStrong": "Descubre con Lúa",
+      "descubreLabelRest": "，0 至 6 岁学前教育平台"
+    },
+    "credentials": {
+      "overline": "经核验的临床与机构荣誉",
+      "headline": "获公共医疗体系与生物医学转化项目权威背书。",
+      "badge": "5 项荣誉 · 2023—2026",
+      "items": [
+        {
+          "year": "2026",
+          "tag": "官方孵化",
+          "title": "Business Factory Health&Care",
+          "issuer": "Igape · XesGalicia · 加利西亚健康产业集群"
+        },
+        {
+          "year": "2024",
+          "tag": "ISCIII 认证",
+          "title": "ITEMAS 质量印章",
+          "issuer": "西班牙卡洛斯三世健康研究所 (ISCIII)"
+        },
+        {
+          "year": "2023 · 2025",
+          "tag": "两届获奖",
+          "title": "Ennova Health 医疗创新奖",
+          "issuer": "Diario Médico 与 Correo Farmacéutico"
+        },
+        {
+          "year": "2023",
+          "tag": "一等奖",
+          "title": "医疗健康创新奖",
+          "issuer": "加利西亚公共卫生服务局 (SERGAS)"
+        },
+        {
+          "year": "2026",
+          "tag": "一等奖",
+          "title": "Maker Faire Galicia",
+          "issuer": "产业专题日 · Valeria+"
+        }
+      ]
+    },
+    "evidence": {
+      "overline": "01. 临床挑战",
+      "h2Main": "一次门诊只有十五分钟。",
+      "h2Italic": "而语言是在家中习得的。",
+      "body1": "在儿科、耳鼻喉科和言语治疗中，评估与指导发生在诊室，但语言能力的真正巩固，依托于幼儿园与家庭之间数以百计的日常互动小时。",
+      "body2": "当建议仅停留在纸质单据上，家长难以把握在家如何落实，学校教育与临床科室彼此割裂，下一次复诊时也缺乏可靠的延续性记录。",
+      "hint": "将鼠标悬停或点击每项指标，查看对应科学文献来源。",
+      "pillLabel": "科学文献",
+      "indicators": [
+        {
+          "value": "9.92%",
+          "label": "学龄初期儿童语言障碍患病率，相当于每个班级约有两名儿童。",
+          "citation": "Norbury 等，J Child Psychol Psychiatry，2016",
+          "detail": "这项权威人群队列研究表明，近十分之一的儿童在入学时已存在临床意义的语言困难，且常被低估或漏诊。"
+        },
+        {
+          "value": "88%",
+          "label": "若缺乏持续有效的干预衔接，这些儿童难以达到预期的学业发展水平。",
+          "citation": "Norbury 等，2016",
+          "detail": "当诊室、学前机构与家庭日常未能形成持续协同，早期的语言差距会直接影响后续阅读、理解与学业表现。"
+        },
+        {
+          "value": "14%—27%",
+          "label": "18 至 24 月龄期间成人与儿童的对话轮次，可解释 10 岁时智商与词汇量差异的 14% 至 27%。",
+          "citation": "Gilkerson 等，Pediatrics，2018",
+          "detail": "纵向研究证实，成人与儿童之间高质量、有规律的日常对话，远比被动接触电子刺激更具决定性作用。"
+        }
+      ]
+    },
+    "architecture": {
+      "overline": "03. 架构与隐私",
+      "h2": "跨场景无缝衔接，无服务器、无云端、无黑箱。",
+      "lead": "生态内的每个环节仅通过本地加密二维码与成人可控摘要交换信息。从架构层面原生满足欧盟 GDPR 合规，并与 MDR 医疗器械监管边界清晰隔离。",
+      "diagramAria": "诊室、家庭与学校之间的无服务器本地延续架构示意图",
+      "frameKicker": "零信任本地流转",
+      "framePill": "0 外部服务器 · 本地加密直连交换",
+      "node1Eyebrow": "临床诊室",
+      "node1Title": "专科医生与科室",
+      "node1Desc": "在平板端使用 VIA+ 完成评估，并在 Valeria+ 本地个案库中仅以代号与年龄管理随访。",
+      "node1Meta": "无需强制对接医院 HIS",
+      "conn1Forward": "本地二维码通行卡",
+      "conn1Return": "加密随访报告",
+      "node2Eyebrow": "家庭环境",
+      "node2Title": "家长全程主导",
+      "node2Desc": "数据加密存储于家长手机本地，无需注册儿童账号，也不将屏幕交给幼儿独自使用。",
+      "node2Meta": "仅限成人操作控制",
+      "conn2Forward": "指导方案与周课",
+      "conn2Return": "匿名反馈码",
+      "node3Eyebrow": "学校与课堂",
+      "node3Title": "教师与特教支持",
+      "node3Desc": "Descubre con Lúa 离线运行，Valeria+ 课堂模式零实名数据记录。",
+      "node3Meta": "无网络访问权限",
+      "pillars": [
+        {
+          "icon": "server-off",
+          "title": "无云端本地隐私",
+          "desc": "全量数据在终端本地加密，无儿童账户、课堂端零网络权限，绝不向外传输儿童声纹生物特征。"
+        },
+        {
+          "icon": "waveform-audit",
+          "title": "确定性引擎，零 AI 黑箱",
+          "desc": "在诊室端，VIA+ 生成的 PDF 报告中的每一句话均对应显式规则与实测声学参数，全程可供医师审计。"
+        },
+        {
+          "icon": "layers-mdr",
+          "title": "欧盟监管边界清晰",
+          "desc": "严格区分正在面向欧盟 MDR 2017/745 IIa 类软件医疗器械推进临床验证的 VIA+ 与纯教育类工具。"
+        },
+        {
+          "icon": "ear-accessibility",
+          "title": "原生听觉无障碍设计",
+          "desc": "屏幕始终由成人操作；音乐节拍仅采用视觉脉冲；Lúa 硬件不设扬声器与麦克风，全面适配助听器及人工耳蜗儿童。"
+        }
+      ]
+    },
+    "products": {
+      "overline": "04. 产品生态系统",
+      "h2": "五项解决方案，协同如一",
+      "lead": "每款产品专注解决儿童听力与语言成长链条中的关键一环，让专科医生、教师与家长始终使用同一套方法语言。",
+      "via": {
+        "badge": "正面向欧盟 MDR IIa 类推进临床验证",
+        "desc": "在出厂声学校准平板上完成儿童听力、嗓音、言语、吞咽与神经发育评估，自动生成规则驱动的确定性 PDF 报告供医生审核签署。",
+        "facts": [
+          "13 个临床评估模块",
+          "临床可用性评分 90/100 (SGORL)",
+          "规则引擎生成，零 AI 黑箱"
+        ],
+        "cta": "了解 VIA+",
+        "alt": "VIA+ 临床测试模块选择界面"
+      },
+      "valeria": {
+        "badge": "已上线 Google Play",
+        "desc": "衔接复诊间隙与课堂支持。集成电子本地个案库、二维码通行卡、十套临床方案模板、Academy 家长微课及覆盖六种语言变体的十大训练模块。",
+        "cta": "了解 Valeria+",
+        "alt1": "Valeria+ 欢迎界面",
+        "alt2": "Valeria+ 家长引导练习界面"
+      },
+      "descubre": {
+        "badge": "0 至 6 岁｜加利西亚语、西班牙语与英语",
+        "desc": "教师端与家庭端离线同步同一周课程。内置 4,000 个英语词汇、100 则绘本故事、50 项科学实验及 43,439 条离线配音。",
+        "cta": "了解 Descubre con Lúa",
+        "alt1": "Descubre con Lúa 首页界面",
+        "alt2": "Descubre con Lúa 教师端门户"
+      },
+      "lua": {
+        "badge": "静默实体陪伴硬件",
+        "desc": "将生态吉祥物黑猫 Lúa 化为桌面实体伙伴：配备 28 种表情的圆形屏幕、柔光提示、可选触觉反馈及 NFC 识别，无扬声器亦无麦克风。",
+        "cta": "了解 Lúa",
+        "alt": "Lúa 实体陪伴硬件工业设计模型"
+      },
+      "construye": {
+        "badge": "十一套 NFC 实体建构教具",
+        "desc": "模块化桌面建构场景，让孩子用双手或吹气触发真实物理现象，并在与成人的互动对话中自然习得词汇与表达。",
+        "cta": "了解 Construye con Lúa",
+        "alt": "Construye con Lúa 模块化积木场景全套展示"
+      }
+    },
+    "solutions": {
+      "overline": "05. 机构部署",
+      "h2": "即刻落地真实临床与教育场景",
+      "tablistAria": "选择机构应用场景",
+      "tabClinical": "医院与儿童早期干预",
+      "tabEducational": "地方政府与教育机构",
+      "clinicalCards": [
+        {
+          "icon": "shield-clinical",
+          "title": "免医院 IT 深度改造",
+          "desc": "无需开放网络端口，也不强制对接医院电子病历系统。VIA+ 临床报告以医生签署的标准 PDF 文档直接归档。"
+        },
+        {
+          "icon": "qr-continuity",
+          "title": "跨复诊统一临床标准",
+          "desc": "十套临床及早教衔接模板一键套用，复诊前即可客观查看家庭端实际练习进度与依从度。"
+        },
+        {
+          "icon": "stethoscope-trial",
+          "title": "多中心临床验证合作",
+          "desc": "我们正与耳鼻喉科、嗓音医学及康复科室携手，在伦理委员会审批框架下推进 VIA+ 临床研究方案的设计与实施。"
+        }
+      ],
+      "educationalCards": [
+        {
+          "icon": "server-off",
+          "title": "城乡无网同等覆盖",
+          "desc": "全部 43,439 条加利西亚语、西班牙语和英语音频均内置于设备本地，确保偏远乡村幼儿园在无网络环境下享有同等教学品质。"
+        },
+        {
+          "icon": "shield-clinical",
+          "title": "经核验的课堂隐私安全",
+          "desc": "校园端不采集任何学生实名信息，Android 安装包不含网络权限或任何第三方分析组件。"
+        },
+        {
+          "icon": "classroom-sync",
+          "title": "引导式规模化落地",
+          "desc": "提供师资培训、区域词汇本土化适配，并支持市级及省级托幼网络分阶段协同部署。"
+        }
+      ]
+    },
+    "roadmap": {
+      "overline": "06. 发展路线图",
+      "h2": "临床验证与分阶段部署",
+      "steps": [
+        {
+          "year": "2027",
+          "accent": false,
+          "title": "首批临床科室与园所落地",
+          "desc": "在临床科室与早期干预中心部署 Valeria+，并在城乡托幼机构推广 Descubre con Lúa。"
+        },
+        {
+          "year": "2028",
+          "accent": false,
+          "title": "硬件交付与 VIA+ 临床方案启动",
+          "desc": "面向课堂与诊室提供 Lúa 及 Construye con Lúa 硬件；与合作医院正式启动 VIA+ 临床研究方案。"
+        },
+        {
+          "year": "2029—2030",
+          "accent": false,
+          "title": "多中心临床验证",
+          "desc": "联合合作医疗中心开展 VIA+ 灵敏度、特异度及临床一致性的多中心验证研究。"
+        },
+        {
+          "year": "2031",
+          "accent": true,
+          "title": "欧盟 CE IIa 类认证",
+          "desc": "完成 VIA+ 作为临床决策支持医疗器械软件 (SaMD) 的 MDR 认证，并在医院体系规模化应用。"
+        }
+      ]
+    },
+    "originPreview": {
+      "overline": "创立团队与背景",
+      "h2": "我们深知这一痛点，因为每天都在诊室亲眼目睹",
+      "p1": "Earlify Health 源于儿童耳鼻喉科与听力学的一线临床实践，致力于弥合生命最初六年里最常见的一道断层：诊室、幼儿园与家庭之间的长期脱节。",
+      "p2": "项目由 Frank Alberto Betances Reinoso 博士（拥有超过 15 年临床经验的小儿耳鼻喉科专家、圣地亚哥德孔波斯特拉大学在读博士）领衔，并与医学联合创始团队成员 Tania López Montes 博士及 Carlos Miguel Chiesa Estomba 博士共同推进。",
+      "milestones": [
+        {
+          "year": "2023",
+          "text": "医疗健康创新一等奖（加利西亚公共卫生服务局 · SERGAS）"
+        },
+        {
+          "year": "2024",
+          "text": "ITEMAS 质量印章（西班牙卡洛斯三世健康研究所）"
+        },
+        {
+          "year": "2025",
+          "text": "Ennova Health 医疗创新奖"
+        },
+        {
+          "year": "2026",
+          "text": "产业专题日一等奖（Maker Faire Galicia）"
+        },
+        {
+          "year": "2026",
+          "text": "入选 Business Factory Health&Care 官方孵化路径（IGAPE、XesGalicia 与加利西亚健康产业集群）"
+        }
+      ],
+      "cta": "了解临床缘起、团队与演进历程"
+    },
+    "cta": {
+      "overline": "Earlify Health Technologies",
+      "h2": "将临床与教育的延续性体系引入您的机构",
+      "desc": "我们为医院管理层、耳鼻喉科与儿童早期干预科室、地方政府及教育机构提供 20 分钟定向技术演示。",
+      "primary": "预约演示",
+      "emailSubject": "Earlify Health Technologies 演示咨询"
     }
   }
 }
