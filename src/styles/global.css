@@ -103,6 +103,15 @@ a {
   padding: 0 1.75rem;
 }
 
+.grid-12 {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: clamp(16px, 2vw, 32px);
+  max-width: 1440px;
+  margin: 0 auto;
+  padding-inline: clamp(24px, 6vw, 112px);
+}
+
 /* Editorial Typography */
 h1, h2 {
   font-family: var(--font-serif);

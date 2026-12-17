@@ -1,0 +1,687 @@
+/* Portada: dirección de arte de AGENTS.md aplicada solo a la home. */
+
+main.home {
+  --font-serif: var(--font-sans);
+  --font-mono: var(--font-sans);
+  --shadow-subtle: none;
+  --shadow-card: none;
+  --shadow-elevated: none;
+  --radius-xl: 20px;
+  --radius-lg: 16px;
+  --radius-md: 12px;
+  --card-light-bg: #FFFFFF;
+  --card-light-border: var(--border);
+  --card-dark-bg: var(--bg-obsidian-card);
+  --card-dark-border: rgba(255, 255, 255, 0.12);
+}
+
+/* Retícula: 1440 px y márgenes de AGENTS.md */
+main.home .container {
+  max-width: 1440px;
+  padding-inline: clamp(24px, 6vw, 112px);
+}
+
+/* Ritmo de fondos */
+main.home .band {
+  padding-block: clamp(6rem, 11vw, 10rem);
+}
+
+main.home .band-white,
+main.home .band-soft,
+main.home .credentials-band {
+  background: var(--bg-alabaster);
+  border: 0;
+}
+
+main.home .band-white + .band-soft,
+main.home .band-soft + .band-white,
+main.home .credentials-band + .band,
+main.home .band-soft + .band-soft,
+main.home .band-white + .band-white {
+  border-top: 1px solid var(--border);
+}
+
+/* Tipografía */
+main.home .section-h2,
+main.home .credentials-headline,
+main.home .exec-cta h2 {
+  font-family: var(--font-display);
+  font-size: clamp(40px, 6vw, 88px);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+  max-width: 16ch;
+  text-wrap: balance;
+}
+
+main.home .section-h2-dark,
+main.home .band-obsidian .section-h2,
+main.home .band-cta .exec-cta h2 {
+  color: #FFFFFF;
+}
+
+main.home .serif-italic {
+  font-style: normal;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+main.home .overline,
+main.home .overline-dark {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--accent);
+  margin-bottom: 1.5rem;
+}
+
+main.home .overline-dark,
+main.home .band-obsidian .overline {
+  color: var(--accent-glow);
+}
+
+main.home .section-lead,
+main.home .evidence-body,
+main.home .origin-preview-p {
+  font-size: clamp(18px, 1.35vw, 20px);
+  line-height: 1.6;
+  max-width: 60ch;
+  color: var(--ink-secondary);
+}
+
+main.home .section-lead-dark {
+  color: #CBD5E1;
+}
+
+main.home .section-h2 + .section-lead,
+main.home .section-h2 + .evidence-body,
+main.home .ps-lead {
+  margin-top: clamp(1.5rem, 2.5vw, 2.25rem) !important;
+}
+
+main.home .section-intro {
+  max-width: none;
+  margin-bottom: clamp(3rem, 6vw, 5rem);
+}
+
+main.home h1,
+main.home h2,
+main.home h3,
+main.home .overline {
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+
+/* Etiquetas sin forma de pastilla y sin mayúsculas espaciadas */
+main.home .status-pill,
+main.home .credentials-badge,
+main.home .credential-tag,
+main.home .indicator-pill,
+main.home .arch-frame-pill,
+main.home .arch-lane-pill,
+main.home .arch-lane-pill-muted,
+main.home .ps-canvas-tag,
+main.home .ps-tab-count,
+main.home .ps-beam-pill,
+main.home .ps-node-badge,
+main.home .ps-product-link,
+main.home .bento-facts span {
+  background: none;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  padding: 0;
+  text-transform: none;
+  letter-spacing: 0;
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+main.home .arch-frame-kicker,
+main.home .arch-node-eyebrow,
+main.home .ps-canvas-kicker,
+main.home .ps-detail-label,
+main.home .evidence-hint {
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+main.home .ps-product-link:hover {
+  background: none;
+  color: var(--ink);
+  text-decoration: underline;
+}
+
+/* Un único estilo de tarjeta */
+main.home .bento-card,
+main.home .solution-card,
+main.home .origin-preview-rail,
+main.home .ps-stage,
+main.home .ps-case-btn,
+main.home .ps-case-btn.is-selected {
+  background: var(--card-light-bg);
+  border: 1px solid var(--card-light-border);
+  border-radius: var(--radius-lg);
+  box-shadow: none;
+}
+
+main.home .arch-node,
+main.home .arch-node-center,
+main.home .arch-diagram-frame {
+  background: var(--card-dark-bg);
+  border: 1px solid var(--card-dark-border);
+  border-radius: var(--radius-lg);
+  box-shadow: none;
+  background-image: none;
+}
+
+main.home .arch-node-center {
+  border-color: var(--accent-bright);
+}
+
+main.home .bento-card:hover,
+main.home .credential-card:hover {
+  transform: none;
+  box-shadow: none;
+}
+
+main.home .bento-card:hover {
+  border-color: var(--accent);
+}
+
+main.home .ps-case-btn.is-selected {
+  border-color: var(--accent);
+}
+
+/* Reconocimientos: lista editorial en vez de cinco tarjetas iguales */
+main.home .credentials-header {
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: clamp(2.5rem, 5vw, 4rem);
+}
+
+main.home .credentials-badge {
+  color: var(--accent-dark);
+  white-space: normal;
+}
+
+main.home .credentials-grid {
+  grid-template-columns: 1fr;
+  gap: 0;
+  border-top: 1px solid var(--ink);
+}
+
+main.home .credential-card {
+  display: grid;
+  grid-template-columns: 7rem minmax(0, 1.3fr) minmax(0, 1fr) 9rem;
+  align-items: baseline;
+  gap: 1.5rem;
+  padding: 1.6rem 0;
+  background: none;
+  border: 0;
+  border-bottom: 1px solid var(--border-strong);
+  border-radius: 0;
+}
+
+main.home .credential-card:hover {
+  background: none;
+  border-color: var(--border-strong);
+}
+
+main.home .credential-top {
+  display: contents;
+}
+
+main.home .credential-year {
+  grid-column: 1;
+  grid-row: 1;
+  font-size: clamp(1.75rem, 2.6vw, 2.5rem);
+  font-weight: 700;
+  color: var(--accent);
+}
+
+main.home .credential-name {
+  grid-column: 2;
+  grid-row: 1;
+  font-size: clamp(1.15rem, 1.5vw, 1.4rem);
+  line-height: 1.25;
+}
+
+main.home .credential-issuer {
+  grid-column: 3;
+  grid-row: 1;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 1rem;
+}
+
+main.home .credential-tag {
+  grid-column: 4;
+  grid-row: 1;
+  justify-self: end;
+  color: var(--ink-muted);
+  white-space: normal;
+  text-align: right;
+}
+
+/* Evidencia */
+main.home .indicator-card {
+  padding: 2.25rem 1.5rem;
+}
+
+main.home .indicator-val {
+  font-weight: 700;
+  font-size: clamp(3rem, 5.5vw, 4.75rem);
+}
+
+main.home .indicator-label {
+  font-size: 1.1rem;
+}
+
+main.home .indicator-detail,
+main.home .indicator-cite {
+  font-size: 1rem;
+}
+
+/* Arquitectura */
+main.home .arch-node h3 {
+  font-size: 1.3rem;
+}
+
+main.home .arch-node p {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+main.home .arch-lane-pill {
+  color: var(--accent-glow);
+}
+
+main.home .arch-lane-pill-muted {
+  color: #CBD5E1;
+}
+
+main.home .arch-frame-pill {
+  color: var(--accent-glow);
+}
+
+main.home .obsidian-pillar h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+main.home .obsidian-pillar p {
+  font-size: 1rem;
+  color: #CBD5E1;
+}
+
+/* Problemas y soluciones */
+main.home .ps-intro {
+  max-width: none;
+}
+
+main.home .ps-header {
+  flex-direction: column;
+  align-items: flex-start;
+  margin-bottom: clamp(2.5rem, 5vw, 4rem);
+}
+
+main.home .ps-switcher,
+main.home .segmented {
+  background: none;
+  border: 0;
+  border-bottom: 1px solid var(--border-strong);
+  border-radius: 0;
+  padding: 0;
+  gap: 2rem;
+  box-shadow: none;
+}
+
+main.home .ps-tab,
+main.home .seg-btn {
+  border-radius: 0;
+  padding: 0.85rem 0;
+  font-size: 1rem;
+  background: none;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+  color: var(--ink-secondary);
+  box-shadow: none;
+}
+
+main.home .ps-tab.is-active,
+main.home .seg-btn.active {
+  background: none;
+  color: var(--ink);
+  border-bottom-color: var(--accent);
+  box-shadow: none;
+}
+
+main.home .ps-tab.is-active .ps-tab-count {
+  color: var(--accent);
+}
+
+main.home .ps-num-emblem,
+main.home .ps-canvas-grid-bg {
+  display: none;
+}
+
+main.home .ps-canvas {
+  background: var(--bg-obsidian);
+}
+
+main.home .ps-flow-node-after {
+  background: var(--bg-obsidian-elevated);
+  border-color: var(--accent-bright);
+  box-shadow: none;
+}
+
+main.home .ps-node-badge-teal,
+main.home .ps-beam-pill,
+main.home .ps-canvas-tag {
+  color: var(--accent-glow);
+}
+
+main.home .ps-case-title {
+  font-size: 1.05rem;
+}
+
+main.home .ps-detail-problem p,
+main.home .ps-detail-solution p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+main.home .ps-stage-foot {
+  background: var(--card-light-bg);
+}
+
+/* Productos */
+main.home .bento-card h3 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  font-size: clamp(2rem, 3.4vw, 3rem);
+  line-height: 1;
+}
+
+main.home .bento-subtitle {
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+main.home .bento-facts {
+  gap: 0.35rem 1.25rem;
+}
+
+main.home .bento-facts span {
+  color: var(--ink);
+}
+
+main.home .status-pill {
+  color: var(--accent-dark);
+}
+
+main.home .bento-icon {
+  border-radius: 10px;
+}
+
+/* Soluciones institucionales: columnas con filete, sin iconos */
+main.home .solution-card {
+  background: none;
+  border: 0;
+  border-top: 2px solid var(--ink);
+  border-radius: 0;
+  padding: 1.75rem 0 0;
+}
+
+main.home .solution-card h3 {
+  font-size: clamp(1.25rem, 1.8vw, 1.6rem);
+  line-height: 1.2;
+  margin-bottom: 0.9rem;
+}
+
+main.home .solution-card p {
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+main.home .grid-3 {
+  gap: clamp(1.5rem, 3vw, 3rem);
+}
+
+/* Hoja de ruta */
+main.home .timeline-year {
+  font-size: clamp(2rem, 3.4vw, 3rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+main.home .timeline-item h3 {
+  font-size: 1.2rem;
+}
+
+main.home .timeline-item p {
+  font-size: 1rem;
+}
+
+/* Origen */
+main.home .origin-milestone-year {
+  font-weight: 700;
+}
+
+main.home .origin-milestone-text {
+  font-size: 1rem;
+}
+
+/* Ourense y el Tecnopole */
+main.home .origin-night {
+  padding-top: clamp(5rem, 9vw, 8rem);
+}
+
+main.home .origin-place {
+  position: relative;
+  margin-bottom: clamp(4rem, 8vw, 7rem);
+}
+
+main.home .origin-city {
+  font-family: var(--font-display);
+  font-size: clamp(64px, 19vw, 300px);
+  font-weight: 700;
+  line-height: 0.86;
+  letter-spacing: -0.05em;
+  color: #FFFFFF;
+  margin: clamp(2rem, 4vw, 3.5rem) 0 0;
+  position: relative;
+  z-index: 1;
+}
+
+main.home .origin-town {
+  display: block;
+  width: calc(100% + 2 * clamp(24px, 6vw, 112px));
+  margin-inline: calc(-1 * clamp(24px, 6vw, 112px));
+  aspect-ratio: 1440 / 220;
+  min-height: 120px;
+  margin-top: calc(-1 * clamp(40px, 7vw, 110px));
+  border-bottom: 1px solid var(--border-dark);
+}
+
+main.home .origin-house {
+  fill: var(--bg-obsidian-card);
+  stroke: var(--bg-obsidian-elevated);
+  stroke-width: 1;
+}
+
+main.home .origin-window {
+  fill: var(--bg-obsidian-elevated);
+  transition: fill 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  transition-delay: calc(min(var(--i), 160) * 14ms);
+}
+
+main.home .origin-town.is-lit .origin-window {
+  fill: #F6C27A;
+}
+
+main.home .origin-town.is-lit .origin-window:nth-child(5n) {
+  fill: var(--accent-glow);
+}
+
+main.home .origin-night .section-h2 {
+  color: #FFFFFF;
+}
+
+main.home .origin-night .overline {
+  color: var(--accent-glow);
+}
+
+main.home .origin-night .origin-preview-p {
+  color: #CBD5E1;
+}
+
+main.home .origin-night .origin-preview-rail {
+  background: var(--card-dark-bg);
+  border-color: var(--card-dark-border);
+}
+
+main.home .origin-night .origin-milestone-item {
+  border-bottom-color: var(--border-dark);
+}
+
+main.home .origin-night .origin-milestone-year {
+  color: var(--accent-glow);
+}
+
+main.home .origin-night .origin-milestone-text {
+  color: var(--ink-dark);
+}
+
+main.home .origin-night .btn-secondary {
+  background: transparent;
+  color: var(--ink-dark);
+  border-color: var(--border-dark-strong);
+}
+
+main.home .origin-night .btn-secondary:hover {
+  border-color: var(--accent-glow);
+  background: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  main.home .origin-window {
+    transition: none;
+  }
+}
+
+main.home .origin-night + .band-cta {
+  border-top: 1px solid var(--border-dark);
+}
+
+/* Cierre sobre negro, a la izquierda */
+main.home .band-cta .exec-cta {
+  background: none;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  padding: 0;
+  text-align: left;
+}
+
+main.home .band-cta .exec-cta::before {
+  display: none;
+}
+
+main.home .band-cta .exec-cta h2,
+main.home .band-cta .exec-cta p {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+main.home .band-cta .exec-cta h2 {
+  margin-bottom: 1.75rem;
+}
+
+main.home .band-cta .exec-cta p {
+  font-size: clamp(18px, 1.35vw, 20px);
+  line-height: 1.6;
+  color: #CBD5E1;
+  max-width: 60ch;
+  margin-bottom: 2.5rem;
+}
+
+main.home .band-cta .exec-cta .btn-white {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #FFFFFF;
+}
+
+main.home .band-cta .exec-cta .btn-white:hover {
+  background: #FFFFFF;
+  border-color: #FFFFFF;
+  color: var(--ink);
+}
+
+main.home .band-cta .exec-cta .btn-ghost-dark {
+  background: transparent;
+  color: var(--ink-dark);
+  border-color: var(--border-dark-strong);
+}
+
+main.home .band-cta .exec-cta .btn-ghost-dark:hover {
+  border-color: var(--accent-glow);
+  background: transparent;
+}
+
+@media (max-width: 1024px) {
+  main.home .credential-card {
+    grid-template-columns: 5rem minmax(0, 1fr);
+    gap: 0.35rem 1.25rem;
+  }
+
+  main.home .credential-name,
+  main.home .credential-issuer,
+  main.home .credential-tag {
+    grid-column: 2;
+    grid-row: auto;
+    justify-self: start;
+    text-align: left;
+  }
+
+  main.home .credential-year {
+    grid-row: 1 / span 3;
+  }
+}
+
+@media (max-width: 640px) {
+  main.home .ps-switcher,
+  main.home .segmented {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    width: 100%;
+    border-bottom: 0;
+  }
+
+  main.home .ps-tab,
+  main.home .seg-btn {
+    width: 100%;
+    justify-content: flex-start;
+    text-align: left;
+    white-space: normal;
+    border-bottom: 1px solid var(--border-strong);
+    margin-bottom: 0;
+  }
+
+  main.home .ps-tab.is-active,
+  main.home .seg-btn.active {
+    border-bottom: 2px solid var(--accent);
+  }
+}

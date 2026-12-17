@@ -6,10 +6,11 @@
       "keywords": "Earlify Health Technologies, VIA+, Valeria+, Descubre con Lúa, Lúa, Construye con Lúa, salud digital pediátrica, audiología infantil, rehabilitación del lenguaje, MDR, RGPD"
     },
     "hero": {
-      "pill": "Earlify Health Technologies, un mismo criterio y mejor continuidad",
-      "h1Main": "Precisión clínica y educativa",
-      "h1Muted": "para el lenguaje infantil.",
-      "sub": "Cinco tecnologías coordinadas que unen la consulta, la escuela infantil y el hogar. Operan en local, sin servidores externos, sin exposición de datos del menor y con la persona adulta siempre al mando.",
+      "pill": "Tecnología para el lenguaje infantil, hecha en Ourense",
+      "h1Main": "La alegría de oír a tu hijo decir sus primeras palabras.",
+      "h1Muted": "Y te acompañamos en todas las que vienen después.",
+      "sub": "Earlify crea tecnología que facilita la estimulación del lenguaje de cada niño, palabra a palabra, con su familia al lado. El especialista valora la audición y el lenguaje con VIA+, la escuela infantil sigue la misma lección con Descubre con Lúa y la familia practica cada tarde en casa con Valeria+.",
+      "wordSyllables": ["ma","má"],
       "ctaPrimary": "Solicitar demostración",
       "ctaSecondary": "Explorar los cinco productos",
       "stageAria": "Vista conjunta de Valeria+, VIA+ y Descubre con Lúa",
@@ -19,7 +20,7 @@
       "viaAlt": "Interfaz clínica de VIA+ en tableta",
       "viaLabelStrong": "VIA+",
       "viaLabelRest": ", valoración clínica pediátrica en tableta",
-      "descubreAlt": "Portal docente de Descubre con Lúa",
+      "descubreAlt": "Módulo En casa de Descubre con Lúa",
       "descubreLabelStrong": "Descubre con Lúa",
       "descubreLabelRest": ", escuelas infantiles de 0 a 6 años"
     },
@@ -61,7 +62,7 @@
       ]
     },
     "evidence": {
-      "overline": "01. El reto clínico",
+      "overline": "El reto clínico",
       "h2Main": "La consulta dura quince minutos.",
       "h2Italic": "El lenguaje se aprende en casa.",
       "body1": "En pediatría, otorrinolaringología y logopedia, el diagnóstico y la pauta ocurren en consulta, pero la consolidación del habla sucede durante cientos de horas cotidianas entre la escuela infantil y el hogar.",
@@ -90,7 +91,7 @@
       ]
     },
     "architecture": {
-      "overline": "03. Arquitectura y privacidad",
+      "overline": "Arquitectura y privacidad",
       "h2": "Continuidad entre entornos sin servidores, sin nube y sin caja negra.",
       "lead": "Cada pieza del ecosistema intercambia información únicamente en local mediante códigos QR cifrados y resúmenes controlados por el adulto. Cumplimiento estricto del RGPD por arquitectura y separación total respecto al marco MDR.",
       "diagramAria": "Diagrama de continuidad local sin servidores entre consulta, hogar y escuela",
@@ -136,7 +137,7 @@
       ]
     },
     "products": {
-      "overline": "04. Ecosistema de productos",
+      "overline": "Ecosistema de productos",
       "h2": "Cinco soluciones diseñadas para trabajar juntas",
       "lead": "Cada producto resuelve una fase concreta del recorrido auditivo y lingüístico del menor, conservando un único lenguaje entre especialistas, educadores y familias.",
       "via": {
@@ -162,7 +163,7 @@
         "desc": "Portal docente y portal familiar con la misma lección semanal sin cobertura. 4.000 palabras de inglés, 100 cuentos, 50 experimentos y 43.439 locuciones integradas.",
         "cta": "Explorar Descubre con Lúa",
         "alt1": "Inicio de Descubre con Lúa",
-        "alt2": "Portal docente de Descubre con Lúa"
+        "alt2": "Módulo En casa de Descubre con Lúa"
       },
       "lua": {
         "badge": "Acompañante físico silencioso",
@@ -178,7 +179,7 @@
       }
     },
     "solutions": {
-      "overline": "05. Despliegue institucional",
+      "overline": "Despliegue institucional",
       "h2": "Integración inmediata en entornos reales",
       "tablistAria": "Seleccionar ámbito institucional",
       "tabClinical": "Hospitales y atención temprana",
@@ -219,7 +220,7 @@
       ]
     },
     "roadmap": {
-      "overline": "06. Hoja de ruta",
+      "overline": "Hoja de ruta",
       "h2": "Validación clínica y despliegue progresivo",
       "steps": [
         {
@@ -275,7 +276,9 @@
           "text": "Itinerario de Incubación Business Factory Health&Care (IGAPE, XesGalicia y Clúster Saúde de Galicia)"
         }
       ],
-      "cta": "Conocer el origen, equipo y evolución"
+      "cta": "Conocer el origen, equipo y evolución",
+      "placeLabel": "Hecho en Galicia",
+      "placeDetail": "Tecnopole, Parque Tecnolóxico de Galicia · San Cibrao das Viñas, Ourense"
     },
     "cta": {
       "overline": "Earlify Health Technologies",
@@ -292,10 +295,11 @@
       "keywords": "Earlify Health Technologies, VIA+, Valeria+, Descubre con Lúa, Lúa, Construye con Lúa, pediatric digital health, pediatric audiology, speech therapy, EU MDR, GDPR"
     },
     "hero": {
-      "pill": "Earlify Health Technologies — one shared standard, stronger continuity",
-      "h1Main": "Clinical and educational precision",
-      "h1Muted": "for childhood language.",
-      "sub": "Five coordinated technologies linking the clinic, preschool, and home. Built to run locally with zero external servers, zero child data exposure, and an adult always in control.",
+      "pill": "Technology for children’s language, made in Ourense",
+      "h1Main": "The joy of hearing your child say their first words.",
+      "h1Muted": "And we are with you for every word that comes after.",
+      "sub": "Earlify builds technology that makes it easier to stimulate each child’s language, word by word, with their family alongside. The specialist assesses hearing and language with VIA+, the preschool follows the same lesson with Descubre con Lúa, and the family practises at home every afternoon with Valeria+.",
+      "wordSyllables": ["ma","ma"],
       "ctaPrimary": "Request a demo",
       "ctaSecondary": "Explore all five products",
       "stageAria": "Joint showcase of Valeria+, VIA+, and Descubre con Lúa",
@@ -305,7 +309,7 @@
       "viaAlt": "VIA+ clinical interface on tablet",
       "viaLabelStrong": "VIA+",
       "viaLabelRest": ", pediatric clinical assessment tablet",
-      "descubreAlt": "Descubre con Lúa educator portal",
+      "descubreAlt": "Descubre con Lúa at-home module",
       "descubreLabelStrong": "Descubre con Lúa",
       "descubreLabelRest": ", early education ages 0 to 6"
     },
@@ -347,7 +351,7 @@
       ]
     },
     "evidence": {
-      "overline": "01. The clinical challenge",
+      "overline": "The clinical challenge",
       "h2Main": "The clinic visit lasts fifteen minutes.",
       "h2Italic": "Language is learned at home.",
       "body1": "In pediatrics, ENT, and speech therapy, evaluation and guidance happen in the clinic—but speech consolidation unfolds across hundreds of everyday hours between preschool and home.",
@@ -376,7 +380,7 @@
       ]
     },
     "architecture": {
-      "overline": "03. Architecture & privacy",
+      "overline": "Architecture & privacy",
       "h2": "Cross-setting continuity without servers, cloud, or black boxes.",
       "lead": "Every component exchanges data strictly locally through encrypted QR passes and adult-controlled summaries. Full GDPR compliance by architecture and strict separation from the MDR medical perimeter.",
       "diagramAria": "Server-free local continuity diagram linking clinic, home, and school",
@@ -422,7 +426,7 @@
       ]
     },
     "products": {
-      "overline": "04. Product ecosystem",
+      "overline": "Product ecosystem",
       "h2": "Five solutions engineered to work together",
       "lead": "Each product addresses a specific stage of a child's auditory and linguistic pathway while preserving a single shared framework across clinicians, educators, and families.",
       "via": {
@@ -448,7 +452,7 @@
         "desc": "Educator and family portals sharing the same weekly lesson without internet coverage. 4,000 English words, 100 stories, 50 science experiments, and 43,439 embedded audio prompts.",
         "cta": "Explore Descubre con Lúa",
         "alt1": "Descubre con Lúa home screen",
-        "alt2": "Descubre con Lúa Educator Portal"
+        "alt2": "Descubre con Lúa at-home module"
       },
       "lua": {
         "badge": "Silent physical companion",
@@ -464,7 +468,7 @@
       }
     },
     "solutions": {
-      "overline": "05. Institutional deployment",
+      "overline": "Institutional deployment",
       "h2": "Immediate adoption in real-world settings",
       "tablistAria": "Select institutional setting",
       "tabClinical": "Hospitals & early intervention",
@@ -505,7 +509,7 @@
       ]
     },
     "roadmap": {
-      "overline": "06. Regulatory & product roadmap",
+      "overline": "Regulatory & product roadmap",
       "h2": "Clinical validation and staged rollout",
       "steps": [
         {
@@ -561,7 +565,9 @@
           "text": "Business Factory Health&Care Incubation Track (IGAPE, XesGalicia & Galician Health Cluster)"
         }
       ],
-      "cta": "Explore our origin, team & evolution"
+      "cta": "Explore our origin, team & evolution",
+      "placeLabel": "Made in Galicia",
+      "placeDetail": "Tecnopole, Parque Tecnolóxico de Galicia · San Cibrao das Viñas, Ourense"
     },
     "cta": {
       "overline": "Earlify Health Technologies",
@@ -578,10 +584,11 @@
       "keywords": "Earlify Health Technologies, VIA+, Valeria+, Descubre con Lúa, Lúa, Construye con Lúa, pädiatrische digitale Gesundheit, Kinder-Audiologie, Sprachtherapie, MDR, DSGVO"
     },
     "hero": {
-      "pill": "Earlify Health Technologies — ein Maßstab, verlässliche Kontinuität",
-      "h1Main": "Klinische und pädagogische Präzision",
-      "h1Muted": "für kindliche Sprache.",
-      "sub": "Fünf abgestimmte Technologien verbinden Sprechstunde, Kindergarten und Zuhause. Lokal ausgeführt ohne externe Server, ohne Offenlegung von Kinderdaten und stets unter Leitung einer erwachsenen Person.",
+      "pill": "Technologie für kindliche Sprache, gemacht in Ourense",
+      "h1Main": "Die Freude, Ihr Kind seine ersten Wörter sagen zu hören.",
+      "h1Muted": "Und wir begleiten Sie bei allen, die danach kommen.",
+      "sub": "Earlify entwickelt Technologie, die die Sprachförderung jedes Kindes erleichtert, Wort für Wort, mit seiner Familie an der Seite. Die Fachkraft beurteilt Hören und Sprache mit VIA+, der Kindergarten setzt dieselbe Lektion mit Descubre con Lúa fort, und die Familie übt jeden Nachmittag zu Hause mit Valeria+.",
+      "wordSyllables": ["Ma","ma"],
       "ctaPrimary": "Demo anfragen",
       "ctaSecondary": "Alle fünf Produkte entdecken",
       "stageAria": "Gemeinsame Ansicht von Valeria+, VIA+ und Descubre con Lúa",
@@ -591,7 +598,7 @@
       "viaAlt": "Klinische Oberfläche von VIA+ auf dem Tablet",
       "viaLabelStrong": "VIA+",
       "viaLabelRest": ", pädiatrische Befundung auf dem Tablet",
-      "descubreAlt": "Fachkräfte-Portal von Descubre con Lúa",
+      "descubreAlt": "Modul „Zu Hause“ von Descubre con Lúa",
       "descubreLabelStrong": "Descubre con Lúa",
       "descubreLabelRest": ", Frühpädagogik von 0 bis 6 Jahren"
     },
@@ -633,7 +640,7 @@
       ]
     },
     "evidence": {
-      "overline": "01. Die klinische Herausforderung",
+      "overline": "Die klinische Herausforderung",
       "h2Main": "Der Termin dauert fünfzehn Minuten.",
       "h2Italic": "Sprache entsteht zu Hause.",
       "body1": "In Pädiatrie, HNO-Heilkunde und Logopädie erfolgen Diagnose und Empfehlung in der Praxis — die Festigung von Sprache geschieht jedoch über Hunderte Alltagsstunden zwischen Kita und Familie.",
@@ -662,7 +669,7 @@
       ]
     },
     "architecture": {
-      "overline": "03. Architektur & Datenschutz",
+      "overline": "Architektur & Datenschutz",
       "h2": "Kontinuität über alle Bereiche ohne Server, ohne Cloud und ohne Blackbox.",
       "lead": "Jede Komponente tauscht Informationen ausschließlich lokal über verschlüsselte QR-Pässe und erwachsenengesteuerte Berichte aus. Strikte DSGVO-Konformität per Architektur und klare Trennung zum MDR-Bereich.",
       "diagramAria": "Serverloses lokales Kontinuitätsdiagramm zwischen Klinik, Zuhause und Kita",
@@ -708,7 +715,7 @@
       ]
     },
     "products": {
-      "overline": "04. Produkt-Ökosystem",
+      "overline": "Produkt-Ökosystem",
       "h2": "Fünf Lösungen, die nahtlos zusammenspielen",
       "lead": "Jedes Produkt deckt eine konkrete Phase der Hör- und Sprachentwicklung ab und bewahrt dabei eine einheitliche Sprache zwischen Fachärzten, Pädagogen und Familien.",
       "via": {
@@ -734,7 +741,7 @@
         "desc": "Fachkräfte- und Familienportal mit derselben Wochenlektion ohne Internetempfang. 4.000 englische Wörter, 100 Geschichten, 50 Experimente und 43.439 integrierte Sprachaufnahmen.",
         "cta": "Descubre con Lúa entdecken",
         "alt1": "Startansicht von Descubre con Lúa",
-        "alt2": "Fachkräfte-Portal von Descubre con Lúa"
+        "alt2": "Modul „Zu Hause“ von Descubre con Lúa"
       },
       "lua": {
         "badge": "Stiller physischer Begleiter",
@@ -750,7 +757,7 @@
       }
     },
     "solutions": {
-      "overline": "05. Institutionelle Einführung",
+      "overline": "Institutionelle Einführung",
       "h2": "Sofortiger Einsatz in realen Einrichtungen",
       "tablistAria": "Institutionellen Bereich wählen",
       "tabClinical": "Kliniken & Frühförderung",
@@ -791,7 +798,7 @@
       ]
     },
     "roadmap": {
-      "overline": "06. Fahrplan",
+      "overline": "Fahrplan",
       "h2": "Klinische Validierung und schrittweise Einführung",
       "steps": [
         {
@@ -847,7 +854,9 @@
           "text": "Inkubationspfad Business Factory Health&Care (IGAPE, XesGalicia & Clúster Saúde de Galicia)"
         }
       ],
-      "cta": "Ursprung, Team & Entwicklung ansehen"
+      "cta": "Ursprung, Team & Entwicklung ansehen",
+      "placeLabel": "Gemacht in Galicien",
+      "placeDetail": "Tecnopole, Parque Tecnolóxico de Galicia · San Cibrao das Viñas, Ourense"
     },
     "cta": {
       "overline": "Earlify Health Technologies",
@@ -864,10 +873,11 @@
       "keywords": "Earlify Health Technologies, VIA+, Valeria+, Descubre con Lúa, Lúa, Construye con Lúa, saúde digital pediátrica, audiologia infantil, reabilitação da linguagem, MDR, RGPD"
     },
     "hero": {
-      "pill": "Earlify Health Technologies, um mesmo critério e melhor continuidade",
-      "h1Main": "Precisão clínica e educativa",
-      "h1Muted": "para a linguagem infantil.",
-      "sub": "Cinco tecnologias coordenadas que unem a consulta, o jardim de infância e o lar. Operam localmente, sem servidores externos, sem exposição de dados da criança e sempre com o adulto no comando.",
+      "pill": "Tecnologia para a linguagem infantil, feita em Ourense",
+      "h1Main": "A alegria de ouvir o seu filho dizer as primeiras palavras.",
+      "h1Muted": "E acompanhamo-lo em todas as que vêm a seguir.",
+      "sub": "A Earlify cria tecnologia que facilita a estimulação da linguagem de cada criança, palavra a palavra, com a família ao lado. O especialista avalia a audição e a linguagem com o VIA+, o jardim de infância segue a mesma lição com o Descubre con Lúa e a família pratica todas as tardes em casa com o Valeria+.",
+      "wordSyllables": ["ma","mã"],
       "ctaPrimary": "Solicitar demonstração",
       "ctaSecondary": "Explorar os cinco produtos",
       "stageAria": "Vista conjunta de Valeria+, VIA+ e Descubre con Lúa",
@@ -877,7 +887,7 @@
       "viaAlt": "Interface clínica do VIA+ em tablet",
       "viaLabelStrong": "VIA+",
       "viaLabelRest": ", avaliação clínica pediátrica em tablet",
-      "descubreAlt": "Portal docente de Descubre con Lúa",
+      "descubreAlt": "Módulo Em casa do Descubre con Lúa",
       "descubreLabelStrong": "Descubre con Lúa",
       "descubreLabelRest": ", educação de infância dos 0 aos 6 anos"
     },
@@ -919,7 +929,7 @@
       ]
     },
     "evidence": {
-      "overline": "01. O desafio clínico",
+      "overline": "O desafio clínico",
       "h2Main": "A consulta dura quinze minutos.",
       "h2Italic": "A linguagem aprende-se em casa.",
       "body1": "Em pediatria, otorrinolaringologia e terapia da fala, o diagnóstico e a orientação acontecem na consulta, mas a consolidação da fala ocorre ao longo de centenas de horas quotidianas entre o jardim de infância e o lar.",
@@ -948,7 +958,7 @@
       ]
     },
     "architecture": {
-      "overline": "03. Arquitetura e privacidade",
+      "overline": "Arquitetura e privacidade",
       "h2": "Continuidade entre contextos sem servidores, sem nuvem e sem caixa negra.",
       "lead": "Cada componente do ecossistema troca informação exclusivamente em ambiente local através de códigos QR cifrados e resumos controlados pelo adulto. Cumprimento rigoroso do RGPD por arquitetura e separação total face ao perímetro MDR.",
       "diagramAria": "Diagrama de continuidade local sem servidores entre consulta, lar e escola",
@@ -994,7 +1004,7 @@
       ]
     },
     "products": {
-      "overline": "04. Ecossistema de produtos",
+      "overline": "Ecossistema de produtos",
       "h2": "Cinco soluções desenhadas para trabalhar em conjunto",
       "lead": "Cada produto resolve uma etapa concreta do percurso auditivo e linguístico da criança, preservando uma linguagem única entre especialistas, educadores e famílias.",
       "via": {
@@ -1020,7 +1030,7 @@
         "desc": "Portal docente e portal familiar com a mesma lição semanal sem cobertura. 4.000 palavras em inglês, 100 histórias, 50 experiências e 43.439 locuções integradas.",
         "cta": "Explorar Descubre con Lúa",
         "alt1": "Ecrã inicial de Descubre con Lúa",
-        "alt2": "Portal docente de Descubre con Lúa"
+        "alt2": "Módulo Em casa do Descubre con Lúa"
       },
       "lua": {
         "badge": "Companheira física silenciosa",
@@ -1036,7 +1046,7 @@
       }
     },
     "solutions": {
-      "overline": "05. Implementação institucional",
+      "overline": "Implementação institucional",
       "h2": "Integração imediata em contextos reais",
       "tablistAria": "Selecionar contexto institucional",
       "tabClinical": "Hospitais e intervenção precoce",
@@ -1077,7 +1087,7 @@
       ]
     },
     "roadmap": {
-      "overline": "06. Roteiro",
+      "overline": "Roteiro",
       "h2": "Validação clínica e implementação progressiva",
       "steps": [
         {
@@ -1133,7 +1143,9 @@
           "text": "Itinerário de Incubação Business Factory Health&Care (IGAPE, XesGalicia e Clúster Saúde de Galicia)"
         }
       ],
-      "cta": "Conhecer a origem, equipa e evolução"
+      "cta": "Conhecer a origem, equipa e evolução",
+      "placeLabel": "Feito na Galiza",
+      "placeDetail": "Tecnopole, Parque Tecnolóxico de Galicia · San Cibrao das Viñas, Ourense"
     },
     "cta": {
       "overline": "Earlify Health Technologies",
@@ -1150,10 +1162,11 @@
       "keywords": "Earlify Health Technologies, VIA+, Valeria+, Descubre con Lúa, Lúa, Construye con Lúa, 儿童数字健康, 小儿听力学, 语言康复, 欧盟 MDR, GDPR"
     },
     "hero": {
-      "pill": "Earlify Health Technologies · 统一标准，延续守护",
-      "h1Main": "临床与教育级精准体系，",
-      "h1Muted": "守护儿童语言发展。",
-      "sub": "五项协同技术打通临床诊室、托幼课堂与家庭日常。全部运行于本地设备，无需外部服务器，不暴露儿童个人数据，始终由成人主导操作。",
+      "pill": "儿童语言科技，诞生于奥伦塞",
+      "h1Main": "听见孩子说出第一个词，那一刻的喜悦。",
+      "h1Muted": "之后的每一个词，我们都陪你一起走。",
+      "sub": "Earlify 打造让每个孩子的语言启蒙更轻松的技术，一词一句，家人始终在身旁。专业人员用 VIA+ 评估听力与语言，托幼机构用 Descubre con Lúa 延续同一课程，家庭每天傍晚在家用 Valeria+ 练习。",
+      "wordSyllables": ["妈","妈"],
       "ctaPrimary": "预约演示",
       "ctaSecondary": "探索五大产品",
       "stageAria": "Valeria+、VIA+ 与 Descubre con Lúa 联合界面展示",
@@ -1163,7 +1176,7 @@
       "viaAlt": "VIA+ 临床平板评估界面",
       "viaLabelStrong": "VIA+",
       "viaLabelRest": "，平板端儿童临床评估系统",
-      "descubreAlt": "Descubre con Lúa 教师端门户",
+      "descubreAlt": "Descubre con Lúa 的居家模块",
       "descubreLabelStrong": "Descubre con Lúa",
       "descubreLabelRest": "，0 至 6 岁学前教育平台"
     },
@@ -1205,7 +1218,7 @@
       ]
     },
     "evidence": {
-      "overline": "01. 临床挑战",
+      "overline": "临床挑战",
       "h2Main": "一次门诊只有十五分钟。",
       "h2Italic": "而语言是在家中习得的。",
       "body1": "在儿科、耳鼻喉科和言语治疗中，评估与指导发生在诊室，但语言能力的真正巩固，依托于幼儿园与家庭之间数以百计的日常互动小时。",
@@ -1234,7 +1247,7 @@
       ]
     },
     "architecture": {
-      "overline": "03. 架构与隐私",
+      "overline": "架构与隐私",
       "h2": "跨场景无缝衔接，无服务器、无云端、无黑箱。",
       "lead": "生态内的每个环节仅通过本地加密二维码与成人可控摘要交换信息。从架构层面原生满足欧盟 GDPR 合规，并与 MDR 医疗器械监管边界清晰隔离。",
       "diagramAria": "诊室、家庭与学校之间的无服务器本地延续架构示意图",
@@ -1280,7 +1293,7 @@
       ]
     },
     "products": {
-      "overline": "04. 产品生态系统",
+      "overline": "产品生态系统",
       "h2": "五项解决方案，协同如一",
       "lead": "每款产品专注解决儿童听力与语言成长链条中的关键一环，让专科医生、教师与家长始终使用同一套方法语言。",
       "via": {
@@ -1306,7 +1319,7 @@
         "desc": "教师端与家庭端离线同步同一周课程。内置 4,000 个英语词汇、100 则绘本故事、50 项科学实验及 43,439 条离线配音。",
         "cta": "了解 Descubre con Lúa",
         "alt1": "Descubre con Lúa 首页界面",
-        "alt2": "Descubre con Lúa 教师端门户"
+        "alt2": "Descubre con Lúa 的居家模块"
       },
       "lua": {
         "badge": "静默实体陪伴硬件",
@@ -1322,7 +1335,7 @@
       }
     },
     "solutions": {
-      "overline": "05. 机构部署",
+      "overline": "机构部署",
       "h2": "即刻落地真实临床与教育场景",
       "tablistAria": "选择机构应用场景",
       "tabClinical": "医院与儿童早期干预",
@@ -1363,7 +1376,7 @@
       ]
     },
     "roadmap": {
-      "overline": "06. 发展路线图",
+      "overline": "发展路线图",
       "h2": "临床验证与分阶段部署",
       "steps": [
         {
@@ -1419,7 +1432,9 @@
           "text": "入选 Business Factory Health&Care 官方孵化路径（IGAPE、XesGalicia 与加利西亚健康产业集群）"
         }
       ],
-      "cta": "了解临床缘起、团队与演进历程"
+      "cta": "了解临床缘起、团队与演进历程",
+      "placeLabel": "源自西班牙加利西亚",
+      "placeDetail": "Tecnopole, Parque Tecnolóxico de Galicia · San Cibrao das Viñas, Ourense"
     },
     "cta": {
       "overline": "Earlify Health Technologies",

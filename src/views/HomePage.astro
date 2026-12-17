@@ -3,9 +3,11 @@ import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import ContactModal from '../components/ContactModal.astro';
-import HealthIcon from '../components/HealthIcon.astro';
 import ProblemSolutionMatrix from '../components/ProblemSolutionMatrix.astro';
+import HeroFirstWord from '../components/HeroFirstWord.astro';
+import GaliciaOriginBadge from '../components/GaliciaOriginBadge.astro';
 import { ArrowUpRight, ArrowRight, Mail, Stethoscope, Building2 } from 'lucide-astro';
+import '../styles/home.css';
 import homeData from '../i18n/home.json';
 import commonData from '../i18n/common.json';
 import { localizePath, normalizeBaseUrl, type Locale } from '../i18n/config';
@@ -20,6 +22,48 @@ const baseUrl = normalizeBaseUrl(import.meta.env.BASE_URL);
 const t = homeData[locale];
 const tagline = commonData[locale].footer.tagline;
 
+function buildTown(width: number, height: number) {
+  let seed = 32900;
+  const rand = () => {
+    seed = (seed * 1664525 + 1013904223) % 4294967296;
+    return seed / 4294967296;
+  };
+  const houses: { path: string }[] = [];
+  const windows: { x: number; y: number; w: number; h: number; order: number }[] = [];
+  let x = 0;
+  while (x < width) {
+    const w = 46 + rand() * 70;
+    const h = height * (0.35 + rand() * 0.6);
+    const roof = rand() < 0.7 ? h * (0.14 + rand() * 0.1) : 0;
+    const top = height - h;
+    houses.push({
+      path: roof
+        ? `M${x} ${height}V${top + roof}L${x + w / 2} ${top}L${x + w} ${top + roof}V${height}Z`
+        : `M${x} ${height}V${top}H${x + w}V${height}Z`
+    });
+    const cols = Math.max(1, Math.floor((w - 8) / 18));
+    const rows = Math.max(1, Math.floor((h - roof - 16) / 24));
+    const gap = (w - cols * 8) / (cols + 1);
+    for (let r = 0; r < rows; r += 1) {
+      for (let c = 0; c < cols; c += 1) {
+        if (rand() < 0.55) {
+          windows.push({ x: x + gap + c * (8 + gap), y: top + roof + 12 + r * 24, w: 8, h: 11, order: 0 });
+        }
+      }
+    }
+    x += w + 3 + rand() * 8;
+  }
+  windows
+    .map((win) => ({ win, key: rand() }))
+    .sort((a, b) => a.key - b.key)
+    .forEach(({ win }, i) => {
+      win.order = i;
+    });
+  return { width, height, houses, windows };
+}
+
+const town = buildTown(1440, 220);
+
 const homeJsonLd = {
   "@context": "https://schema.org",
   "@graph": [
@@ -33,6 +77,13 @@ const homeJsonLd = {
       "logo": "https://earlifyhealth.com/assets/earlify-logo.png",
       "description": t.seo.description,
       "email": "fbetances@earlifyhealth.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Tecnopole, Parque Tecnolóxico de Galicia",
+        "addressLocality": "San Cibrao das Viñas",
+        "addressRegion": "Ourense",
+        "addressCountry": "ES"
+      },
       "founder": {
         "@id": "https://earlifyhealth.com/#founder"
       },
@@ -71,36 +122,31 @@ const homeJsonLd = {
 >
   <Header activeTab="earlify" locale={locale} routeKey="home" />
 
-  <main id="main-content">
+  <main id="main-content" class="home">
     <!-- 1. HERO EDITORIAL CON ONDA ACÚSTICA VECTORIAL -->
-    <section class="hero-band hero-editorial" aria-labelledby="hero-heading">
-      <div class="acoustic-backdrop" aria-hidden="true">
-        <svg viewBox="0 0 1440 340" fill="none" preserveAspectRatio="none" class="acoustic-svg">
-          <path d="M0 190 C 220 120, 380 260, 620 175 C 860 90, 1080 245, 1440 155" stroke="#0F6B7A" stroke-opacity="0.16" stroke-width="1.25" />
-          <path d="M0 215 C 260 150, 440 285, 700 185 C 960 85, 1180 230, 1440 175" stroke="#14919B" stroke-opacity="0.12" stroke-width="1.25" />
-          <path d="M0 165 C 240 220, 480 105, 740 195 C 1000 285, 1200 125, 1440 190" stroke="#0A1E2E" stroke-opacity="0.06" stroke-width="1.25" />
-        </svg>
-      </div>
+    <section class="hero-night" data-header-dark aria-labelledby="hero-heading">
+      <div class="hero-screen">
+        <HeroFirstWord syllables={t.hero.wordSyllables} />
+        <div class="grid-12 hero-grid">
+          <div class="hero-word-slot" data-word-slot aria-hidden="true"></div>
+          <div class="hero-copy">
+            <p class="hero-kicker">{t.hero.pill}</p>
 
-      <div class="container hero-container">
-        <div class="hero-center">
-          <div class="overline-pill">
-            <span class="overline-dot" aria-hidden="true"></span>
-            <span>{t.hero.pill}</span>
-          </div>
+            <h1 id="hero-heading" class="hero-title">
+              {t.hero.h1Main} <span class="hero-title-after">{t.hero.h1Muted}</span>
+            </h1>
 
-          <h1 id="hero-heading" class="display-h1">
-            {t.hero.h1Main} <span class="muted-span">{t.hero.h1Muted}</span>
-          </h1>
+            <p class="hero-sub">{t.hero.sub}</p>
 
-          <p class="hero-sub">{t.hero.sub}</p>
-
-          <div class="btn-row btn-row-center">
-            <button type="button" data-open-contact class="btn btn-primary">{t.hero.ctaPrimary}</button>
-            <a href="#productos" class="btn btn-secondary">{t.hero.ctaSecondary}</a>
+            <div class="btn-row">
+              <button type="button" data-open-contact class="btn hero-btn-primary">{t.hero.ctaPrimary}</button>
+              <a href="#productos" class="btn hero-btn-secondary">{t.hero.ctaSecondary}</a>
+            </div>
           </div>
         </div>
+      </div>
 
+      <div class="grid-12">
         <div class="hero-stage" aria-label={t.hero.stageAria}>
           <div class="stage-grid">
             <div class="stage-col stage-side">
@@ -209,7 +255,7 @@ const homeJsonLd = {
     <ProblemSolutionMatrix locale={locale} />
 
     <!-- 5. ARQUITECTURA Y PRIVACIDAD -->
-    <section id="arquitectura" class="band band-obsidian" aria-labelledby="arch-heading">
+    <section id="arquitectura" class="band band-obsidian" data-header-dark aria-labelledby="arch-heading">
       <div class="container">
         <div class="arch-header">
           <div>
@@ -228,7 +274,6 @@ const homeJsonLd = {
           <div class="arch-flow">
             <div class="arch-node">
               <div class="arch-node-head">
-                <span class="arch-node-num">01</span>
                 <span class="arch-node-eyebrow">{t.architecture.node1Eyebrow}</span>
               </div>
               <h3>{t.architecture.node1Title}</h3>
@@ -255,7 +300,6 @@ const homeJsonLd = {
 
             <div class="arch-node arch-node-center">
               <div class="arch-node-head">
-                <span class="arch-node-num arch-node-num-accent">02</span>
                 <span class="arch-node-eyebrow">{t.architecture.node2Eyebrow}</span>
               </div>
               <h3>{t.architecture.node2Title}</h3>
@@ -282,7 +326,6 @@ const homeJsonLd = {
 
             <div class="arch-node">
               <div class="arch-node-head">
-                <span class="arch-node-num">03</span>
                 <span class="arch-node-eyebrow">{t.architecture.node3Eyebrow}</span>
               </div>
               <h3>{t.architecture.node3Title}</h3>
@@ -295,7 +338,6 @@ const homeJsonLd = {
         <div class="obsidian-pillars">
           {t.architecture.pillars.map((pillar) => (
             <div class="obsidian-pillar">
-              <HealthIcon name={pillar.icon as any} tone="dark" />
               <h3>{pillar.title}</h3>
               <p>{pillar.desc}</p>
             </div>
@@ -380,7 +422,7 @@ const homeJsonLd = {
             <h3>Lúa</h3>
             <p class="bento-subtitle">{t.products.lua.desc}</p>
             <div class="bento-visual-box">
-              <img src={`${baseUrl}/assets/lua/lua-estilizado-iso.jpg`} alt={t.products.lua.alt} loading="lazy" decoding="async" />
+              <img src={`${baseUrl}/assets/lua-prototipo-bloques.jpg`} alt={t.products.lua.alt} loading="lazy" decoding="async" />
             </div>
             <span class="bento-link"><span>{t.products.lua.cta}</span><ArrowUpRight size={18} stroke-width={1.75} aria-hidden="true" /></span>
           </a>
@@ -426,7 +468,6 @@ const homeJsonLd = {
           <div class="grid-3">
             {t.solutions.clinicalCards.map((card) => (
               <article class="solution-card">
-                <HealthIcon name={card.icon as any} />
                 <h3>{card.title}</h3>
                 <p>{card.desc}</p>
               </article>
@@ -438,7 +479,6 @@ const homeJsonLd = {
           <div class="grid-3">
             {t.solutions.educationalCards.map((card) => (
               <article class="solution-card">
-                <HealthIcon name={card.icon as any} />
                 <h3>{card.title}</h3>
                 <p>{card.desc}</p>
               </article>
@@ -472,8 +512,21 @@ const homeJsonLd = {
     </section>
 
     <!-- 9. NIVEL 1: QUIÉN ESTÁ DETRÁS (BLOQUE COMPACTO DE ORIGEN Y RESPALDO) -->
-    <section id="origen" class="band band-white" aria-labelledby="origin-preview-heading">
+    <section id="origen" class="band band-obsidian origin-night" data-header-dark aria-labelledby="origin-preview-heading">
       <div class="container">
+        <div class="origin-place">
+          <GaliciaOriginBadge label={t.originPreview.placeLabel} detail={t.originPreview.placeDetail} variant="stamp" />
+          <p class="origin-city" aria-hidden="true">Ourense</p>
+          <svg class="origin-town" viewBox={`0 0 ${town.width} ${town.height}`} preserveAspectRatio="xMidYMax slice" aria-hidden="true" data-origin-town>
+            {town.houses.map((h) => (
+              <path d={h.path} class="origin-house" />
+            ))}
+            {town.windows.map((w) => (
+              <rect x={w.x} y={w.y} width={w.w} height={w.h} class="origin-window" style={`--i:${w.order}`} />
+            ))}
+          </svg>
+        </div>
+
         <div class="origin-preview-layout">
           <div class="origin-preview-copy">
             <span class="overline">{t.originPreview.overline}</span>
@@ -503,13 +556,13 @@ const homeJsonLd = {
     </section>
 
     <!-- 10. CIERRE EJECUTIVO -->
-    <section class="band band-soft" aria-labelledby="cta-heading">
+    <section class="band band-obsidian band-cta" data-header-dark aria-labelledby="cta-heading">
       <div class="container">
         <div class="exec-cta">
           <span class="overline overline-dark" style="margin-bottom: 1rem;">{t.cta.overline}</span>
           <h2 id="cta-heading">{t.cta.h2}</h2>
           <p>{t.cta.desc}</p>
-          <div class="btn-row btn-row-center">
+          <div class="btn-row">
             <button type="button" data-open-contact class="btn btn-white">{t.cta.primary}</button>
             <a href={`mailto:fbetances@earlifyhealth.com?subject=${encodeURIComponent(t.cta.emailSubject)}`} class="btn btn-ghost-dark">
               <Mail size={18} stroke-width={1.75} aria-hidden="true" />
@@ -574,6 +627,21 @@ const homeJsonLd = {
       });
     });
 
+    const town = document.querySelector<SVGSVGElement>('[data-origin-town]');
+    if (town) {
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        town.classList.add('is-lit');
+      } else {
+        const townObserver = new IntersectionObserver(([entry]) => {
+          if (entry.isIntersecting) {
+            town.classList.add('is-lit');
+            townObserver.disconnect();
+          }
+        }, { threshold: 0.4 });
+        townObserver.observe(town);
+      }
+    }
+
     const indicatorCards = document.querySelectorAll<HTMLButtonElement>('[data-indicator-btn]');
 
     const activateCard = (active: HTMLButtonElement) => {
@@ -593,52 +661,110 @@ const homeJsonLd = {
 </script>
 
 <style>
-  .hero-editorial {
+  .hero-night {
     position: relative;
+    background: var(--bg-obsidian);
+    color: var(--ink-dark);
     overflow: hidden;
+    padding-bottom: clamp(4rem, 8vw, 7rem);
   }
 
-  .acoustic-backdrop {
-    position: absolute;
-    top: 68px;
-    left: 0;
-    right: 0;
-    height: 360px;
-    pointer-events: none;
-    z-index: 0;
-    overflow: hidden;
+  .hero-screen {
+    position: relative;
+    min-height: 100svh;
+    display: flex;
+    align-items: center;
+    padding: clamp(6.5rem, 10vw, 8rem) 0 clamp(3rem, 6vw, 5rem);
   }
 
-  .acoustic-svg {
-    width: 100%;
-    height: 100%;
-  }
-
-  .hero-container {
+  .hero-grid {
     position: relative;
     z-index: 1;
+    width: 100%;
+    align-items: center;
   }
 
-  .hero-center {
-    text-align: center;
-    max-width: 840px;
-    margin: 0 auto 4rem;
+  .hero-copy {
+    grid-column: 1 / span 6;
+    grid-row: 1;
+  }
+
+  .hero-word-slot {
+    grid-column: 7 / -1;
+    grid-row: 1;
+    align-self: stretch;
+    min-height: clamp(220px, 34vw, 460px);
+  }
+
+  .hero-kicker {
+    font-family: var(--font-sans);
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--accent-glow);
+    margin-bottom: 1.5rem;
+  }
+
+  .hero-title {
+    font-family: var(--font-display);
+    font-size: clamp(40px, 6vw, 88px);
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -0.03em;
+    color: #FFFFFF;
+    text-wrap: balance;
+  }
+
+  .hero-title-after {
+    display: block;
+    margin-top: 0.6em;
+    font-size: 0.42em;
+    font-weight: 500;
+    line-height: 1.2;
+    letter-spacing: -0.015em;
+    color: var(--ink-dark-secondary);
   }
 
   .hero-sub {
-    font-size: clamp(1.04rem, 1.38vw, 1.16rem);
-    color: var(--ink-secondary);
-    line-height: 1.68;
+    font-size: clamp(18px, 1.35vw, 20px);
+    color: #CBD5E1;
+    line-height: 1.6;
     max-width: 60ch;
-    margin: 1.5rem auto 2.25rem;
+    margin: 1.75rem 0 2.25rem;
+  }
+
+  .hero-btn-primary {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #FFFFFF;
+  }
+
+  .hero-btn-primary:hover {
+    background: #FFFFFF;
+    border-color: #FFFFFF;
+    color: var(--ink);
+  }
+
+  .hero-btn-secondary {
+    background: transparent;
+    border-color: var(--border-dark-strong);
+    color: var(--ink-dark);
+  }
+
+  .hero-btn-secondary:hover {
+    border-color: var(--accent-glow);
+    color: #FFFFFF;
+  }
+
+  .hero-btn-primary:focus-visible,
+  .hero-btn-secondary:focus-visible {
+    outline: 2px solid var(--accent-glow);
+    outline-offset: 3px;
   }
 
   .hero-stage {
-    background: var(--bg-white);
-    border: 1px solid var(--border);
-    border-radius: var(--radius-xl);
-    padding: clamp(2.25rem, 4.5vw, 3.75rem) clamp(1.25rem, 3.5vw, 3rem) 2.5rem;
-    box-shadow: var(--shadow-elevated);
+    grid-column: 1 / -1;
+    border-top: 1px solid var(--border-dark);
+    padding-top: clamp(2.5rem, 5vw, 4rem);
   }
 
   .stage-grid {
@@ -666,14 +792,35 @@ const homeJsonLd = {
   }
 
   .stage-label {
-    font-size: 0.82rem;
-    color: var(--ink-muted);
+    font-size: 0.9rem;
+    color: var(--ink-dark-secondary);
     text-align: center;
   }
 
   .stage-label strong {
-    color: var(--ink);
+    color: var(--ink-dark);
     font-weight: 600;
+  }
+
+  @media (max-width: 1023px) {
+    .hero-screen {
+      align-items: flex-start;
+      min-height: auto;
+    }
+
+    .hero-copy,
+    .hero-word-slot {
+      grid-column: 1 / -1;
+    }
+
+    .hero-copy {
+      grid-row: 2;
+    }
+
+    .hero-word-slot {
+      min-height: clamp(190px, 44vw, 340px);
+      margin-bottom: 1.5rem;
+    }
   }
 
   .credentials-band {
@@ -993,28 +1140,6 @@ const homeJsonLd = {
     align-items: center;
     gap: 0.75rem;
     margin-bottom: 0.2rem;
-  }
-
-  .arch-node-num {
-    width: 38px;
-    height: 38px;
-    border-radius: 10px;
-    font-family: var(--font-serif);
-    font-size: 1.2rem;
-    font-weight: 500;
-    color: #CBD5E1;
-    background: rgba(255, 255, 255, 0.06);
-    border: 1px solid rgba(255, 255, 255, 0.14);
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-  }
-
-  .arch-node-num-accent {
-    color: #07131D;
-    background: #5EEAD4;
-    border-color: #5EEAD4;
   }
 
   .arch-node-eyebrow {

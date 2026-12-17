@@ -1,7 +1,7 @@
 {
   "es": {
     "ui": {
-      "overline": "02. Problemas y soluciones",
+      "overline": "Problemas y soluciones",
       "headingMain": "A cada reto,",
       "headingAccent": "una respuesta a medida.",
       "lead": "Explora cada situación real en el selector: el esquema visual muestra qué se rompe hoy y cómo lo resuelve el ecosistema sin servidores ni fricción.",
@@ -199,7 +199,7 @@
   },
   "en": {
     "ui": {
-      "overline": "02. Challenges & Solutions",
+      "overline": "Challenges & Solutions",
       "headingMain": "Every challenge,",
       "headingAccent": "a tailored response.",
       "lead": "Select a real-world bottleneck on the left: the operational diagram maps what breaks today and how the ecosystem resolves it without cloud servers or IT friction.",
@@ -397,7 +397,7 @@
   },
   "de": {
     "ui": {
-      "overline": "02. Herausforderungen & Lösungen",
+      "overline": "Herausforderungen & Lösungen",
       "headingMain": "Für jede Herausforderung",
       "headingAccent": "die passende Lösung.",
       "lead": "Wählen Sie links eine reale Engstelle aus: Die schematische Ansicht zeigt, wo der Alltag heute bricht und wie das Ökosystem ohne Server oder IT-Aufwand abhilft.",
@@ -595,7 +595,7 @@
   },
   "pt": {
     "ui": {
-      "overline": "02. Desafios e soluções",
+      "overline": "Desafios e soluções",
       "headingMain": "Para cada desafio,",
       "headingAccent": "uma resposta à medida.",
       "lead": "Explore cada situação real no seletor: o esquema visual mostra o que falha hoje na prática diária e como o ecossistema o resolve sem servidores nem atrito técnico.",
@@ -793,7 +793,7 @@
   },
   "zh": {
     "ui": {
-      "overline": "02. 痛点与方案",
+      "overline": "痛点与方案",
       "headingMain": "面对每项挑战，",
       "headingAccent": "皆有量身方案。",
       "lead": "在左侧选择真实业务瓶颈：架构蓝图直观呈现当前流程的断点，以及生态系统如何在无服务器、零 IT 摩擦下逐一化解。",
