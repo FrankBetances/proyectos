@@ -266,8 +266,8 @@
         "lead": "Dos ciclos completos de Educación Infantil preparados para operar <strong>sin cobertura ni wifi</strong>, sin guardar datos personales en el aula y diseñados exclusivamente para el adulto que acompaña.",
         "ctaPrimary": "Solicitar piloto institucional",
         "ctaSecondary": "Cómo se estructura",
-        "imgAlt1": "Selección inicial en Descubre con Lúa",
-        "imgAlt2": "Portal Docentes Na escola en Descubre con Lúa"
+        "imgAlt1": "Hoy en casa en Descubre con Lúa: la rueda de la semana y la escena",
+        "imgAlt2": "Lúa pregunta y amplía la respuesta en la sesión en casa"
       },
       "metricsAria": "Inventario pedagógico y de locución",
       "metrics": [
@@ -365,6 +365,26 @@
         "overline": "Diseño industrial y prototipado",
         "h2": "Cada detalle pensado para la mirada infantil y el silencio clínico",
         "lead": "El módulo compacto compatible con los once sets de Construye con Lúa.",
+        "photos": [
+          {
+            "img": "/assets/lua/lua-v5-montada.webp",
+            "alt": "Lúa v5 montada: cabeza con pantalla circular sobre el cubo de luz",
+            "title": "Montada y encendida",
+            "caption": "Cabeza con pantalla circular sobre el cubo de luz translúcido, encajada en su base."
+          },
+          {
+            "img": "/assets/lua/lua-v5-espalda.webp",
+            "alt": "Espalda de Lúa v5 con la tapa de la cabeza y los accesorios encajados",
+            "title": "Vista trasera",
+            "caption": "Tapa de la cabeza y accesorios que se encajan con espigas, sin pegamento."
+          },
+          {
+            "img": "/assets/lua/lua-v5-despiece.webp",
+            "alt": "Despiece de Lúa v5: cabeza, cubo de luz, accesorios y base",
+            "title": "Despiece",
+            "caption": "Cabeza, cubo de luz, accesorios y base: cada pieza encaja con clic, sin tornillos a la vista."
+          }
+        ],
         "rgbAlt": "Prototipo modular de Lúa iluminado en ámbar, azul y verde",
         "rgbOverline": "Versión modular para mesa de juego",
         "rgbTitle": "Iluminación suave en tres estados y lector NFC integrado",
@@ -483,7 +503,7 @@
         "lead": "Once sets de construcción para montar un pequeño mundo sobre la mesa, provocar un fenómeno físico con las manos o el soplo y nombrarlo en diálogo con el adulto.",
         "ctaPrimary": "Solicitar información para centros",
         "ctaSecondary": "Ver los 11 sets",
-        "imgAlt": "Lúa v5 montada de tres formas con piezas de Construye con Lúa: de serie, robot y dragón"
+        "imgAlt": "Conjunto de escenarios modulares de Construye con Lúa"
       },
       "metricsAria": "Características principales de Construye con Lúa",
       "metrics": [
@@ -859,8 +879,8 @@
         "lead": "Two full cycles of early childhood education engineered to run <strong>without cellular signal or Wi-Fi</strong>, storing zero personal data in the classroom and built strictly for the guiding adult.",
         "ctaPrimary": "Request institutional pilot",
         "ctaSecondary": "How it works",
-        "imgAlt1": "Initial selection screen in Descubre con Lúa",
-        "imgAlt2": "Educator Portal screen in Descubre con Lúa"
+        "imgAlt1": "Today at home in Descubre con Lúa: the week's wheel and scene",
+        "imgAlt2": "Lúa asks and expands the answer in the at-home session"
       },
       "metricsAria": "Pedagogical and voice inventory",
       "metrics": [
@@ -958,6 +978,26 @@
         "overline": "Industrial design & prototyping",
         "h2": "Every contour crafted for a child's gaze and clinical quiet",
         "lead": "The modular hub compatible with all eleven Construye con Lúa sets.",
+        "photos": [
+          {
+            "img": "/assets/lua/lua-v5-montada.webp",
+            "alt": "Lúa v5 assembled: head with round screen on the light cube",
+            "title": "Assembled and lit",
+            "caption": "Head with a round screen on the translucent light cube, clicked into its base."
+          },
+          {
+            "img": "/assets/lua/lua-v5-espalda.webp",
+            "alt": "Back of Lúa v5 with the head cover and accessories attached",
+            "title": "Back view",
+            "caption": "Head cover and accessories attach with pegs, no glue."
+          },
+          {
+            "img": "/assets/lua/lua-v5-despiece.webp",
+            "alt": "Exploded view of Lúa v5: head, light cube, accessories and base",
+            "title": "Exploded view",
+            "caption": "Head, light cube, accessories and base: every piece clicks in, with no visible screws."
+          }
+        ],
         "rgbAlt": "Modular Lúa prototype illuminated in amber, blue, and green",
         "rgbOverline": "Modular tabletop edition",
         "rgbTitle": "Soft tri-state lighting and built-in NFC reader",
@@ -1076,7 +1116,7 @@
         "lead": "Eleven modular construction sets for building a miniature world on the table, sparking a physical phenomenon by hand or breath, and naming it together with an adult.",
         "ctaPrimary": "Request center information",
         "ctaSecondary": "See all 11 sets",
-        "imgAlt": "Lúa v5 built three ways with Construye con Lúa pieces: standard, robot and dragon"
+        "imgAlt": "Complete collection of modular building sets from Construye con Lúa"
       },
       "metricsAria": "Key features of Construye con Lúa",
       "metrics": [
@@ -1452,8 +1492,8 @@
         "lead": "Zwei vollständige Zyklen der Frühpädagogik — konzipiert für den Betrieb <strong>ohne Mobilfunk oder WLAN</strong>, ohne Speicherung personenbezogener Kinderdaten in der Kita und ausschließlich für erwachsene Begleitpersonen.",
         "ctaPrimary": "Pilotprojekt anfragen",
         "ctaSecondary": "Aufbau ansehen",
-        "imgAlt1": "Startauswahl in Descubre con Lúa",
-        "imgAlt2": "Fachkräfte-Portal in Descubre con Lúa"
+        "imgAlt1": "Heute zu Hause in Descubre con Lúa: das Wochenrad und die Szene",
+        "imgAlt2": "Lúa fragt und erweitert die Antwort in der Sitzung zu Hause"
       },
       "metricsAria": "Pädagogisches und Sprachinventar",
       "metrics": [
@@ -1551,6 +1591,26 @@
         "overline": "Industriedesign & Prototyping",
         "h2": "Jedes Detail für den kindlichen Blick und klinische Ruhe gestaltet",
         "lead": "Das kompakte Modul passend zu allen elf Sets von Construye con Lúa.",
+        "photos": [
+          {
+            "img": "/assets/lua/lua-v5-montada.webp",
+            "alt": "Lúa v5 montiert: Kopf mit rundem Display auf dem Lichtwürfel",
+            "title": "Montiert und beleuchtet",
+            "caption": "Kopf mit rundem Display auf dem durchscheinenden Lichtwürfel, in die Basis eingerastet."
+          },
+          {
+            "img": "/assets/lua/lua-v5-espalda.webp",
+            "alt": "Rückseite von Lúa v5 mit Kopfdeckel und aufgesteckten Accessoires",
+            "title": "Rückansicht",
+            "caption": "Kopfdeckel und Accessoires werden mit Zapfen befestigt, ohne Klebstoff."
+          },
+          {
+            "img": "/assets/lua/lua-v5-despiece.webp",
+            "alt": "Explosionsansicht von Lúa v5: Kopf, Lichtwürfel, Accessoires und Basis",
+            "title": "Explosionsansicht",
+            "caption": "Kopf, Lichtwürfel, Accessoires und Basis: Jedes Teil rastet ein, ohne sichtbare Schrauben."
+          }
+        ],
         "rgbAlt": "Modulares Lúa-Modul beleuchtet in Bernstein, Blau und Grün",
         "rgbOverline": "Modulare Spieltisch-Version",
         "rgbTitle": "Sanftes Licht in drei Zuständen und integrierter NFC-Leser",
@@ -1669,7 +1729,7 @@
         "lead": "Elf Bausets, mit denen Kinder eine kleine Welt auf dem Tisch aufbauen, ein physikalisches Phänomen mit den Händen oder dem Atem auslösen und es im Gespräch mit Erwachsenen benennen.",
         "ctaPrimary": "Infos für Einrichtungen anfragen",
         "ctaSecondary": "Alle 11 Sets ansehen",
-        "imgAlt": "Lúa v5 auf drei Arten mit Teilen von Construye con Lúa gebaut: Standard, Roboter und Drache"
+        "imgAlt": "Gesamtansicht der modularen Bausets von Construye con Lúa"
       },
       "metricsAria": "Hauptmerkmale von Construye con Lúa",
       "metrics": [
@@ -2045,8 +2105,8 @@
         "lead": "Dois ciclos completos de educação de infância preparados para operar <strong>sem cobertura nem wi-fi</strong>, sem guardar dados pessoais na sala e concebidos exclusivamente para o adulto que acompanha.",
         "ctaPrimary": "Solicitar piloto institucional",
         "ctaSecondary": "Como se estrutura",
-        "imgAlt1": "Seleção inicial em Descubre con Lúa",
-        "imgAlt2": "Portal Docentes em Descubre con Lúa"
+        "imgAlt1": "Hoje em casa no Descubre con Lúa: a roda da semana e a cena",
+        "imgAlt2": "A Lúa pergunta e amplia a resposta na sessão em casa"
       },
       "metricsAria": "Inventário pedagógico e de locução",
       "metrics": [
@@ -2144,6 +2204,26 @@
         "overline": "Design industrial e prototipagem",
         "h2": "Cada pormenor pensado para o olhar infantil e o silêncio clínico",
         "lead": "O módulo compacto compatível com os onze conjuntos de Construye con Lúa.",
+        "photos": [
+          {
+            "img": "/assets/lua/lua-v5-montada.webp",
+            "alt": "Lúa v5 montada: cabeça com ecrã circular sobre o cubo de luz",
+            "title": "Montada e acesa",
+            "caption": "Cabeça com ecrã circular sobre o cubo de luz translúcido, encaixada na base."
+          },
+          {
+            "img": "/assets/lua/lua-v5-espalda.webp",
+            "alt": "Costas da Lúa v5 com a tampa da cabeça e os acessórios encaixados",
+            "title": "Vista traseira",
+            "caption": "Tampa da cabeça e acessórios encaixam com pinos, sem cola."
+          },
+          {
+            "img": "/assets/lua/lua-v5-despiece.webp",
+            "alt": "Vista explodida da Lúa v5: cabeça, cubo de luz, acessórios e base",
+            "title": "Vista explodida",
+            "caption": "Cabeça, cubo de luz, acessórios e base: cada peça encaixa com clique, sem parafusos à vista."
+          }
+        ],
         "rgbAlt": "Protótipo modular da Lúa iluminado em âmbar, azul e verde",
         "rgbOverline": "Versão modular para mesa de jogo",
         "rgbTitle": "Iluminação suave em três estados e leitor NFC integrado",
@@ -2262,7 +2342,7 @@
         "lead": "Onze conjuntos de construção para montar um pequeno mundo sobre a mesa, provocar um fenómeno físico com as mãos ou o sopro e nomeá-lo em diálogo com o adulto.",
         "ctaPrimary": "Solicitar informação para centros",
         "ctaSecondary": "Ver os 11 conjuntos",
-        "imgAlt": "Lúa v5 montada de três formas com peças de Construye con Lúa: de série, robô e dragão"
+        "imgAlt": "Conjunto completo de cenários modulares de Construye con Lúa"
       },
       "metricsAria": "Características principais de Construye con Lúa",
       "metrics": [
@@ -2638,8 +2718,8 @@
         "lead": "完整覆盖 0 至 6 岁两个学前阶段，专为<strong>无信号、无 Wi-Fi 环境</strong>打造；课堂端不存储任何学生个人数据，界面专供陪伴儿童的成人操作。",
         "ctaPrimary": "申请机构试点",
         "ctaSecondary": "了解课程体系",
-        "imgAlt1": "Descubre con Lúa 启动选择界面",
-        "imgAlt2": "Descubre con Lúa 教师端课堂门户"
+        "imgAlt1": "Descubre con Lúa 居家模块的“今天”：本周转轮与场景",
+        "imgAlt2": "Lúa 在居家练习中提问并扩展回答"
       },
       "metricsAria": "课程资源与离线配音体量",
       "metrics": [
@@ -2737,6 +2817,26 @@
         "overline": "工业设计与原型演进",
         "h2": "每一处细节，皆为儿童视线与临床静默而生",
         "lead": "可与十一套 Construye con Lúa 积木场景无缝组合的紧凑模块版。",
+        "photos": [
+          {
+            "img": "/assets/lua/lua-v5-montada.webp",
+            "alt": "组装完成的 Lúa v5：圆形屏幕头部位于发光立方体之上",
+            "title": "组装完成并点亮",
+            "caption": "圆形屏幕头部安放在半透明发光立方体上，并卡入底座。"
+          },
+          {
+            "img": "/assets/lua/lua-v5-espalda.webp",
+            "alt": "Lúa v5 背面：头部后盖与已卡装的配件",
+            "title": "背面",
+            "caption": "头部后盖与配件通过销钉卡装，无需胶水。"
+          },
+          {
+            "img": "/assets/lua/lua-v5-despiece.webp",
+            "alt": "Lúa v5 爆炸图：头部、发光立方体、配件与底座",
+            "title": "爆炸图",
+            "caption": "头部、发光立方体、配件与底座：每个部件一扣即合，没有外露螺丝。"
+          }
+        ],
         "rgbAlt": "Lúa 模块化原型呈现琥珀、蓝、绿三态柔光",
         "rgbOverline": "桌面游戏模块化版本",
         "rgbTitle": "三态柔和灯光与内置 NFC 识别",
@@ -2855,7 +2955,7 @@
         "lead": "十一套桌面模块化建构套装，让孩子亲手搭建微型世界、用双手或吹气引发真实物理现象，并在与成人的自然对话中为其命名和讲述。",
         "ctaPrimary": "索取机构配置方案",
         "ctaSecondary": "浏览全部 11 套场景",
-        "imgAlt": "用 Construye con Lúa 积木以三种方式组装的 Lúa v5：标准款、机器人与龙"
+        "imgAlt": "Construye con Lúa 全系列模块化建构场景展示"
       },
       "metricsAria": "Construye con Lúa 核心特点",
       "metrics": [

@@ -21,7 +21,7 @@
       "viaAlt": "Interfaz clínica de VIA+ en tableta",
       "viaLabelStrong": "VIA+",
       "viaLabelRest": ", valoración clínica pediátrica en tableta",
-      "descubreAlt": "Módulo En casa de Descubre con Lúa",
+      "descubreAlt": "Hoy en casa en Descubre con Lúa: la rueda de la semana y la escena",
       "descubreLabelStrong": "Descubre con Lúa",
       "descubreLabelRest": ", escuelas infantiles de 0 a 6 años"
     },
@@ -163,8 +163,8 @@
         "badge": "De 0 a 6 años en gallego, castellano e inglés",
         "desc": "Portal docente y portal familiar con la misma lección semanal sin cobertura. 4.000 palabras de inglés, 100 cuentos, 50 experimentos y 43.439 locuciones integradas.",
         "cta": "Explorar Descubre con Lúa",
-        "alt1": "Inicio de Descubre con Lúa",
-        "alt2": "Módulo En casa de Descubre con Lúa"
+        "alt1": "Hoy en casa en Descubre con Lúa: la rueda de la semana y la escena",
+        "alt2": "Lúa pregunta y amplía la respuesta en la sesión en casa"
       },
       "lua": {
         "badge": "Acompañante físico silencioso",
@@ -176,7 +176,7 @@
         "badge": "Once sets manipulativos con NFC",
         "desc": "Escenarios modulares de construcción para montar un pequeño mundo sobre la mesa, provocar un fenómeno físico con las manos o el soplo y nombrarlo con el adulto.",
         "cta": "Explorar Construye con Lúa",
-        "alt": "Lúa v5 montada de tres formas con piezas de Construye con Lúa: de serie, robot y dragón"
+        "alt": "Escenario completo de piezas modulares de Construye con Lúa"
       }
     },
     "solutions": {
@@ -311,7 +311,7 @@
       "viaAlt": "VIA+ clinical interface on tablet",
       "viaLabelStrong": "VIA+",
       "viaLabelRest": ", pediatric clinical assessment tablet",
-      "descubreAlt": "Descubre con Lúa at-home module",
+      "descubreAlt": "Today at home in Descubre con Lúa: the week's wheel and scene",
       "descubreLabelStrong": "Descubre con Lúa",
       "descubreLabelRest": ", early education ages 0 to 6"
     },
@@ -453,8 +453,8 @@
         "badge": "Ages 0 to 6 in Galician, Spanish & English",
         "desc": "Educator and family portals sharing the same weekly lesson without internet coverage. 4,000 English words, 100 stories, 50 science experiments, and 43,439 embedded audio prompts.",
         "cta": "Explore Descubre con Lúa",
-        "alt1": "Descubre con Lúa home screen",
-        "alt2": "Descubre con Lúa at-home module"
+        "alt1": "Today at home in Descubre con Lúa: the week's wheel and scene",
+        "alt2": "Lúa asks and expands the answer in the at-home session"
       },
       "lua": {
         "badge": "Silent physical companion",
@@ -466,7 +466,7 @@
         "badge": "Eleven NFC manipulative sets",
         "desc": "Modular building worlds that invite children to build on the table, trigger a physical phenomenon by hand or breath, and put it into words alongside an adult.",
         "cta": "Explore Construye con Lúa",
-        "alt": "Lúa v5 built three ways with Construye con Lúa pieces: standard, robot and dragon"
+        "alt": "Complete modular building sets from Construye con Lúa"
       }
     },
     "solutions": {
@@ -601,7 +601,7 @@
       "viaAlt": "Klinische Oberfläche von VIA+ auf dem Tablet",
       "viaLabelStrong": "VIA+",
       "viaLabelRest": ", pädiatrische Befundung auf dem Tablet",
-      "descubreAlt": "Modul „Zu Hause“ von Descubre con Lúa",
+      "descubreAlt": "Heute zu Hause in Descubre con Lúa: das Wochenrad und die Szene",
       "descubreLabelStrong": "Descubre con Lúa",
       "descubreLabelRest": ", Frühpädagogik von 0 bis 6 Jahren"
     },
@@ -743,8 +743,8 @@
         "badge": "0 bis 6 Jahre auf Galicisch, Spanisch & Englisch",
         "desc": "Fachkräfte- und Familienportal mit derselben Wochenlektion ohne Internetempfang. 4.000 englische Wörter, 100 Geschichten, 50 Experimente und 43.439 integrierte Sprachaufnahmen.",
         "cta": "Descubre con Lúa entdecken",
-        "alt1": "Startansicht von Descubre con Lúa",
-        "alt2": "Modul „Zu Hause“ von Descubre con Lúa"
+        "alt1": "Heute zu Hause in Descubre con Lúa: das Wochenrad und die Szene",
+        "alt2": "Lúa fragt und erweitert die Antwort in der Sitzung zu Hause"
       },
       "lua": {
         "badge": "Stiller physischer Begleiter",
@@ -756,7 +756,7 @@
         "badge": "Elf haptische Sets mit NFC",
         "desc": "Modulare Spielwelten für den Tisch: Kinder bauen mit den Händen, lösen physikalische Phänomene durch Bewegung oder Pusten aus und benennen sie im Dialog mit Erwachsenen.",
         "cta": "Construye con Lúa entdecken",
-        "alt": "Lúa v5 auf drei Arten mit Teilen von Construye con Lúa gebaut: Standard, Roboter und Drache"
+        "alt": "Modulare Bausets von Construye con Lúa"
       }
     },
     "solutions": {
@@ -891,7 +891,7 @@
       "viaAlt": "Interface clínica do VIA+ em tablet",
       "viaLabelStrong": "VIA+",
       "viaLabelRest": ", avaliação clínica pediátrica em tablet",
-      "descubreAlt": "Módulo Em casa do Descubre con Lúa",
+      "descubreAlt": "Hoje em casa no Descubre con Lúa: a roda da semana e a cena",
       "descubreLabelStrong": "Descubre con Lúa",
       "descubreLabelRest": ", educação de infância dos 0 aos 6 anos"
     },
@@ -1033,8 +1033,8 @@
         "badge": "Dos 0 aos 6 anos em galego, espanhol e inglês",
         "desc": "Portal docente e portal familiar com a mesma lição semanal sem cobertura. 4.000 palavras em inglês, 100 histórias, 50 experiências e 43.439 locuções integradas.",
         "cta": "Explorar Descubre con Lúa",
-        "alt1": "Ecrã inicial de Descubre con Lúa",
-        "alt2": "Módulo Em casa do Descubre con Lúa"
+        "alt1": "Hoje em casa no Descubre con Lúa: a roda da semana e a cena",
+        "alt2": "A Lúa pergunta e amplia a resposta na sessão em casa"
       },
       "lua": {
         "badge": "Companheira física silenciosa",
@@ -1046,7 +1046,7 @@
         "badge": "Onze conjuntos manipulativos com NFC",
         "desc": "Cenários modulares de construção para montar um pequeno mundo sobre a mesa, provocar um fenómeno físico com as mãos ou o sopro e nomeá-lo com o adulto.",
         "cta": "Explorar Construye con Lúa",
-        "alt": "Lúa v5 montada de três formas com peças de Construye con Lúa: de série, robô e dragão"
+        "alt": "Conjunto completo de peças modulares de Construye con Lúa"
       }
     },
     "solutions": {
@@ -1181,7 +1181,7 @@
       "viaAlt": "VIA+ 临床平板评估界面",
       "viaLabelStrong": "VIA+",
       "viaLabelRest": "，平板端儿童临床评估系统",
-      "descubreAlt": "Descubre con Lúa 的居家模块",
+      "descubreAlt": "Descubre con Lúa 居家模块的“今天”：本周转轮与场景",
       "descubreLabelStrong": "Descubre con Lúa",
       "descubreLabelRest": "，0 至 6 岁学前教育平台"
     },
@@ -1323,8 +1323,8 @@
         "badge": "0 至 6 岁｜加利西亚语、西班牙语与英语",
         "desc": "教师端与家庭端离线同步同一周课程。内置 4,000 个英语词汇、100 则绘本故事、50 项科学实验及 43,439 条离线配音。",
         "cta": "了解 Descubre con Lúa",
-        "alt1": "Descubre con Lúa 首页界面",
-        "alt2": "Descubre con Lúa 的居家模块"
+        "alt1": "Descubre con Lúa 居家模块的“今天”：本周转轮与场景",
+        "alt2": "Lúa 在居家练习中提问并扩展回答"
       },
       "lua": {
         "badge": "静默实体陪伴硬件",
@@ -1336,7 +1336,7 @@
         "badge": "十一套 NFC 实体建构教具",
         "desc": "模块化桌面建构场景，让孩子用双手或吹气触发真实物理现象，并在与成人的互动对话中自然习得词汇与表达。",
         "cta": "了解 Construye con Lúa",
-        "alt": "用 Construye con Lúa 积木以三种方式组装的 Lúa v5：标准款、机器人与龙"
+        "alt": "Construye con Lúa 模块化积木场景全套展示"
       }
     },
     "solutions": {
