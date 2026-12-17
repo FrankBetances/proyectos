@@ -511,7 +511,7 @@ main.home .origin-town {
   margin-inline: calc(-1 * clamp(24px, 6vw, 112px));
   aspect-ratio: 1440 / 220;
   min-height: 120px;
-  margin-top: calc(-1 * clamp(40px, 7vw, 110px));
+  margin-top: clamp(12px, 2vw, 32px);
   border-bottom: 1px solid var(--border-dark);
 }
 

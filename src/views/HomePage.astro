@@ -6,6 +6,7 @@ import ContactModal from '../components/ContactModal.astro';
 import ProblemSolutionMatrix from '../components/ProblemSolutionMatrix.astro';
 import HeroFirstWord from '../components/HeroFirstWord.astro';
 import GaliciaOriginBadge from '../components/GaliciaOriginBadge.astro';
+import PopUpBook from '../components/PopUpBook.astro';
 import { ArrowUpRight, ArrowRight, Mail, Stethoscope, Building2 } from 'lucide-astro';
 import '../styles/home.css';
 import homeData from '../i18n/home.json';
@@ -136,6 +137,8 @@ const homeJsonLd = {
               {t.hero.h1Main} <span class="hero-title-after">{t.hero.h1Muted}</span>
             </h1>
 
+            <p class="hero-lead">{t.hero.lead}</p>
+
             <p class="hero-sub">{t.hero.sub}</p>
 
             <div class="btn-row">
@@ -175,7 +178,7 @@ const homeJsonLd = {
             <div class="stage-col stage-side">
               <div class="device-phone stage-phone">
                 <img
-                  src={`${baseUrl}/assets/descubre-con-lua/descubre-na-escola.jpg`}
+                  src={`${baseUrl}/assets/descubre-con-lua/descubre-na-escola.png`}
                   alt={t.hero.descubreAlt}
                   decoding="async"
                 />
@@ -390,7 +393,7 @@ const homeJsonLd = {
                 <img src={`${baseUrl}/assets/valeria-screen-bienvenida.png`} alt={t.products.valeria.alt1} loading="lazy" decoding="async" />
               </div>
               <div class="device-phone bento-phone bento-phone-offset">
-                <img src={`${baseUrl}/assets/valeria-screen-practica-mesa.jpg`} alt={t.products.valeria.alt2} loading="lazy" decoding="async" />
+                <img src={`${baseUrl}/assets/valeria-screen-practica-mesa.png`} alt={t.products.valeria.alt2} loading="lazy" decoding="async" />
               </div>
             </div>
             <span class="bento-link"><span>{t.products.valeria.cta}</span><ArrowUpRight size={18} stroke-width={1.75} aria-hidden="true" /></span>
@@ -405,10 +408,10 @@ const homeJsonLd = {
             <p class="bento-subtitle">{t.products.descubre.desc}</p>
             <div class="bento-phone-stage">
               <div class="device-phone bento-phone">
-                <img src={`${baseUrl}/assets/descubre-con-lua/descubre-bienvenida.jpg`} alt={t.products.descubre.alt1} loading="lazy" decoding="async" />
+                <img src={`${baseUrl}/assets/descubre-con-lua/descubre-bienvenida.png`} alt={t.products.descubre.alt1} loading="lazy" decoding="async" />
               </div>
               <div class="device-phone bento-phone bento-phone-offset">
-                <img src={`${baseUrl}/assets/descubre-con-lua/descubre-na-escola.jpg`} alt={t.products.descubre.alt2} loading="lazy" decoding="async" />
+                <img src={`${baseUrl}/assets/descubre-con-lua/descubre-na-escola.png`} alt={t.products.descubre.alt2} loading="lazy" decoding="async" />
               </div>
             </div>
             <span class="bento-link"><span>{t.products.descubre.cta}</span><ArrowUpRight size={18} stroke-width={1.75} aria-hidden="true" /></span>
@@ -464,25 +467,27 @@ const homeJsonLd = {
           </div>
         </div>
 
-        <div id="panel-clinico" role="tabpanel" aria-labelledby="tab-clinico" data-tab-panel="institutional" class="sol-panel active">
-          <div class="grid-3">
-            {t.solutions.clinicalCards.map((card) => (
-              <article class="solution-card">
-                <h3>{card.title}</h3>
-                <p>{card.desc}</p>
-              </article>
-            ))}
+        <div class="sol-panels">
+          <div id="panel-clinico" role="tabpanel" aria-labelledby="tab-clinico" data-tab-panel="institutional" class="sol-panel active">
+            <div class="grid-3">
+              {t.solutions.clinicalCards.map((card) => (
+                <article class="solution-card">
+                  <h3>{card.title}</h3>
+                  <p>{card.desc}</p>
+                </article>
+              ))}
+            </div>
           </div>
-        </div>
 
-        <div id="panel-educativo" role="tabpanel" aria-labelledby="tab-educativo" data-tab-panel="institutional" class="sol-panel" hidden>
-          <div class="grid-3">
-            {t.solutions.educationalCards.map((card) => (
-              <article class="solution-card">
-                <h3>{card.title}</h3>
-                <p>{card.desc}</p>
-              </article>
-            ))}
+          <div id="panel-educativo" role="tabpanel" aria-labelledby="tab-educativo" data-tab-panel="institutional" class="sol-panel" hidden>
+            <div class="grid-3">
+              {t.solutions.educationalCards.map((card) => (
+                <article class="solution-card">
+                  <h3>{card.title}</h3>
+                  <p>{card.desc}</p>
+                </article>
+              ))}
+            </div>
           </div>
         </div>
       </div>
@@ -576,6 +581,7 @@ const homeJsonLd = {
 
   <Footer locale={locale} />
   <ContactModal locale={locale} />
+  <PopUpBook />
 </Layout>
 
 <script>
@@ -717,11 +723,27 @@ const homeJsonLd = {
   .hero-title-after {
     display: block;
     margin-top: 0.6em;
-    font-size: 0.42em;
+    font-size: max(20px, 0.42em);
     font-weight: 500;
     line-height: 1.2;
     letter-spacing: -0.015em;
     color: var(--ink-dark-secondary);
+  }
+
+  .hero-lead {
+    font-family: var(--font-display);
+    font-size: clamp(22px, 2vw, 30px);
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: -0.015em;
+    color: #FFFFFF;
+    max-width: 30ch;
+    margin-top: 1.75rem;
+    text-wrap: balance;
+  }
+
+  .hero-lead + .hero-sub {
+    margin-top: 1rem;
   }
 
   .hero-sub {
@@ -818,7 +840,7 @@ const homeJsonLd = {
     }
 
     .hero-word-slot {
-      min-height: clamp(190px, 44vw, 340px);
+      min-height: clamp(240px, 66vw, 460px);
       margin-bottom: 1.5rem;
     }
   }

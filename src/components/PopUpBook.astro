@@ -1,0 +1,101 @@
+---
+import 'lenis/dist/lenis.css';
+---
+
+<script>
+  import { gsap } from 'gsap';
+  import { ScrollTrigger } from 'gsap/ScrollTrigger';
+  import { CustomEase } from 'gsap/CustomEase';
+  import Lenis from 'lenis';
+
+  const PIECES = [
+    '.section-intro > *',
+    '.credentials-header > *',
+    '.credential-card',
+    '.evidence-editorial > *',
+    '.indicator-card',
+    '.ps-header > *',
+    '.ps-stage',
+    '.ps-rail',
+    '.arch-header > *',
+    '.arch-diagram-frame',
+    '.obsidian-pillar',
+    '.bento-card',
+    '.solutions-top > *',
+    '.sol-panels',
+    '.timeline-item',
+    '.origin-place > *',
+    '.origin-preview-copy > *',
+    '.origin-milestone-item',
+    '.exec-cta > *'
+  ].join(', ');
+
+  function layoutTop(el: HTMLElement) {
+    let top = 0;
+    let node: HTMLElement | null = el;
+    while (node) {
+      top += node.offsetTop;
+      node = node.offsetParent as HTMLElement | null;
+    }
+    return top;
+  }
+
+  function popUpBook() {
+    const main = document.querySelector<HTMLElement>('main.home');
+    if (!main || main.dataset.book === 'open') return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    main.dataset.book = 'open';
+
+    gsap.registerPlugin(ScrollTrigger, CustomEase);
+    const unfold = CustomEase.create('earlify', 'M0,0 C0.16,1 0.3,1 1,1');
+
+    const lenis = new Lenis({
+      anchors: true,
+      prevent: (node: HTMLElement) => node.closest('.modal-card, [role="dialog"]') !== null
+    });
+    lenis.on('scroll', ScrollTrigger.update);
+    gsap.ticker.add((time) => lenis.raf(time * 1000));
+    gsap.ticker.lagSmoothing(0);
+
+    const pages = Array.from(main.querySelectorAll<HTMLElement>(':scope > section:not(.hero-night)'));
+    pages.forEach((page) => {
+      const pieces = Array.from(page.querySelectorAll<HTMLElement>(PIECES)).filter(
+        (piece) => !piece.parentElement?.closest(PIECES) && !piece.closest('[hidden]')
+      );
+      pieces.forEach((piece, i) => {
+        const row = i % 4;
+        const at = (viewportShare: number) => () =>
+          Math.min(
+            Math.max(0, layoutTop(piece) - window.innerHeight * viewportShare),
+            ScrollTrigger.maxScroll(window)
+          );
+        gsap.fromTo(
+          piece,
+          { rotateX: -82, y: 48, opacity: 0, transformOrigin: '50% 100%', transformPerspective: 1400 },
+          {
+            rotateX: 0,
+            y: 0,
+            opacity: 1,
+            ease: unfold,
+            scrollTrigger: {
+              start: at(0.96 - row * 0.03),
+              end: at(0.62 - row * 0.03),
+              scrub: 0.6
+            }
+          }
+        );
+      });
+    });
+
+    let refreshTimer = 0;
+    new ResizeObserver(() => {
+      window.clearTimeout(refreshTimer);
+      refreshTimer = window.setTimeout(() => ScrollTrigger.refresh(), 200);
+    }).observe(main);
+
+    ScrollTrigger.refresh();
+  }
+
+  popUpBook();
+  document.addEventListener('astro:page-load', popUpBook);
+</script>
