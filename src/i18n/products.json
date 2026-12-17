@@ -524,61 +524,74 @@
         "overline": "Catálogo visual de escenarios",
         "h2": "Once mundos diseñados para provocar conversación real",
         "lead": "Cada escenario parte de una acción concreta sobre la mesa para que el vocabulario nazca de lo que el niño acaba de construir y observar.",
+        "altPrefix": "Render de estudio de",
+        "altSuffix": "en Construye con Lúa",
         "items": [
           {
             "num": "01",
             "name": "Kit Lúa",
-            "desc": "Base modular de iniciación para la mesa de trabajo y primeros encajes."
+            "desc": "Base modular de iniciación para la mesa de trabajo y primeros encajes.",
+            "img": "/assets/construye/s0-kit-lua.jpg"
           },
           {
             "num": "02",
             "name": "El Camino de Lúa",
-            "desc": "Recorridos espaciales, turnos de juego y vocabulario de direccionalidad."
+            "desc": "Recorridos espaciales, turnos de juego y vocabulario de direccionalidad.",
+            "img": "/assets/construye/s1-camino.jpg"
           },
           {
             "num": "03",
             "name": "La Estación de Sonido",
-            "desc": "Relación causa y efecto entre acción manual y respuesta visual."
+            "desc": "Relación causa y efecto entre acción manual y respuesta visual.",
+            "img": "/assets/construye/s2-sonido.jpg"
           },
           {
             "num": "04",
             "name": "El Laboratorio de Rampas",
-            "desc": "Velocidad, inclinación y descripción del movimiento con objetos reales."
+            "desc": "Velocidad, inclinación y descripción del movimiento con objetos reales.",
+            "img": "/assets/construye/s3-rampas.jpg"
           },
           {
             "num": "05",
             "name": "La Máquina de Soplo",
-            "desc": "Control respiratorio guiado con boquillas higiénicas individuales."
+            "desc": "Control respiratorio guiado con boquillas higiénicas individuales.",
+            "img": "/assets/construye/s4-soplo.jpg"
           },
           {
             "num": "06",
             "name": "El Puente de Equilibrio",
-            "desc": "Peso, estabilidad y conversación comparativa sobre el equilibrio."
+            "desc": "Peso, estabilidad y conversación comparativa sobre el equilibrio.",
+            "img": "/assets/construye/s5-puente.jpg"
           },
           {
             "num": "07",
             "name": "El Jardín",
-            "desc": "Juego simbólico de naturaleza, colores, formas y acciones cotidianas."
+            "desc": "Juego simbólico de naturaleza, colores, formas y acciones cotidianas.",
+            "img": "/assets/construye/s6-jardin.jpg"
           },
           {
             "num": "08",
             "name": "La Comisaría",
-            "desc": "Roles sociales, turnos de diálogo y normas compartidas en mesa."
+            "desc": "Roles sociales, turnos de diálogo y normas compartidas en mesa.",
+            "img": "/assets/construye/s8-comisaria.jpg"
           },
           {
             "num": "09",
             "name": "El Parque de Bomberos",
-            "desc": "Secuencias de acción rápida, narración y vocabulario de oficios."
+            "desc": "Secuencias de acción rápida, narración y vocabulario de oficios.",
+            "img": "/assets/construye/s9-bomberos.jpg"
           },
           {
             "num": "10",
             "name": "El Hospital",
-            "desc": "Anticipación de rutinas sanitarias, cuidado y vocabulario corporal."
+            "desc": "Anticipación de rutinas sanitarias, cuidado y vocabulario corporal.",
+            "img": "/assets/construye/s10-hospital.jpg"
           },
           {
             "num": "11",
             "name": "Los Trenes",
-            "desc": "Encadenamiento de piezas, ritmo y expansión progresiva de frases."
+            "desc": "Encadenamiento de piezas, ritmo y expansión progresiva de frases.",
+            "img": "/assets/construye/s11-trenes.jpg"
           }
         ]
       },
@@ -1137,61 +1150,74 @@
         "overline": "Visual scenario catalog",
         "h2": "Eleven worlds built to spark real conversation",
         "lead": "Each scenario begins with a tangible action on the tabletop so vocabulary grows directly out of what the child just built and witnessed.",
+        "altPrefix": "Studio render of",
+        "altSuffix": "in Construye con Lúa",
         "items": [
           {
             "num": "01",
             "name": "Lúa Starter Kit",
-            "desc": "Modular starter base for tabletop play and early interlocking skills."
+            "desc": "Modular starter base for tabletop play and early interlocking skills.",
+            "img": "/assets/construye/s0-kit-lua.jpg"
           },
           {
             "num": "02",
             "name": "Lúa's Path",
-            "desc": "Spatial routes, turn-taking games, and directional vocabulary."
+            "desc": "Spatial routes, turn-taking games, and directional vocabulary.",
+            "img": "/assets/construye/s1-camino.jpg"
           },
           {
             "num": "03",
             "name": "The Sound Station",
-            "desc": "Cause-and-effect links between manual action and visual feedback."
+            "desc": "Cause-and-effect links between manual action and visual feedback.",
+            "img": "/assets/construye/s2-sonido.jpg"
           },
           {
             "num": "04",
             "name": "The Ramp Lab",
-            "desc": "Speed, slope, and describing motion with real physical objects."
+            "desc": "Speed, slope, and describing motion with real physical objects.",
+            "img": "/assets/construye/s3-rampas.jpg"
           },
           {
             "num": "05",
             "name": "The Breath Machine",
-            "desc": "Guided airflow and breath control with individual hygienic mouthpieces."
+            "desc": "Guided airflow and breath control with individual hygienic mouthpieces.",
+            "img": "/assets/construye/s4-soplo.jpg"
           },
           {
             "num": "06",
             "name": "The Balance Bridge",
-            "desc": "Weight, stability, and comparative conversation around equilibrium."
+            "desc": "Weight, stability, and comparative conversation around equilibrium.",
+            "img": "/assets/construye/s5-puente.jpg"
           },
           {
             "num": "07",
             "name": "The Garden",
-            "desc": "Symbolic play around nature, colors, shapes, and everyday actions."
+            "desc": "Symbolic play around nature, colors, shapes, and everyday actions.",
+            "img": "/assets/construye/s6-jardin.jpg"
           },
           {
             "num": "08",
             "name": "The Police Station",
-            "desc": "Social roles, dialogue turns, and shared rules at the table."
+            "desc": "Social roles, dialogue turns, and shared rules at the table.",
+            "img": "/assets/construye/s8-comisaria.jpg"
           },
           {
             "num": "09",
             "name": "The Fire Station",
-            "desc": "Fast-paced action sequences, storytelling, and community roles."
+            "desc": "Fast-paced action sequences, storytelling, and community roles.",
+            "img": "/assets/construye/s9-bomberos.jpg"
           },
           {
             "num": "10",
             "name": "The Hospital",
-            "desc": "Preparing for clinical routines, caregiving, and body vocabulary."
+            "desc": "Preparing for clinical routines, caregiving, and body vocabulary.",
+            "img": "/assets/construye/s10-hospital.jpg"
           },
           {
             "num": "11",
             "name": "The Trains",
-            "desc": "Sequential linking, rhythm, and progressive sentence expansion."
+            "desc": "Sequential linking, rhythm, and progressive sentence expansion.",
+            "img": "/assets/construye/s11-trenes.jpg"
           }
         ]
       },
@@ -1750,61 +1776,74 @@
         "overline": "Visueller Szenarienkatalog",
         "h2": "Elf Welten für echte Gespräche am Tisch",
         "lead": "Jede Spielwelt beginnt mit einer greifbaren Handlung, damit neuer Wortschatz direkt aus dem entsteht, was das Kind selbst gebaut und beobachtet hat.",
+        "altPrefix": "Studio-Ansicht von",
+        "altSuffix": "in Construye con Lúa",
         "items": [
           {
             "num": "01",
             "name": "Starter-Kit Lúa",
-            "desc": "Modulare Grundplatte für den Arbeitstisch und erste Steckverbindungen."
+            "desc": "Modulare Grundplatte für den Arbeitstisch und erste Steckverbindungen.",
+            "img": "/assets/construye/s0-kit-lua.jpg"
           },
           {
             "num": "02",
             "name": "Lúas Weg",
-            "desc": "Raumwege, Spielerwechsel und Wortschatz zu Richtungen."
+            "desc": "Raumwege, Spielerwechsel und Wortschatz zu Richtungen.",
+            "img": "/assets/construye/s1-camino.jpg"
           },
           {
             "num": "03",
             "name": "Die Klangstation",
-            "desc": "Ursache-Wirkung-Zusammenhang zwischen Handgriff und Lichtsignal."
+            "desc": "Ursache-Wirkung-Zusammenhang zwischen Handgriff und Lichtsignal.",
+            "img": "/assets/construye/s2-sonido.jpg"
           },
           {
             "num": "04",
             "name": "Das Rampen-Labor",
-            "desc": "Geschwindigkeit, Neigung und Bewegung realer Objekte beschreiben."
+            "desc": "Geschwindigkeit, Neigung und Bewegung realer Objekte beschreiben.",
+            "img": "/assets/construye/s3-rampas.jpg"
           },
           {
             "num": "05",
             "name": "Die Puste-Maschine",
-            "desc": "Geführte Atemkontrolle mit hygienischen Einzelmundstücken."
+            "desc": "Geführte Atemkontrolle mit hygienischen Einzelmundstücken.",
+            "img": "/assets/construye/s4-soplo.jpg"
           },
           {
             "num": "06",
             "name": "Die Gleichgewichtsbrücke",
-            "desc": "Gewicht, Stabilität und vergleichendes Sprechen über Balance."
+            "desc": "Gewicht, Stabilität und vergleichendes Sprechen über Balance.",
+            "img": "/assets/construye/s5-puente.jpg"
           },
           {
             "num": "07",
             "name": "Der Garten",
-            "desc": "Rollenspiel rund um Natur, Farben, Formen und Alltagshandlungen."
+            "desc": "Rollenspiel rund um Natur, Farben, Formen und Alltagshandlungen.",
+            "img": "/assets/construye/s6-jardin.jpg"
           },
           {
             "num": "08",
             "name": "Die Polizeistation",
-            "desc": "Soziale Rollen, Gesprächswechsel und gemeinsame Tischregeln."
+            "desc": "Soziale Rollen, Gesprächswechsel und gemeinsame Tischregeln.",
+            "img": "/assets/construye/s8-comisaria.jpg"
           },
           {
             "num": "09",
             "name": "Die Feuerwehrwache",
-            "desc": "Schnelle Handlungsfolgen, Erzählen und Berufswortschatz."
+            "desc": "Schnelle Handlungsfolgen, Erzählen und Berufswortschatz.",
+            "img": "/assets/construye/s9-bomberos.jpg"
           },
           {
             "num": "10",
             "name": "Das Krankenhaus",
-            "desc": "Vorbereitung auf Arztbesuche, Fürsorge und Körperwortschatz."
+            "desc": "Vorbereitung auf Arztbesuche, Fürsorge und Körperwortschatz.",
+            "img": "/assets/construye/s10-hospital.jpg"
           },
           {
             "num": "11",
             "name": "Die Züge",
-            "desc": "Reihenfolgen, Rhythmus und schrittweise Satzverlängerung."
+            "desc": "Reihenfolgen, Rhythmus und schrittweise Satzverlängerung.",
+            "img": "/assets/construye/s11-trenes.jpg"
           }
         ]
       },
@@ -2363,61 +2402,74 @@
         "overline": "Catálogo visual de cenários",
         "h2": "Onze mundos desenhados para provocar conversa real",
         "lead": "Cada cenário parte de uma ação concreta sobre a mesa para que o vocabulário nasça daquilo que a criança acabou de construir e observar.",
+        "altPrefix": "Render de estúdio de",
+        "altSuffix": "em Construye con Lúa",
         "items": [
           {
             "num": "01",
             "name": "Kit Lúa",
-            "desc": "Base modular de iniciação para a mesa de trabalho e primeiros encaixes."
+            "desc": "Base modular de iniciação para a mesa de trabalho e primeiros encaixes.",
+            "img": "/assets/construye/s0-kit-lua.jpg"
           },
           {
             "num": "02",
             "name": "O Caminho da Lúa",
-            "desc": "Percursos espaciais, turnos de jogo e vocabulário de direcionalidade."
+            "desc": "Percursos espaciais, turnos de jogo e vocabulário de direcionalidade.",
+            "img": "/assets/construye/s1-camino.jpg"
           },
           {
             "num": "03",
             "name": "A Estação de Som",
-            "desc": "Relação causa e efeito entre ação manual e resposta visual."
+            "desc": "Relação causa e efeito entre ação manual e resposta visual.",
+            "img": "/assets/construye/s2-sonido.jpg"
           },
           {
             "num": "04",
             "name": "O Laboratório de Rampas",
-            "desc": "Velocidade, inclinação e descrição do movimento com objetos reais."
+            "desc": "Velocidade, inclinação e descrição do movimento com objetos reais.",
+            "img": "/assets/construye/s3-rampas.jpg"
           },
           {
             "num": "05",
             "name": "A Máquina de Sopro",
-            "desc": "Controlo respiratório guiado com bocais higiénicos individuais."
+            "desc": "Controlo respiratório guiado com bocais higiénicos individuais.",
+            "img": "/assets/construye/s4-soplo.jpg"
           },
           {
             "num": "06",
             "name": "A Ponte do Equilíbrio",
-            "desc": "Peso, estabilidade e conversa comparativa sobre o equilíbrio."
+            "desc": "Peso, estabilidade e conversa comparativa sobre o equilíbrio.",
+            "img": "/assets/construye/s5-puente.jpg"
           },
           {
             "num": "07",
             "name": "O Jardim",
-            "desc": "Jogo simbólico sobre natureza, cores, formas e ações quotidianas."
+            "desc": "Jogo simbólico sobre natureza, cores, formas e ações quotidianas.",
+            "img": "/assets/construye/s6-jardin.jpg"
           },
           {
             "num": "08",
             "name": "A Esquadra",
-            "desc": "Papéis sociais, turnos de diálogo e normas partilhadas à mesa."
+            "desc": "Papéis sociais, turnos de diálogo e normas partilhadas à mesa.",
+            "img": "/assets/construye/s8-comisaria.jpg"
           },
           {
             "num": "09",
             "name": "O Quartel de Bombeiros",
-            "desc": "Sequências de ação rápida, narração e vocabulário de profissões."
+            "desc": "Sequências de ação rápida, narração e vocabulário de profissões.",
+            "img": "/assets/construye/s9-bomberos.jpg"
           },
           {
             "num": "10",
             "name": "O Hospital",
-            "desc": "Antecipação de rotinas de saúde, cuidado e vocabulário corporal."
+            "desc": "Antecipação de rotinas de saúde, cuidado e vocabulário corporal.",
+            "img": "/assets/construye/s10-hospital.jpg"
           },
           {
             "num": "11",
             "name": "Os Comboios",
-            "desc": "Encadeamento de peças, ritmo e expansão progressiva de frases."
+            "desc": "Encadeamento de peças, ritmo e expansão progressiva de frases.",
+            "img": "/assets/construye/s11-trenes.jpg"
           }
         ]
       },
@@ -2976,61 +3028,74 @@
         "overline": "场景视觉目录",
         "h2": "十一个激发真实对话的微型世界",
         "lead": "每个场景都以一次具体的桌面动作为起点，让新词汇自然诞生于孩子刚刚亲手搭成并观察到的现象之中。",
+        "altPrefix": "Construye con Lúa 场景渲染图：",
+        "altSuffix": "",
         "items": [
           {
             "num": "01",
             "name": "Lúa 入门套装",
-            "desc": "桌面建构基础底板与初次拼插启蒙模块。"
+            "desc": "桌面建构基础底板与初次拼插启蒙模块。",
+            "img": "/assets/construye/s0-kit-lua.jpg"
           },
           {
             "num": "02",
             "name": "Lúa 的小路",
-            "desc": "空间路径规划、轮流游戏与方位介词训练。"
+            "desc": "空间路径规划、轮流游戏与方位介词训练。",
+            "img": "/assets/construye/s1-camino.jpg"
           },
           {
             "num": "03",
             "name": "声音驿站",
-            "desc": "建立动手操作与视觉反馈之间的因果联结。"
+            "desc": "建立动手操作与视觉反馈之间的因果联结。",
+            "img": "/assets/construye/s2-sonido.jpg"
           },
           {
             "num": "04",
             "name": "斜坡实验室",
-            "desc": "借助真实物体探索速度、坡度与运动描述词汇。"
+            "desc": "借助真实物体探索速度、坡度与运动描述词汇。",
+            "img": "/assets/construye/s3-rampas.jpg"
           },
           {
             "num": "05",
             "name": "吹气动力机",
-            "desc": "配备独立卫生吹嘴的引导式呼吸气流控制教具。"
+            "desc": "配备独立卫生吹嘴的引导式呼吸气流控制教具。",
+            "img": "/assets/construye/s4-soplo.jpg"
           },
           {
             "num": "06",
             "name": "平衡之桥",
-            "desc": "围绕重量、稳固与平衡展开比较型语言对话。"
+            "desc": "围绕重量、稳固与平衡展开比较型语言对话。",
+            "img": "/assets/construye/s5-puente.jpg"
           },
           {
             "num": "07",
             "name": "小花园",
-            "desc": "围绕自然、色彩、形状与日常动作的象征性游戏。"
+            "desc": "围绕自然、色彩、形状与日常动作的象征性游戏。",
+            "img": "/assets/construye/s6-jardin.jpg"
           },
           {
             "num": "08",
             "name": "社区警局",
-            "desc": "社会角色扮演、对话轮次与桌面共同规则练习。"
+            "desc": "社会角色扮演、对话轮次与桌面共同规则练习。",
+            "img": "/assets/construye/s8-comisaria.jpg"
           },
           {
             "num": "09",
             "name": "消防站",
-            "desc": "快速动作序列、事件叙事与职业主题词汇拓展。"
+            "desc": "快速动作序列、事件叙事与职业主题词汇拓展。",
+            "img": "/assets/construye/s9-bomberos.jpg"
           },
           {
             "num": "10",
             "name": "小医院",
-            "desc": "预演就医流程、照护互动与身体部位词汇学习。"
+            "desc": "预演就医流程、照护互动与身体部位词汇学习。",
+            "img": "/assets/construye/s10-hospital.jpg"
           },
           {
             "num": "11",
             "name": "小火车",
-            "desc": "部件串联、节奏感知与句子长度循序渐进拓展。"
+            "desc": "部件串联、节奏感知与句子长度循序渐进拓展。",
+            "img": "/assets/construye/s11-trenes.jpg"
           }
         ]
       },
