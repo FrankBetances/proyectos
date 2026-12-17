@@ -4,6 +4,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import ContactModal from '../components/ContactModal.astro';
 import HealthIcon from '../components/HealthIcon.astro';
+import LuaV5 from '../components/LuaV5.astro';
 import { Check } from 'lucide-astro';
 import productsData from '../i18n/products.json';
 import { localizePath, normalizeBaseUrl, type Locale } from '../i18n/config';
@@ -39,7 +40,7 @@ const luaJsonLd = {
   routeKey="lua"
   title={t.seo.title}
   description={t.seo.description}
-  image="https://earlifyhealth.com/assets/lua/lua-estilizado-iso.jpg"
+  image="https://earlifyhealth.com/assets/lua/lua-v5-og.jpg"
   keywords={t.seo.keywords}
   jsonLd={luaJsonLd}
 >
@@ -67,13 +68,9 @@ const luaJsonLd = {
         </div>
 
         <div class="studio-frame lua-hero-frame">
-          <img
-            src={`${baseUrl}/assets/lua/lua-estilizado-iso.jpg`}
-            alt={t.hero.imgAlt}
-            class="lua-hero-photo"
-            fetchpriority="high"
-            decoding="async"
-          />
+          <div class="lua-hero-v5">
+            <LuaV5 baseUrl={baseUrl} alt={t.hero.imgAlt} />
+          </div>
         </div>
       </div>
     </section>
@@ -99,21 +96,9 @@ const luaJsonLd = {
           <p class="section-lead" style="margin-top: 0.75rem;">{t.gallery.lead}</p>
         </div>
 
-        <div class="lua-gallery-grid">
-          {t.gallery.photos.map((photo) => (
-            <figure class="lua-photo-card">
-              <img src={`${baseUrl}${photo.img}`} alt={photo.alt} loading="lazy" decoding="async" />
-              <figcaption>
-                <strong>{photo.title}</strong>
-                <span>{photo.caption}</span>
-              </figcaption>
-            </figure>
-          ))}
-        </div>
-
         <figure class="lua-rgb-banner">
           <div class="lua-rgb-img-wrap">
-            <img src={`${baseUrl}/assets/lua-prototipo-bloques.jpg`} alt={t.gallery.rgbAlt} loading="lazy" decoding="async" />
+            <img src={`${baseUrl}/assets/lua/lua-v5-trio.webp`} alt={t.gallery.rgbAlt} width="2100" height="1312" loading="lazy" decoding="async" />
           </div>
           <figcaption class="lua-rgb-caption">
             <div>
@@ -228,55 +213,10 @@ const luaJsonLd = {
     justify-content: center;
   }
 
-  .lua-hero-photo {
+  .lua-hero-v5 {
     width: 100%;
-    max-width: 440px;
-    border-radius: var(--radius-md);
-    object-fit: cover;
-  }
-
-  .lua-gallery-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 1.5rem;
-    margin-bottom: 1.75rem;
-  }
-
-  .lua-photo-card {
-    background: var(--bg-white);
-    border: 1px solid var(--border);
-    border-radius: var(--radius-lg);
-    overflow: hidden;
-    box-shadow: var(--shadow-card);
-    display: flex;
-    flex-direction: column;
-  }
-
-  .lua-photo-card img {
-    width: 100%;
-    aspect-ratio: 1 / 1;
-    object-fit: cover;
-    border-bottom: 1px solid var(--border);
-  }
-
-  .lua-photo-card figcaption {
-    padding: 1.2rem 1.35rem;
-    display: flex;
-    flex-direction: column;
-    gap: 0.3rem;
-  }
-
-  .lua-photo-card figcaption strong {
-    font-family: var(--font-display);
-    font-size: 1.02rem;
-    font-weight: 700;
-    color: var(--ink);
-  }
-
-  .lua-photo-card figcaption span {
-    font-size: 0.88rem;
-    color: var(--ink-secondary);
-    line-height: 1.5;
+    max-width: 300px;
+    padding: 1rem 0 1.5rem;
   }
 
   .lua-rgb-banner {
@@ -422,7 +362,6 @@ const luaJsonLd = {
   }
 
   @media (max-width: 1024px) {
-    .lua-gallery-grid,
     .faces-grid {
       grid-template-columns: repeat(2, 1fr);
     }
@@ -434,7 +373,6 @@ const luaJsonLd = {
   }
 
   @media (max-width: 640px) {
-    .lua-gallery-grid,
     .faces-grid {
       grid-template-columns: 1fr;
     }

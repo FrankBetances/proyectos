@@ -38,7 +38,7 @@ const construyeJsonLd = {
   routeKey="construye-con-lua"
   title={t.seo.title}
   description={t.seo.description}
-  image="https://earlifyhealth.com/assets/construye/portada.jpg"
+  image="https://earlifyhealth.com/assets/construye/construye-v5-og.jpg"
   keywords={t.seo.keywords}
   jsonLd={construyeJsonLd}
 >
@@ -67,8 +67,10 @@ const construyeJsonLd = {
 
         <div class="studio-frame construye-banner">
           <img
-            src={`${baseUrl}/assets/construye/portada.jpg`}
+            src={`${baseUrl}/assets/construye/construye-v5-combinaciones.webp`}
             alt={t.hero.imgAlt}
+            width="2160"
+            height="1350"
             fetchpriority="high"
             decoding="async"
           />
@@ -100,9 +102,6 @@ const construyeJsonLd = {
         <div class="sets-gallery">
           {t.setsSection.items.map((s) => (
             <article class="set-card">
-              <div class="set-visual">
-                <img src={`${baseUrl}${s.img}`} alt={`${t.setsSection.altPrefix} ${s.name} ${t.setsSection.altSuffix}`} loading="lazy" decoding="async" />
-              </div>
               <div class="set-body">
                 <span class="module-num">{s.num}</span>
                 <h3>{s.name}</h3>
@@ -189,19 +188,6 @@ const construyeJsonLd = {
   .set-card:hover {
     transform: translateY(-2px);
     border-color: var(--border-strong);
-  }
-
-  .set-visual {
-    background: #EAEDF1;
-    aspect-ratio: 16 / 10;
-    overflow: hidden;
-    border-bottom: 1px solid var(--border);
-  }
-
-  .set-visual img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
   }
 
   .set-body {
