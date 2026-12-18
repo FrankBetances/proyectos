@@ -61,7 +61,7 @@ const journeyProducts: JourneyProduct[] = [
     cta: t.products.via.cta,
     facts: t.products.via.facts,
     device: 'tablet',
-    screens: [{ src: '/assets/via-app-clean.png', alt: t.products.via.alt }]
+    screens: [{ src: '/assets/via-seleccion-pruebas.jpg', alt: t.products.via.alt }]
   },
   {
     route: 'valeria',
@@ -315,7 +315,7 @@ const homeJsonLd = {
               <div class={`journey-visual journey-visual-${step.device}`}>
                 {step.device === 'tablet' ? (
                   <div class="device-tablet">
-                    <Img src={step.screens[0].src} alt={step.screens[0].alt} widths={[320, 461]} sizes="(max-width: 640px) 70vw, 420px" />
+                    <Img src={step.screens[0].src} alt={step.screens[0].alt} widths={[360, 540, 720, 1080]} sizes="(max-width: 640px) 78vw, 480px" />
                   </div>
                 ) : (
                   step.screens.map((screen) => (
