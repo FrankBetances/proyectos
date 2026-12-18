@@ -1,0 +1,112 @@
+---
+import Img from './Img.astro';
+import { LUA_FACES, type LuaFaceName } from '../scripts/lua-face';
+
+interface Props {
+  face?: LuaFaceName;
+  class?: string;
+}
+
+const { face = 'atenta', class: className } = Astro.props;
+---
+
+<div class:list={['lua-face', className]} data-lua-face data-face={face} aria-hidden="true">
+  <div class="lua-face-screen">
+    {LUA_FACES.map((name) => (
+      <Img
+        src={`/assets/lua/caras/${name}.png`}
+        alt=""
+        format="png"
+        widths={[240]}
+        sizes="120px"
+        data-face-name={name}
+        class={name === face ? 'is-on' : ''}
+      />
+    ))}
+  </div>
+</div>
+
+<script>
+  const LOOK_RANGE_PX = 4;
+
+  function followPointer() {
+    const visors = Array.from(document.querySelectorAll<HTMLElement>('[data-lua-face]'));
+    const canHover = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!visors.length || !canHover || reduced) return;
+
+    let pointer: { x: number; y: number } | null = null;
+    let queued = false;
+
+    const look = () => {
+      queued = false;
+      if (!pointer) return;
+      for (const visor of visors) {
+        const box = visor.getBoundingClientRect();
+        if (box.bottom < 0 || box.top > window.innerHeight) continue;
+        const dx = pointer.x - (box.left + box.width / 2);
+        const dy = pointer.y - (box.top + box.height / 2);
+        const reach = Math.max(1, Math.hypot(dx, dy));
+        const pull = Math.min(1, reach / 320) * LOOK_RANGE_PX;
+        visor.style.setProperty('--look-x', `${((dx / reach) * pull).toFixed(2)}px`);
+        visor.style.setProperty('--look-y', `${((dy / reach) * pull).toFixed(2)}px`);
+      }
+    };
+
+    window.addEventListener(
+      'pointermove',
+      (event) => {
+        pointer = { x: event.clientX, y: event.clientY };
+        if (!queued) {
+          queued = true;
+          requestAnimationFrame(look);
+        }
+      },
+      { passive: true }
+    );
+  }
+
+  followPointer();
+</script>
+
+<style>
+  .lua-face {
+    --lua-size: 120px;
+    width: var(--lua-size);
+    height: var(--lua-size);
+    border-radius: 50%;
+    padding: calc(var(--lua-size) * 0.055);
+    background: #FFFFFF;
+    box-shadow: 0 0 0 1px var(--border), 0 18px 36px -18px rgba(10, 30, 46, 0.35);
+    flex-shrink: 0;
+  }
+
+  .lua-face-screen {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    overflow: hidden;
+    background: #00C8BE;
+    animation: lua-breathe 4.8s ease-in-out infinite;
+  }
+
+  .lua-face-screen :global(img) {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transform: translate(var(--look-x, 0), var(--look-y, 0)) scale(1.08);
+    transition: opacity 0.28s ease, transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .lua-face-screen :global(img.is-on) {
+    opacity: 1;
+  }
+
+  @keyframes lua-breathe {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.018); }
+  }
+</style>

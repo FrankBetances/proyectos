@@ -3,6 +3,7 @@ import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import ContactModal from '../components/ContactModal.astro';
+import Img from '../components/Img.astro';
 import HealthIcon from '../components/HealthIcon.astro';
 import { ArrowLeft, ArrowUpRight, ExternalLink, ShieldAlert } from 'lucide-astro';
 import origenData from '../i18n/origen.json';
@@ -88,7 +89,7 @@ const origenJsonLd = {
 
   <main id="main-content">
     <!-- 1. CABECERA EDITORIAL -->
-    <section class="hero-band origen-hero" aria-labelledby="origen-heading">
+    <section class="hero-band origen-hero field field-turquoise" aria-labelledby="origen-heading">
       <div class="container">
         <div class="origen-hero-inner">
           <a href={localizePath('home', locale, baseUrl)} class="origen-back-link">
@@ -180,12 +181,7 @@ const origenJsonLd = {
               <div class="team-media-row">
                 {member.hasPortrait && member.portrait ? (
                   <div class="team-portrait-frame">
-                    <img
-                      src={`${baseUrl}${member.portrait}`}
-                      alt={member.portraitAlt}
-                      loading="lazy"
-                      decoding="async"
-                    />
+                    <Img src={member.portrait} alt={member.portraitAlt} widths={[76, 152, 228]} sizes="76px" />
                   </div>
                 ) : (
                   <div class="team-monogram" aria-hidden="true">
@@ -383,7 +379,7 @@ const origenJsonLd = {
   .phase-eyebrow {
     display: block;
     font-family: var(--font-mono);
-    font-size: 0.72rem;
+    font-size: 0.75rem;
     font-weight: 500;
     text-transform: uppercase;
     letter-spacing: 0.06em;
@@ -409,7 +405,7 @@ const origenJsonLd = {
   .phase-label {
     display: inline-block;
     font-family: var(--font-mono);
-    font-size: 0.69rem;
+    font-size: 0.75rem;
     font-weight: 500;
     text-transform: uppercase;
     letter-spacing: 0.08em;
@@ -534,7 +530,7 @@ const origenJsonLd = {
   .team-role {
     display: block;
     font-family: var(--font-mono);
-    font-size: 0.69rem;
+    font-size: 0.75rem;
     font-weight: 500;
     text-transform: uppercase;
     letter-spacing: 0.06em;
@@ -567,7 +563,7 @@ const origenJsonLd = {
     align-items: center;
     gap: 0.45rem;
     font-family: var(--font-mono);
-    font-size: 0.74rem;
+    font-size: 0.75rem;
     font-weight: 500;
     color: var(--accent-dark);
     background: var(--accent-soft);
@@ -601,7 +597,7 @@ const origenJsonLd = {
 
   .backing-tag {
     font-family: var(--font-mono);
-    font-size: 0.71rem;
+    font-size: 0.75rem;
     font-weight: 500;
     color: var(--accent-dark);
   }
@@ -731,7 +727,7 @@ const origenJsonLd = {
 
   .reg-tag {
     font-family: var(--font-mono);
-    font-size: 0.71rem;
+    font-size: 0.75rem;
     font-weight: 500;
     color: #5EEAD4;
     line-height: 1.4;

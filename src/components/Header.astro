@@ -1,5 +1,6 @@
 ---
 import { Menu, X, Globe, ChevronDown, Check } from 'lucide-astro';
+import Img from './Img.astro';
 import commonData from '../i18n/common.json';
 import {
   LOCALES,
@@ -26,7 +27,7 @@ const currentMeta = LOCALE_META[locale];
 <header class="site-header print-hide">
   <div class="container header-inner">
     <a href={localizePath('home', locale, baseUrl)} class="brand" aria-label="Earlify Health Technologies">
-      <img src={`${baseUrl}/assets/earlify-logo.png`} alt="Earlify Health Technologies" class="brand-mark" decoding="async" />
+      <Img src="/assets/earlify-mark.png" alt="" class="brand-mark" widths={[34, 68, 102]} sizes="34px" eager />
       <span class="brand-wordmark">
         <strong>Earlify Health</strong>
         <span>Technologies</span>
@@ -143,29 +144,6 @@ const currentMeta = LOCALE_META[locale];
       });
     }
 
-    const header = document.querySelector<HTMLElement>('.site-header');
-    const darkSections = Array.from(document.querySelectorAll<HTMLElement>('[data-header-dark]'));
-    if (header && darkSections.length) {
-      let ticking = false;
-      const updateTone = () => {
-        ticking = false;
-        const line = header.offsetHeight / 2;
-        const dark = darkSections.some((section) => {
-          const rect = section.getBoundingClientRect();
-          return rect.top <= line && rect.bottom >= line;
-        });
-        header.classList.toggle('is-dark', dark);
-      };
-      window.addEventListener('scroll', () => {
-        if (!ticking) {
-          ticking = true;
-          requestAnimationFrame(updateTone);
-        }
-      }, { passive: true });
-      window.addEventListener('resize', updateTone);
-      updateTone();
-    }
-
     if (toggle && nav) {
       toggle.addEventListener('click', () => {
         closeLangMenu();
@@ -192,60 +170,6 @@ const currentMeta = LOCALE_META[locale];
     border-bottom: 1px solid var(--border);
     display: flex;
     align-items: center;
-    transition: background-color 0.6s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.6s cubic-bezier(0.16, 1, 0.3, 1);
-  }
-
-  .site-header.is-dark {
-    background: var(--bg-obsidian);
-    border-bottom-color: var(--border-dark);
-  }
-
-  .site-header.is-dark .brand-wordmark strong {
-    color: #FFFFFF;
-  }
-
-  .site-header.is-dark .brand-wordmark span {
-    color: var(--accent-glow);
-  }
-
-  .site-header.is-dark .header-cta {
-    background: var(--accent);
-    border-color: var(--accent);
-  }
-
-  .site-header.is-dark .header-cta:hover {
-    background: #FFFFFF;
-    border-color: #FFFFFF;
-    color: var(--ink);
-  }
-
-  .site-header.is-dark .lang-trigger,
-  .site-header.is-dark .mobile-toggle {
-    background: transparent;
-    border-color: var(--border-dark-strong);
-    color: var(--ink-dark);
-    box-shadow: none;
-  }
-
-  .site-header.is-dark .lang-chevron {
-    color: var(--ink-dark-secondary);
-  }
-
-  @media (min-width: 1121px) {
-    .site-header.is-dark .main-nav a {
-      color: #CBD5E1;
-    }
-
-    .site-header.is-dark .main-nav a:hover {
-      color: #FFFFFF;
-      background: rgba(255, 255, 255, 0.06);
-    }
-
-    .site-header.is-dark .main-nav a.active {
-      color: #FFFFFF;
-      background: rgba(255, 255, 255, 0.1);
-      box-shadow: none;
-    }
   }
 
   .header-inner {
@@ -287,7 +211,7 @@ const currentMeta = LOCALE_META[locale];
 
   .brand-wordmark span {
     font-family: var(--font-mono);
-    font-size: 0.64rem;
+    font-size: 0.75rem;
     font-weight: 500;
     letter-spacing: 0.08em;
     text-transform: uppercase;
@@ -361,7 +285,7 @@ const currentMeta = LOCALE_META[locale];
 
   .lang-trigger {
     appearance: none;
-    height: 38px;
+    height: 44px;
     padding: 0 0.72rem;
     border-radius: var(--radius-full);
     background: var(--bg-white);
@@ -387,7 +311,7 @@ const currentMeta = LOCALE_META[locale];
 
   .lang-trigger-code {
     font-family: var(--font-mono);
-    font-size: 0.74rem;
+    font-size: 0.75rem;
     font-weight: 500;
     letter-spacing: 0.04em;
   }
@@ -454,7 +378,7 @@ const currentMeta = LOCALE_META[locale];
 
   .lang-option-code {
     font-family: var(--font-mono);
-    font-size: 0.7rem;
+    font-size: 0.75rem;
     font-weight: 500;
     letter-spacing: 0.05em;
     padding: 0.14rem 0.42rem;
@@ -486,8 +410,8 @@ const currentMeta = LOCALE_META[locale];
     border-radius: 9px;
     color: var(--ink);
     cursor: pointer;
-    width: 38px;
-    height: 38px;
+    width: 44px;
+    height: 44px;
     align-items: center;
     justify-content: center;
     flex-shrink: 0;

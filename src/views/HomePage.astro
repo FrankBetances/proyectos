@@ -3,15 +3,18 @@ import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import ContactModal from '../components/ContactModal.astro';
-import ProblemSolutionMatrix from '../components/ProblemSolutionMatrix.astro';
 import HeroFirstWord from '../components/HeroFirstWord.astro';
 import GaliciaOriginBadge from '../components/GaliciaOriginBadge.astro';
 import PopUpBook from '../components/PopUpBook.astro';
-import { ArrowUpRight, ArrowRight, Mail, Stethoscope, Building2 } from 'lucide-astro';
+import Img from '../components/Img.astro';
+import LuaFace from '../components/LuaFace.astro';
+import LuaV5 from '../components/LuaV5.astro';
+import { ArrowRight, ArrowDown, ArrowUp, Mail, Copy, Check, ChevronDown } from 'lucide-astro';
 import '../styles/home.css';
 import homeData from '../i18n/home.json';
 import commonData from '../i18n/common.json';
-import { localizePath, normalizeBaseUrl, type Locale } from '../i18n/config';
+import { localizePath, normalizeBaseUrl, type Locale, type RouteKey } from '../i18n/config';
+import type { LuaFaceName } from '../scripts/lua-face';
 
 interface Props {
   locale?: Locale;
@@ -21,7 +24,88 @@ const { locale = 'es' } = Astro.props;
 
 const baseUrl = normalizeBaseUrl(import.meta.env.BASE_URL);
 const t = homeData[locale];
-const tagline = commonData[locale].footer.tagline;
+const common = commonData[locale];
+const tagline = common.footer.tagline;
+const EMAIL = 'fbetances@earlifyhealth.com';
+
+/** Índices de `contactModal.topics` que preselecciona cada camino de conversión. */
+const TOPIC_CLINICAL = 1;
+const TOPIC_EDUCATIONAL = 2;
+
+interface Screen {
+  src: string;
+  alt: string;
+}
+
+interface JourneyProduct {
+  route: RouteKey;
+  face: LuaFaceName;
+  name: string;
+  icon: string;
+  badge: string;
+  desc: string;
+  cta: string;
+  facts: string[];
+  device: 'tablet' | 'phones';
+  screens: Screen[];
+}
+
+const journeyProducts: JourneyProduct[] = [
+  {
+    route: 'via',
+    face: 'atenta',
+    name: 'VIA+',
+    icon: '/assets/via-logo.png',
+    badge: t.products.via.badge,
+    desc: t.products.via.desc,
+    cta: t.products.via.cta,
+    facts: t.products.via.facts,
+    device: 'tablet',
+    screens: [{ src: '/assets/via-app-clean.png', alt: t.products.via.alt }]
+  },
+  {
+    route: 'valeria',
+    face: 'amor',
+    name: 'Valeria+',
+    icon: '/assets/valeria-logo.jpg',
+    badge: t.products.valeria.badge,
+    desc: t.products.valeria.desc,
+    cta: t.products.valeria.cta,
+    facts: [],
+    device: 'phones',
+    screens: [
+      { src: '/assets/valeria-screen-bienvenida.png', alt: t.products.valeria.alt1 },
+      { src: '/assets/valeria-screen-practica-mesa.png', alt: t.products.valeria.alt2 }
+    ]
+  },
+  {
+    route: 'descubre-con-lua',
+    face: 'celebracion',
+    name: 'Descubre con Lúa',
+    icon: '/assets/descubre-con-lua/app-icon.png',
+    badge: t.products.descubre.badge,
+    desc: t.products.descubre.desc,
+    cta: t.products.descubre.cta,
+    facts: [],
+    device: 'phones',
+    screens: [
+      { src: '/assets/descubre-con-lua/casa-hoy-rueda.webp', alt: t.products.descubre.alt1 },
+      { src: '/assets/descubre-con-lua/casa-lua-pregunta.webp', alt: t.products.descubre.alt2 }
+    ]
+  }
+];
+
+const journey = t.journey.steps.map((step, i) => ({ ...step, ...journeyProducts[i], num: `0${i + 1}` }));
+
+const archNodes = [
+  { eyebrow: t.architecture.node1Eyebrow, title: t.architecture.node1Title, desc: t.architecture.node1Desc, meta: t.architecture.node1Meta },
+  { eyebrow: t.architecture.node2Eyebrow, title: t.architecture.node2Title, desc: t.architecture.node2Desc, meta: t.architecture.node2Meta },
+  { eyebrow: t.architecture.node3Eyebrow, title: t.architecture.node3Title, desc: t.architecture.node3Desc, meta: t.architecture.node3Meta }
+];
+const archLinks = [
+  { forward: t.architecture.conn1Forward, back: t.architecture.conn1Return },
+  { forward: t.architecture.conn2Forward, back: t.architecture.conn2Return }
+];
 
 function buildTown(width: number, height: number) {
   let seed = 32900;
@@ -77,7 +161,7 @@ const homeJsonLd = {
       "url": "https://earlifyhealth.com/",
       "logo": "https://earlifyhealth.com/assets/earlify-logo.png",
       "description": t.seo.description,
-      "email": "fbetances@earlifyhealth.com",
+      "email": EMAIL,
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Tecnopole, Parque Tecnolóxico de Galicia",
@@ -89,11 +173,11 @@ const homeJsonLd = {
         "@id": "https://earlifyhealth.com/#founder"
       },
       "award": [
-        "Business Factory Health&Care 2026",
+        "Premio Innovación en Salud SERGAS 2023",
         "Sello de Calidad ITEMAS-ISCIII 2024",
         "Premio Ennova Health 2023 y 2025",
-        "Premio Innovación en Salud SERGAS 2023",
-        "Maker Faire Galicia 2026"
+        "Maker Faire Galicia 2026",
+        "Business Factory Health&Care 2026"
       ]
     },
     {
@@ -124,456 +208,379 @@ const homeJsonLd = {
   <Header activeTab="earlify" locale={locale} routeKey="home" />
 
   <main id="main-content" class="home">
-    <!-- 1. HERO EDITORIAL CON ONDA ACÚSTICA VECTORIAL -->
-    <section class="hero-night" data-header-dark aria-labelledby="hero-heading">
-      <div class="hero-screen">
-        <HeroFirstWord syllables={t.hero.wordSyllables} />
-        <div class="grid-12 hero-grid">
-          <div class="hero-word-slot" data-word-slot aria-hidden="true"></div>
-          <div class="hero-copy">
-            <p class="hero-kicker">{t.hero.pill}</p>
+    <!-- 1. HERO: titular, prueba real y llamada principal en la primera pantalla -->
+    <section class="hero field field-turquoise" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <ul class="hero-proof">
+            {t.hero.proof.map((fact) => (
+              <li>{fact}</li>
+            ))}
+          </ul>
 
-            <h1 id="hero-heading" class="hero-title">
-              {t.hero.h1Main}
-            </h1>
+          <h1 id="hero-heading" class="hero-title">
+            {t.hero.h1Pre} <em class="serif-italic">{t.hero.h1Em}</em> {t.hero.h1Post}
+          </h1>
 
-            <p class="hero-lead">{t.hero.lead}</p>
+          <p class="hero-lead">{t.hero.lead}</p>
 
-            <p class="hero-sub">{t.hero.sub}</p>
-
-            <div class="btn-row">
-              <button type="button" data-open-contact class="btn hero-btn-primary">{t.hero.ctaPrimary}</button>
-              <a href="#productos" class="btn hero-btn-secondary">{t.hero.ctaSecondary}</a>
-            </div>
+          <div class="hero-actions">
+            <button type="button" data-open-contact class="btn btn-primary btn-lg">
+              <span>{t.hero.ctaPrimary}</span>
+              <ArrowRight size={18} stroke-width={2} aria-hidden="true" />
+            </button>
+            <a href="#productos" class="text-link">
+              <span>{t.hero.ctaSecondary}</span>
+              <ArrowDown size={17} stroke-width={2} aria-hidden="true" />
+            </a>
           </div>
         </div>
-      </div>
 
-      <div class="grid-12">
-        <div class="hero-stage" aria-label={t.hero.stageAria}>
-          <div class="stage-grid">
-            <div class="stage-col stage-side">
-              <div class="device-phone stage-phone">
-                <img
-                  src={`${baseUrl}/assets/valeria-screen-bienvenida.png`}
-                  alt={t.hero.valeriaAlt}
-                  decoding="async"
-                />
-              </div>
-              <span class="stage-label"><strong>{t.hero.valeriaLabelStrong}</strong>{t.hero.valeriaLabelRest}</span>
-            </div>
-
-            <div class="stage-col stage-center">
-              <div class="device-tablet stage-tablet">
-                <img
-                  src={`${baseUrl}/assets/via-app-clean.png`}
-                  alt={t.hero.viaAlt}
-                  fetchpriority="high"
-                  decoding="async"
-                />
-              </div>
-              <span class="stage-label"><strong>{t.hero.viaLabelStrong}</strong>{t.hero.viaLabelRest}</span>
-            </div>
-
-            <div class="stage-col stage-side">
-              <div class="device-phone stage-phone">
-                <img
-                  src={`${baseUrl}/assets/descubre-con-lua/casa-hoy-rueda.webp`}
-                  alt={t.hero.descubreAlt}
-                  decoding="async"
-                />
-              </div>
-              <span class="stage-label"><strong>{t.hero.descubreLabelStrong}</strong>{t.hero.descubreLabelRest}</span>
-            </div>
-          </div>
+        <div class="hero-visual">
+          <HeroFirstWord syllables={t.hero.wordSyllables} />
         </div>
       </div>
     </section>
 
-    <!-- 2. RECONOCIMIENTOS Y CREDENCIALES INSTITUCIONALES DESTACADAS -->
-    <section class="credentials-band" aria-labelledby="credentials-title">
+    <!-- 2. CINTA ÚNICA DE RECONOCIMIENTOS, 2023 → 2026 -->
+    <section class="ribbon" aria-labelledby="ribbon-title">
       <div class="container">
-        <div class="credentials-header">
-          <div>
-            <span class="overline" style="margin-bottom: 0.55rem;">{t.credentials.overline}</span>
-            <h2 id="credentials-title" class="credentials-headline">{t.credentials.headline}</h2>
-          </div>
-          <span class="credentials-badge">{t.credentials.badge}</span>
+        <div class="ribbon-head">
+          <h2 id="ribbon-title" class="overline">{t.credentials.overline}</h2>
+          <span class="ribbon-count">{t.credentials.badge}</span>
         </div>
 
-        <ul class="credentials-grid">
+        <ol class="ribbon-list">
           {t.credentials.items.map((item) => (
-            <li class="credential-card">
-              <div class="credential-top">
-                <span class="credential-year">{item.year}</span>
-                <span class="credential-tag">{item.tag}</span>
-              </div>
-              <h3 class="credential-name">{item.title}</h3>
-              <p class="credential-issuer">{item.issuer}</p>
+            <li class="ribbon-item">
+              <span class="ribbon-year">{item.year}</span>
+              <strong class="ribbon-name">{item.title}</strong>
+              <span class="ribbon-meta">{item.meta}</span>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+
+    <!-- 3. EL RETO, EN TRES CIFRAS -->
+    <section id="evidencia" class="band evidence" aria-labelledby="evidencia-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="overline">{t.evidence.overline}</span>
+          <h2 id="evidencia-heading" class="section-h2">
+            {t.evidence.h2Main} <span class="serif-italic">{t.evidence.h2Italic}</span>
+          </h2>
+        </div>
+
+        <ul class="evidence-stats">
+          {t.evidence.indicators.map((ind) => (
+            <li class="evidence-stat">
+              <span class="evidence-value">{ind.value}</span>
+              <p class="evidence-label">{ind.label}</p>
+              <cite class="evidence-cite">{ind.citation}</cite>
             </li>
           ))}
         </ul>
       </div>
     </section>
 
-    <!-- 3. EVIDENCIA CIENTÍFICA -->
-    <section id="evidencia" class="band band-white" aria-labelledby="evidencia-heading">
+    <!-- 4. EL RECORRIDO EN TRES TIEMPOS: CONSULTA → CASA → ESCUELA -->
+    <section id="productos" class="band journey" aria-labelledby="journey-heading">
+      <div class="container journey-grid">
+        <div class="journey-intro">
+          <span class="overline">{t.journey.overline}</span>
+          <h2 id="journey-heading" class="section-h2">
+            {t.journey.h2Main} <span class="serif-italic">{t.journey.h2Italic}</span>
+          </h2>
+          <p class="section-lead">{t.journey.lead}</p>
+        </div>
+
+        <div class="journey-rail" data-journey-rail>
+          <LuaFace face="atenta" class="journey-lua" />
+          <ol class="journey-stepper">
+            {journey.map((step, i) => (
+              <li>
+                <a href={`#recorrido-${i + 1}`} class={i === 0 ? 'is-active' : ''} data-journey-link={i} aria-current={i === 0 ? 'step' : undefined}>
+                  <span class="journey-stepper-num">{step.num}</span>
+                  <span class="journey-stepper-place">{step.place}</span>
+                </a>
+              </li>
+            ))}
+          </ol>
+        </div>
+
+        <div class="journey-steps">
+          {journey.map((step, i) => (
+            <article id={`recorrido-${i + 1}`} class="journey-step" data-journey-step={i} data-face={step.face}>
+              <div class={`journey-visual journey-visual-${step.device}`}>
+                {step.device === 'tablet' ? (
+                  <div class="device-tablet">
+                    <Img src={step.screens[0].src} alt={step.screens[0].alt} widths={[320, 461]} sizes="(max-width: 640px) 70vw, 420px" />
+                  </div>
+                ) : (
+                  step.screens.map((screen) => (
+                    <div class="device-phone">
+                      <Img src={screen.src} alt={screen.alt} widths={[180, 280, 430]} sizes="(max-width: 640px) 36vw, 200px" />
+                    </div>
+                  ))
+                )}
+              </div>
+
+              <div class="journey-copy">
+                <p class="journey-place">
+                  <span>{step.num}</span>
+                  {step.place}
+                </p>
+                <h3 class="journey-title">{step.title}</h3>
+                <div class="journey-product">
+                  <Img src={step.icon} alt="" class="journey-icon" widths={[44, 88, 132]} sizes="44px" />
+                  <strong>{step.name}</strong>
+                  <span class="status-pill status-pill-teal">{step.badge}</span>
+                </div>
+                <p class="journey-desc">{step.desc}</p>
+                {step.facts.length > 0 && (
+                  <ul class="journey-facts">
+                    {step.facts.map((fact) => (
+                      <li>{fact}</li>
+                    ))}
+                  </ul>
+                )}
+                <a href={localizePath(step.route, locale, baseUrl)} class="text-link">
+                  <span>{step.cta}</span>
+                  <ArrowRight size={17} stroke-width={2} aria-hidden="true" />
+                </a>
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. LOS DOS OBJETOS: LÚA Y CONSTRUYE CON LÚA -->
+    <section class="band objects" aria-labelledby="objects-heading">
       <div class="container">
-        <div class="evidence-layout">
-          <div class="evidence-editorial">
-            <span class="overline">{t.evidence.overline}</span>
-            <h2 id="evidencia-heading" class="section-h2">
-              {t.evidence.h2Main} <span class="serif-italic">{t.evidence.h2Italic}</span>
-            </h2>
-            <p class="evidence-body">{t.evidence.body1}</p>
-            <p class="evidence-body">{t.evidence.body2}</p>
-            <p class="evidence-hint">{t.evidence.hint}</p>
+        <div class="section-head">
+          <span class="overline">{t.objects.overline}</span>
+          <h2 id="objects-heading" class="section-h2">
+            {t.objects.h2Main} <span class="serif-italic">{t.objects.h2Italic}</span>
+          </h2>
+        </div>
+
+        <div class="objects-grid">
+          <a href={localizePath('lua', locale, baseUrl)} class="object-tile object-tile-lua" data-face-scrub>
+            <div class="object-stage">
+              <div class="object-lua-render">
+                <LuaV5 alt={t.products.lua.alt} loading="lazy" sizes="(max-width: 640px) 52vw, 300px" />
+              </div>
+              <LuaFace face="neutra" class="object-lua-face" />
+            </div>
+            <div class="object-copy">
+              <span class="status-pill">{t.products.lua.badge}</span>
+              <h3>Lúa</h3>
+              <p>{t.products.lua.desc}</p>
+              <span class="text-link">
+                <span>{t.products.lua.cta}</span>
+                <ArrowRight size={17} stroke-width={2} aria-hidden="true" />
+              </span>
+            </div>
+          </a>
+
+          <a href={localizePath('construye-con-lua', locale, baseUrl)} class="object-tile object-tile-construye">
+            <div class="object-stage">
+              <Img
+                src="/assets/construye/portada.jpg"
+                alt={t.products.construye.alt}
+                class="object-construye-render"
+                widths={[480, 720, 960, 1280]}
+                sizes="(max-width: 1024px) 92vw, 560px"
+              />
+            </div>
+            <div class="object-copy">
+              <span class="status-pill">{t.products.construye.badge}</span>
+              <h3>Construye con Lúa</h3>
+              <p>{t.products.construye.desc}</p>
+              <span class="text-link">
+                <span>{t.products.construye.cta}</span>
+                <ArrowRight size={17} stroke-width={2} aria-hidden="true" />
+              </span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. ARQUITECTURA LOCAL Y PRIVACIDAD -->
+    <section id="arquitectura" class="band arch" aria-labelledby="arch-heading">
+      <div class="container">
+        <div class="section-head section-head-split">
+          <div>
+            <span class="overline">{t.architecture.overline}</span>
+            <h2 id="arch-heading" class="section-h2">{t.architecture.h2}</h2>
+          </div>
+          <p class="section-lead">{t.architecture.lead}</p>
+        </div>
+
+        <div class="arch-grid">
+          <div class="arch-flow" role="group" aria-label={t.architecture.diagramAria}>
+            <p class="arch-flow-pill">{t.architecture.framePill}</p>
+            {archNodes.map((node, i) => (
+              <>
+                <div class="arch-node">
+                  <span class="arch-node-eyebrow">{node.eyebrow}</span>
+                  <h3>{node.title}</h3>
+                  <p>{node.desc}</p>
+                  <span class="arch-node-meta">{node.meta}</span>
+                </div>
+                {archLinks[i] && (
+                  <div class="arch-link">
+                    <span class="arch-link-lane">
+                      <ArrowDown size={16} stroke-width={2} aria-hidden="true" />
+                      {archLinks[i].forward}
+                    </span>
+                    <span class="arch-link-lane arch-link-lane-back">
+                      <ArrowUp size={16} stroke-width={2} aria-hidden="true" />
+                      {archLinks[i].back}
+                    </span>
+                  </div>
+                )}
+              </>
+            ))}
           </div>
 
-          <div class="evidence-indicators" role="list">
-            {t.evidence.indicators.map((ind, idx) => (
-              <button
-                type="button"
-                class={`indicator-card ${idx === 0 ? 'is-active' : ''}`}
-                data-indicator-btn
-                aria-expanded={idx === 0 ? 'true' : 'false'}
-              >
-                <div class="indicator-top">
-                  <span class="indicator-val">{ind.value}</span>
-                  <span class="indicator-pill">{t.evidence.pillLabel}</span>
-                </div>
-                <p class="indicator-label">{ind.label}</p>
-                <div class="indicator-citation-box">
-                  <span class="indicator-cite">{ind.citation}</span>
-                  <p class="indicator-detail">{ind.detail}</p>
-                </div>
-              </button>
+          <div class="arch-pillars">
+            {t.architecture.pillars.map((pillar, i) => (
+              <details class="arch-pillar" name="arch-pillars" open={i === 0}>
+                <summary>
+                  <span>{pillar.title}</span>
+                  <ChevronDown size={20} stroke-width={1.85} aria-hidden="true" />
+                </summary>
+                <p>{pillar.desc}</p>
+              </details>
             ))}
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 4. PROBLEMAS Y SOLUCIONES -->
-    <ProblemSolutionMatrix locale={locale} />
-
-    <!-- 5. ARQUITECTURA Y PRIVACIDAD -->
-    <section id="arquitectura" class="band band-obsidian" data-header-dark aria-labelledby="arch-heading">
+    <!-- 7. HOJA DE RUTA REGULATORIA -->
+    <section id="hoja-de-ruta" class="band roadmap" aria-labelledby="roadmap-heading">
       <div class="container">
-        <div class="arch-header">
-          <div>
-            <span class="overline overline-dark">{t.architecture.overline}</span>
-            <h2 id="arch-heading" class="section-h2 section-h2-dark">{t.architecture.h2}</h2>
-          </div>
-          <p class="section-lead section-lead-dark">{t.architecture.lead}</p>
-        </div>
-
-        <div class="arch-diagram-frame" aria-label={t.architecture.diagramAria}>
-          <div class="arch-frame-bar">
-            <span class="arch-frame-kicker">{t.architecture.frameKicker}</span>
-            <span class="arch-frame-pill">{t.architecture.framePill}</span>
-          </div>
-
-          <div class="arch-flow">
-            <div class="arch-node">
-              <div class="arch-node-head">
-                <span class="arch-node-eyebrow">{t.architecture.node1Eyebrow}</span>
-              </div>
-              <h3>{t.architecture.node1Title}</h3>
-              <p>{t.architecture.node1Desc}</p>
-              <span class="arch-node-meta">{t.architecture.node1Meta}</span>
-            </div>
-
-            <div class="arch-connector">
-              <div class="arch-lane arch-lane-forward">
-                <span class="arch-lane-pill">{t.architecture.conn1Forward}</span>
-                <svg viewBox="0 0 96 14" fill="none" class="arch-arrow-svg" aria-hidden="true">
-                  <line x1="2" y1="7" x2="88" y2="7" stroke="#5EEAD4" stroke-width="1.6" />
-                  <path d="M83 2.5L91 7L83 11.5" stroke="#5EEAD4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
-                </svg>
-              </div>
-              <div class="arch-lane arch-lane-return">
-                <svg viewBox="0 0 96 14" fill="none" class="arch-arrow-svg" aria-hidden="true">
-                  <line x1="8" y1="7" x2="94" y2="7" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="4 4" />
-                  <path d="M13 2.5L5 7L13 11.5" stroke="#94A3B8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-                </svg>
-                <span class="arch-lane-pill arch-lane-pill-muted">{t.architecture.conn1Return}</span>
-              </div>
-            </div>
-
-            <div class="arch-node arch-node-center">
-              <div class="arch-node-head">
-                <span class="arch-node-eyebrow">{t.architecture.node2Eyebrow}</span>
-              </div>
-              <h3>{t.architecture.node2Title}</h3>
-              <p>{t.architecture.node2Desc}</p>
-              <span class="arch-node-meta arch-node-meta-accent">{t.architecture.node2Meta}</span>
-            </div>
-
-            <div class="arch-connector">
-              <div class="arch-lane arch-lane-forward">
-                <span class="arch-lane-pill">{t.architecture.conn2Forward}</span>
-                <svg viewBox="0 0 96 14" fill="none" class="arch-arrow-svg" aria-hidden="true">
-                  <line x1="2" y1="7" x2="88" y2="7" stroke="#5EEAD4" stroke-width="1.6" />
-                  <path d="M83 2.5L91 7L83 11.5" stroke="#5EEAD4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
-                </svg>
-              </div>
-              <div class="arch-lane arch-lane-return">
-                <svg viewBox="0 0 96 14" fill="none" class="arch-arrow-svg" aria-hidden="true">
-                  <line x1="8" y1="7" x2="94" y2="7" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="4 4" />
-                  <path d="M13 2.5L5 7L13 11.5" stroke="#94A3B8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-                </svg>
-                <span class="arch-lane-pill arch-lane-pill-muted">{t.architecture.conn2Return}</span>
-              </div>
-            </div>
-
-            <div class="arch-node">
-              <div class="arch-node-head">
-                <span class="arch-node-eyebrow">{t.architecture.node3Eyebrow}</span>
-              </div>
-              <h3>{t.architecture.node3Title}</h3>
-              <p>{t.architecture.node3Desc}</p>
-              <span class="arch-node-meta">{t.architecture.node3Meta}</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="obsidian-pillars">
-          {t.architecture.pillars.map((pillar) => (
-            <div class="obsidian-pillar">
-              <h3>{pillar.title}</h3>
-              <p>{pillar.desc}</p>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
-
-    <!-- 6. SUITE DE LOS 5 PRODUCTOS -->
-    <section id="productos" class="band band-soft" aria-labelledby="productos-heading">
-      <div class="container">
-        <div class="section-intro">
-          <span class="overline">{t.products.overline}</span>
-          <h2 id="productos-heading" class="section-h2">{t.products.h2}</h2>
-          <p class="section-lead" style="margin-top: 0.9rem;">{t.products.lead}</p>
-        </div>
-
-        <div class="bento-grid">
-          <a href={localizePath('via', locale, baseUrl)} class="bento-card bento-wide">
-            <div class="bento-wide-copy">
-              <div class="bento-meta-row">
-                <img src={`${baseUrl}/assets/via-logo.png`} alt="VIA+" class="bento-icon" loading="lazy" decoding="async" />
-                <span class="status-pill status-pill-teal">{t.products.via.badge}</span>
-              </div>
-              <h3>VIA+</h3>
-              <p class="bento-subtitle">{t.products.via.desc}</p>
-              <div class="bento-facts">
-                {t.products.via.facts.map((fact) => (
-                  <span>{fact}</span>
-                ))}
-              </div>
-              <span class="bento-link"><span>{t.products.via.cta}</span><ArrowUpRight size={18} stroke-width={1.75} aria-hidden="true" /></span>
-            </div>
-            <div class="bento-wide-visual">
-              <div class="device-tablet bento-tablet">
-                <img src={`${baseUrl}/assets/via-app-clean.png`} alt={t.products.via.alt} loading="lazy" decoding="async" />
-              </div>
-            </div>
-          </a>
-
-          <a href={localizePath('valeria', locale, baseUrl)} class="bento-card bento-half">
-            <div class="bento-meta-row">
-              <img src={`${baseUrl}/assets/valeria-logo.jpg`} alt="Valeria+" class="bento-icon" loading="lazy" decoding="async" />
-              <span class="status-pill status-pill-teal">{t.products.valeria.badge}</span>
-            </div>
-            <h3>Valeria+</h3>
-            <p class="bento-subtitle">{t.products.valeria.desc}</p>
-            <div class="bento-phone-stage">
-              <div class="device-phone bento-phone">
-                <img src={`${baseUrl}/assets/valeria-screen-bienvenida.png`} alt={t.products.valeria.alt1} loading="lazy" decoding="async" />
-              </div>
-              <div class="device-phone bento-phone bento-phone-offset">
-                <img src={`${baseUrl}/assets/valeria-screen-practica-mesa.png`} alt={t.products.valeria.alt2} loading="lazy" decoding="async" />
-              </div>
-            </div>
-            <span class="bento-link"><span>{t.products.valeria.cta}</span><ArrowUpRight size={18} stroke-width={1.75} aria-hidden="true" /></span>
-          </a>
-
-          <a href={localizePath('descubre-con-lua', locale, baseUrl)} class="bento-card bento-half">
-            <div class="bento-meta-row">
-              <img src={`${baseUrl}/assets/descubre-con-lua/app-icon.png`} alt="Descubre con Lúa" class="bento-icon" loading="lazy" decoding="async" />
-              <span class="status-pill status-pill-teal">{t.products.descubre.badge}</span>
-            </div>
-            <h3>Descubre con Lúa</h3>
-            <p class="bento-subtitle">{t.products.descubre.desc}</p>
-            <div class="bento-phone-stage">
-              <div class="device-phone bento-phone">
-                <img src={`${baseUrl}/assets/descubre-con-lua/casa-hoy-rueda.webp`} alt={t.products.descubre.alt1} loading="lazy" decoding="async" />
-              </div>
-              <div class="device-phone bento-phone bento-phone-offset">
-                <img src={`${baseUrl}/assets/descubre-con-lua/casa-lua-pregunta.webp`} alt={t.products.descubre.alt2} loading="lazy" decoding="async" />
-              </div>
-            </div>
-            <span class="bento-link"><span>{t.products.descubre.cta}</span><ArrowUpRight size={18} stroke-width={1.75} aria-hidden="true" /></span>
-          </a>
-
-          <a href={localizePath('lua', locale, baseUrl)} class="bento-card bento-half">
-            <div class="bento-meta-row">
-              <img src={`${baseUrl}/assets/lua-mascota-valeria.png`} alt="Lúa" class="bento-icon bento-icon-contain" loading="lazy" decoding="async" />
-              <span class="status-pill">{t.products.lua.badge}</span>
-            </div>
-            <h3>Lúa</h3>
-            <p class="bento-subtitle">{t.products.lua.desc}</p>
-            <div class="bento-visual-box">
-              <img src={`${baseUrl}/assets/lua/lua-v5-montada-ancha.webp`} alt={t.products.lua.alt} width="1600" height="1000" loading="lazy" decoding="async" />
-            </div>
-            <span class="bento-link"><span>{t.products.lua.cta}</span><ArrowUpRight size={18} stroke-width={1.75} aria-hidden="true" /></span>
-          </a>
-
-          <a href={localizePath('construye-con-lua', locale, baseUrl)} class="bento-card bento-half">
-            <div class="bento-meta-row">
-              <img src={`${baseUrl}/assets/valeria_lua.png`} alt="Construye con Lúa" class="bento-icon bento-icon-contain" loading="lazy" decoding="async" />
-              <span class="status-pill">{t.products.construye.badge}</span>
-            </div>
-            <h3>Construye con Lúa</h3>
-            <p class="bento-subtitle">{t.products.construye.desc}</p>
-            <div class="bento-visual-box">
-              <img src={`${baseUrl}/assets/construye/portada.jpg`} alt={t.products.construye.alt} loading="lazy" decoding="async" />
-            </div>
-            <span class="bento-link"><span>{t.products.construye.cta}</span><ArrowUpRight size={18} stroke-width={1.75} aria-hidden="true" /></span>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- 7. SOLUCIONES INSTITUCIONALES -->
-    <section id="soluciones" class="band band-white" aria-labelledby="soluciones-heading">
-      <div class="container">
-        <div class="solutions-top">
-          <div>
-            <span class="overline">{t.solutions.overline}</span>
-            <h2 id="soluciones-heading" class="section-h2">{t.solutions.h2}</h2>
-          </div>
-
-          <div class="segmented" role="tablist" aria-label={t.solutions.tablistAria} data-tab-group="institutional">
-            <button type="button" role="tab" aria-selected="true" aria-controls="panel-clinico" id="tab-clinico" tabindex="0" class="seg-btn active">
-              <Stethoscope size={20} stroke-width={1.75} aria-hidden="true" />
-              <span>{t.solutions.tabClinical}</span>
-            </button>
-            <button type="button" role="tab" aria-selected="false" aria-controls="panel-educativo" id="tab-educativo" tabindex="-1" class="seg-btn">
-              <Building2 size={20} stroke-width={1.75} aria-hidden="true" />
-              <span>{t.solutions.tabEducational}</span>
-            </button>
-          </div>
-        </div>
-
-        <div class="sol-panels">
-          <div id="panel-clinico" role="tabpanel" aria-labelledby="tab-clinico" data-tab-panel="institutional" class="sol-panel active">
-            <div class="grid-3">
-              {t.solutions.clinicalCards.map((card) => (
-                <article class="solution-card">
-                  <h3>{card.title}</h3>
-                  <p>{card.desc}</p>
-                </article>
-              ))}
-            </div>
-          </div>
-
-          <div id="panel-educativo" role="tabpanel" aria-labelledby="tab-educativo" data-tab-panel="institutional" class="sol-panel" hidden>
-            <div class="grid-3">
-              {t.solutions.educationalCards.map((card) => (
-                <article class="solution-card">
-                  <h3>{card.title}</h3>
-                  <p>{card.desc}</p>
-                </article>
-              ))}
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 8. HOJA DE RUTA REGULATORIA Y TECNOLÓGICA -->
-    <section id="hoja-de-ruta" class="band band-soft" aria-labelledby="roadmap-heading">
-      <div class="container">
-        <div class="section-intro">
+        <div class="section-head">
           <span class="overline">{t.roadmap.overline}</span>
           <h2 id="roadmap-heading" class="section-h2">{t.roadmap.h2}</h2>
         </div>
 
-        <div class="timeline-grid">
+        <ol class="roadmap-list">
           {t.roadmap.steps.map((step) => (
-            <div class="timeline-item">
-              <span class={`timeline-year ${step.accent ? 'timeline-year-accent' : ''}`}>{step.year}</span>
-              <div class={`timeline-bar ${step.accent ? 'timeline-bar-accent' : ''}`}>
-                <span class={`timeline-dot ${step.accent ? 'timeline-dot-accent' : ''}`}></span>
+            <li class={`roadmap-step ${step.accent ? 'roadmap-step-goal' : ''}`}>
+              <span class="roadmap-year">{step.year}</span>
+              <div>
+                <h3>{step.title}</h3>
+                <p>{step.desc}</p>
               </div>
-              <h3>{step.title}</h3>
-              <p>{step.desc}</p>
-            </div>
+            </li>
           ))}
-        </div>
+        </ol>
       </div>
     </section>
 
-    <!-- 9. NIVEL 1: QUIÉN ESTÁ DETRÁS (BLOQUE COMPACTO DE ORIGEN Y RESPALDO) -->
-    <section id="origen" class="band band-obsidian origin-night" data-header-dark aria-labelledby="origin-preview-heading">
+    <!-- 8. QUIÉN ESTÁ DETRÁS: OURENSE -->
+    <section id="origen" class="band origin" aria-labelledby="origin-heading">
       <div class="container">
+        <div class="origin-grid">
+          <div class="origin-copy">
+            <span class="overline">{t.originPreview.overline}</span>
+            <h2 id="origin-heading" class="section-h2">{t.originPreview.h2}</h2>
+          </div>
+          <div class="origin-body">
+            <p>{t.originPreview.p1}</p>
+            <p>{t.originPreview.p2}</p>
+            <a href={localizePath('origen', locale, baseUrl)} class="btn btn-secondary">
+              <span>{t.originPreview.cta}</span>
+              <ArrowRight size={17} stroke-width={1.85} aria-hidden="true" />
+            </a>
+          </div>
+        </div>
+
         <div class="origin-place">
           <GaliciaOriginBadge label={t.originPreview.placeLabel} detail={t.originPreview.placeDetail} variant="stamp" />
           <p class="origin-city" aria-hidden="true">Ourense</p>
-          <svg class="origin-town" viewBox={`0 0 ${town.width} ${town.height}`} preserveAspectRatio="xMidYMax slice" aria-hidden="true" data-origin-town>
-            {town.houses.map((h) => (
-              <path d={h.path} class="origin-house" />
-            ))}
-            {town.windows.map((w) => (
-              <rect x={w.x} y={w.y} width={w.w} height={w.h} class="origin-window" style={`--i:${w.order}`} />
-            ))}
-          </svg>
-        </div>
-
-        <div class="origin-preview-layout">
-          <div class="origin-preview-copy">
-            <span class="overline">{t.originPreview.overline}</span>
-            <h2 id="origin-preview-heading" class="section-h2">{t.originPreview.h2}</h2>
-            <p class="origin-preview-p">{t.originPreview.p1}</p>
-            <p class="origin-preview-p">{t.originPreview.p2}</p>
-            <div class="origin-preview-actions">
-              <a href={localizePath('origen', locale, baseUrl)} class="btn btn-secondary">
-                <span>{t.originPreview.cta}</span>
-                <ArrowRight size={17} stroke-width={1.85} aria-hidden="true" />
-              </a>
-            </div>
-          </div>
-
-          <div class="origin-preview-rail">
-            <ol class="origin-milestone-list">
-              {t.originPreview.milestones.map((m) => (
-                <li class="origin-milestone-item">
-                  <span class="origin-milestone-year">{m.year}</span>
-                  <span class="origin-milestone-text">{m.text}</span>
-                </li>
-              ))}
-            </ol>
-          </div>
         </div>
       </div>
+      <svg class="origin-town" viewBox={`0 0 ${town.width} ${town.height}`} preserveAspectRatio="xMidYMax slice" aria-hidden="true" data-origin-town>
+        {town.houses.map((h) => (
+          <path d={h.path} class="origin-house" />
+        ))}
+        {town.windows.map((w) => (
+          <rect x={w.x} y={w.y} width={w.w} height={w.h} class="origin-window" style={`--i:${w.order}`} />
+        ))}
+      </svg>
     </section>
 
-    <!-- 10. CIERRE EJECUTIVO -->
-    <section class="band band-obsidian band-cta" data-header-dark aria-labelledby="cta-heading">
+    <!-- 9. CIERRE: TRES CAMINOS DE CONVERSIÓN -->
+    <section id="soluciones" class="band paths field field-coral" aria-labelledby="paths-heading">
       <div class="container">
-        <div class="exec-cta">
-          <span class="overline overline-dark" style="margin-bottom: 1rem;">{t.cta.overline}</span>
-          <h2 id="cta-heading">{t.cta.h2}</h2>
-          <p>{t.cta.desc}</p>
-          <div class="btn-row">
-            <button type="button" data-open-contact class="btn btn-white">{t.cta.primary}</button>
-            <a href={`mailto:fbetances@earlifyhealth.com?subject=${encodeURIComponent(t.cta.emailSubject)}`} class="btn btn-ghost-dark">
-              <Mail size={18} stroke-width={1.75} aria-hidden="true" />
-              <span>fbetances@earlifyhealth.com</span>
-            </a>
-          </div>
+        <div class="section-head">
+          <span class="overline">{t.paths.overline}</span>
+          <h2 id="paths-heading" class="section-h2">
+            {t.paths.h2Main} <span class="serif-italic">{t.paths.h2Italic}</span>
+          </h2>
+        </div>
+
+        <div class="paths-grid">
+          <article class="path-card path-card-primary">
+            <span class="path-num">01</span>
+            <h3>{t.paths.clinical.audience}</h3>
+            <p>{t.paths.clinical.desc}</p>
+            <ul class="path-points">
+              {t.paths.clinical.points.map((point) => (
+                <li>
+                  <Check size={16} stroke-width={2.2} aria-hidden="true" />
+                  <span>{point}</span>
+                </li>
+              ))}
+            </ul>
+            <button type="button" data-open-contact data-contact-topic-index={TOPIC_CLINICAL} class="btn btn-lg path-btn">
+              <span>{t.paths.clinical.cta}</span>
+              <ArrowRight size={18} stroke-width={2} aria-hidden="true" />
+            </button>
+          </article>
+
+          <article class="path-card">
+            <span class="path-num">02</span>
+            <h3>{t.paths.educational.audience}</h3>
+            <p>{t.paths.educational.desc}</p>
+            <ul class="path-points">
+              {t.paths.educational.points.map((point) => (
+                <li>
+                  <Check size={16} stroke-width={2.2} aria-hidden="true" />
+                  <span>{point}</span>
+                </li>
+              ))}
+            </ul>
+            <button type="button" data-open-contact data-contact-topic-index={TOPIC_EDUCATIONAL} class="btn btn-primary btn-lg path-btn">
+              <span>{t.paths.educational.cta}</span>
+              <ArrowRight size={18} stroke-width={2} aria-hidden="true" />
+            </button>
+          </article>
+
+          <article class="path-card">
+            <span class="path-num">03</span>
+            <h3>{t.paths.founders.audience}</h3>
+            <p>{t.paths.founders.desc}</p>
+            <p class="path-email">{EMAIL}</p>
+            <div class="path-actions">
+              <a href={`mailto:${EMAIL}?subject=${encodeURIComponent(t.paths.emailSubject)}`} class="btn btn-primary btn-lg path-btn">
+                <Mail size={18} stroke-width={1.85} aria-hidden="true" />
+                <span>{t.paths.founders.cta}</span>
+              </a>
+              <button type="button" class="copy-btn" data-copy-email data-copy-label={common.contactModal.copy} data-copied-label={common.contactModal.copied}>
+                <Copy size={18} stroke-width={1.85} class="copy-icon-default" aria-hidden="true" />
+                <Check size={18} stroke-width={2.2} class="copy-icon-done" aria-hidden="true" />
+                <span data-copy-text aria-live="polite">{common.contactModal.copy}</span>
+              </button>
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -585,1102 +592,98 @@ const homeJsonLd = {
 </Layout>
 
 <script>
-  document.addEventListener('DOMContentLoaded', () => {
-    const tabGroups = document.querySelectorAll<HTMLElement>('[data-tab-group]');
+  import { LUA_FACES, setLuaFace, type LuaFaceName } from '../scripts/lua-face';
 
-    tabGroups.forEach((groupEl) => {
-      const groupName = groupEl.getAttribute('data-tab-group');
-      const tabs = Array.from(groupEl.querySelectorAll<HTMLButtonElement>('[role="tab"]'));
-      const panels = Array.from(
-        document.querySelectorAll<HTMLElement>(`[data-tab-panel="${groupName}"]`)
-      );
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-      const activateTab = (tab: HTMLButtonElement, moveFocus = false) => {
-        const targetId = tab.getAttribute('aria-controls');
-        tabs.forEach((t) => {
-          const isSelected = t === tab;
-          t.setAttribute('aria-selected', isSelected ? 'true' : 'false');
-          t.setAttribute('tabindex', isSelected ? '0' : '-1');
-          t.classList.toggle('active', isSelected);
-          t.classList.toggle('is-active', isSelected);
-        });
-        panels.forEach((p) => {
-          const match = p.id === targetId;
-          p.hidden = !match;
-          p.classList.toggle('active', match);
-          p.classList.toggle('is-active', match);
-        });
-        if (moveFocus) tab.focus();
-      };
+  /** Recorrido en tres tiempos: marca el paso que cruza el centro de la pantalla. */
+  function initJourney() {
+    const rail = document.querySelector<HTMLElement>('[data-journey-rail]');
+    const steps = Array.from(document.querySelectorAll<HTMLElement>('[data-journey-step]'));
+    if (!rail || !steps.length) return;
+    const links = Array.from(rail.querySelectorAll<HTMLAnchorElement>('[data-journey-link]'));
+    const lua = rail.querySelector<HTMLElement>('[data-lua-face]');
 
-      tabs.forEach((tab, index) => {
-        tab.addEventListener('click', () => activateTab(tab));
-        tab.addEventListener('keydown', (event) => {
-          if (event.key === 'ArrowRight' || event.key === 'ArrowDown') {
-            event.preventDefault();
-            activateTab(tabs[(index + 1) % tabs.length], true);
-          } else if (event.key === 'ArrowLeft' || event.key === 'ArrowUp') {
-            event.preventDefault();
-            activateTab(tabs[(index - 1 + tabs.length) % tabs.length], true);
-          } else if (event.key === 'Home') {
-            event.preventDefault();
-            activateTab(tabs[0], true);
-          } else if (event.key === 'End') {
-            event.preventDefault();
-            activateTab(tabs[tabs.length - 1], true);
-          }
-        });
+    const activate = (step: HTMLElement) => {
+      const index = Number(step.dataset.journeyStep);
+      links.forEach((link, i) => {
+        link.classList.toggle('is-active', i === index);
+        if (i === index) link.setAttribute('aria-current', 'step');
+        else link.removeAttribute('aria-current');
       });
-    });
-
-    const town = document.querySelector<SVGSVGElement>('[data-origin-town]');
-    if (town) {
-      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-        town.classList.add('is-lit');
-      } else {
-        const townObserver = new IntersectionObserver(([entry]) => {
-          if (entry.isIntersecting) {
-            town.classList.add('is-lit');
-            townObserver.disconnect();
-          }
-        }, { threshold: 0.4 });
-        townObserver.observe(town);
-      }
-    }
-
-    const indicatorCards = document.querySelectorAll<HTMLButtonElement>('[data-indicator-btn]');
-
-    const activateCard = (active: HTMLButtonElement) => {
-      indicatorCards.forEach((card) => {
-        const isTarget = card === active;
-        card.classList.toggle('is-active', isTarget);
-        card.setAttribute('aria-expanded', isTarget ? 'true' : 'false');
-      });
+      if (lua) setLuaFace(lua, step.dataset.face as LuaFaceName);
     };
 
-    indicatorCards.forEach((card) => {
-      card.addEventListener('click', () => activateCard(card));
-      card.addEventListener('mouseenter', () => activateCard(card));
-      card.addEventListener('focus', () => activateCard(card));
-    });
-  });
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const crossing = entries.find((entry) => entry.isIntersecting);
+        if (crossing) activate(crossing.target as HTMLElement);
+      },
+      { rootMargin: '-50% 0px -50% 0px' }
+    );
+    steps.forEach((step) => observer.observe(step));
+  }
+
+  /** La cara de Lúa recorre sus expresiones con el cursor o, en táctil, con el scroll. */
+  function initFaceScrub() {
+    const tile = document.querySelector<HTMLElement>('[data-face-scrub]');
+    const lua = tile?.querySelector<HTMLElement>('[data-lua-face]');
+    if (!tile || !lua || reducedMotion) return;
+
+    const show = (share: number) => {
+      const index = Math.min(LUA_FACES.length - 1, Math.max(0, Math.floor(share * LUA_FACES.length)));
+      setLuaFace(lua, LUA_FACES[index]);
+    };
+
+    if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+      tile.addEventListener(
+        'pointermove',
+        (event) => {
+          const box = tile.getBoundingClientRect();
+          show((event.clientX - box.left) / box.width);
+        },
+        { passive: true }
+      );
+      return;
+    }
+
+    let queued = false;
+    const onScroll = () => {
+      if (queued) return;
+      queued = true;
+      requestAnimationFrame(() => {
+        queued = false;
+        const box = tile.getBoundingClientRect();
+        show(1 - (box.top + box.height) / (window.innerHeight + box.height));
+      });
+    };
+    new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting) window.addEventListener('scroll', onScroll, { passive: true });
+      else window.removeEventListener('scroll', onScroll);
+    }).observe(tile);
+  }
+
+  /** Las ventanas de Ourense se encienden cuando el pueblo entra en pantalla. */
+  function initTown() {
+    const town = document.querySelector<SVGSVGElement>('[data-origin-town]');
+    if (!town) return;
+    if (reducedMotion) {
+      town.classList.add('is-lit');
+      return;
+    }
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          town.classList.add('is-lit');
+          observer.disconnect();
+        }
+      },
+      { threshold: 0.4 }
+    );
+    observer.observe(town);
+  }
+
+  initJourney();
+  initFaceScrub();
+  initTown();
 </script>
-
-<style>
-  .hero-night {
-    position: relative;
-    background: var(--bg-obsidian);
-    color: var(--ink-dark);
-    overflow: hidden;
-    padding-bottom: clamp(4rem, 8vw, 7rem);
-  }
-
-  .hero-screen {
-    position: relative;
-    min-height: 100svh;
-    display: flex;
-    align-items: center;
-    padding: clamp(6.5rem, 10vw, 8rem) 0 clamp(3rem, 6vw, 5rem);
-  }
-
-  .hero-grid {
-    position: relative;
-    z-index: 1;
-    width: 100%;
-    align-items: center;
-  }
-
-  .hero-copy {
-    grid-column: 1 / span 6;
-    grid-row: 1;
-  }
-
-  .hero-word-slot {
-    grid-column: 7 / -1;
-    grid-row: 1;
-    align-self: stretch;
-    min-height: clamp(220px, 34vw, 460px);
-  }
-
-  .hero-kicker {
-    font-family: var(--font-sans);
-    font-size: 0.95rem;
-    font-weight: 600;
-    color: var(--accent-glow);
-    margin-bottom: 1.5rem;
-  }
-
-  .hero-title {
-    font-family: var(--font-display);
-    font-size: clamp(40px, 6vw, 88px);
-    font-weight: 700;
-    line-height: 1;
-    letter-spacing: -0.03em;
-    color: #FFFFFF;
-    text-wrap: balance;
-  }
-
-
-  .hero-lead {
-    font-family: var(--font-display);
-    font-size: clamp(22px, 2vw, 30px);
-    font-weight: 600;
-    line-height: 1.3;
-    letter-spacing: -0.015em;
-    color: #FFFFFF;
-    max-width: 30ch;
-    margin-top: 1.75rem;
-    text-wrap: balance;
-  }
-
-  .hero-lead + .hero-sub {
-    margin-top: 1rem;
-  }
-
-  .hero-sub {
-    font-size: clamp(18px, 1.35vw, 20px);
-    color: #CBD5E1;
-    line-height: 1.6;
-    max-width: 60ch;
-    margin: 1.75rem 0 2.25rem;
-  }
-
-  .hero-btn-primary {
-    background: var(--accent);
-    border-color: var(--accent);
-    color: #FFFFFF;
-  }
-
-  .hero-btn-primary:hover {
-    background: #FFFFFF;
-    border-color: #FFFFFF;
-    color: var(--ink);
-  }
-
-  .hero-btn-secondary {
-    background: transparent;
-    border-color: var(--border-dark-strong);
-    color: var(--ink-dark);
-  }
-
-  .hero-btn-secondary:hover {
-    border-color: var(--accent-glow);
-    color: #FFFFFF;
-  }
-
-  .hero-btn-primary:focus-visible,
-  .hero-btn-secondary:focus-visible {
-    outline: 2px solid var(--accent-glow);
-    outline-offset: 3px;
-  }
-
-  .hero-stage {
-    grid-column: 1 / -1;
-    border-top: 1px solid var(--border-dark);
-    padding-top: clamp(2.5rem, 5vw, 4rem);
-  }
-
-  .stage-grid {
-    display: grid;
-    grid-template-columns: 0.72fr 1.35fr 0.72fr;
-    gap: clamp(1.25rem, 3vw, 2.5rem);
-    align-items: end;
-  }
-
-  .stage-col {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 1.1rem;
-  }
-
-  .stage-phone {
-    max-width: 210px;
-    width: 100%;
-  }
-
-  .stage-tablet {
-    max-width: 440px;
-    width: 100%;
-  }
-
-  .stage-label {
-    font-size: 0.9rem;
-    color: var(--ink-dark-secondary);
-    text-align: center;
-  }
-
-  .stage-label strong {
-    color: var(--ink-dark);
-    font-weight: 600;
-  }
-
-  @media (max-width: 1023px) {
-    .hero-screen {
-      align-items: flex-start;
-      min-height: auto;
-    }
-
-    .hero-copy,
-    .hero-word-slot {
-      grid-column: 1 / -1;
-    }
-
-    .hero-copy {
-      grid-row: 2;
-    }
-
-    .hero-word-slot {
-      min-height: clamp(240px, 66vw, 460px);
-      margin-bottom: 1.5rem;
-    }
-  }
-
-  .credentials-band {
-    background: var(--bg-white);
-    border-top: 1px solid var(--border);
-    padding: clamp(3rem, 5.5vw, 4.25rem) 0;
-  }
-
-  .credentials-header {
-    display: flex;
-    align-items: flex-end;
-    justify-content: space-between;
-    gap: 1.5rem;
-    flex-wrap: wrap;
-    margin-bottom: 2rem;
-  }
-
-  .credentials-headline {
-    font-family: var(--font-serif);
-    font-size: clamp(1.45rem, 2.4vw, 1.95rem);
-    font-weight: 500;
-    color: var(--ink);
-    letter-spacing: -0.025em;
-    line-height: 1.18;
-    max-width: 34ch;
-  }
-
-  .credentials-badge {
-    font-family: var(--font-mono);
-    font-size: 0.74rem;
-    font-weight: 500;
-    color: var(--accent-dark);
-    background: var(--accent-soft);
-    border: 1px solid var(--accent-border);
-    padding: 0.42rem 0.9rem;
-    border-radius: var(--radius-full);
-    white-space: nowrap;
-  }
-
-  .credentials-grid {
-    list-style: none;
-    display: grid;
-    grid-template-columns: repeat(5, 1fr);
-    gap: 1rem;
-  }
-
-  .credential-card {
-    background: var(--bg-alabaster);
-    border: 1px solid var(--border);
-    border-top: 2px solid var(--accent);
-    border-radius: var(--radius-md);
-    padding: 1.35rem 1.25rem;
-    display: flex;
-    flex-direction: column;
-    gap: 0.6rem;
-    transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
-  }
-
-  .credential-card:hover {
-    background: var(--bg-white);
-    border-color: var(--accent-border);
-    border-top-color: var(--ink);
-    transform: translateY(-2px);
-    box-shadow: var(--shadow-card);
-  }
-
-  .credential-top {
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: 0.5rem;
-  }
-
-  .credential-year {
-    font-family: var(--font-serif);
-    font-size: 1.25rem;
-    font-weight: 500;
-    color: var(--accent-dark);
-    letter-spacing: -0.02em;
-    line-height: 1;
-  }
-
-  .credential-tag {
-    font-family: var(--font-mono);
-    font-size: 0.65rem;
-    font-weight: 500;
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-    color: var(--ink-muted);
-    background: var(--bg-white);
-    border: 1px solid var(--border);
-    padding: 0.16rem 0.48rem;
-    border-radius: var(--radius-full);
-    white-space: nowrap;
-  }
-
-  .credential-name {
-    font-family: var(--font-sans);
-    font-size: 0.96rem;
-    font-weight: 700;
-    color: var(--ink);
-    line-height: 1.28;
-  }
-
-  .credential-issuer {
-    margin-top: auto;
-    padding-top: 0.65rem;
-    border-top: 1px solid var(--border);
-    font-size: 0.78rem;
-    color: var(--ink-secondary);
-    line-height: 1.42;
-  }
-
-  .evidence-layout {
-    display: grid;
-    grid-template-columns: 0.92fr 1.08fr;
-    gap: clamp(2.5rem, 6vw, 5.5rem);
-    align-items: start;
-  }
-
-  .evidence-editorial {
-    position: sticky;
-    top: 104px;
-  }
-
-  .evidence-body {
-    margin-top: 1.35rem;
-    font-size: 1rem;
-    color: var(--ink-secondary);
-    line-height: 1.7;
-  }
-
-  .evidence-hint {
-    margin-top: 1.75rem;
-    font-family: var(--font-mono);
-    font-size: 0.74rem;
-    color: var(--accent);
-  }
-
-  .evidence-indicators {
-    display: flex;
-    flex-direction: column;
-    border-top: 1px solid var(--border);
-  }
-
-  .indicator-card {
-    appearance: none;
-    background: transparent;
-    border: none;
-    border-bottom: 1px solid var(--border);
-    padding: 2rem 1.5rem;
-    text-align: left;
-    cursor: pointer;
-    width: 100%;
-    transition: background-color 0.2s ease, border-color 0.2s ease;
-    border-left: 2px solid transparent;
-  }
-
-  .indicator-card:hover,
-  .indicator-card:focus-visible,
-  .indicator-card.is-active {
-    background: var(--bg-alabaster);
-    border-left-color: var(--accent);
-    outline: none;
-  }
-
-  .indicator-top {
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: 1rem;
-    margin-bottom: 0.65rem;
-    flex-wrap: wrap;
-  }
-
-  .indicator-val {
-    font-family: var(--font-serif);
-    font-size: clamp(2.6rem, 4.6vw, 3.8rem);
-    font-weight: 500;
-    letter-spacing: -0.03em;
-    line-height: 1;
-    color: var(--ink);
-    transition: color 0.2s ease;
-  }
-
-  .indicator-card.is-active .indicator-val,
-  .indicator-card:hover .indicator-val {
-    color: var(--accent);
-  }
-
-  .indicator-pill {
-    font-family: var(--font-mono);
-    font-size: 0.68rem;
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
-    color: var(--ink-muted);
-    background: var(--bg-white);
-    border: 1px solid var(--border);
-    padding: 0.24rem 0.65rem;
-    border-radius: var(--radius-full);
-  }
-
-  .indicator-card.is-active .indicator-pill {
-    color: var(--accent-dark);
-    border-color: var(--accent-border);
-    background: var(--accent-soft);
-  }
-
-  .indicator-label {
-    font-size: 1rem;
-    font-weight: 500;
-    color: var(--ink);
-    line-height: 1.58;
-  }
-
-  .indicator-citation-box {
-    max-height: 0;
-    opacity: 0;
-    overflow: hidden;
-    transition: max-height 0.28s ease, opacity 0.24s ease, margin-top 0.24s ease;
-  }
-
-  .indicator-card.is-active .indicator-citation-box {
-    max-height: 180px;
-    opacity: 1;
-    margin-top: 1rem;
-    padding-top: 0.9rem;
-    border-top: 1px dashed var(--border-strong);
-  }
-
-  .indicator-cite {
-    display: inline-block;
-    font-family: var(--font-mono);
-    font-size: 0.78rem;
-    font-weight: 500;
-    color: var(--accent-dark);
-    margin-bottom: 0.35rem;
-  }
-
-  .indicator-detail {
-    font-size: 0.88rem;
-    color: var(--ink-secondary);
-    line-height: 1.58;
-  }
-
-  .arch-header {
-    display: grid;
-    grid-template-columns: 1.05fr 0.95fr;
-    gap: 2.5rem;
-    align-items: end;
-    margin-bottom: 3.5rem;
-  }
-
-  .arch-diagram-frame {
-    background: #0A1824;
-    border: 1px solid var(--border-dark);
-    border-radius: var(--radius-xl);
-    padding: 1.75rem;
-    margin-bottom: 3.5rem;
-    background-image: radial-gradient(rgba(94, 234, 212, 0.08) 1px, transparent 1px);
-    background-size: 22px 22px;
-  }
-
-  .arch-frame-bar {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 1rem;
-    flex-wrap: wrap;
-    padding-bottom: 1.25rem;
-    margin-bottom: 1.5rem;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-  }
-
-  .arch-frame-kicker {
-    font-family: var(--font-mono);
-    font-size: 0.7rem;
-    letter-spacing: 0.09em;
-    color: #94A3B8;
-  }
-
-  .arch-frame-pill {
-    font-family: var(--font-mono);
-    font-size: 0.71rem;
-    color: #5EEAD4;
-    background: rgba(20, 145, 155, 0.15);
-    border: 1px solid rgba(94, 234, 212, 0.28);
-    padding: 0.28rem 0.78rem;
-    border-radius: var(--radius-full);
-  }
-
-  .arch-flow {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) 152px minmax(0, 1fr) 152px minmax(0, 1fr);
-    gap: 0.75rem;
-    align-items: stretch;
-  }
-
-  .arch-node {
-    background: #0C1C2A;
-    border: 1px solid rgba(255, 255, 255, 0.14);
-    border-radius: var(--radius-lg);
-    padding: 1.5rem;
-    display: flex;
-    flex-direction: column;
-    gap: 0.65rem;
-  }
-
-  .arch-node-center {
-    background: linear-gradient(160deg, #0F2638 0%, #0C1E2D 100%);
-    border-color: rgba(94, 234, 212, 0.45);
-    box-shadow: 0 18px 40px -22px rgba(20, 145, 155, 0.55);
-  }
-
-  .arch-node-head {
-    display: flex;
-    align-items: center;
-    gap: 0.75rem;
-    margin-bottom: 0.2rem;
-  }
-
-  .arch-node-eyebrow {
-    font-family: var(--font-mono);
-    font-size: 0.7rem;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: #5EEAD4;
-  }
-
-  .arch-node h3 {
-    font-family: var(--font-sans);
-    font-size: 1.12rem;
-    font-weight: 700;
-    color: #FFFFFF;
-    line-height: 1.25;
-  }
-
-  .arch-node p {
-    font-size: 0.88rem;
-    color: #CBD5E1;
-    line-height: 1.56;
-  }
-
-  .arch-node-meta {
-    margin-top: auto;
-    padding-top: 0.75rem;
-    border-top: 1px solid rgba(255, 255, 255, 0.09);
-    font-family: var(--font-mono);
-    font-size: 0.69rem;
-    color: #94A3B8;
-  }
-
-  .arch-node-meta-accent {
-    color: #5EEAD4;
-  }
-
-  .arch-connector {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    gap: 1.15rem;
-    padding: 0 0.2rem;
-  }
-
-  .arch-lane {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 0.35rem;
-  }
-
-  .arch-lane-pill {
-    font-family: var(--font-mono);
-    font-size: 0.66rem;
-    font-weight: 500;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-    color: #5EEAD4;
-    background: rgba(20, 145, 155, 0.16);
-    border: 1px solid rgba(94, 234, 212, 0.28);
-    padding: 0.24rem 0.58rem;
-    border-radius: var(--radius-full);
-    white-space: nowrap;
-  }
-
-  .arch-lane-pill-muted {
-    color: #CBD5E1;
-    background: rgba(255, 255, 255, 0.05);
-    border-color: rgba(255, 255, 255, 0.14);
-  }
-
-  .arch-arrow-svg {
-    width: 100%;
-    max-width: 112px;
-    height: 14px;
-  }
-
-  .obsidian-pillars {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    border-top: 1px solid var(--border-dark);
-  }
-
-  .obsidian-pillar {
-    padding: 2.25rem 1.75rem 0.5rem;
-    border-right: 1px solid var(--border-dark);
-  }
-
-  .obsidian-pillar:first-child {
-    padding-left: 0;
-  }
-
-  .obsidian-pillar:last-child {
-    border-right: none;
-    padding-right: 0;
-  }
-
-  .obsidian-pillar h3 {
-    font-size: 1.06rem;
-    font-weight: 600;
-    color: var(--ink-dark);
-    margin-bottom: 0.55rem;
-  }
-
-  .obsidian-pillar p {
-    font-size: 0.88rem;
-    color: var(--ink-dark-secondary);
-    line-height: 1.62;
-  }
-
-  .section-intro {
-    max-width: 680px;
-    margin-bottom: 3.25rem;
-  }
-
-  .bento-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 1.5rem;
-  }
-
-  .bento-card {
-    background: var(--bg-white);
-    border: 1px solid var(--border);
-    border-radius: var(--radius-xl);
-    padding: clamp(1.85rem, 3vw, 2.65rem);
-    text-decoration: none;
-    display: flex;
-    flex-direction: column;
-    box-shadow: var(--shadow-card);
-    transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
-    overflow: hidden;
-  }
-
-  .bento-card:hover {
-    border-color: var(--accent);
-    transform: translateY(-2px);
-    box-shadow: var(--shadow-elevated);
-  }
-
-  .bento-wide {
-    grid-column: span 2;
-    display: grid;
-    grid-template-columns: 1.1fr 0.9fr;
-    gap: 2.75rem;
-    align-items: center;
-  }
-
-  .bento-wide-copy {
-    display: flex;
-    flex-direction: column;
-  }
-
-  .bento-meta-row {
-    display: flex;
-    align-items: center;
-    gap: 0.75rem;
-    flex-wrap: wrap;
-    margin-bottom: 1.35rem;
-  }
-
-  .bento-icon {
-    width: 42px;
-    height: 42px;
-    border-radius: 11px;
-    object-fit: cover;
-    border: 1px solid var(--border);
-    background: var(--bg-white);
-  }
-
-  .bento-icon-contain {
-    object-fit: contain;
-    padding: 4px;
-  }
-
-  .bento-card h3 {
-    font-family: var(--font-serif);
-    font-size: clamp(1.65rem, 2.5vw, 2.2rem);
-    font-weight: 500;
-    color: var(--ink);
-    margin-bottom: 0.7rem;
-  }
-
-  .bento-subtitle {
-    font-size: 0.96rem;
-    color: var(--ink-secondary);
-    line-height: 1.65;
-    margin-bottom: 1.5rem;
-  }
-
-  .bento-facts {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem;
-    margin-bottom: 1.75rem;
-  }
-
-  .bento-facts span {
-    font-family: var(--font-mono);
-    font-size: 0.74rem;
-    font-weight: 500;
-    color: var(--ink);
-    background: var(--bg-alabaster);
-    border: 1px solid var(--border);
-    padding: 0.34rem 0.78rem;
-    border-radius: var(--radius-full);
-  }
-
-  .bento-wide-visual {
-    display: flex;
-    justify-content: center;
-  }
-
-  .bento-tablet {
-    max-width: 390px;
-    width: 100%;
-  }
-
-  .bento-phone-stage {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 1rem;
-    max-width: 360px;
-    margin: 0.5rem auto 1.75rem;
-    align-items: start;
-  }
-
-  .bento-phone {
-    border-radius: 22px;
-    padding: 6px;
-  }
-
-  .bento-phone img {
-    border-radius: 17px;
-  }
-
-  .bento-phone-offset {
-    margin-top: 1.25rem;
-  }
-
-  .bento-visual-box {
-    margin: 0.5rem 0 1.75rem;
-    border-radius: var(--radius-lg);
-    overflow: hidden;
-    border: 1px solid var(--border);
-    background: var(--bg-alabaster);
-    aspect-ratio: 16 / 10;
-  }
-
-  .bento-visual-box img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-  }
-
-  .bento-link {
-    margin-top: auto;
-    font-size: 0.9rem;
-    font-weight: 600;
-    color: var(--accent);
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-  }
-
-  .solutions-top {
-    display: flex;
-    align-items: flex-end;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 1.5rem;
-    margin-bottom: 2.75rem;
-  }
-
-  .segmented {
-    display: inline-flex;
-    background: var(--bg-alabaster);
-    border: 1px solid var(--border);
-    border-radius: var(--radius-full);
-    padding: 4px;
-    gap: 4px;
-  }
-
-  .seg-btn {
-    border: none;
-    background: transparent;
-    padding: 0.62rem 1.2rem;
-    border-radius: var(--radius-full);
-    font-family: var(--font-sans);
-    font-size: 0.85rem;
-    font-weight: 600;
-    color: var(--ink-secondary);
-    cursor: pointer;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    transition: background-color 0.16s ease, color 0.16s ease;
-  }
-
-  .seg-btn:hover {
-    color: var(--ink);
-  }
-
-  .seg-btn.active {
-    background: var(--ink);
-    color: #FFFFFF;
-  }
-
-  .solution-card {
-    background: var(--bg-alabaster);
-    border: 1px solid var(--border);
-    border-radius: var(--radius-lg);
-    padding: 2.15rem;
-  }
-
-  .solution-card h3 {
-    font-size: 1.12rem;
-    font-weight: 700;
-    margin-bottom: 0.6rem;
-  }
-
-  .solution-card p {
-    font-size: 0.93rem;
-    color: var(--ink-secondary);
-    line-height: 1.64;
-  }
-
-  .timeline-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 2rem;
-  }
-
-  .timeline-year {
-    display: block;
-    font-family: var(--font-serif);
-    font-size: 1.55rem;
-    font-weight: 500;
-    color: var(--ink);
-    margin-bottom: 0.7rem;
-  }
-
-  .timeline-year-accent {
-    color: var(--accent);
-  }
-
-  .timeline-bar {
-    position: relative;
-    height: 1px;
-    background: var(--border-strong);
-    margin-bottom: 1.35rem;
-  }
-
-  .timeline-bar-accent {
-    background: var(--accent);
-  }
-
-  .timeline-dot {
-    position: absolute;
-    left: 0;
-    top: 50%;
-    transform: translateY(-50%);
-    width: 8px;
-    height: 8px;
-    border-radius: 50%;
-    background: var(--ink);
-  }
-
-  .timeline-dot-accent {
-    background: var(--accent-bright);
-  }
-
-  .timeline-item h3 {
-    font-size: 1.05rem;
-    font-weight: 700;
-    margin-bottom: 0.45rem;
-  }
-
-  .timeline-item p {
-    font-size: 0.9rem;
-    color: var(--ink-secondary);
-    line-height: 1.62;
-  }
-
-  /* Nivel 1: Bloque compacto Quién está detrás */
-  .origin-preview-layout {
-    display: grid;
-    grid-template-columns: 1.12fr 0.88fr;
-    gap: clamp(2.25rem, 5vw, 4.75rem);
-    align-items: start;
-  }
-
-  .origin-preview-copy .section-h2 {
-    margin-bottom: 1.4rem;
-    text-wrap: balance;
-  }
-
-  .origin-preview-p {
-    font-size: 1rem;
-    color: var(--ink-secondary);
-    line-height: 1.72;
-    max-width: 60ch;
-  }
-
-  .origin-preview-p + .origin-preview-p {
-    margin-top: 1rem;
-  }
-
-  .origin-preview-actions {
-    margin-top: 2rem;
-  }
-
-  .origin-preview-rail {
-    background: var(--bg-alabaster);
-    border: 1px solid var(--border);
-    border-radius: var(--radius-xl);
-    padding: 0.35rem 1.75rem;
-  }
-
-  .origin-milestone-list {
-    list-style: none;
-  }
-
-  .origin-milestone-item {
-    display: grid;
-    grid-template-columns: 4.5rem minmax(0, 1fr);
-    gap: 1rem;
-    align-items: baseline;
-    padding: 1.1rem 0;
-    border-bottom: 1px solid var(--border);
-  }
-
-  .origin-milestone-item:last-child {
-    border-bottom: none;
-  }
-
-  .origin-milestone-year {
-    font-family: var(--font-serif);
-    font-size: 1.25rem;
-    font-weight: 500;
-    color: var(--accent-dark);
-    letter-spacing: -0.02em;
-    line-height: 1;
-  }
-
-  .origin-milestone-text {
-    font-size: 0.91rem;
-    font-weight: 500;
-    color: var(--ink);
-    line-height: 1.5;
-  }
-
-  @media (max-width: 1024px) {
-    .stage-grid,
-    .evidence-layout,
-    .arch-header,
-    .bento-grid,
-    .bento-wide,
-    .obsidian-pillars,
-    .timeline-grid,
-    .origin-preview-layout {
-      grid-template-columns: 1fr;
-    }
-
-    .stage-side {
-      display: none;
-    }
-
-    .evidence-editorial {
-      position: static;
-    }
-
-    .bento-wide {
-      grid-column: span 1;
-    }
-
-    .obsidian-pillar {
-      border-right: none;
-      border-bottom: 1px solid var(--border-dark);
-      padding: 1.75rem 0;
-    }
-
-    .obsidian-pillar:last-child {
-      border-bottom: none;
-    }
-
-    .credentials-grid {
-      grid-template-columns: repeat(2, 1fr);
-    }
-
-    .arch-flow {
-      grid-template-columns: 1fr;
-      gap: 1rem;
-    }
-
-    .arch-connector {
-      flex-direction: row;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 0.75rem;
-      padding: 0.25rem 0;
-    }
-
-    .arch-arrow-svg {
-      display: none;
-    }
-  }
-
-  @media (max-width: 640px) {
-    .credentials-grid {
-      grid-template-columns: 1fr;
-    }
-
-    .segmented {
-      width: 100%;
-      flex-direction: column;
-      border-radius: var(--radius-md);
-    }
-
-    .seg-btn {
-      width: 100%;
-      text-align: center;
-    }
-
-    .indicator-card {
-      padding: 1.65rem 1rem;
-    }
-  }
-</style>

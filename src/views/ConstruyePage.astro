@@ -3,6 +3,7 @@ import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import ContactModal from '../components/ContactModal.astro';
+import Img from '../components/Img.astro';
 import HealthIcon from '../components/HealthIcon.astro';
 import productsData from '../i18n/products.json';
 import { localizePath, normalizeBaseUrl, type Locale } from '../i18n/config';
@@ -45,11 +46,11 @@ const construyeJsonLd = {
   <Header activeTab="construye-con-lua" locale={locale} routeKey="construye-con-lua" />
 
   <main id="main-content">
-    <section class="hero-band" aria-labelledby="construye-heading">
+    <section class="hero-band field field-pink" aria-labelledby="construye-heading">
       <div class="container">
         <div class="construye-hero-copy">
           <div class="product-identity">
-            <img src={`${baseUrl}/assets/valeria_lua.png`} alt="Construye con Lúa" class="product-mark product-mark-contain" decoding="async" />
+            <Img src="/assets/valeria_lua.png" alt="Construye con Lúa" class="product-mark product-mark-contain" widths={[44, 88, 132]} sizes="44px" eager />
             <span class="status-pill">{t.hero.badge}</span>
           </div>
 
@@ -66,11 +67,12 @@ const construyeJsonLd = {
         </div>
 
         <div class="studio-frame construye-banner">
-          <img
-            src={`${baseUrl}/assets/construye/portada.jpg`}
+          <Img
+            src="/assets/construye/portada.jpg"
             alt={t.hero.imgAlt}
-            fetchpriority="high"
-            decoding="async"
+            widths={[480, 720, 960, 1280, 1920]}
+            sizes="(max-width: 1000px) calc(100vw - 4.5rem), 928px"
+            priority
           />
         </div>
       </div>
@@ -101,7 +103,7 @@ const construyeJsonLd = {
           {t.setsSection.items.map((s) => (
             <article class="set-card">
               <div class="set-visual">
-                <img src={`${baseUrl}${s.img}`} alt={`${t.setsSection.altPrefix} ${s.name} ${t.setsSection.altSuffix}`} loading="lazy" decoding="async" />
+                <Img src={s.img} alt={`${t.setsSection.altPrefix} ${s.name} ${t.setsSection.altSuffix}`} widths={[400, 640, 960, 1280]} sizes="(max-width: 768px) 92vw, (max-width: 1024px) 46vw, 380px" />
               </div>
               <div class="set-body">
                 <span class="module-num">{s.num}</span>

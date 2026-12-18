@@ -1,0 +1,56 @@
+---
+import { getImage } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+import type { HTMLAttributes } from 'astro/types';
+
+type Props = Omit<HTMLAttributes<'img'>, 'src' | 'srcset' | 'width' | 'height' | 'sizes' | 'alt' | 'loading'> & {
+  /** Ruta "/assets/…" del original, que vive en src/assets con esa misma ruta relativa. */
+  src: string;
+  alt: string;
+  /** Ancho que ocupa la imagen en pantalla, con la sintaxis del atributo sizes. */
+  sizes: string;
+  /** Anchos en píxeles que se generan; los que superan al original se recortan a su tamaño. */
+  widths: number[];
+  /** Imagen principal de la primera pantalla (LCP): carga inmediata y con prioridad alta. */
+  priority?: boolean;
+  /** Carga inmediata sin prioridad alta, para marcas pequeñas visibles al abrir la página. */
+  eager?: boolean;
+  format?: 'webp' | 'png';
+};
+
+/** Calidad alta: los renders de producto no deben perder nitidez al recodificarse. */
+const QUALITY = 88;
+
+const originals = import.meta.glob<{ default: ImageMetadata }>('/src/assets/**/*.{png,jpg,jpeg,webp}', {
+  eager: true
+});
+
+const { src, alt, sizes, widths, priority = false, eager = false, format = 'webp', ...rest } = Astro.props;
+
+const original = originals[`/src${src}`]?.default;
+if (!original) {
+  throw new Error(`Img: no existe /src${src}`);
+}
+
+const usable = Array.from(new Set(widths.map((w) => Math.min(w, original.width)))).sort((a, b) => a - b);
+const image = await getImage({
+  src: original,
+  widths: usable,
+  width: usable[usable.length - 1],
+  format,
+  quality: QUALITY
+});
+---
+
+<img
+  src={image.src}
+  srcset={image.srcSet.attribute}
+  sizes={sizes}
+  width={original.width}
+  height={original.height}
+  alt={alt}
+  loading={priority || eager ? 'eager' : 'lazy'}
+  fetchpriority={priority ? 'high' : undefined}
+  decoding="async"
+  {...rest}
+/>

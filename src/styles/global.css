@@ -1,16 +1,23 @@
 :root {
-  /* Paleta: Precisión Clínica Humanista */
-  --bg-alabaster: #F7F8F6;
+  /* Paleta de la alegría: blanco luminoso y campos de color con los tonos de la pantalla de Lúa y de las piezas de Construye */
+  --bg-alabaster: #FFFFFF;
   --bg-white: #FFFFFF;
-  --bg-soft: #EFF2EF;
-  --bg-subtle: #E8ECE9;
+  --bg-soft: #EEF9F6;
+  --bg-subtle: #DDF2ED;
+  --joy-turquoise: #86E3D4;
+  --joy-sky: #A3D3FF;
+  --joy-coral: #FFB3A0;
+  --joy-lilac: #CDB8FF;
+  --joy-green: #AEE39A;
+  --joy-pink: #FFB5D2;
+  --coral: #F4603F;
   --bg-obsidian: #07131D;
   --bg-obsidian-card: #0C1B28;
   --bg-obsidian-elevated: #112434;
 
   --ink: #0A1E2E;
   --ink-secondary: #475569;
-  --ink-muted: #64748B;
+  --ink-muted: #566579;
   --ink-soft: #94A3B8;
 
   --ink-dark: #F1F5F9;
@@ -28,9 +35,9 @@
   --cobalt: #0F6B7A;
   --cobalt-soft: #EBF5F6;
 
-  --border: #E2E7E4;
-  --border-subtle: #ECEFEC;
-  --border-strong: #CBD5D1;
+  --border: #DCE9E6;
+  --border-subtle: #E9F2F0;
+  --border-strong: #BDD3CE;
   --border-dark: rgba(255, 255, 255, 0.12);
   --border-dark-strong: rgba(255, 255, 255, 0.22);
 
@@ -83,6 +90,46 @@ body {
 img {
   display: block;
   max-width: 100%;
+  height: auto;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.band-obsidian :focus-visible {
+  outline-color: #5EEAD4;
+}
+
+.skip-link {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 2000;
+  padding: 0.8rem 1.2rem;
+  border-radius: var(--radius-full);
+  background: var(--ink);
+  color: #FFFFFF;
+  font-size: 0.92rem;
+  font-weight: 600;
+  text-decoration: none;
+  transform: translateY(-200%);
+}
+
+.skip-link:focus-visible {
+  transform: translateY(0);
+  outline-color: #FFFFFF;
+  outline-offset: -5px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
 svg {
@@ -135,12 +182,24 @@ h3, h4 {
   color: var(--accent);
 }
 
+/* El chino no tiene cursiva propia: la inclinación sintética deforma los trazos. */
+:lang(zh-Hans) .serif-italic,
+:lang(zh-Hans) .display-h1 .muted-span {
+  font-style: normal;
+}
+
+/* El alemán necesita partir compuestos largos en pantallas estrechas. */
+:lang(de) :is(h1, h2, h3) {
+  hyphens: auto;
+  overflow-wrap: break-word;
+}
+
 .overline {
   display: inline-flex;
   align-items: center;
   gap: 0.55rem;
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 500;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -161,7 +220,7 @@ h3, h4 {
   background: var(--bg-white);
   border: 1px solid var(--border);
   font-family: var(--font-mono);
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   font-weight: 500;
   color: var(--ink-secondary);
   margin-bottom: 1.75rem;
@@ -227,7 +286,7 @@ h3, h4 {
 }
 
 .band-soft {
-  background: var(--bg-alabaster);
+  background: var(--bg-soft);
 }
 
 .band-obsidian {
@@ -239,6 +298,39 @@ h3, h4 {
   padding-top: clamp(7.5rem, 11vw, 9.75rem);
   padding-bottom: clamp(4.5rem, 8vw, 6.5rem);
   background: var(--bg-alabaster);
+}
+
+/* Campos de color: el texto secundario se oscurece para mantener 4,5:1 sobre el color */
+.field {
+  --ink-secondary: #2C3B4B;
+  --ink-muted: #3A4A5B;
+  --accent: var(--accent-dark);
+  --border: rgba(10, 30, 46, 0.16);
+  --border-strong: rgba(10, 30, 46, 0.3);
+}
+
+.field-turquoise {
+  background: var(--joy-turquoise);
+}
+
+.field-sky {
+  background: var(--joy-sky);
+}
+
+.field-coral {
+  background: var(--joy-coral);
+}
+
+.field-lilac {
+  background: var(--joy-lilac);
+}
+
+.field-green {
+  background: var(--joy-green);
+}
+
+.field-pink {
+  background: var(--joy-pink);
 }
 
 /* Buttons */
@@ -285,6 +377,77 @@ h3, h4 {
   box-shadow: 0 12px 28px -12px rgba(15, 107, 122, 0.45);
 }
 
+.btn-lg {
+  min-height: 56px;
+  padding: 1rem 1.9rem;
+  font-size: 1rem;
+}
+
+.text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.text-link svg {
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+a.text-link:hover {
+  color: var(--accent-dark);
+}
+
+a.text-link:hover svg {
+  transform: translateX(4px);
+}
+
+/* Copiar el correo: el mismo botón en el modal de contacto y en el cierre de la portada */
+.copy-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 0 1.4rem;
+  border-radius: var(--radius-full);
+  background: var(--accent);
+  border: 1px solid var(--accent);
+  color: #FFFFFF;
+  font-family: var(--font-sans);
+  font-size: 0.92rem;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease, transform 0.15s ease;
+}
+
+.copy-btn:hover {
+  background: var(--accent-dark);
+  border-color: var(--accent-dark);
+  transform: translateY(-1px);
+}
+
+.copy-btn .copy-icon-done,
+.copy-btn.copied .copy-icon-default {
+  display: none;
+}
+
+.copy-btn.copied .copy-icon-done {
+  display: block;
+}
+
+.copy-btn.copied,
+.copy-btn.copied:hover {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #FFFFFF;
+}
+
 .btn-secondary {
   background: var(--bg-white);
   color: var(--ink);
@@ -327,7 +490,7 @@ h3, h4 {
   padding: 0.3rem 0.78rem;
   border-radius: var(--radius-full);
   font-family: var(--font-mono);
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 500;
   letter-spacing: 0.02em;
   background: var(--bg-alabaster);

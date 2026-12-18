@@ -1,5 +1,6 @@
 ---
 import '@fontsource/fredoka/600.css';
+import LuaFace from './LuaFace.astro';
 
 interface Props {
   syllables: string[];
@@ -8,16 +9,18 @@ interface Props {
 const { syllables } = Astro.props;
 ---
 
-<canvas class="first-word-canvas" data-first-word={JSON.stringify(syllables)} aria-hidden="true"></canvas>
+<div class="first-word" data-first-word={JSON.stringify(syllables)} aria-hidden="true">
+  <span class="first-word-fallback">{syllables.join('')}</span>
+  <canvas class="first-word-canvas"></canvas>
+  <LuaFace face="atenta" class="first-word-lua" />
+</div>
 
 <script>
-  const GLOW = '#38B2AC';
-  const NIGHT = '#07131D';
+  import { setLuaFace } from '../scripts/lua-face';
+
+  const WORD_COLOR = '#F4603F';
+  const WAVE_COLOR = '#14919B';
   const WORD_FONT = '"Fredoka", "PingFang SC", "Noto Sans SC", sans-serif';
-  const HOUSE = '#0C1B28';
-  const HOUSE_EDGE = '#112434';
-  const WINDOW_OFF = '#112434';
-  const DESKTOP = 1024;
 
   const SYLLABLE_START = 0.55;
   const SYLLABLE_GAP = 0.6;
@@ -62,55 +65,21 @@ const { syllables } = Astro.props;
     size: number;
   }
 
-  interface House {
-    x: number;
-    w: number;
-    h: number;
-    roof: number;
-  }
+  function startFirstWord(host: HTMLElement) {
+    if (host.dataset.ready === 'true') return;
 
-  interface Win {
-    x: number;
-    y: number;
-    w: number;
-    h: number;
-    on: number;
-    flicker: number;
-  }
-
-  interface Box {
-    x: number;
-    y: number;
-    w: number;
-    h: number;
-  }
-
-  function seeded(seed: number) {
-    let s = seed;
-    return () => {
-      s = (s * 1664525 + 1013904223) % 4294967296;
-      return s / 4294967296;
-    };
-  }
-
-  function overlaps(a: Box, b: Box) {
-    return a.x < b.x + b.w && a.x + a.w > b.x && a.y < b.y + b.h && a.y + a.h > b.y;
-  }
-
-  function startFirstWord(canvas: HTMLCanvasElement) {
-    if (canvas.dataset.ready === 'true') return;
-    canvas.dataset.ready = 'true';
-
-    const syllables: string[] = JSON.parse(canvas.dataset.firstWord || '[]');
+    const syllables: string[] = JSON.parse(host.dataset.firstWord || '[]');
     const word = syllables.join('');
-    const host = canvas.parentElement as HTMLElement;
-    const slot = host.querySelector<HTMLElement>('[data-word-slot]');
-    const title = host.querySelector<HTMLElement>('.hero-title');
-    const titleAfter = host.querySelector<HTMLElement>('.hero-title-after');
-    const ctx = canvas.getContext('2d');
-    if (!ctx || !slot || !word) return;
+    const canvas = host.querySelector<HTMLCanvasElement>('canvas');
+    const lua = host.querySelector<HTMLElement>('[data-lua-face]');
+    const ctx = canvas?.getContext('2d');
+    if (!canvas || !ctx || !word) return;
+    host.dataset.ready = 'true';
 
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const wordDone = SYLLABLE_START + SYLLABLE_GAP * (syllables.length - 1) + TRAVEL;
+    const sayTotal = SAY_GAP * syllables.length + SAY_LENGTH;
+
     let width = 0;
     let height = 0;
     let fontSize = 0;
@@ -118,75 +87,37 @@ const { syllables } = Astro.props;
     let wordWidth = 0;
     let baseline = 0;
     let midY = 0;
-    let ground = 0;
-    let waveL = 0;
-    let waveR = 0;
-    let slotL = 0;
-    let slotR = 0;
-    let wordBox: Box = { x: 0, y: 0, w: 0, h: 0 };
     let syllableX: number[] = [];
     let syllableW: number[] = [];
     let particles: Particle[] = [];
-    let houses: House[] = [];
-    let windows: Win[] = [];
-    let lightsStart = 0;
+    let hover: number[] = [];
     let start = 0;
     let now = 0;
     let raf = 0;
     let visible = true;
     let sayStart = -10;
     let pointer: { x: number; y: number } | null = null;
-    let hover: number[] = [];
 
     const font = () => `600 ${fontSize}px ${WORD_FONT}`;
 
     function layout() {
       const dpr = Math.min(window.devicePixelRatio || 1, 2);
       const box = host.getBoundingClientRect();
-      const s = slot!.getBoundingClientRect();
-      const desktop = window.innerWidth >= DESKTOP;
       width = box.width;
       height = box.height;
-      canvas.width = Math.round(width * dpr);
-      canvas.height = Math.round(height * dpr);
+      canvas!.width = Math.round(width * dpr);
+      canvas!.height = Math.round(height * dpr);
       ctx!.setTransform(dpr, 0, 0, dpr, 0, 0);
-
-      slotL = s.left - box.left;
-      slotR = slotL + s.width;
-      const slotTop = s.top - box.top;
 
       fontSize = 100;
       ctx!.font = font();
       const perPx = ctx!.measureText(word).width / fontSize;
-      fontSize = desktop
-        ? Math.min(260, window.innerWidth * 0.16, (s.width * 0.96) / perPx)
-        : (s.width * 0.94) / perPx;
+      fontSize = Math.min((width * 0.86) / perPx, height * 0.56);
       ctx!.font = font();
       wordWidth = ctx!.measureText(word).width;
-      wordLeft = slotL + (s.width - wordWidth) / 2;
-
-      if (desktop && title) {
-        const t = title.getBoundingClientRect();
-        const mainHeight = t.height - (titleAfter ? titleAfter.getBoundingClientRect().height : 0);
-        baseline = t.top - box.top + mainHeight * 0.5 + fontSize * 0.27;
-        ground = height;
-        waveL = slotL - s.width * 0.04;
-        waveR = width;
-      } else {
-        baseline = slotTop + fontSize * 0.86;
-        ground = slotTop + s.height;
-        waveL = 0;
-        waveR = width;
-      }
+      wordLeft = (width - wordWidth) / 2;
+      baseline = height * 0.44 + fontSize * 0.3;
       midY = baseline - fontSize * 0.3;
-
-      const pad = fontSize * 0.1;
-      wordBox = {
-        x: wordLeft - pad,
-        y: baseline - fontSize * 0.86 - pad,
-        w: wordWidth + pad * 2,
-        h: fontSize * 0.9 + pad * 2
-      };
 
       syllableX = [];
       syllableW = [];
@@ -198,9 +129,7 @@ const { syllables } = Astro.props;
         acc += w;
       }
       hover = syllables.map(() => 0);
-
       sampleParticles();
-      buildTown(desktop);
     }
 
     function sampleParticles() {
@@ -211,7 +140,7 @@ const { syllables } = Astro.props;
       const octx = off.getContext('2d');
       if (!octx) return;
       const step = Math.max(3, Math.round(fontSize / 36));
-      const max = width < 768 ? 650 : 1300;
+      const max = width < 480 ? 520 : 1100;
       const top = baseline - fontSize * 1.05;
       const found: Particle[] = [];
 
@@ -230,7 +159,7 @@ const { syllables } = Astro.props;
               found.push({
                 tx,
                 ty: top + y,
-                sx: lerp(waveL, waveR, clamp01((tx - wordLeft) / wordWidth) * 0.8 + 0.1),
+                sx: lerp(0, width, clamp01((tx - wordLeft) / wordWidth) * 0.8 + 0.1),
                 syllable: i,
                 delay: along * LETTER_STAGGER * Math.max(1, syl.length - 1),
                 size: Math.random() < 0.2 ? 2.4 : 1.6
@@ -244,136 +173,45 @@ const { syllables } = Astro.props;
       particles = found.filter(() => Math.random() < keep);
     }
 
-    function buildTown(desktop: boolean) {
-      const rand = seeded(20260219);
-      const from = desktop ? slotL - (slotR - slotL) * 0.04 : 0;
-      const to = width;
-      const wordTop = baseline - fontSize * 0.86;
-      const reach = desktop ? ground - wordTop + fontSize * 0.25 : ground - (baseline + fontSize * 0.14);
-      const unit = desktop ? fontSize / 200 : Math.max(0.42, reach / 260);
-      houses = [];
-      windows = [];
-      let x = from;
-      while (x < to) {
-        const w = (44 + rand() * 60) * unit;
-        const h = desktop ? reach * (0.42 + rand() * 0.62) : reach * (0.5 + rand() * 0.5);
-        const roof = rand() < 0.75 ? Math.min(h * 0.3, w * (0.34 + rand() * 0.18)) : 0;
-        houses.push({ x, w, h, roof });
-        const ww = Math.max(4, 7 * unit);
-        const wh = Math.max(6, 10 * unit);
-        const cols = Math.max(1, Math.floor((w - ww) / (ww * 2.2)));
-        const rows = Math.max(1, Math.floor((h - roof - wh * 1.6) / (wh * 2)));
-        const gapX = (w - cols * ww) / (cols + 1);
-        for (let r = 0; r < rows; r += 1) {
-          for (let c = 0; c < cols; c += 1) {
-            const win = {
-              x: x + gapX + c * (ww + gapX),
-              y: ground - h + roof + wh * 1.1 + r * wh * 2,
-              w: ww,
-              h: wh,
-              on: rand() < 0.62 ? rand() : -1,
-              flicker: rand() * Math.PI * 2
-            };
-            if (!overlaps(win, wordBox)) windows.push(win);
-          }
-        }
-        x += w + (2 + rand() * 6) * unit;
-      }
-      const lit = windows.filter((w) => w.on >= 0).sort((a, b) => a.on - b.on);
-      lit.forEach((w, i) => {
-        w.on = i;
-      });
-      lightsStart = SYLLABLE_START + SYLLABLE_GAP * (syllables.length - 1) + TRAVEL * 0.55;
-    }
-
-    function span(rel: number): [number, number] {
-      return [lerp(waveL, slotL, rel), lerp(waveR, slotR, rel)];
+    function waveSpan(rel: number): [number, number] {
+      const margin = fontSize * 0.12;
+      return [lerp(0, wordLeft - margin, rel), lerp(width, wordLeft + wordWidth + margin, rel)];
     }
 
     function waveY(x: number, t: number, amp: number, rel = 0) {
-      const [x0, x1] = span(rel);
+      const [x0, x1] = waveSpan(rel);
       const env = Math.pow(Math.sin(Math.PI * clamp01((x - x0) / Math.max(1, x1 - x0))), 1.4);
-      const k = (Math.PI * 2) / Math.max(260, width * 0.22);
+      const k = (Math.PI * 2) / Math.max(180, width * 0.42);
       return midY + amp * env * (0.68 * Math.sin(x * k - t * 3.1) + 0.32 * Math.sin(x * k * 2.3 + t * 1.7));
     }
 
-    function released(t: number) {
-      const last = SYLLABLE_START + SYLLABLE_GAP * (syllables.length - 1) + TRAVEL;
-      return clamp01((t - SYLLABLE_START) / (last - SYLLABLE_START));
-    }
-
-    function sayPulse(i: number, t: number) {
-      return pulse((t - sayStart - i * SAY_GAP) / SAY_LENGTH);
-    }
-
-    function drawTown(t: number) {
-      const c = ctx!;
-      c.globalAlpha = reduced ? 1 : ease(clamp01(t / 0.9));
-      c.fillStyle = HOUSE;
-      c.strokeStyle = HOUSE_EDGE;
-      c.lineWidth = 1;
-      for (const h of houses) {
-        c.beginPath();
-        c.moveTo(h.x, ground);
-        c.lineTo(h.x, ground - h.h + h.roof);
-        if (h.roof) c.lineTo(h.x + h.w / 2, ground - h.h);
-        else c.lineTo(h.x, ground - h.h);
-        c.lineTo(h.x + h.w, ground - h.h + h.roof);
-        c.lineTo(h.x + h.w, ground);
-        c.closePath();
-        c.fill();
-        c.stroke();
-      }
-      c.globalAlpha = 1;
-
-      for (const w of windows) {
-        let a = 0;
-        if (w.on >= 0) {
-          a = reduced ? 1 : ease(clamp01((t - lightsStart - w.on * 0.045) / 0.5));
-          a *= 0.82 + 0.18 * Math.sin(t * 0.9 + w.flicker);
-        }
-        c.fillStyle = WINDOW_OFF;
-        c.fillRect(w.x, w.y, w.w, w.h);
-        if (a > 0.01) {
-          c.save();
-          c.globalAlpha = a;
-          c.shadowColor = 'rgba(246, 178, 96, 0.75)';
-          c.shadowBlur = 12;
-          c.fillStyle = '#F6C27A';
-          c.fillRect(w.x, w.y, w.w, w.h);
-          c.restore();
-        }
-      }
-    }
+    const released = (t: number) => clamp01((t - SYLLABLE_START) / (wordDone - SYLLABLE_START));
+    const sayPulse = (i: number, t: number) => pulse((t - sayStart - i * SAY_GAP) / SAY_LENGTH);
 
     function draw(t: number) {
       const c = ctx!;
       c.clearRect(0, 0, width, height);
-      drawTown(t);
 
       const rel = reduced ? 1 : released(t);
       const rise = reduced ? 1 : ease(clamp01(t / 0.7));
       const breathe = 0.5 + 0.5 * Math.sin(t * ((Math.PI * 2) / 5));
       const said = syllables.reduce((m, _s, i) => Math.max(m, sayPulse(i, t)), 0);
-      const amp = fontSize * (0.3 * rise * (1 - rel) + 0.035 * rel + 0.09 * said);
+      const amp = fontSize * (0.3 * rise * (1 - rel) + 0.03 * rel + 0.09 * said);
 
-      const [x0, x1] = span(rel);
-      c.save();
+      const [x0, x1] = waveSpan(rel);
       c.beginPath();
       for (let x = x0; x <= x1; x += 5) {
         const y = waveY(x, t, amp, rel);
         if (x === x0) c.moveTo(x, y);
         else c.lineTo(x, y);
       }
-      c.strokeStyle = GLOW;
-      c.globalAlpha = (reduced ? 0.22 : lerp(0.9, 0.22, rel) + 0.4 * said) * Math.min(1, rise * 1.4);
-      c.lineWidth = lerp(2.2, 1.2, rel);
-      c.shadowColor = 'rgba(56, 178, 172, 0.7)';
-      c.shadowBlur = 14;
+      c.strokeStyle = WAVE_COLOR;
+      c.globalAlpha = (reduced ? 0 : lerp(0.85, 0, rel) + 0.35 * said) * Math.min(1, rise * 1.4);
+      c.lineWidth = lerp(2.4, 1.4, rel);
+      c.lineCap = 'round';
       c.stroke();
-      c.restore();
 
-      c.fillStyle = GLOW;
+      c.fillStyle = WAVE_COLOR;
       for (const p of particles) {
         const t0 = SYLLABLE_START + p.syllable * SYLLABLE_GAP + p.delay;
         const q = reduced ? 1 : clamp01((t - t0) / TRAVEL);
@@ -382,14 +220,14 @@ const { syllables } = Astro.props;
         const e = ease(q);
         const x = lerp(p.sx, p.tx, e);
         const y = lerp(waveY(p.sx, t, amp, rel), p.ty, e);
-        c.globalAlpha = (q === 0 ? rise : 1) * fade * 0.95;
+        c.globalAlpha = (q === 0 ? rise : 1) * fade * 0.9;
         c.fillRect(x, y, p.size, p.size);
       }
       c.globalAlpha = 1;
 
       c.font = font();
       c.textBaseline = 'alphabetic';
-      const done = reduced ? 1 : clamp01((t - lightsStart - 1) / 1);
+      const done = reduced ? 1 : clamp01((t - wordDone) / 1);
       syllables.forEach((syl, i) => {
         const t0 = SYLLABLE_START + i * SYLLABLE_GAP;
         const q = reduced ? 1 : clamp01((t - t0 - TRAVEL * 0.55) / (TRAVEL * 0.45));
@@ -411,19 +249,18 @@ const { syllables } = Astro.props;
         c.translate(cx, baseline - lift);
         c.scale(scale, scale);
         c.globalAlpha = ease(q);
-        c.shadowColor = NIGHT;
-        c.shadowBlur = fontSize * 0.22;
-        c.fillStyle = NIGHT;
-        c.fillText(syl, -syllableW[i] / 2, 0);
-        c.fillText(syl, -syllableW[i] / 2, 0);
-        c.shadowColor = `rgba(56, 178, 172, ${0.45 + 0.2 * breathe * done + 0.3 * say})`;
-        c.shadowBlur = fontSize * 0.2;
-        c.fillStyle = GLOW;
-        c.fillText(syl, -syllableW[i] / 2, 0);
-        c.shadowBlur = fontSize * 0.06;
+        c.shadowColor = `rgba(214, 72, 40, ${0.2 + 0.08 * breathe * done + 0.18 * say})`;
+        c.shadowBlur = fontSize * 0.16;
+        c.shadowOffsetY = fontSize * 0.05;
+        c.fillStyle = WORD_COLOR;
         c.fillText(syl, -syllableW[i] / 2, 0);
         c.restore();
       });
+
+      if (lua) {
+        const speaking = t - sayStart < sayTotal;
+        setLuaFace(lua, speaking ? 'celebracion' : reduced || t >= wordDone ? 'alegria' : 'atenta');
+      }
     }
 
     function frame(ts: number) {
@@ -440,6 +277,7 @@ const { syllables } = Astro.props;
 
     function boot() {
       layout();
+      host.classList.add('is-drawn');
       if (reduced) draw(0);
       else resume();
     }
@@ -450,32 +288,36 @@ const { syllables } = Astro.props;
     }
 
     function onWord(p: { x: number; y: number }) {
-      return p.x >= wordBox.x && p.x <= wordBox.x + wordBox.w && p.y >= wordBox.y && p.y <= wordBox.y + wordBox.h;
+      const top = baseline - fontSize * 0.9;
+      return p.x >= wordLeft && p.x <= wordLeft + wordWidth && p.y >= top && p.y <= baseline + fontSize * 0.1;
     }
 
     if (!reduced) {
-      host.addEventListener('pointermove', (event) => {
-        pointer = local(event);
-        host.style.cursor = onWord(pointer) ? 'pointer' : '';
-      }, { passive: true });
+      host.addEventListener(
+        'pointermove',
+        (event) => {
+          pointer = local(event);
+          host.style.cursor = onWord(pointer) ? 'pointer' : '';
+        },
+        { passive: true }
+      );
       host.addEventListener('pointerleave', () => {
         pointer = null;
         host.style.cursor = '';
       });
       host.addEventListener('pointerdown', (event) => {
-        const p = local(event);
-        if (onWord(p) && now - sayStart > SAY_GAP * syllables.length + SAY_LENGTH) sayStart = now;
+        if (onWord(local(event)) && now - sayStart > sayTotal) sayStart = now;
       });
     }
 
     let resizeTimer = 0;
-    window.addEventListener('resize', () => {
+    new ResizeObserver(() => {
       window.clearTimeout(resizeTimer);
       resizeTimer = window.setTimeout(() => {
         layout();
         if (reduced) draw(0);
       }, 150);
-    });
+    }).observe(host);
 
     new IntersectionObserver(([entry]) => {
       visible = entry.isIntersecting;
@@ -492,21 +334,56 @@ const { syllables } = Astro.props;
     document.fonts.load(`600 200px ${WORD_FONT}`, word).then(boot, boot);
   }
 
-  function init() {
-    document.querySelectorAll<HTMLCanvasElement>('[data-first-word]').forEach(startFirstWord);
-  }
-
-  init();
-  document.addEventListener('astro:page-load', init);
+  document.querySelectorAll<HTMLElement>('[data-first-word]').forEach(startFirstWord);
 </script>
 
 <style>
+  .first-word {
+    position: relative;
+    width: 100%;
+    height: 100%;
+  }
+
+  .first-word::before {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: min(92%, 560px);
+    aspect-ratio: 1;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    background: radial-gradient(closest-side, rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.32) 58%, rgba(255, 255, 255, 0));
+  }
+
   .first-word-canvas {
     position: absolute;
     inset: 0;
     width: 100%;
     height: 100%;
-    pointer-events: none;
-    z-index: 0;
+  }
+
+  .first-word-fallback {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    font-family: 'Fredoka', var(--font-sans);
+    font-weight: 600;
+    font-size: clamp(4rem, 20vw, 10rem);
+    line-height: 1;
+    padding-bottom: 12%;
+    color: var(--coral);
+  }
+
+  .first-word.is-drawn .first-word-fallback {
+    display: none;
+  }
+
+  .first-word :global(.first-word-lua) {
+    position: absolute;
+    right: 4%;
+    bottom: 0;
+    --lua-size: clamp(60px, 9vw, 128px);
   }
 </style>

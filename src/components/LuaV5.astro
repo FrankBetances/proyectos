@@ -1,11 +1,14 @@
 ---
+import Img from './Img.astro';
+
 interface Props {
-  baseUrl: string;
   alt: string;
+  /** Ancho que ocupa el robot en pantalla, con la sintaxis del atributo sizes. */
+  sizes: string;
   loading?: 'eager' | 'lazy';
 }
 
-const { baseUrl, alt, loading = 'eager' } = Astro.props;
+const { alt, sizes, loading = 'eager' } = Astro.props;
 const lights = [
   { file: 'naranja', glow: '#F6A05A' },
   { file: 'verde', glow: '#7FE3A0' },
@@ -15,14 +18,13 @@ const lights = [
 
 <div class="lua-v5" data-lua-v5>
   {lights.map((light, i) => (
-    <img
-      src={`${baseUrl}/assets/lua/lua-v5-${light.file}.webp`}
+    <Img
+      src={`/assets/lua/lua-v5-${light.file}.webp`}
       alt={i === 0 ? alt : ''}
       aria-hidden={i === 0 ? undefined : 'true'}
-      width="606"
-      height="900"
-      loading={loading}
-      decoding="async"
+      widths={[303, 606]}
+      sizes={sizes}
+      priority={i === 0 && loading === 'eager'}
       class={i === 0 ? 'is-on' : ''}
       style={`--glow:${light.glow}`}
     />
@@ -50,7 +52,7 @@ const lights = [
     z-index: 0;
   }
 
-  .lua-v5 img {
+  .lua-v5 :global(img) {
     position: absolute;
     inset: 0;
     width: 100%;
@@ -61,12 +63,12 @@ const lights = [
     z-index: 1;
   }
 
-  .lua-v5 img.is-on {
+  .lua-v5 :global(img.is-on) {
     opacity: 1;
   }
 
   @media (prefers-reduced-motion: reduce) {
-    .lua-v5 img {
+    .lua-v5 :global(img) {
       transition: none;
     }
   }

@@ -2,6 +2,7 @@
 import { Mail, ArrowUpRight, ShieldCheck } from 'lucide-astro';
 import commonData from '../i18n/common.json';
 import { localizePath, normalizeBaseUrl, type Locale } from '../i18n/config';
+import Img from './Img.astro';
 
 interface Props {
   locale?: Locale;
@@ -18,7 +19,7 @@ const f = commonData[locale].footer;
   <div class="container footer-top">
     <div class="footer-brand">
       <a href={localizePath('home', locale, baseUrl)} class="footer-logo">
-        <img src={`${baseUrl}/assets/earlify-logo.png`} alt="Earlify Health Technologies" class="footer-logo-img" loading="lazy" decoding="async" />
+        <Img src="/assets/earlify-mark.png" alt="" class="footer-logo-img" widths={[34, 68, 102]} sizes="34px" />
         <span>
           <strong>Earlify Health Technologies</strong>
           <em>{f.tagline}</em>
@@ -32,7 +33,7 @@ const f = commonData[locale].footer;
     </div>
 
     <div class="footer-col">
-      <h4>{f.colProducts}</h4>
+      <h3>{f.colProducts}</h3>
       <ul>
         <li><a href={localizePath('via', locale, baseUrl)}>VIA+</a></li>
         <li><a href={localizePath('valeria', locale, baseUrl)}>Valeria+</a></li>
@@ -43,7 +44,7 @@ const f = commonData[locale].footer;
     </div>
 
     <div class="footer-col">
-      <h4>{f.colPlatform}</h4>
+      <h3>{f.colPlatform}</h3>
       <ul>
         <li><a href={localizePath('home', locale, baseUrl, 'evidencia')}>{f.linkEvidence}</a></li>
         <li><a href={localizePath('home', locale, baseUrl, 'arquitectura')}>{f.linkArchitecture}</a></li>
@@ -54,7 +55,7 @@ const f = commonData[locale].footer;
     </div>
 
     <div class="footer-col">
-      <h4>{f.colGovernance}</h4>
+      <h3>{f.colGovernance}</h3>
       <ul>
         <li>
           <a href="https://frankbetances.github.io/Valeria/privacidad.html" target="_blank" rel="noopener noreferrer" class="footer-icon-link">
@@ -148,7 +149,7 @@ const f = commonData[locale].footer;
     align-items: center;
     gap: 8px;
     font-family: var(--font-mono);
-    font-size: 0.72rem;
+    font-size: 0.75rem;
     color: var(--accent-dark);
     background: var(--accent-soft);
     border: 1px solid var(--accent-border);
@@ -156,9 +157,9 @@ const f = commonData[locale].footer;
     border-radius: var(--radius-xs);
   }
 
-  .footer-col h4 {
+  .footer-col h3 {
     font-family: var(--font-mono);
-    font-size: 0.72rem;
+    font-size: 0.75rem;
     font-weight: 500;
     text-transform: uppercase;
     letter-spacing: 0.08em;
@@ -237,12 +238,11 @@ const f = commonData[locale].footer;
 
   @media (max-width: 560px) {
     .footer-top {
-      grid-template-columns: 1fr;
-      gap: 2rem;
+      gap: 2rem 1.25rem;
     }
 
-    .footer-brand {
-      grid-column: span 1;
+    .footer-col:last-child {
+      grid-column: span 2;
     }
   }
 </style>

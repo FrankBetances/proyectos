@@ -3,6 +3,7 @@ import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import ContactModal from '../components/ContactModal.astro';
+import Img from '../components/Img.astro';
 import HealthIcon from '../components/HealthIcon.astro';
 import { Check, X } from 'lucide-astro';
 import productsData from '../i18n/products.json';
@@ -49,11 +50,11 @@ const viaJsonLd = {
   <Header activeTab="via" locale={locale} routeKey="via" />
 
   <main id="main-content">
-    <section class="hero-band" aria-labelledby="via-heading">
+    <section class="hero-band field field-sky" aria-labelledby="via-heading">
       <div class="container product-hero-grid">
         <div>
           <div class="product-identity">
-            <img src={`${baseUrl}/assets/via-logo.png`} alt="VIA+" class="product-mark" decoding="async" />
+            <Img src="/assets/via-logo.png" alt="VIA+" class="product-mark" widths={[44, 88, 132]} sizes="44px" eager />
             <span class="status-pill status-pill-cobalt">{t.hero.badge}</span>
           </div>
 
@@ -73,12 +74,7 @@ const viaJsonLd = {
 
         <div class="studio-frame via-stage">
           <div class="device-tablet via-tablet">
-            <img
-              src={`${baseUrl}/assets/via-app-clean.png`}
-              alt={t.hero.imgAlt}
-              fetchpriority="high"
-              decoding="async"
-            />
+            <Img src="/assets/via-app-clean.png" alt={t.hero.imgAlt} widths={[320, 461]} sizes="(max-width: 480px) 78vw, 390px" priority />
           </div>
         </div>
       </div>

@@ -3,6 +3,7 @@ import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import ContactModal from '../components/ContactModal.astro';
+import Img from '../components/Img.astro';
 import HealthIcon from '../components/HealthIcon.astro';
 import { Check } from 'lucide-astro';
 import productsData from '../i18n/products.json';
@@ -50,11 +51,11 @@ const descubreJsonLd = {
   <Header activeTab="descubre-con-lua" locale={locale} routeKey="descubre-con-lua" />
 
   <main id="main-content">
-    <section class="hero-band" aria-labelledby="descubre-heading">
+    <section class="hero-band field field-green" aria-labelledby="descubre-heading">
       <div class="container product-hero-grid">
         <div>
           <div class="product-identity">
-            <img src={`${baseUrl}/assets/descubre-con-lua/app-icon.png`} alt="Descubre con Lúa" class="product-mark" decoding="async" />
+            <Img src="/assets/descubre-con-lua/app-icon.png" alt="Descubre con Lúa" class="product-mark" widths={[44, 88, 132]} sizes="44px" eager />
             <span class="status-pill status-pill-teal">{t.hero.badge}</span>
           </div>
 
@@ -73,20 +74,10 @@ const descubreJsonLd = {
         <div class="studio-frame descubre-stage">
           <div class="duo-devices">
             <div class="device-phone">
-              <img
-                src={`${baseUrl}/assets/descubre-con-lua/casa-hoy-rueda.webp`}
-                alt={t.hero.imgAlt1}
-                fetchpriority="high"
-                decoding="async"
-              />
+              <Img src="/assets/descubre-con-lua/casa-hoy-rueda.webp" alt={t.hero.imgAlt1} widths={[180, 280, 430]} sizes="(max-width: 480px) 40vw, 180px" priority />
             </div>
             <div class="device-phone duo-offset">
-              <img
-                src={`${baseUrl}/assets/descubre-con-lua/casa-lua-pregunta.webp`}
-                alt={t.hero.imgAlt2}
-                loading="lazy"
-                decoding="async"
-              />
+              <Img src="/assets/descubre-con-lua/casa-lua-pregunta.webp" alt={t.hero.imgAlt2} widths={[180, 280, 430]} sizes="(max-width: 480px) 40vw, 180px" eager />
             </div>
           </div>
         </div>

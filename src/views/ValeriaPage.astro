@@ -3,9 +3,10 @@ import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import ContactModal from '../components/ContactModal.astro';
+import Img from '../components/Img.astro';
 import HealthIcon from '../components/HealthIcon.astro';
 import productsData from '../i18n/products.json';
-import { normalizeBaseUrl, type Locale } from '../i18n/config';
+import type { Locale } from '../i18n/config';
 
 interface Props {
   locale?: Locale;
@@ -13,7 +14,6 @@ interface Props {
 
 const { locale = 'es' } = Astro.props;
 
-const baseUrl = normalizeBaseUrl(import.meta.env.BASE_URL);
 const t = productsData[locale].valeria;
 
 const valeriaJsonLd = {
@@ -49,11 +49,11 @@ const valeriaJsonLd = {
   <Header activeTab="valeria" locale={locale} routeKey="valeria" />
 
   <main id="main-content">
-    <section class="hero-band" aria-labelledby="valeria-heading">
+    <section class="hero-band field field-coral" aria-labelledby="valeria-heading">
       <div class="container product-hero-grid">
         <div>
           <div class="product-identity">
-            <img src={`${baseUrl}/assets/valeria-logo.jpg`} alt="Valeria+" class="product-mark" decoding="async" />
+            <Img src="/assets/valeria-logo.jpg" alt="Valeria+" class="product-mark" widths={[44, 88, 132]} sizes="44px" eager />
             <span class="status-pill status-pill-teal">{t.hero.badge}</span>
           </div>
 
@@ -79,20 +79,10 @@ const valeriaJsonLd = {
         <div class="studio-frame valeria-stage">
           <div class="duo-devices">
             <div class="device-phone">
-              <img
-                src={`${baseUrl}/assets/valeria-screen-bienvenida.png`}
-                alt={t.hero.imgAlt1}
-                fetchpriority="high"
-                decoding="async"
-              />
+              <Img src="/assets/valeria-screen-bienvenida.png" alt={t.hero.imgAlt1} widths={[180, 280, 430]} sizes="(max-width: 480px) 40vw, 180px" priority />
             </div>
             <div class="device-phone duo-offset">
-              <img
-                src={`${baseUrl}/assets/valeria-screen-practica-mesa.jpg`}
-                alt={t.hero.imgAlt2}
-                loading="lazy"
-                decoding="async"
-              />
+              <Img src="/assets/valeria-screen-practica-mesa.png" alt={t.hero.imgAlt2} widths={[180, 280, 430]} sizes="(max-width: 480px) 40vw, 180px" eager />
             </div>
           </div>
         </div>

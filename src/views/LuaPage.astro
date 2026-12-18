@@ -3,6 +3,7 @@ import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import ContactModal from '../components/ContactModal.astro';
+import Img from '../components/Img.astro';
 import HealthIcon from '../components/HealthIcon.astro';
 import LuaV5 from '../components/LuaV5.astro';
 import { Check } from 'lucide-astro';
@@ -47,11 +48,11 @@ const luaJsonLd = {
   <Header activeTab="lua" locale={locale} routeKey="lua" />
 
   <main id="main-content">
-    <section class="hero-band" aria-labelledby="lua-heading">
+    <section class="hero-band field field-lilac" aria-labelledby="lua-heading">
       <div class="container product-hero-grid">
         <div>
           <div class="product-identity">
-            <img src={`${baseUrl}/assets/lua-mascota-valeria.png`} alt="Lúa" class="product-mark product-mark-contain" decoding="async" />
+            <Img src="/assets/lua-mascota-valeria.png" alt="Lúa" class="product-mark product-mark-contain" widths={[44, 88, 132]} sizes="44px" eager />
             <span class="status-pill">{t.hero.badge}</span>
           </div>
 
@@ -69,7 +70,7 @@ const luaJsonLd = {
 
         <div class="studio-frame lua-hero-frame">
           <div class="lua-hero-v5">
-            <LuaV5 baseUrl={baseUrl} alt={t.hero.imgAlt} />
+            <LuaV5 alt={t.hero.imgAlt} sizes="(max-width: 480px) 70vw, 300px" />
           </div>
         </div>
       </div>
@@ -99,7 +100,7 @@ const luaJsonLd = {
         <div class="lua-gallery-grid">
           {t.gallery.photos.map((photo) => (
             <figure class="lua-photo-card">
-              <img src={`${baseUrl}${photo.img}`} alt={photo.alt} width="1200" height="1200" loading="lazy" decoding="async" />
+              <Img src={photo.img} alt={photo.alt} widths={[400, 800, 1200]} sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 370px" />
               <figcaption>
                 <strong>{photo.title}</strong>
                 <span>{photo.caption}</span>
@@ -110,7 +111,7 @@ const luaJsonLd = {
 
         <figure class="lua-rgb-banner">
           <div class="lua-rgb-img-wrap">
-            <img src={`${baseUrl}/assets/lua/lua-v5-trio.webp`} alt={t.gallery.rgbAlt} width="2100" height="1312" loading="lazy" decoding="async" />
+            <Img src="/assets/lua/lua-v5-trio.webp" alt={t.gallery.rgbAlt} widths={[640, 960, 1440, 2100]} sizes="(max-width: 1240px) 92vw, 1140px" />
           </div>
           <figcaption class="lua-rgb-caption">
             <div>
@@ -135,7 +136,7 @@ const luaJsonLd = {
           {t.expressionsSection.items.map((exp) => (
             <div class="face-card">
               <div class="face-bezel">
-                <img src={`${baseUrl}${exp.img}`} alt={`${t.expressionsSection.altPrefix} ${exp.name} ${t.expressionsSection.altSuffix}`} loading="lazy" decoding="async" />
+                <Img src={exp.img} alt={`${t.expressionsSection.altPrefix} ${exp.name} ${t.expressionsSection.altSuffix}`} format="png" widths={[240]} sizes="112px" />
               </div>
               <strong>{exp.name}</strong>
               <span>{exp.caption}</span>
@@ -152,7 +153,7 @@ const luaJsonLd = {
           <div class="badges-row">
             {t.expressionsSection.badges.map((badge) => (
               <div class="badge-disc">
-                <img src={`${baseUrl}${badge.img}`} alt={`${t.expressionsSection.badgeAltPrefix} ${badge.name} ${t.expressionsSection.badgeAltSuffix}`} loading="lazy" decoding="async" />
+                <Img src={badge.img} alt={`${t.expressionsSection.badgeAltPrefix} ${badge.name} ${t.expressionsSection.badgeAltSuffix}`} format="png" widths={[240]} sizes="72px" />
                 <span>{badge.name}</span>
               </div>
             ))}

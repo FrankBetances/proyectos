@@ -9,25 +9,21 @@ import 'lenis/dist/lenis.css';
   import Lenis from 'lenis';
 
   const PIECES = [
-    '.section-intro > *',
-    '.credentials-header > *',
-    '.credential-card',
-    '.evidence-editorial > *',
-    '.indicator-card',
-    '.ps-header > *',
-    '.ps-stage',
-    '.ps-rail',
-    '.arch-header > *',
-    '.arch-diagram-frame',
-    '.obsidian-pillar',
-    '.bento-card',
-    '.solutions-top > *',
-    '.sol-panels',
-    '.timeline-item',
+    '.section-head > *',
+    '.ribbon-head',
+    '.ribbon-item',
+    '.evidence-stat',
+    '.journey-intro > *',
+    '.journey-visual',
+    '.journey-copy',
+    '.object-tile',
+    '.arch-flow',
+    '.arch-pillars',
+    '.roadmap-step',
+    '.origin-copy > *',
+    '.origin-body > *',
     '.origin-place > *',
-    '.origin-preview-copy > *',
-    '.origin-milestone-item',
-    '.exec-cta > *'
+    '.path-card'
   ].join(', ');
 
   function layoutTop(el: HTMLElement) {
@@ -49,18 +45,19 @@ import 'lenis/dist/lenis.css';
     gsap.registerPlugin(ScrollTrigger, CustomEase);
     const unfold = CustomEase.create('earlify', 'M0,0 C0.16,1 0.3,1 1,1');
 
-    const lenis = new Lenis({
-      anchors: true,
-      prevent: (node: HTMLElement) => node.closest('.modal-card, [role="dialog"]') !== null
-    });
+    const lenis = new Lenis({ anchors: true });
     lenis.on('scroll', ScrollTrigger.update);
     gsap.ticker.add((time) => lenis.raf(time * 1000));
     gsap.ticker.lagSmoothing(0);
 
-    const pages = Array.from(main.querySelectorAll<HTMLElement>(':scope > section:not(.hero-night)'));
+    const pages = Array.from(main.querySelectorAll<HTMLElement>(':scope > section:not(.hero)'));
     pages.forEach((page) => {
+      // Lo que ya se ve al cargar no se pliega: solo se despliega lo que queda bajo la primera pantalla.
       const pieces = Array.from(page.querySelectorAll<HTMLElement>(PIECES)).filter(
-        (piece) => !piece.parentElement?.closest(PIECES) && !piece.closest('[hidden]')
+        (piece) =>
+          !piece.parentElement?.closest(PIECES) &&
+          !piece.closest('[hidden]') &&
+          layoutTop(piece) > window.innerHeight
       );
       pieces.forEach((piece, i) => {
         const row = i % 4;
