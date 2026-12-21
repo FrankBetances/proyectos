@@ -168,6 +168,58 @@
           "label": "En servidores externos: cifrado local en el móvil familiar, sin cuentas infantiles ni exposición de historia clínica."
         }
       ],
+      "audience": {
+        "overline": "Para quién es",
+        "h2Main": "Las dificultades de audición, habla y lenguaje",
+        "h2Italic": "que acompaña en casa.",
+        "lead": "El logopeda o el especialista marca la pauta. Valeria+ ordena la práctica diaria de la familia entre una cita y la siguiente, con bloques pensados para estas seis situaciones.",
+        "blocksLabel": "Bloques",
+        "pickLabel": "Ver sus bloques",
+        "pairExample": {
+          "from": "r",
+          "to": "l",
+          "stem": "ana"
+        },
+        "profiles": [
+          {
+            "name": "Hipoacusia, audífono e implante coclear",
+            "short": "Hipoacusia e implante",
+            "signs": "Lleva audífono o implante y necesita aprender a escuchar con él: distinguir sonidos, entender palabras y seguir una frase cuando hay ruido.",
+            "blocks": "Audición y Test de Ling · Lenguaje"
+          },
+          {
+            "name": "Dislalias y dificultades para pronunciar",
+            "short": "Dislalias",
+            "signs": "Cambia un sonido por otro o se lo salta: dice «lana» por «rana» o «caza» por «casa».",
+            "blocks": "Pares mínimos"
+          },
+          {
+            "name": "Retraso del lenguaje y vocabulario corto",
+            "short": "Retraso del lenguaje",
+            "signs": "Tarda en decir sus primeras palabras, usa pocas para su edad o le cuesta entender una consigna sencilla.",
+            "blocks": "Lenguaje · Expansión semántica · Aventuras con Lúa"
+          },
+          {
+            "name": "Trastorno del espectro autista (TEA)",
+            "short": "TEA",
+            "signs": "Necesita saber qué viene después, le cuesta compartir la atención o se comunica mejor señalando y con pictogramas que con palabras.",
+            "blocks": "TEA · Lenguaje"
+          },
+          {
+            "name": "Dislexia y riesgo de dificultades lectoras",
+            "short": "Dislexia",
+            "signs": "Le cuesta separar una palabra en sílabas, rimar o distinguir letras parecidas como la b y la d.",
+            "blocks": "Dislexia · Pizarra mágica"
+          },
+          {
+            "name": "Sensibilidad a los sonidos",
+            "short": "Sensibilidad al sonido",
+            "signs": "Se tapa los oídos o se asusta con el secador, la aspiradora, el timbre del colegio o el ruido de la calle.",
+            "blocks": "Integración sensorial auditiva"
+          }
+        ],
+        "note": "Nombrar una dificultad sirve para que cada familia encuentre su contenido; no es una promesa de resultado. Valeria+ es una aplicación educativa: no diagnostica y no sustituye al logopeda."
+      },
       "flow": {
         "overline": "Flujo asistencial y educativo",
         "h2": "Consulta, hogar y aula sincronizados sin nube",
@@ -191,57 +243,83 @@
       },
       "blocksSection": {
         "overline": "Bloques incluidos",
-        "h2": "Diez áreas de acompañamiento estructurado",
+        "h2Main": "Diez bloques:",
+        "h2Italic": "qué se practica y para qué sirve cada uno.",
+        "forLabel": "Pensado para",
+        "practiceLabel": "Qué se practica",
+        "helpsLabel": "En qué ayuda",
+        "filterLegend": "Elige una situación",
+        "filterAll": "Todas",
         "items": [
           {
             "num": "01",
             "name": "Aventuras con Lúa",
-            "desc": "Juegos, cuentos y canciones estructurados por etapa de desarrollo."
+            "forWhom": "Todas las familias",
+            "desc": "Juegos, cuentos, canciones y preguntas ordenados por edad, con un pulso que se ve y no suena.",
+            "helps": "Da a la familia un rato diario de conversación por turnos: el niño escucha, espera y responde con un adulto delante."
           },
           {
             "num": "02",
             "name": "Audición y Test de Ling",
-            "desc": "Verificación previa adaptada para usuarios de audífono o implante coclear."
+            "forWhom": "Hipoacusia, audífono e implante coclear",
+            "desc": "El adulto dice los seis sonidos de Ling sin que el niño le lea los labios y anota si responde. Después llegan palabras y frases, también con ruido de fondo.",
+            "helps": "Permite a la familia notar, antes de empezar, que ese día el niño no responde a algún sonido del habla con su audífono o su implante, y practicar la escucha con ruido de fondo, como en el salón o en el aula."
           },
           {
             "num": "03",
             "name": "Lenguaje",
-            "desc": "Atención conjunta, imitación, comprensión y expresión guiada."
+            "forWhom": "Primeras palabras que tardan; válido en todos los perfiles",
+            "desc": "Juegos cara a cara de atención conjunta, imitación, comprensión y expresión.",
+            "helps": "Trabaja lo que viene antes de la frase: mirar lo mismo que el adulto, imitar, entender una consigna y pedir lo que quiere."
           },
           {
             "num": "04",
             "name": "TEA",
-            "desc": "Rutinas predecibles, espera estructurada y apoyo a comunicación aumentativa."
+            "forWhom": "Trastorno del espectro autista",
+            "desc": "Rutinas anunciadas, espera estructurada, atención conjunta y respuesta con pictogramas o comunicación aumentativa.",
+            "helps": "Hace la sesión predecible: el niño sabe qué viene después y puede responder señalando o con un pictograma, sin que nadie le exija hablar."
           },
           {
             "num": "05",
             "name": "Dislexia",
-            "desc": "Conciencia fonológica, acceso léxico y trabajo de rotaciones de grafías."
+            "forWhom": "Dislexia o riesgo de dificultades lectoras",
+            "desc": "Rimas, sílabas, sonidos intrusos, letras que se confunden (b/d, p/q) y nombrado rápido.",
+            "helps": "Lleva a casa la base sobre la que se apoya la lectura: partir una palabra en sílabas y sonidos, y unir cada sonido con su letra."
           },
           {
             "num": "06",
             "name": "Pares mínimos",
-            "desc": "Contraste fonológico con validación directa del adulto."
+            "forWhom": "Dislalias: cambia o se salta un sonido",
+            "desc": "Palabras que solo se distinguen por un sonido (rana y lana, casa y caza), una misión con el cuerpo y el visto bueno del adulto.",
+            "helps": "El niño oye la diferencia entre los dos sonidos antes de intentar decirlos y comprueba que, si cambia el sonido, cambia la palabra."
           },
           {
             "num": "07",
             "name": "Expansión semántica",
-            "desc": "Relación estructurada entre imagen, locución y acción cotidiana."
+            "forWhom": "Vocabulario por debajo de lo esperado, en cualquier perfil",
+            "desc": "Escenas del día, categorías y contrastes que unen imagen, palabra y acción.",
+            "helps": "Las palabras nuevas se aprenden dentro de la rutina de casa, y el niño pasa de nombrar una cosa a decir qué partes tiene, qué hace y cómo es."
           },
           {
             "num": "08",
             "name": "Integración sensorial auditiva",
-            "desc": "Estímulo acústico normalizado donde pausar nunca penaliza."
+            "forWhom": "Niños a los que ciertos sonidos molestan o asustan",
+            "desc": "El adulto elige el sonido (el secador, la aspiradora, el timbre del colegio), el volumen y la duración, y lo escucha antes que el niño. Parar nunca resta.",
+            "helps": "El niño escucha sonidos de su día a día sin sorpresas, al volumen que decide el adulto y sabiendo que puede parar cuando quiera."
           },
           {
             "num": "09",
             "name": "Pizarra mágica",
-            "desc": "Trazos guiados de apoyo visomotor con acompañamiento adulto."
+            "forWhom": "Preparación de la escritura, en cualquier perfil",
+            "desc": "Dieciocho trazos guiados con puntos de control numerados: lazos y las letras que más se confunden.",
+            "helps": "Fija el orden y la dirección de cada trazo, que es lo que distingue una b de una d y una p de una q al escribirlas."
           },
           {
             "num": "10",
-            "name": "Realidad aumentada",
-            "desc": "Extensión espacial integrada con los sets físicos de Construye con Lúa."
+            "name": "Cuentos pedagógicos con realidad aumentada",
+            "forWhom": "Todas las familias; la realidad aumentada, con los sets de Construye con Lúa",
+            "desc": "Microcuentos de tres o cuatro láminas, uno por cada mundo de Construye con Lúa. El adulto cuenta la historia y hace la pregunta de cada lámina. Cuando el cuento pide un gesto con las piezas, la tableta lo reconoce o el adulto lo confirma con un toque.",
+            "helps": "El niño sigue una historia con principio y final, responde hablando o señalando y oye el nombre de lo que acaba de hacer con las piezas (arriba, rápido, se cae) cuando todavía lo tiene delante."
           }
         ]
       },
@@ -794,6 +872,58 @@
           "label": "On external servers: encrypted locally on the family phone, with zero child accounts and zero clinical record exposure."
         }
       ],
+      "audience": {
+        "overline": "Who it is for",
+        "h2Main": "The hearing, speech and language difficulties",
+        "h2Italic": "it supports at home.",
+        "lead": "The speech-language pathologist or the specialist sets the plan. Valeria+ organizes the family's daily practice between one appointment and the next, with blocks designed for these six situations.",
+        "blocksLabel": "Blocks",
+        "pickLabel": "See its blocks",
+        "pairExample": {
+          "from": "r",
+          "to": "l",
+          "stem": "ight"
+        },
+        "profiles": [
+          {
+            "name": "Hearing loss, hearing aids and cochlear implants",
+            "short": "Hearing loss & implants",
+            "signs": "The child wears a hearing aid or an implant and is learning to listen with it: telling sounds apart, understanding words and following a sentence when there is background noise.",
+            "blocks": "Hearing & Ling Six-Sound Test · Language"
+          },
+          {
+            "name": "Speech sound difficulties",
+            "short": "Speech sounds",
+            "signs": "The child swaps one sound for another or leaves it out: an l in place of an r, for example.",
+            "blocks": "Minimal Pairs"
+          },
+          {
+            "name": "Late talking and limited vocabulary",
+            "short": "Late talking",
+            "signs": "First words are slow to arrive, the child uses few words for their age or finds a simple instruction hard to follow.",
+            "blocks": "Language · Semantic Expansion · Adventures with Lúa"
+          },
+          {
+            "name": "Autism spectrum disorder (ASD)",
+            "short": "ASD",
+            "signs": "The child needs to know what comes next, finds shared attention hard or communicates better by pointing and with pictograms than with words.",
+            "blocks": "ASD · Language"
+          },
+          {
+            "name": "Dyslexia and risk of reading difficulties",
+            "short": "Dyslexia",
+            "signs": "The child struggles to split a word into syllables, to rhyme or to tell apart similar letters such as b and d.",
+            "blocks": "Dyslexia · Magic Board"
+          },
+          {
+            "name": "Sensitivity to sound",
+            "short": "Sound sensitivity",
+            "signs": "The child covers their ears or is frightened by the hairdryer, the vacuum cleaner, the school bell or street noise.",
+            "blocks": "Auditory Sensory Integration"
+          }
+        ],
+        "note": "Naming a difficulty helps each family find its content; it is not a promise of results. Valeria+ is an educational app: it does not diagnose and does not replace the speech-language pathologist."
+      },
       "flow": {
         "overline": "Clinical & educational workflow",
         "h2": "Clinic, home, and classroom synchronized without the cloud",
@@ -817,57 +947,83 @@
       },
       "blocksSection": {
         "overline": "Included practice blocks",
-        "h2": "Ten domains of structured support",
+        "h2Main": "Ten blocks:",
+        "h2Italic": "what each one practices and what it is for.",
+        "forLabel": "Designed for",
+        "practiceLabel": "What is practiced",
+        "helpsLabel": "How it helps",
+        "filterLegend": "Choose a situation",
+        "filterAll": "All",
         "items": [
           {
             "num": "01",
             "name": "Adventures with Lúa",
-            "desc": "Games, stories, and songs structured by developmental stage."
+            "forWhom": "All families",
+            "desc": "Games, stories, songs and questions arranged by age, with a beat the child sees and never hears.",
+            "helps": "Gives the family a daily stretch of turn-taking conversation: the child listens, waits and answers with an adult in front of them."
           },
           {
             "num": "02",
             "name": "Hearing & Ling Six-Sound Test",
-            "desc": "Pre-session verification adapted for hearing-aid and cochlear-implant users."
+            "forWhom": "Hearing loss, hearing aids and cochlear implants",
+            "desc": "The adult says the six Ling sounds without letting the child lip-read and notes whether the child responds. Words and sentences follow, with background noise too.",
+            "helps": "Lets the family notice, before starting, that today the child is not responding to a speech sound through the hearing aid or implant, and practice listening against background noise, as in a living room or a classroom."
           },
           {
             "num": "03",
             "name": "Language",
-            "desc": "Joint attention, imitation, comprehension, and guided expressive language."
+            "forWhom": "First words that are slow to come; useful in every profile",
+            "desc": "Face-to-face games for joint attention, imitation, comprehension and expression.",
+            "helps": "Works on what comes before the sentence: looking at the same thing as the adult, imitating, following an instruction and asking for what they want."
           },
           {
             "num": "04",
             "name": "ASD",
-            "desc": "Predictable routines, structured wait times, and AAC communication support."
+            "forWhom": "Autism spectrum disorder",
+            "desc": "Announced routines, structured waiting, joint attention and answers through pictograms or augmentative communication (AAC).",
+            "helps": "Makes the session predictable: the child knows what comes next and can answer by pointing or with a pictogram, with nobody requiring speech."
           },
           {
             "num": "05",
             "name": "Dyslexia",
-            "desc": "Phonological awareness, lexical retrieval, and grapheme orientation practice."
+            "forWhom": "Dyslexia or risk of reading difficulties",
+            "desc": "Rhymes, syllables, odd-sound-out games, letters that get confused (b/d, p/q) and rapid naming.",
+            "helps": "Brings home the groundwork reading rests on: splitting a word into syllables and sounds, and matching each sound to its letter."
           },
           {
             "num": "06",
             "name": "Minimal Pairs",
-            "desc": "Phonological contrast practice validated directly by the adult."
+            "forWhom": "Speech sound difficulties: a sound swapped or left out",
+            "desc": "Words that differ by a single sound, a physical mission and the adult's sign-off.",
+            "helps": "The child hears the difference between the two sounds before trying to say them, and finds out that changing the sound changes the word."
           },
           {
             "num": "07",
             "name": "Semantic Expansion",
-            "desc": "Structured links between image, spoken prompt, and daily actions."
+            "forWhom": "Vocabulary below what is expected, in any profile",
+            "desc": "Daily scenes, categories and contrasts that link picture, word and action.",
+            "helps": "New words are learned inside the home routine, and the child moves from naming a thing to saying what parts it has, what it does and what it is like."
           },
           {
             "num": "08",
             "name": "Auditory Sensory Integration",
-            "desc": "Level-normalized acoustic stimuli where pausing never penalizes."
+            "forWhom": "Children who are bothered or frightened by certain sounds",
+            "desc": "The adult chooses the sound (the hairdryer, the vacuum cleaner, the school bell), the volume and the duration, and listens to it before the child does. Stopping is never penalized.",
+            "helps": "The child hears everyday sounds with no surprises, at the volume the adult decides, knowing they can stop whenever they want."
           },
           {
             "num": "09",
             "name": "Magic Board",
-            "desc": "Guided visuomotor tracing with active adult accompaniment."
+            "forWhom": "Getting ready to write, in any profile",
+            "desc": "Eighteen guided strokes with numbered checkpoints: loops and the letters most often confused.",
+            "helps": "Fixes the order and direction of each stroke, which is what tells a b from a d and a p from a q on paper."
           },
           {
             "num": "10",
-            "name": "Augmented Reality",
-            "desc": "Spatial extension integrated with Construye con Lúa physical building sets."
+            "name": "Teaching stories with augmented reality",
+            "forWhom": "All families; augmented reality needs the Construye con Lúa sets",
+            "desc": "Short stories of three or four picture cards, one for each Construye con Lúa world. The adult tells the story and asks the question on each card. When the story calls for an action with the pieces, the tablet recognizes it or the adult confirms it with a tap.",
+            "helps": "The child follows a story with a beginning and an end, answers by speaking or pointing, and hears the name of what they have just done with the pieces (up, fast, it falls) while it is still in front of them."
           }
         ]
       },
@@ -1420,6 +1576,58 @@
           "label": "Auf externen Servern: lokal auf dem Familientelefon verschlüsselt, ohne Kinderkonten und ohne Aktenweitergabe."
         }
       ],
+      "audience": {
+        "overline": "Für wen",
+        "h2Main": "Hör-, Sprech- und Sprachschwierigkeiten,",
+        "h2Italic": "die sie zu Hause begleitet.",
+        "lead": "Die logopädische Fachkraft gibt den Plan vor. Valeria+ ordnet das tägliche Üben der Familie zwischen zwei Terminen, mit Blöcken für diese sechs Situationen.",
+        "blocksLabel": "Blöcke",
+        "pickLabel": "Zu den Blöcken",
+        "pairExample": {
+          "from": "R",
+          "to": "l",
+          "stem": "eise"
+        },
+        "profiles": [
+          {
+            "name": "Hörminderung, Hörgerät und Cochlea-Implantat",
+            "short": "Hörminderung & CI",
+            "signs": "Das Kind trägt ein Hörgerät oder ein Implantat und lernt, damit zu hören: Laute unterscheiden, Wörter verstehen und einem Satz auch bei Hintergrundgeräuschen folgen.",
+            "blocks": "Hören & Ling-Test · Sprache"
+          },
+          {
+            "name": "Aussprachestörungen",
+            "short": "Aussprache",
+            "signs": "Das Kind ersetzt einen Laut durch einen anderen oder lässt ihn aus, zum Beispiel ein l statt eines r.",
+            "blocks": "Minimalpaare"
+          },
+          {
+            "name": "Später Sprechbeginn und kleiner Wortschatz",
+            "short": "Später Sprechbeginn",
+            "signs": "Die ersten Wörter lassen auf sich warten, das Kind nutzt für sein Alter wenige Wörter oder versteht eine einfache Aufforderung nur schwer.",
+            "blocks": "Sprache · Semantische Erweiterung · Abenteuer mit Lúa"
+          },
+          {
+            "name": "Autismus-Spektrum-Störung (ASS)",
+            "short": "Autismus (ASS)",
+            "signs": "Das Kind muss wissen, was als Nächstes kommt, teilt Aufmerksamkeit nur schwer oder verständigt sich besser durch Zeigen und mit Piktogrammen als mit Wörtern.",
+            "blocks": "Autismus (ASS) · Sprache"
+          },
+          {
+            "name": "Legasthenie und Risiko für Leseschwierigkeiten",
+            "short": "Legasthenie",
+            "signs": "Dem Kind fällt es schwer, ein Wort in Silben zu zerlegen, zu reimen oder ähnliche Buchstaben wie b und d zu unterscheiden.",
+            "blocks": "Legasthenie · Zaubertafel"
+          },
+          {
+            "name": "Geräuschempfindlichkeit",
+            "short": "Geräuschempfindlichkeit",
+            "signs": "Das Kind hält sich die Ohren zu oder erschrickt bei Föhn, Staubsauger, Schulklingel oder Straßenlärm.",
+            "blocks": "Auditive Sinnesintegration"
+          }
+        ],
+        "note": "Eine Schwierigkeit zu benennen hilft jeder Familie, ihre Inhalte zu finden; ein Ergebnisversprechen ist es nicht. Valeria+ ist eine Lern-App: Sie stellt keine Diagnose und ersetzt die Logopädie nicht."
+      },
       "flow": {
         "overline": "Klinischer & pädagogischer Ablauf",
         "h2": "Klinik, Zuhause und Klasse ohne Cloud synchronisiert",
@@ -1443,57 +1651,83 @@
       },
       "blocksSection": {
         "overline": "Enthaltene Übungsblöcke",
-        "h2": "Zehn Bereiche strukturierter Begleitung",
+        "h2Main": "Zehn Blöcke:",
+        "h2Italic": "was geübt wird und wozu es dient.",
+        "forLabel": "Gedacht für",
+        "practiceLabel": "Was geübt wird",
+        "helpsLabel": "Wobei es hilft",
+        "filterLegend": "Situation wählen",
+        "filterAll": "Alle",
         "items": [
           {
             "num": "01",
             "name": "Abenteuer mit Lúa",
-            "desc": "Spiele, Geschichten und Lieder, gegliedert nach Entwicklungsstufen."
+            "forWhom": "Alle Familien",
+            "desc": "Spiele, Geschichten, Lieder und Fragen nach Alter geordnet, mit einem Takt, den man sieht und nicht hört.",
+            "helps": "Gibt der Familie täglich eine Runde Gespräch im Wechsel: Das Kind hört zu, wartet und antwortet, mit einem Erwachsenen vor sich."
           },
           {
             "num": "02",
             "name": "Hören & Ling-Test",
-            "desc": "Vorabprüfung für Kinder mit Hörgerät oder Cochlea-Implantat."
+            "forWhom": "Hörminderung, Hörgerät und Cochlea-Implantat",
+            "desc": "Der Erwachsene spricht die sechs Ling-Laute, ohne dass das Kind von den Lippen abliest, und notiert, ob es reagiert. Danach folgen Wörter und Sätze, auch mit Hintergrundgeräuschen.",
+            "helps": "Die Familie merkt vor dem Start, dass das Kind an diesem Tag mit Hörgerät oder Implantat auf einen Sprachlaut nicht reagiert, und übt das Hören bei Hintergrundgeräuschen wie im Wohnzimmer oder im Gruppenraum."
           },
           {
             "num": "03",
             "name": "Sprache",
-            "desc": "Geteilte Aufmerksamkeit, Imitation, Sprachverständnis und Ausdruck."
+            "forWhom": "Erste Wörter, die auf sich warten lassen; in jedem Profil nützlich",
+            "desc": "Spiele von Angesicht zu Angesicht für geteilte Aufmerksamkeit, Imitation, Verstehen und Ausdruck.",
+            "helps": "Übt, was vor dem Satz kommt: dasselbe ansehen wie der Erwachsene, nachahmen, eine Aufforderung verstehen und um etwas bitten."
           },
           {
             "num": "04",
             "name": "Autismus (ASS)",
-            "desc": "Verlässliche Routinen, strukturierte Wartezeiten und UK-Unterstützung."
+            "forWhom": "Autismus-Spektrum-Störung",
+            "desc": "Angekündigte Routinen, strukturiertes Warten, geteilte Aufmerksamkeit und Antworten mit Piktogrammen oder Unterstützter Kommunikation (UK).",
+            "helps": "Macht die Einheit vorhersehbar: Das Kind weiß, was als Nächstes kommt, und kann durch Zeigen oder mit einem Piktogramm antworten, ohne dass jemand Sprechen verlangt."
           },
           {
             "num": "05",
             "name": "Legasthenie",
-            "desc": "Phonologische Bewusstheit, Wortabruf und Graphem-Orientierung."
+            "forWhom": "Legasthenie oder Risiko für Leseschwierigkeiten",
+            "desc": "Reime, Silben, Laute, die nicht dazugehören, leicht verwechselte Buchstaben (b/d, p/q) und schnelles Benennen.",
+            "helps": "Bringt die Grundlage des Lesens nach Hause: ein Wort in Silben und Laute zerlegen und jedem Laut seinen Buchstaben zuordnen."
           },
           {
             "num": "06",
             "name": "Minimalpaare",
-            "desc": "Phonologischer Kontrast mit direkter Bewertung durch Erwachsene."
+            "forWhom": "Aussprachestörungen: ein Laut wird ersetzt oder ausgelassen",
+            "desc": "Wörter, die sich nur in einem Laut unterscheiden, eine Bewegungsaufgabe und die Bestätigung durch den Erwachsenen.",
+            "helps": "Das Kind hört den Unterschied zwischen beiden Lauten, bevor es sie zu sprechen versucht, und erlebt, dass ein anderer Laut ein anderes Wort ergibt."
           },
           {
             "num": "07",
             "name": "Semantische Erweiterung",
-            "desc": "Verknüpfung von Bild, gesprochenem Impuls und Alltagshandlung."
+            "forWhom": "Wortschatz unter dem erwarteten Stand, in jedem Profil",
+            "desc": "Alltagsszenen, Kategorien und Gegensätze, die Bild, Wort und Handlung verbinden.",
+            "helps": "Neue Wörter werden im Familienalltag gelernt, und das Kind kommt vom Benennen einer Sache dazu, zu sagen, welche Teile sie hat, was sie tut und wie sie ist."
           },
           {
             "num": "08",
             "name": "Auditive Sinnesintegration",
-            "desc": "Pegelnormierte Reize, bei denen Pausieren niemals benachteiligt."
+            "forWhom": "Kinder, die bestimmte Geräusche stören oder erschrecken",
+            "desc": "Der Erwachsene wählt das Geräusch (Föhn, Staubsauger, Schulklingel), die Lautstärke und die Dauer und hört es sich vor dem Kind an. Abbrechen kostet nie Punkte.",
+            "helps": "Das Kind hört Alltagsgeräusche ohne Überraschung, in der Lautstärke, die der Erwachsene festlegt, und weiß, dass es jederzeit aufhören kann."
           },
           {
             "num": "09",
             "name": "Zaubertafel",
-            "desc": "Geführte visuomotorische Zeichenübungen in erwachsener Begleitung."
+            "forWhom": "Vorbereitung aufs Schreiben, in jedem Profil",
+            "desc": "Achtzehn geführte Striche mit nummerierten Kontrollpunkten: Schleifen und die Buchstaben, die am häufigsten verwechselt werden.",
+            "helps": "Festigt Reihenfolge und Richtung jedes Strichs, und genau daran unterscheidet sich beim Schreiben ein b von einem d und ein p von einem q."
           },
           {
             "num": "10",
-            "name": "Augmented Reality",
-            "desc": "Räumliche Erweiterung verknüpft mit den Bausets von Construye con Lúa."
+            "name": "Lerngeschichten mit Augmented Reality",
+            "forWhom": "Alle Familien; Augmented Reality mit den Sets von Construye con Lúa",
+            "desc": "Kurze Geschichten aus drei oder vier Bildkarten, eine für jede Welt von Construye con Lúa. Der Erwachsene erzählt und stellt die Frage zu jeder Karte. Verlangt die Geschichte eine Handlung mit den Teilen, erkennt das Tablet sie, oder der Erwachsene bestätigt sie per Fingertipp.",
+            "helps": "Das Kind folgt einer Geschichte mit Anfang und Ende, antwortet sprechend oder zeigend und hört den Namen dessen, was es gerade mit den Teilen getan hat (oben, schnell, es fällt), solange es das noch vor sich hat."
           }
         ]
       },
@@ -2046,6 +2280,58 @@
           "label": "Em servidores externos: cifragem local no telemóvel familiar, sem contas infantis nem exposição clínica."
         }
       ],
+      "audience": {
+        "overline": "Para quem é",
+        "h2Main": "As dificuldades de audição, fala e linguagem",
+        "h2Italic": "que acompanha em casa.",
+        "lead": "O terapeuta da fala ou o especialista define o plano. A Valeria+ organiza a prática diária da família entre uma consulta e a seguinte, com blocos pensados para estas seis situações.",
+        "blocksLabel": "Blocos",
+        "pickLabel": "Ver os seus blocos",
+        "pairExample": {
+          "from": "r",
+          "to": "l",
+          "stem": "ei"
+        },
+        "profiles": [
+          {
+            "name": "Perda auditiva, prótese auditiva e implante coclear",
+            "short": "Perda auditiva e implante",
+            "signs": "Usa prótese auditiva ou implante e precisa de aprender a ouvir com ele: distinguir sons, perceber palavras e seguir uma frase quando há ruído.",
+            "blocks": "Audição e Teste de Ling · Linguagem"
+          },
+          {
+            "name": "Perturbações dos sons da fala",
+            "short": "Sons da fala",
+            "signs": "Troca um som por outro ou omite-o: diz um l em vez de um r, por exemplo.",
+            "blocks": "Pares mínimos"
+          },
+          {
+            "name": "Atraso da linguagem e vocabulário reduzido",
+            "short": "Atraso da linguagem",
+            "signs": "Demora a dizer as primeiras palavras, usa poucas para a idade ou tem dificuldade em perceber uma instrução simples.",
+            "blocks": "Linguagem · Expansão semântica · Aventuras com a Lúa"
+          },
+          {
+            "name": "Perturbação do espetro do autismo (PEA)",
+            "short": "PEA",
+            "signs": "Precisa de saber o que vem a seguir, tem dificuldade em partilhar a atenção ou comunica melhor a apontar e com pictogramas do que com palavras.",
+            "blocks": "PEA · Linguagem"
+          },
+          {
+            "name": "Dislexia e risco de dificuldades na leitura",
+            "short": "Dislexia",
+            "signs": "Tem dificuldade em dividir uma palavra em sílabas, em rimar ou em distinguir letras parecidas como o b e o d.",
+            "blocks": "Dislexia · Quadro mágico"
+          },
+          {
+            "name": "Sensibilidade aos sons",
+            "short": "Sensibilidade aos sons",
+            "signs": "Tapa os ouvidos ou assusta-se com o secador, o aspirador, a campainha da escola ou o ruído da rua.",
+            "blocks": "Integração sensorial auditiva"
+          }
+        ],
+        "note": "Nomear uma dificuldade serve para que cada família encontre o seu conteúdo; não é uma promessa de resultado. A Valeria+ é uma aplicação educativa: não diagnostica e não substitui o terapeuta da fala."
+      },
       "flow": {
         "overline": "Fluxo assistencial e educativo",
         "h2": "Consulta, lar e sala sincronizados sem nuvem",
@@ -2069,57 +2355,83 @@
       },
       "blocksSection": {
         "overline": "Blocos incluídos",
-        "h2": "Dez áreas de acompanhamento estruturado",
+        "h2Main": "Dez blocos:",
+        "h2Italic": "o que se pratica e para que serve cada um.",
+        "forLabel": "Pensado para",
+        "practiceLabel": "O que se pratica",
+        "helpsLabel": "Em que ajuda",
+        "filterLegend": "Escolha uma situação",
+        "filterAll": "Todas",
         "items": [
           {
             "num": "01",
             "name": "Aventuras com a Lúa",
-            "desc": "Jogos, histórias e canções estruturados por etapa de desenvolvimento."
+            "forWhom": "Todas as famílias",
+            "desc": "Jogos, histórias, canções e perguntas ordenados por idade, com um pulso que se vê e não se ouve.",
+            "helps": "Dá à família um momento diário de conversa por turnos: a criança ouve, espera e responde com um adulto à frente."
           },
           {
             "num": "02",
             "name": "Audição e Teste de Ling",
-            "desc": "Verificação prévia adaptada para utilizadores de prótese auditiva ou implante coclear."
+            "forWhom": "Perda auditiva, prótese auditiva e implante coclear",
+            "desc": "O adulto diz os seis sons de Ling sem que a criança lhe leia os lábios e regista se ela responde. Depois vêm palavras e frases, também com ruído de fundo.",
+            "helps": "Permite à família notar, antes de começar, que nesse dia a criança não responde a algum som da fala com a prótese ou o implante, e praticar a escuta com ruído de fundo, como na sala de casa ou na sala de aula."
           },
           {
             "num": "03",
             "name": "Linguagem",
-            "desc": "Atenção conjunta, imitação, compreensão e expressão guiada."
+            "forWhom": "Primeiras palavras que tardam; válido em todos os perfis",
+            "desc": "Jogos frente a frente de atenção conjunta, imitação, compreensão e expressão.",
+            "helps": "Trabalha o que vem antes da frase: olhar para o mesmo que o adulto, imitar, perceber uma instrução e pedir o que quer."
           },
           {
             "num": "04",
             "name": "PEA",
-            "desc": "Rotinas previsíveis, espera estruturada e apoio à comunicação aumentativa."
+            "forWhom": "Perturbação do espetro do autismo",
+            "desc": "Rotinas anunciadas, espera estruturada, atenção conjunta e resposta com pictogramas ou comunicação aumentativa.",
+            "helps": "Torna a sessão previsível: a criança sabe o que vem a seguir e pode responder a apontar ou com um pictograma, sem que ninguém lhe exija falar."
           },
           {
             "num": "05",
             "name": "Dislexia",
-            "desc": "Consciência fonológica, acesso lexical e trabalho de orientação de grafemas."
+            "forWhom": "Dislexia ou risco de dificuldades na leitura",
+            "desc": "Rimas, sílabas, sons intrusos, letras que se confundem (b/d, p/q) e nomeação rápida.",
+            "helps": "Leva para casa a base em que assenta a leitura: dividir uma palavra em sílabas e sons, e ligar cada som à sua letra."
           },
           {
             "num": "06",
             "name": "Pares mínimos",
-            "desc": "Contraste fonológico com validação direta do adulto."
+            "forWhom": "Perturbações dos sons da fala: troca ou omite um som",
+            "desc": "Palavras que só se distinguem por um som, uma missão com o corpo e a validação do adulto.",
+            "helps": "A criança ouve a diferença entre os dois sons antes de tentar dizê-los e verifica que, se o som muda, a palavra muda."
           },
           {
             "num": "07",
             "name": "Expansão semântica",
-            "desc": "Relação estruturada entre imagem, locução e ação quotidiana."
+            "forWhom": "Vocabulário abaixo do esperado, em qualquer perfil",
+            "desc": "Cenas do dia, categorias e contrastes que unem imagem, palavra e ação.",
+            "helps": "As palavras novas aprendem-se dentro da rotina de casa, e a criança passa de nomear uma coisa a dizer que partes tem, o que faz e como é."
           },
           {
             "num": "08",
             "name": "Integração sensorial auditiva",
-            "desc": "Estímulo acústico normalizado onde pausar nunca penaliza."
+            "forWhom": "Crianças a quem certos sons incomodam ou assustam",
+            "desc": "O adulto escolhe o som (o secador, o aspirador, a campainha da escola), o volume e a duração, e ouve-o antes da criança. Parar nunca penaliza.",
+            "helps": "A criança ouve sons do seu dia a dia sem surpresas, ao volume que o adulto decide e sabendo que pode parar quando quiser."
           },
           {
             "num": "09",
             "name": "Quadro mágico",
-            "desc": "Traços guiados de apoio visomotor com acompanhamento adulto."
+            "forWhom": "Preparação da escrita, em qualquer perfil",
+            "desc": "Dezoito traços guiados com pontos de controlo numerados: laços e as letras que mais se confundem.",
+            "helps": "Fixa a ordem e a direção de cada traço, que é o que distingue um b de um d e um p de um q ao escrevê-los."
           },
           {
             "num": "10",
-            "name": "Realidade aumentada",
-            "desc": "Extensão espacial integrada com os conjuntos físicos de Construye con Lúa."
+            "name": "Histórias pedagógicas com realidade aumentada",
+            "forWhom": "Todas as famílias; a realidade aumentada, com os conjuntos de Construye con Lúa",
+            "desc": "Micro-histórias de três ou quatro lâminas, uma por cada mundo de Construye con Lúa. O adulto conta a história e faz a pergunta de cada lâmina. Quando a história pede um gesto com as peças, o tablet reconhece-o ou o adulto confirma com um toque.",
+            "helps": "A criança acompanha uma história com princípio e fim, responde a falar ou a apontar e ouve o nome do que acabou de fazer com as peças (em cima, rápido, cai) enquanto ainda o tem à frente."
           }
         ]
       },
@@ -2672,6 +2984,58 @@
           "label": "外部服务器零留存：在家庭手机端本地加密，无儿童账户，不暴露病历信息。"
         }
       ],
+      "audience": {
+        "overline": "适用对象",
+        "h2Main": "在家陪伴练习的",
+        "h2Italic": "听力、言语与语言困难",
+        "lead": "方案由言语治疗师或专科医生制定。Valeria+ 帮助家庭安排两次就诊之间的每日练习，各模块对应以下六种情况。",
+        "blocksLabel": "对应模块",
+        "pickLabel": "查看对应模块",
+        "pairExample": {
+          "from": "r",
+          "to": "l",
+          "stem": "è"
+        },
+        "profiles": [
+          {
+            "name": "听力损失、助听器与人工耳蜗",
+            "short": "听力损失与耳蜗",
+            "signs": "孩子佩戴助听器或人工耳蜗，需要学习用它来听：分辨声音、听懂词语，并在有背景噪音时跟上一句话。",
+            "blocks": "听觉与林氏六音测验 · 语言沟通"
+          },
+          {
+            "name": "构音与发音困难",
+            "short": "构音困难",
+            "signs": "孩子把一个音说成另一个音，或者漏掉某个音。",
+            "blocks": "最小对立对"
+          },
+          {
+            "name": "语言发育迟缓与词汇量偏少",
+            "short": "语言迟缓",
+            "signs": "开口说话较晚，词汇量低于同龄水平，或难以听懂简单指令。",
+            "blocks": "语言沟通 · 语义拓展 · Lúa 成长冒险"
+          },
+          {
+            "name": "孤独症谱系障碍",
+            "short": "孤独症谱系",
+            "signs": "孩子需要预先知道接下来做什么，难以与他人共同注意，或者用手指和图片比用语言更容易表达。",
+            "blocks": "孤独症谱系支持 (TEA) · 语言沟通"
+          },
+          {
+            "name": "阅读障碍及阅读困难风险",
+            "short": "阅读障碍",
+            "signs": "孩子难以把词拆成音节、难以押韵，或分不清 b 和 d 这类相似的字母。",
+            "blocks": "阅读障碍支持 · 魔法画板"
+          },
+          {
+            "name": "对声音敏感",
+            "short": "声音敏感",
+            "signs": "听到吹风机、吸尘器、学校铃声或街道噪音时，孩子会捂住耳朵或受到惊吓。",
+            "blocks": "听觉感官整合"
+          }
+        ],
+        "note": "列出困难类型，是为了让每个家庭找到适合自己的内容，并不代表对效果的承诺。Valeria+ 是一款教育类应用：不做诊断，也不能替代言语治疗师。"
+      },
       "flow": {
         "overline": "诊疗与教育协同流程",
         "h2": "无需云端，实现诊室、家庭与课堂同步",
@@ -2695,57 +3059,83 @@
       },
       "blocksSection": {
         "overline": "内置核心模块",
-        "h2": "十大结构化陪伴与支持领域",
+        "h2Main": "十个模块：",
+        "h2Italic": "练什么，有什么用",
+        "forLabel": "适用对象",
+        "practiceLabel": "练什么",
+        "helpsLabel": "有什么帮助",
+        "filterLegend": "选择一种情况",
+        "filterAll": "全部",
         "items": [
           {
             "num": "01",
             "name": "Lúa 成长冒险",
-            "desc": "按发育阶段分级的互动游戏、绘本故事与童谣。"
+            "forWhom": "所有家庭",
+            "desc": "按年龄编排的游戏、故事、童谣和提问，节拍只用眼睛看，不发出声音。",
+            "helps": "让家庭每天有一段轮流对话的时间：孩子在成人面前聆听、等待、回应。"
           },
           {
             "num": "02",
             "name": "听觉与林氏六音测验",
-            "desc": "专为助听器与人工耳蜗儿童设计的练前听觉核查。"
+            "forWhom": "听力损失、助听器与人工耳蜗",
+            "desc": "成人说出林氏六音，不让孩子看口型，并记录孩子是否有反应。随后练习词语和句子，也包括有背景噪音的情况。",
+            "helps": "让家长在开始前就能发现孩子当天戴着助听器或人工耳蜗时对某个语音没有反应，并在类似客厅或教室的背景噪音中练习聆听。"
           },
           {
             "num": "03",
             "name": "语言沟通",
-            "desc": "共同注意、模仿互动、语言理解与引导式表达。"
+            "forWhom": "开口较晚的孩子；各类情况均适用",
+            "desc": "面对面的游戏，练习共同注意、模仿、理解和表达。",
+            "helps": "练习句子出现之前的能力：与成人看同一件东西、模仿、听懂指令、提出自己想要的东西。"
           },
           {
             "num": "04",
             "name": "孤独症谱系支持 (TEA)",
-            "desc": "可预期日程、结构化等待与辅助替代沟通支持。"
+            "forWhom": "孤独症谱系障碍",
+            "desc": "预告的日程、结构化等待、共同注意，以及用图片或辅助沟通（AAC）作答。",
+            "helps": "让每次练习可预期：孩子知道接下来做什么，可以用手指或图片回应，没有人要求他必须开口。"
           },
           {
             "num": "05",
             "name": "阅读障碍支持",
-            "desc": "音系意识训练、词汇提取与字形镜像辨识练习。"
+            "forWhom": "阅读障碍或有阅读困难风险",
+            "desc": "押韵、音节、找出不同的音、容易混淆的字母（b/d、p/q）以及快速命名。",
+            "helps": "把阅读的基础带回家：把词拆成音节和音素，并把每个音与对应的字母连起来。"
           },
           {
             "num": "06",
             "name": "最小对立对",
-            "desc": "在成人实时判定反馈下开展的音位对比训练。"
+            "forWhom": "构音困难：替换或遗漏某个音",
+            "desc": "只差一个音的词语配对，加上一个身体动作任务，由成人确认。",
+            "helps": "孩子先听出两个音的区别，再尝试说出来，并体会到换一个音就变成另一个词。"
           },
           {
             "num": "07",
             "name": "语义拓展",
-            "desc": "将图像、语音与日常动作建立结构化语义联结。"
+            "forWhom": "词汇量低于预期，各类情况均适用",
+            "desc": "把图片、词语和动作联系起来的日常场景、分类和对比。",
+            "helps": "新词在家庭日常中学会，孩子从说出物品名称，进步到说出它有哪些部分、能做什么、是什么样子。"
           },
           {
             "num": "08",
             "name": "听觉感官整合",
-            "desc": "经过声压归一化处理的听觉刺激，随时暂停绝不扣分。"
+            "forWhom": "对某些声音感到不适或害怕的孩子",
+            "desc": "成人选择声音（吹风机、吸尘器、学校铃声）、音量和时长，并先于孩子试听。随时停止，绝不扣分。",
+            "helps": "孩子在没有意外的情况下听到日常声音，音量由成人决定，并且知道随时可以停下。"
           },
           {
             "num": "09",
             "name": "魔法画板",
-            "desc": "在成人陪伴下进行的引导式视动协调书写练习。"
+            "forWhom": "书写准备，各类情况均适用",
+            "desc": "十八种带编号控制点的引导笔画：圈线以及最容易混淆的字母。",
+            "helps": "固定每一笔的顺序和方向，这正是书写时区分 b 与 d、p 与 q 的关键。"
           },
           {
             "num": "10",
-            "name": "增强现实互动",
-            "desc": "与 Construye con Lúa 实体积木套装联动的空间拓展体验。"
+            "name": "增强现实教学故事",
+            "forWhom": "所有家庭；增强现实部分需配合 Construye con Lúa 套装",
+            "desc": "每个故事三到四张图卡，Construye con Lúa 的每个世界各有一个。成人讲故事，并提出每张图卡上的问题。当故事需要用积木做一个动作时，由平板识别，或由成人轻点确认。",
+            "helps": "孩子跟随一个有头有尾的故事，用说话或手指来回应，并趁现象还在眼前，听到自己刚用积木做的事叫什么（上面、很快、掉下来）。"
           }
         ]
       },

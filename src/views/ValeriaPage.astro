@@ -5,7 +5,11 @@ import Footer from '../components/Footer.astro';
 import ContactModal from '../components/ContactModal.astro';
 import Img from '../components/Img.astro';
 import HealthIcon from '../components/HealthIcon.astro';
+import ValeriaSpecimen from '../components/ValeriaSpecimen.astro';
+import { ArrowDown } from 'lucide-astro';
 import productsData from '../i18n/products.json';
+import homeData from '../i18n/home.json';
+import { VALERIA_PROFILES, VALERIA_BLOCK_PROFILES } from '../data/valeriaProfiles';
 import type { Locale } from '../i18n/config';
 
 interface Props {
@@ -15,6 +19,13 @@ interface Props {
 const { locale = 'es' } = Astro.props;
 
 const t = productsData[locale].valeria;
+
+const profiles = t.audience.profiles.map((profile, i) => ({ ...profile, ...VALERIA_PROFILES[i] }));
+const blocks = t.blocksSection.items.map((block) => ({
+  ...block,
+  profiles: VALERIA_BLOCK_PROFILES[block.num].join(' ')
+}));
+const firstWord = homeData[locale].hero.wordSyllables;
 
 const valeriaJsonLd = {
   "@context": "https://schema.org",
@@ -102,6 +113,44 @@ const valeriaJsonLd = {
       </div>
     </section>
 
+    <section id="para-quien" class="band audience" aria-labelledby="valeria-perfiles-heading">
+      <div class="container">
+        <div class="split-head">
+          <div>
+            <span class="overline">{t.audience.overline}</span>
+            <h2 id="valeria-perfiles-heading" class="section-h2">
+              {t.audience.h2Main} <span class="serif-italic">{t.audience.h2Italic}</span>
+            </h2>
+          </div>
+          <p class="section-lead">{t.audience.lead}</p>
+        </div>
+
+        <ul class="profile-grid">
+          {profiles.map((p) => (
+            <li class:list={['profile-tile', 'field', p.field]}>
+              <ValeriaSpecimen kind={p.id} pair={t.audience.pairExample} syllables={firstWord} />
+              <h3 class="profile-name">{p.name}</h3>
+              <p class="profile-signs">{p.signs}</p>
+              <div class="profile-foot">
+                <p class="profile-blocks">
+                  <span class="card-label">{t.audience.blocksLabel}</span>
+                  {p.blocks}
+                </p>
+                <a href="#bloques" class="profile-pick" data-profile-pick={p.id} aria-label={`${t.audience.pickLabel}: ${p.name}`}>
+                  <span>{t.audience.pickLabel}</span>
+                  <span class="profile-pick-arrow">
+                    <ArrowDown size={16} stroke-width={2} aria-hidden="true" />
+                  </span>
+                </a>
+              </div>
+            </li>
+          ))}
+        </ul>
+
+        <p class="profile-note">{t.audience.note}</p>
+      </div>
+    </section>
+
     <section class="band band-soft" aria-labelledby="valeria-flujo-heading">
       <div class="container">
         <div style="max-width: 680px; margin-bottom: 2.5rem;">
@@ -121,28 +170,57 @@ const valeriaJsonLd = {
       </div>
     </section>
 
-    <section class="band band-white" aria-labelledby="valeria-bloques-heading">
+    <section id="bloques" class="band band-white blocks" aria-labelledby="valeria-bloques-heading">
       <div class="container">
-        <div style="max-width: 680px; margin-bottom: 2.5rem;">
+        <div class="blocks-head">
           <span class="overline">{t.blocksSection.overline}</span>
-          <h2 id="valeria-bloques-heading" class="section-h2">{t.blocksSection.h2}</h2>
+          <h2 id="valeria-bloques-heading" class="section-h2">
+            {t.blocksSection.h2Main} <span class="serif-italic">{t.blocksSection.h2Italic}</span>
+          </h2>
         </div>
 
-        <div class="module-grid">
-          {t.blocksSection.items.map((b) => (
-            <article class="module-item">
-              <span class="module-num">{b.num}</span>
-              <div>
-                <h3 class="module-name">{b.name}</h3>
-                <p class="module-desc">{b.desc}</p>
+        <fieldset class="block-filter">
+          <legend class="card-label">{t.blocksSection.filterLegend}</legend>
+          <div class="filter-track">
+            <label class="filter-pill">
+              <input type="radio" name="valeria-perfil" value="all" checked />
+              <span>{t.blocksSection.filterAll}</span>
+            </label>
+            {profiles.map((p) => (
+              <label class:list={['filter-pill', `filter-${p.id}`]}>
+                <input type="radio" name="valeria-perfil" value={p.id} />
+                <span>{p.short}</span>
+              </label>
+            ))}
+          </div>
+        </fieldset>
+
+        <ol class="block-list">
+          {blocks.map((b) => (
+            <li class="block-row" data-profiles={b.profiles}>
+              <span class="block-num" aria-hidden="true">{b.num}</span>
+              <div class="block-title">
+                <h3 class="block-name">{b.name}</h3>
+                <p class="block-for">
+                  <span class="card-label">{t.blocksSection.forLabel}</span>
+                  {b.forWhom}
+                </p>
               </div>
-            </article>
+              <p class="block-practice">
+                <span class="card-label">{t.blocksSection.practiceLabel}</span>
+                {b.desc}
+              </p>
+              <p class="block-helps">
+                <span class="card-label">{t.blocksSection.helpsLabel}</span>
+                {b.helps}
+              </p>
+            </li>
           ))}
-        </div>
+        </ol>
       </div>
     </section>
 
-    <section class="band band-white" style="padding-top: 0;" aria-labelledby="valeria-cta-heading">
+    <section class="band band-soft" aria-labelledby="valeria-cta-heading">
       <div class="container">
         <div class="exec-cta">
           <span class="overline overline-dark" style="margin-bottom: 1rem;">{t.cta.overline}</span>
@@ -185,4 +263,431 @@ const valeriaJsonLd = {
   .duo-offset {
     margin-top: 1.5rem;
   }
+
+  /* Etiqueta común: «Bloques», «Pensado para», «Qué se practica», «En qué ayuda» */
+  .card-label {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 0.4rem;
+  }
+
+  /* Para quién es: seis campos de color, uno por situación */
+  .split-head {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+    gap: clamp(1.5rem, 4vw, 4rem);
+    align-items: end;
+    margin-bottom: clamp(2.25rem, 4vw, 3.5rem);
+  }
+
+  .split-head .overline {
+    margin-bottom: 1rem;
+  }
+
+  .split-head .section-h2,
+  .blocks-head .section-h2 {
+    text-wrap: balance;
+  }
+
+  .profile-grid {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  .profile-tile {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: clamp(1.5rem, 2.4vw, 2rem);
+    border-radius: var(--radius-xl);
+    transition: transform 0.5s var(--ease-out), box-shadow 0.5s var(--ease-out);
+  }
+
+  .profile-tile:hover,
+  .profile-tile:focus-within {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-elevated);
+  }
+
+  .profile-name {
+    margin-top: 1.6rem;
+    font-family: var(--font-serif);
+    font-size: clamp(1.45rem, 2vw, 1.75rem);
+    font-weight: 500;
+    letter-spacing: -0.025em;
+    line-height: 1.12;
+    text-wrap: balance;
+  }
+
+  .profile-signs {
+    margin-top: 0.75rem;
+    margin-bottom: 1.5rem;
+    font-size: 0.96rem;
+    color: var(--ink-secondary);
+    line-height: 1.58;
+  }
+
+  .profile-foot {
+    margin-top: auto;
+    padding-top: 1.1rem;
+    border-top: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+
+  .profile-blocks {
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: var(--ink);
+    line-height: 1.45;
+  }
+
+  .profile-pick {
+    align-self: flex-start;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    min-height: 44px;
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: var(--ink);
+    text-decoration: none;
+  }
+
+  .profile-pick-arrow {
+    width: 2rem;
+    height: 2rem;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--ink);
+    color: #FFFFFF;
+    transition: transform 0.4s var(--ease-out);
+  }
+
+  .profile-pick:hover .profile-pick-arrow {
+    transform: translateY(4px);
+  }
+
+  .profile-note {
+    max-width: 78ch;
+    margin-top: 1.75rem;
+    font-size: 0.88rem;
+    color: var(--ink-muted);
+    line-height: 1.6;
+  }
+
+  /* Diez bloques: un índice editorial que se enciende según la situación elegida */
+  .blocks {
+    --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+    --active-field: var(--bg-soft);
+  }
+
+  .audience {
+    --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .blocks-head {
+    max-width: 50rem;
+    margin-bottom: clamp(1.75rem, 3vw, 2.5rem);
+  }
+
+  .blocks-head .overline {
+    margin-bottom: 1rem;
+  }
+
+  .block-filter {
+    position: sticky;
+    top: 68px;
+    z-index: 5;
+    min-width: 0;
+    border: 0;
+    /* Sobresale lo mismo que el fondo de las filas para taparlas al pasar por debajo */
+    margin-inline: -1.25rem;
+    padding: 0.9rem 1.25rem;
+    background: var(--bg-white);
+    border-bottom: 1px solid var(--border-strong);
+  }
+
+  .block-filter legend {
+    float: left;
+    width: 100%;
+    margin-bottom: 0.6rem;
+  }
+
+  .filter-track {
+    clear: both;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .filter-pill {
+    position: relative;
+    cursor: pointer;
+  }
+
+  .filter-pill input {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    cursor: pointer;
+  }
+
+  .filter-pill span {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 44px;
+    padding: 0 1.05rem;
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-full);
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--ink);
+    white-space: nowrap;
+    transition: background 0.3s var(--ease-out), border-color 0.3s var(--ease-out), color 0.3s var(--ease-out);
+  }
+
+  .filter-pill:not(:first-child) span::before {
+    content: '';
+    width: 0.62rem;
+    height: 0.62rem;
+    border-radius: 50%;
+    background: var(--pill);
+    box-shadow: inset 0 0 0 1px rgba(10, 30, 46, 0.18);
+  }
+
+  .filter-pill:hover span {
+    border-color: var(--ink);
+  }
+
+  .filter-pill input:checked + span {
+    background: var(--ink);
+    border-color: var(--ink);
+    color: #FFFFFF;
+  }
+
+  .filter-pill input:focus-visible + span {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
+
+  .filter-hipoacusia { --pill: var(--joy-sky); }
+  .filter-dislalias { --pill: var(--joy-coral); }
+  .filter-retraso { --pill: var(--joy-turquoise); }
+  .filter-tea { --pill: var(--joy-lilac); }
+  .filter-dislexia { --pill: var(--joy-green); }
+  .filter-sensorial { --pill: var(--joy-pink); }
+
+  .block-list {
+    list-style: none;
+  }
+
+  .block-row {
+    position: relative;
+    display: grid;
+    grid-template-columns: 4.75rem minmax(0, 0.95fr) minmax(0, 1fr) minmax(0, 1.1fr);
+    grid-template-areas: 'num title practice helps';
+    column-gap: clamp(1.5rem, 3vw, 3rem);
+    padding: clamp(1.75rem, 3vw, 2.5rem) 0;
+    border-bottom: 1px solid var(--border-strong);
+    transition: opacity 0.5s var(--ease-out);
+  }
+
+  /* El fondo de la fila: aparece al pasar y toma el color de la situación elegida */
+  .block-row::before {
+    content: '';
+    position: absolute;
+    inset: 0.45rem -1.25rem;
+    z-index: 0;
+    border-radius: var(--radius-lg);
+    background: var(--bg-soft);
+    opacity: 0;
+    transition: opacity 0.4s var(--ease-out), background 0.4s var(--ease-out);
+  }
+
+  .block-row > * {
+    position: relative;
+    z-index: 1;
+  }
+
+  .block-row:hover::before {
+    opacity: 1;
+  }
+
+  .block-num {
+    grid-area: num;
+    font-family: var(--font-serif);
+    font-size: clamp(2.4rem, 3.6vw, 3.4rem);
+    font-weight: 500;
+    letter-spacing: -0.04em;
+    line-height: 0.9;
+    color: var(--accent);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .block-row:hover .block-num {
+    font-style: italic;
+  }
+
+  .block-title {
+    grid-area: title;
+  }
+
+  .block-name {
+    font-family: var(--font-serif);
+    font-size: clamp(1.45rem, 2.1vw, 1.9rem);
+    font-weight: 500;
+    letter-spacing: -0.025em;
+    line-height: 1.1;
+    text-wrap: balance;
+  }
+
+  .block-for {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--ink);
+    line-height: 1.45;
+  }
+
+  .block-practice {
+    grid-area: practice;
+    font-size: 0.95rem;
+    color: var(--ink-secondary);
+    line-height: 1.6;
+  }
+
+  .block-helps {
+    grid-area: helps;
+    font-size: 1.02rem;
+    font-weight: 500;
+    color: var(--ink);
+    line-height: 1.55;
+  }
+
+  /* Selector: la situación marcada tiñe sus bloques y atenúa el resto */
+  .blocks:has(input[value='hipoacusia']:checked) { --active-field: var(--joy-sky); }
+  .blocks:has(input[value='dislalias']:checked) { --active-field: var(--joy-coral); }
+  .blocks:has(input[value='retraso']:checked) { --active-field: var(--joy-turquoise); }
+  .blocks:has(input[value='tea']:checked) { --active-field: var(--joy-lilac); }
+  .blocks:has(input[value='dislexia']:checked) { --active-field: var(--joy-green); }
+  .blocks:has(input[value='sensorial']:checked) { --active-field: var(--joy-pink); }
+
+  .blocks:has(input[value='hipoacusia']:checked) .block-row[data-profiles~='hipoacusia']::before,
+  .blocks:has(input[value='dislalias']:checked) .block-row[data-profiles~='dislalias']::before,
+  .blocks:has(input[value='retraso']:checked) .block-row[data-profiles~='retraso']::before,
+  .blocks:has(input[value='tea']:checked) .block-row[data-profiles~='tea']::before,
+  .blocks:has(input[value='dislexia']:checked) .block-row[data-profiles~='dislexia']::before,
+  .blocks:has(input[value='sensorial']:checked) .block-row[data-profiles~='sensorial']::before {
+    opacity: 1;
+    background: color-mix(in srgb, var(--active-field) 50%, #FFFFFF);
+  }
+
+  .blocks:has(input[value='hipoacusia']:checked) .block-row:not([data-profiles~='hipoacusia']),
+  .blocks:has(input[value='dislalias']:checked) .block-row:not([data-profiles~='dislalias']),
+  .blocks:has(input[value='retraso']:checked) .block-row:not([data-profiles~='retraso']),
+  .blocks:has(input[value='tea']:checked) .block-row:not([data-profiles~='tea']),
+  .blocks:has(input[value='dislexia']:checked) .block-row:not([data-profiles~='dislexia']),
+  .blocks:has(input[value='sensorial']:checked) .block-row:not([data-profiles~='sensorial']) {
+    opacity: 0.4;
+  }
+
+  @media (max-width: 1024px) {
+    .split-head {
+      grid-template-columns: 1fr;
+      align-items: start;
+    }
+
+    .profile-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .block-filter {
+      position: static;
+      margin-inline: 0;
+      padding-inline: 0;
+    }
+
+    .block-row {
+      grid-template-columns: 4rem minmax(0, 1fr) minmax(0, 1fr);
+      grid-template-areas:
+        'num title title'
+        '. practice helps';
+      row-gap: 1.5rem;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .profile-grid {
+      grid-template-columns: 1fr;
+    }
+
+    /* En el móvil las situaciones se recorren con el dedo, en una sola línea */
+    .filter-track {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      margin-inline: -1.25rem;
+      padding: 0.25rem 1.25rem;
+      scroll-snap-type: x proximity;
+      scrollbar-width: none;
+    }
+
+    .filter-track::-webkit-scrollbar {
+      display: none;
+    }
+
+    .filter-pill {
+      flex-shrink: 0;
+      scroll-snap-align: start;
+    }
+
+    .block-row {
+      grid-template-columns: 2.9rem minmax(0, 1fr);
+      grid-template-areas:
+        'num title'
+        '. practice'
+        '. helps';
+      column-gap: 0.9rem;
+      row-gap: 1.25rem;
+    }
+
+    .block-row::before {
+      inset: 0.4rem -0.75rem;
+    }
+
+    .block-num {
+      font-size: 2rem;
+      line-height: 1;
+    }
+  }
 </style>
+
+<script>
+  /* «Ver sus bloques»: el enlace baja al índice y marca allí la situación de la tarjeta. */
+  document.querySelectorAll<HTMLAnchorElement>('[data-profile-pick]').forEach((link) => {
+    link.addEventListener('click', () => {
+      const choice = document.querySelector<HTMLInputElement>(
+        `.block-filter input[value="${link.dataset.profilePick}"]`
+      );
+      if (!choice) return;
+      choice.checked = true;
+
+      /* En el móvil el selector es una sola línea: la situación marcada se trae a la vista. */
+      const pill = choice.closest('label');
+      const track = choice.closest<HTMLElement>('.filter-track');
+      if (pill && track) {
+        track.scrollLeft += pill.getBoundingClientRect().left - track.getBoundingClientRect().left - 20;
+      }
+    });
+  });
+</script>

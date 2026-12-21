@@ -1,23 +1,102 @@
 {
   "es": {
     "seo": {
-      "title": "Origen clínico y evolución del ecosistema, Earlify Health Technologies",
-      "description": "Cómo evolucionó Earlify Health desde la consulta de otorrinolaringología y audiología infantil hasta conectar VIA+, Valeria+, Descubre con Lúa, Lúa y Construye con Lúa sin servidores.",
+      "title": "La historia, el equipo y la evolución de Earlify Health Technologies",
+      "description": "Quién está detrás de Earlify Health y cómo se construyó: una evolución continua desde 2017, de los primeros equipos fabricados para la consulta a cinco herramientas sin servidores para la audición y el lenguaje infantil.",
       "keywords": "Earlify Health Technologies, origen clínico, Dr. Frank Alberto Betances Reinoso, Tania López Montes, Carlos Miguel Chiesa Estomba, VIA+, Valeria+, Descubre con Lúa, Lúa, Construye con Lúa, MDR, EN 71"
     },
     "hero": {
-      "overline": "ORIGEN Y EVOLUCIÓN",
-      "h1Main": "De una necesidad en consulta",
-      "h1Muted": "a un criterio común para el lenguaje infantil",
-      "subtitle": "Cómo evolucionó Earlify Health desde la evaluación clínica hasta conectar consulta, aula, hogar y juego físico sin servidores ni exposición de datos del menor.",
+      "overline": "ORIGEN, EQUIPO Y EVOLUCIÓN",
+      "h1Main": "La historia detrás de Earlify Health",
+      "h1Muted": "empieza con la pregunta de una madre",
+      "scene": "Sale de consulta con una hoja doblada en el bolso y meses por delante hasta la próxima revisión. En la puerta se gira y pregunta lo de siempre: «Doctor, ¿qué hago esta tarde en casa para ayudar a mi hijo a hablar?»",
+      "subtitle": "Lo que construimos para responderle ya acompaña a 230 familias en casa, gratis y sin conexión, y lleva el criterio de la consulta hasta el aula.",
+      "jumpAria": "Secciones de esta página",
+      "jump": {
+        "story": "La historia",
+        "team": "El equipo",
+        "press": "Hemeroteca"
+      },
       "backLink": "Volver a la plataforma",
       "ctaPrimary": "Solicitar demostración",
       "ctaSecondary": "Colaborar en la validación clínica de VIA+"
     },
+    "story": {
+      "overline": "01. Una evolución continua",
+      "h2": "Por qué un médico en ejercicio construyó cinco herramientas desde cero",
+      "lead": "La tecnología que necesitaban las familias y los servicios públicos no existía o costaba demasiado. En vez de esperar a que la fabricara la industria, el fundador se puso a diseñar y programar cada pieza. Earlify Health es esa misma línea de trabajo, sin interrupciones desde 2017: cada etapa parte de lo que dejó la anterior.",
+      "lessonLabel": "Lo que dejó esta etapa",
+      "chapters": [
+        {
+          "years": "2017–2019",
+          "place": "Teruel",
+          "site": "Hospital Obispo Polanco",
+          "title": "Si el equipo no llega a la consulta, se fabrica",
+          "body": [
+            "En el Hospital Obispo Polanco faltaban equipos asequibles para estudiar el vértigo y el equilibrio. El Dr. Frank Alberto Betances Reinoso unió la consulta con la Escuela Universitaria Politécnica de Teruel (Universidad de Zaragoza) y con la Asociación de Astronomía de Teruel.",
+            "De esa colaboración salieron un prototipo de videoimpulso cefálico con gafas de videofrenzel de bajo coste, una empresa nacida en la universidad para acercar ese equipamiento a más consultas y un dispositivo con sensor inercial pensado para evaluar la marcha y prevenir caídas."
+          ],
+          "lesson": "La ingeniería solo sirve si resuelve un problema concreto a pie de consulta."
+        },
+        {
+          "years": "2019–2021",
+          "place": "Donostia",
+          "site": "Hospital Universitario Donostia",
+          "title": "El oído se activa en el hospital; el lenguaje se aprende en casa",
+          "body": [
+            "La misma forma de trabajar siguió en la Unidad de Audiología Infantil del Hospital Universitario Donostia, ahora programando implantes cocleares en niños. Allí apareció el límite de la cirugía y de los dispositivos hospitalarios. Calibrar un procesador en consulta abre la puerta al sonido. Aprender a escuchar y construir el lenguaje ocurre cada tarde en la mesa de casa y en la escuela infantil.",
+            "Las familias volvían a casa con fotocopias sueltas, sin una guía clara y sin continuidad entre especialistas y docentes, y entre revisiones se perdían meses valiosos. De esos años viene también la colaboración clínica con el Dr. Carlos Miguel Chiesa Estomba."
+          ],
+          "lesson": "El trabajo que cuenta ocurre entre dos citas, y nadie lo estaba acompañando."
+        },
+        {
+          "years": "2021–2024",
+          "place": "Lugo",
+          "site": "Hospital Universitario Lucus Augusti",
+          "title": "Escuchar a las familias y convertir la pauta en hábito diario",
+          "body": [
+            "La respuesta a ese vacío empezó a construirse en el Hospital Universitario Lucus Augusti, con quienes viven la sordera infantil cada día: las familias y logopedas de la Asociación Coruñesa de Promoción del Sordo (ACOPROS). De sus necesidades salió el germen de Valeria+: llevar a casa una práctica diaria comprensible y ordenada.",
+            "Aquí probamos también los primeros prototipos con inteligencia artificial para el habla infantil, los que recogió la prensa en 2023. Lo que nos enseñaron cambió la arquitectura entera."
+          ],
+          "lesson": "Una pauta solo funciona si la familia puede repetirla cada tarde."
+        },
+        {
+          "years": "2025–2026",
+          "place": "Ourense",
+          "site": "Consulta en Lugo · Tesis en la USC",
+          "title": "Cinco herramientas bajo un mismo criterio",
+          "body": [
+            "La misma línea siguió creciendo. Desde Ourense, con actividad asistencial en Lugo y una tesis doctoral en curso en la Universidade de Santiago de Compostela, la iniciativa se convirtió junto al equipo médico promotor en Earlify Health: software y equipamiento físico propios para la consulta, la casa y el aula.",
+            "En esta etapa llegaron la publicación de Valeria+ en Google Play, el primer premio en la Jornada de la Industria de Maker Faire Galicia y la entrada en el primer programa de incubación de Business Factory Health&Care."
+          ],
+          "lesson": "Consulta, casa y aula tienen que trabajar con el mismo criterio."
+        }
+      ]
+    },
+    "principles": {
+      "overline": "02. El camino más exigente",
+      "h2": "Sin conexión, sin nube y sin cajas negras",
+      "lead": "Quien revise la hemeroteca verá que los prototipos hospitalarios de 2023 exploraban la inteligencia artificial para el habla infantil. Aquellas pruebas nos dejaron la lección técnica que hoy define a Earlify Health.",
+      "reason": "Una escuela rural sin cobertura y un servicio público de salud no pueden depender de servidores externos. Ninguna familia debería entregar la voz o la imagen de su hijo a una nube comercial. Rediseñamos la arquitectura desde cero con tres ceros que no se negocian.",
+      "items": [
+        {
+          "title": "Cero servidores externos",
+          "desc": "Las cinco herramientas funcionan sin conexión. Lo que comparten la consulta, la casa y el aula viaja en un código QR que enseña el adulto."
+        },
+        {
+          "title": "Cero cuentas obligatorias",
+          "desc": "Nadie se registra para empezar. La voz y la cámara no guardan grabaciones ni fotografías del menor."
+        },
+        {
+          "title": "Cero modelos probabilísticos en el dispositivo",
+          "desc": "Las locuciones se preparan antes de publicar cada aplicación. El informe de VIA+ se monta con reglas fijas y auditables, y siempre lo revisa y lo firma el profesional."
+        }
+      ]
+    },
     "evolution": {
-      "overline": "01. Evolución en cuatro fases",
+      "overline": "03. Cinco herramientas en cuatro fases",
       "h2": "Cada tecnología nació para resolver una rotura real del proceso asistencial y educativo",
-      "lead": "El ecosistema no surgió como una colección aislada de aplicaciones, sino como una secuencia clínica: medir bien en consulta, ordenar lo que ocurre entre citas, alinear la escuela infantil y devolver el lenguaje al juego físico frente a un adulto.",
+      "lead": "El ecosistema sigue una secuencia clínica: medir bien en consulta, ordenar lo que ocurre entre citas, alinear la escuela infantil y devolver el lenguaje al juego físico frente a un adulto.",
       "problemLabel": "El problema",
       "solutionLabel": "La solución",
       "exploreLabel": "Explorar",
@@ -69,9 +148,9 @@
       ]
     },
     "team": {
-      "overline": "02. Quién está detrás",
-      "h2": "Liderazgo clínico y equipo promotor médico",
-      "lead": "Earlify Health combina práctica asistencial directa en hospitales públicos, investigación doctoral y capacidad de ingeniería propia e integración vertical desde la arquitectura hasta el hardware de mesa.",
+      "overline": "04. Quién está detrás",
+      "h2": "Médicos en ejercicio que conviven con el problema que resuelven",
+      "lead": "Earlify Health une práctica asistencial diaria, investigación doctoral e ingeniería propia: del software a la electrónica y las piezas que llegan a la mesa.",
       "members": [
         {
           "name": "Dr. Frank Alberto Betances Reinoso",
@@ -80,7 +159,7 @@
           "portrait": "/assets/dr-frank-betances.jpg",
           "portraitAlt": "Retrato clínico del Dr. Frank Alberto Betances Reinoso, fundador y CEO de Earlify Health Technologies",
           "initials": "FB",
-          "bio": "Especialista en Otorrinolaringología y Cirugía de Cabeza y Cuello con dedicación a audiología infantil (>15 años de práctica clínica), doctorando en rehabilitación digital del lenguaje en la Universidade de Santiago de Compostela (USC) y MBA.",
+          "bio": "Especialista en Otorrinolaringología y Cirugía de Cabeza y Cuello dedicado a la audiología infantil, con más de 15 años de consulta. Doctorando en rehabilitación digital del lenguaje en la Universidade de Santiago de Compostela (USC) y MBA. Diseña y programa él mismo el software, el firmware y las piezas físicas de las cinco herramientas.",
           "orcidLabel": "ORCID 0000-0002-6349-9537",
           "orcidUrl": "https://orcid.org/0000-0002-6349-9537"
         },
@@ -91,7 +170,7 @@
           "portrait": "/assets/dra-tania-lopez.jpg",
           "portraitAlt": "Retrato de la Dra. Tania López Montes, cofundadora y equipo promotor médico de Earlify Health Technologies",
           "initials": "TL",
-          "bio": "Especialista en Oftalmología e investigadora biomédica; sus aportaciones clínicas y pedagógicas han dado forma al diseño de Descubre con Lúa.",
+          "bio": "Oftalmóloga en el Complexo Hospitalario Universitario de Ourense e investigadora biomédica. Su criterio clínico y pedagógico dio forma al diseño visual y educativo de Descubre con Lúa.",
           "orcidLabel": null,
           "orcidUrl": null
         },
@@ -102,7 +181,7 @@
           "portrait": "/assets/dr-carlos-chiesa.png",
           "portraitAlt": "Retrato clínico del Dr. Carlos Miguel Chiesa Estomba, cofundador y equipo promotor médico de Earlify Health Technologies",
           "initials": "CC",
-          "bio": "Especialista en Otorrinolaringología, doctor en Medicina e investigador en innovación clínica.",
+          "bio": "Otorrinolaringólogo en el Hospital Universitario Donostia, doctor en Medicina e investigador clínico. Aporta el asesoramiento científico y clínico del proyecto.",
           "orcidLabel": null,
           "orcidUrl": null
         }
@@ -122,9 +201,19 @@
       ]
     },
     "timeline": {
-      "overline": "03. Cronología verificada",
-      "h2": "Hitos clínicos, académicos e institucionales (2023–2026)",
+      "overline": "05. Cronología verificada",
+      "h2": "Hitos clínicos, académicos e institucionales (2019–2026)",
       "items": [
+        {
+          "year": "2019–2020",
+          "accent": false,
+          "title": "Equipos asequibles para el vértigo y el equilibrio",
+          "points": [
+            "Premio nacional del Instituto de la Juventud de España (2019).",
+            "Premio de la Sociedad Española de Otorrinolaringología y Cirugía de Cabeza y Cuello (2020).",
+            "Prototipo de videofrenzel y videoimpulso cefálico de bajo coste, publicado en la revista Ciencia y Salud (2019)."
+          ]
+        },
         {
           "year": "2023",
           "accent": false,
@@ -161,13 +250,27 @@
             "Publicación de Valeria+ en Google Play.",
             "Presentación de resultados de usabilidad de VIA+ (puntuación SUS 90/100) en el 52.º Congreso de la SGORL.",
             "Primer Premio Jornada de la Industria en Maker Faire Galicia.",
-            "Selección e inicio de incubación en Business Factory Health&Care."
+            "Selección e inicio de incubación en Business Factory Health&Care.",
+            "Finalista del XI Hackathon Salud: 15 proyectos en la final entre 99 presentados."
           ]
         }
       ]
     },
+    "press": {
+      "overline": "06. Hemeroteca",
+      "h2": "Lo que la prensa ha contado, de Teruel a Ourense",
+      "lead": "Prensa, radio y una revista científica han seguido este recorrido desde 2019. Cada enlace abre la fuente original.",
+      "note": "Los titulares se citan tal como se publicaron.",
+      "newTab": "se abre en una pestaña nueva",
+      "kinds": {
+        "press": "Prensa",
+        "radio": "Radio",
+        "journal": "Revista científica",
+        "org": "Asociación"
+      }
+    },
     "regulatory": {
-      "overline": "04. Transparencia regulatoria",
+      "overline": "07. Transparencia regulatoria",
       "title": "Estado regulatorio y alcance de cada tecnología",
       "lead": "Earlify Health mantiene una frontera técnica y legal explícita entre sus herramientas educativas, sus prototipos físicos en ensayo y el software clínico en validación.",
       "items": [
@@ -193,31 +296,154 @@
     },
     "cta": {
       "overline": "Earlify Health Technologies",
-      "h2": "¿Quieres conocer cómo encaja en tu servicio, centro educativo o municipio?",
-      "desc": "Organizamos sesiones técnicas de 20 minutos para direcciones médicas, servicios de otorrinolaringología y atención temprana, ayuntamientos y centros educativos.",
-      "primary": "Solicitar demostración",
-      "secondary": "Colaborar en la validación clínica de VIA+"
+      "h2": "Cómo empezar hoy con Earlify Health",
+      "desc": "Tres puntos de partida, según dónde trabajes o a quién cuides.",
+      "paths": [
+        {
+          "tag": "Hospitales y servicios sanitarios",
+          "desc": "Pon en marcha Valeria+ en tu servicio sin tocar la historia clínica, o únete como centro colaborador a la validación clínica de VIA+.",
+          "actions": [
+            {
+              "label": "Llevar Valeria+ a mi servicio",
+              "topicIndex": 1,
+              "routeKey": null
+            },
+            {
+              "label": "Colaborar en la validación de VIA+",
+              "topicIndex": 0,
+              "routeKey": null
+            }
+          ]
+        },
+        {
+          "tag": "Escuelas infantiles y ayuntamientos",
+          "desc": "Activa un curso piloto de Descubre con Lúa: el aula y el hogar trabajan la misma lección cada semana, sin conexión y gratis para las familias.",
+          "actions": [
+            {
+              "label": "Pedir un curso piloto",
+              "topicIndex": 2,
+              "routeKey": null
+            }
+          ]
+        },
+        {
+          "tag": "Familias e investigación",
+          "desc": "Descarga Valeria+ gratis hoy mismo. Para acuerdos de estudio y transferencia, escríbenos.",
+          "actions": [
+            {
+              "label": "Descargar Valeria+ gratis",
+              "topicIndex": null,
+              "routeKey": "valeria"
+            },
+            {
+              "label": "Proponer un estudio",
+              "topicIndex": 4,
+              "routeKey": null
+            }
+          ]
+        }
+      ],
+      "emailLead": "También puedes escribir a"
     }
   },
   "en": {
     "seo": {
-      "title": "Clinical origin & ecosystem evolution, Earlify Health Technologies",
-      "description": "How Earlify Health evolved from pediatric ENT and audiology consultation to align VIA+, Valeria+, Descubre con Lúa, Lúa, and Construye con Lúa without servers.",
+      "title": "The story, team and evolution of Earlify Health Technologies",
+      "description": "Who is behind Earlify Health and how it was built: one continuous evolution since 2017, from the first equipment made for the clinic to five serverless tools for childhood hearing and language.",
       "keywords": "Earlify Health Technologies, clinical origin, Dr. Frank Alberto Betances Reinoso, Tania López Montes, Carlos Miguel Chiesa Estomba, VIA+, Valeria+, Descubre con Lúa, Lúa, Construye con Lúa, EU MDR, EN 71"
     },
     "hero": {
-      "overline": "ORIGIN & EVOLUTION",
-      "h1Main": "From a daily clinical need",
-      "h1Muted": "to a shared standard for childhood language",
-      "subtitle": "How Earlify Health evolved from clinical assessment to connect the clinic, preschool, home, and hands-on tabletop play without servers or child data exposure.",
+      "overline": "ORIGIN, TEAM & EVOLUTION",
+      "h1Main": "The story behind Earlify Health",
+      "h1Muted": "starts with a mother's question",
+      "scene": "She leaves the clinic with a folded sheet in her bag and months to go until the next check-up. At the door she turns and asks what every parent asks: “Doctor, what do I do at home this afternoon to help my son talk?”",
+      "subtitle": "What we built to answer her is already alongside 230 families at home, free and offline, and it carries the clinic's guidance into the classroom.",
+      "jumpAria": "On this page",
+      "jump": {
+        "story": "The story",
+        "team": "The team",
+        "press": "Press"
+      },
       "backLink": "Back to platform",
       "ctaPrimary": "Request a demo",
       "ctaSecondary": "Collaborate on VIA+ clinical validation"
     },
+    "story": {
+      "overline": "01. One continuous evolution",
+      "h2": "Why a practicing doctor built five tools from scratch",
+      "lead": "The technology that families and public services needed either did not exist or cost too much. Instead of waiting for industry to make it, the founder started designing and coding every piece himself. Earlify Health is that same line of work, unbroken since 2017: each stage starts from what the previous one left.",
+      "lessonLabel": "What this stage left",
+      "chapters": [
+        {
+          "years": "2017–2019",
+          "place": "Teruel",
+          "site": "Obispo Polanco Hospital",
+          "title": "If the equipment doesn't reach the clinic, you build it",
+          "body": [
+            "Obispo Polanco Hospital lacked affordable equipment for studying vertigo and balance. Dr. Frank Alberto Betances Reinoso brought the clinic together with the Teruel University Polytechnic School (University of Zaragoza) and the Teruel Astronomy Association.",
+            "That collaboration produced a low-cost video head impulse test prototype with video Frenzel goggles, a university spin-off to bring that equipment to more clinics, and an inertial-sensor device designed to assess gait and prevent falls."
+          ],
+          "lesson": "Engineering only matters when it solves a concrete problem at the point of care."
+        },
+        {
+          "years": "2019–2021",
+          "place": "Donostia",
+          "site": "Donostia University Hospital",
+          "title": "Hearing is switched on in hospital; language is learned at home",
+          "body": [
+            "The same way of working continued at the Pediatric Audiology Unit of Donostia University Hospital, now programming cochlear implants for children. There the limit of surgery and hospital devices became clear. Fitting a processor in clinic opens the door to sound. Learning to listen and building language happens every afternoon at the kitchen table and at preschool.",
+            "Families went home with loose photocopies, no clear guide and no continuity between specialists and teachers, and valuable months were lost between check-ups. The clinical collaboration with Dr. Carlos Miguel Chiesa Estomba also dates from those years."
+          ],
+          "lesson": "The work that counts happens between two appointments, and nobody was supporting it."
+        },
+        {
+          "years": "2021–2024",
+          "place": "Lugo",
+          "site": "Lucus Augusti University Hospital",
+          "title": "Listening to families and turning guidance into a daily habit",
+          "body": [
+            "The answer to that gap began to take shape at Lucus Augusti University Hospital, with the people who live with childhood deafness every day: the families and speech-language therapists of the Asociación Coruñesa de Promoción del Sordo (ACOPROS). Their needs seeded Valeria+: a daily practice routine for home that is clear and structured.",
+            "This is also where we tested the first prototypes using artificial intelligence for children's speech, the ones the press covered in 2023. What they taught us changed the whole architecture."
+          ],
+          "lesson": "Guidance only works if the family can repeat it every afternoon."
+        },
+        {
+          "years": "2025–2026",
+          "place": "Ourense",
+          "site": "Clinical practice in Lugo · PhD at USC",
+          "title": "Five tools under one standard",
+          "body": [
+            "The same line kept growing. From Ourense, with clinical practice in Lugo and a doctoral thesis under way at the University of Santiago de Compostela, the initiative became Earlify Health alongside the founding medical team: its own software and physical equipment for the clinic, the home and the classroom.",
+            "This stage brought the release of Valeria+ on Google Play, first prize in the Industry Track at Maker Faire Galicia, and a place in the first incubation program of Business Factory Health&Care."
+          ],
+          "lesson": "Clinic, home and classroom have to work to the same standard."
+        }
+      ]
+    },
+    "principles": {
+      "overline": "02. The harder road",
+      "h2": "No connection, no cloud, no black boxes",
+      "lead": "Anyone who reads the press archive will see that the 2023 hospital prototypes explored artificial intelligence for children's speech. Those trials taught us the technical lesson that defines Earlify Health today.",
+      "reason": "A rural school with no coverage and a public health service cannot depend on external servers. No family should have to hand their child's voice or image to a commercial cloud. We redesigned the architecture from scratch around three zeros that are not negotiable.",
+      "items": [
+        {
+          "title": "Zero external servers",
+          "desc": "All five tools work offline. What the clinic, the home and the classroom share travels in a QR code shown by the adult."
+        },
+        {
+          "title": "Zero mandatory accounts",
+          "desc": "Nobody signs up to get started. Voice and camera features never store recordings or photographs of the child."
+        },
+        {
+          "title": "Zero probabilistic models on the device",
+          "desc": "Voice prompts are prepared before each app is released. The VIA+ report is assembled from fixed, auditable rules, and the professional always reviews and signs it."
+        }
+      ]
+    },
     "evolution": {
-      "overline": "01. Four-stage evolution",
+      "overline": "03. Five tools in four stages",
       "h2": "Each technology emerged to bridge a concrete breakdown in care and early education",
-      "lead": "The ecosystem was never built as disconnected apps, but as a clinical progression: measure consistently in consultation, structure what happens between visits, align preschools, and bring language back to face-to-face play.",
+      "lead": "The ecosystem follows a clinical progression: measure consistently in consultation, structure what happens between visits, align preschools, and bring language back to face-to-face play.",
       "problemLabel": "The bottleneck",
       "solutionLabel": "The response",
       "exploreLabel": "Explore",
@@ -269,9 +495,9 @@
       ]
     },
     "team": {
-      "overline": "02. Who is behind it",
-      "h2": "Clinical leadership and founding medical team",
-      "lead": "Earlify Health combines frontline public-hospital practice, doctoral research, and proprietary engineering with vertical integration from local software architecture to tabletop hardware.",
+      "overline": "04. Who is behind it",
+      "h2": "Practicing doctors who live with the problem they solve",
+      "lead": "Earlify Health brings together daily clinical practice, doctoral research and in-house engineering, from the software to the electronics and the pieces that reach the table.",
       "members": [
         {
           "name": "Dr. Frank Alberto Betances Reinoso",
@@ -280,7 +506,7 @@
           "portrait": "/assets/dr-frank-betances.jpg",
           "portraitAlt": "Clinical portrait of Dr. Frank Alberto Betances Reinoso, Founder & CEO of Earlify Health Technologies",
           "initials": "FB",
-          "bio": "ENT and Head & Neck Surgery specialist focused on pediatric audiology (>15 years of clinical practice), PhD candidate in digital language rehabilitation at the University of Santiago de Compostela (USC), and MBA.",
+          "bio": "ENT and Head & Neck Surgery specialist focused on pediatric audiology, with more than 15 years in clinic. PhD candidate in digital language rehabilitation at the University of Santiago de Compostela (USC), and MBA. He designs and codes the software, the firmware and the physical parts of all five tools himself.",
           "orcidLabel": "ORCID 0000-0002-6349-9537",
           "orcidUrl": "https://orcid.org/0000-0002-6349-9537"
         },
@@ -291,7 +517,7 @@
           "portrait": "/assets/dra-tania-lopez.jpg",
           "portraitAlt": "Portrait of Dra. Tania López Montes, co-founder and medical founding team at Earlify Health Technologies",
           "initials": "TL",
-          "bio": "Ophthalmology specialist and biomedical researcher; her clinical and pedagogical contributions shaped the design of Descubre con Lúa.",
+          "bio": "Ophthalmologist at the Ourense University Hospital Complex (CHUO) and biomedical researcher. Her clinical and pedagogical judgment shaped the visual and educational design of Descubre con Lúa.",
           "orcidLabel": null,
           "orcidUrl": null
         },
@@ -302,7 +528,7 @@
           "portrait": "/assets/dr-carlos-chiesa.png",
           "portraitAlt": "Clinical portrait of Dr. Carlos Miguel Chiesa Estomba, co-founder and medical founding team at Earlify Health Technologies",
           "initials": "CC",
-          "bio": "Otolaryngology specialist, Doctor of Medicine (MD, PhD), and clinical innovation researcher.",
+          "bio": "Otolaryngologist at Donostia University Hospital, Doctor of Medicine (MD, PhD) and clinical researcher. He provides the project's scientific and clinical advice.",
           "orcidLabel": null,
           "orcidUrl": null
         }
@@ -322,9 +548,19 @@
       ]
     },
     "timeline": {
-      "overline": "03. Verified timeline",
-      "h2": "Clinical, academic, and institutional milestones (2023–2026)",
+      "overline": "05. Verified timeline",
+      "h2": "Clinical, academic, and institutional milestones (2019–2026)",
       "items": [
+        {
+          "year": "2019–2020",
+          "accent": false,
+          "title": "Affordable equipment for vertigo and balance",
+          "points": [
+            "National award from the Spanish Youth Institute (INJUVE), 2019.",
+            "Award from the Spanish Society of Otorhinolaryngology and Head and Neck Surgery (SEORL-CCC), 2020.",
+            "Low-cost video Frenzel and video head impulse test prototype, published in the journal Ciencia y Salud (2019)."
+          ]
+        },
         {
           "year": "2023",
           "accent": false,
@@ -361,13 +597,27 @@
             "Release of Valeria+ on Google Play.",
             "Presentation of VIA+ usability results (SUS score 90/100) at the 52nd SGORL Congress.",
             "First Prize in the Industry Track at Maker Faire Galicia.",
-            "Selection and onboarding into Business Factory Health&Care."
+            "Selection and onboarding into Business Factory Health&Care.",
+            "Finalist at the 11th Hackathon Salud: 15 projects reached the final out of 99 submitted."
           ]
         }
       ]
     },
+    "press": {
+      "overline": "06. Press archive",
+      "h2": "What the press has reported, from Teruel to Ourense",
+      "lead": "Newspapers, radio and a scientific journal have followed this path since 2019. Each link opens the original source.",
+      "note": "Headlines are quoted as published, in Spanish or Galician.",
+      "newTab": "opens in a new tab",
+      "kinds": {
+        "press": "Press",
+        "radio": "Radio",
+        "journal": "Scientific journal",
+        "org": "Association"
+      }
+    },
     "regulatory": {
-      "overline": "04. Regulatory transparency",
+      "overline": "07. Regulatory transparency",
       "title": "Regulatory status and scope of each technology",
       "lead": "Earlify Health maintains an explicit technical and legal separation between its educational tools, physical prototypes under safety testing, and clinical software in validation.",
       "items": [
@@ -393,31 +643,154 @@
     },
     "cta": {
       "overline": "Earlify Health Technologies",
-      "h2": "See how it fits your clinical service, school, or municipality",
-      "desc": "We host focused 20-minute technical walkthroughs for medical directorates, ENT and early intervention services, municipal authorities, and school networks.",
-      "primary": "Request a demo",
-      "secondary": "Collaborate on VIA+ clinical validation"
+      "h2": "How to get started with Earlify Health today",
+      "desc": "Three starting points, depending on where you work or who you care for.",
+      "paths": [
+        {
+          "tag": "Hospitals and health services",
+          "desc": "Roll out Valeria+ in your service without touching the medical record, or join the clinical validation of VIA+ as a collaborating center.",
+          "actions": [
+            {
+              "label": "Bring Valeria+ to my service",
+              "topicIndex": 1,
+              "routeKey": null
+            },
+            {
+              "label": "Collaborate on VIA+ validation",
+              "topicIndex": 0,
+              "routeKey": null
+            }
+          ]
+        },
+        {
+          "tag": "Preschools and municipalities",
+          "desc": "Start a pilot year of Descubre con Lúa: classroom and home work on the same lesson every week, offline and free for families.",
+          "actions": [
+            {
+              "label": "Request a pilot year",
+              "topicIndex": 2,
+              "routeKey": null
+            }
+          ]
+        },
+        {
+          "tag": "Families and research",
+          "desc": "Download Valeria+ for free today. For study and transfer agreements, write to us.",
+          "actions": [
+            {
+              "label": "Download Valeria+ for free",
+              "topicIndex": null,
+              "routeKey": "valeria"
+            },
+            {
+              "label": "Propose a study",
+              "topicIndex": 4,
+              "routeKey": null
+            }
+          ]
+        }
+      ],
+      "emailLead": "You can also write to"
     }
   },
   "de": {
     "seo": {
-      "title": "Klinischer Ursprung & Ökosystem-Entwicklung, Earlify Health Technologies",
-      "description": "Wie sich Earlify Health aus der pädiatrischen HNO- und Audiologie-Sprechstunde entwickelte, um VIA+, Valeria+, Descubre con Lúa, Lúa und Construye con Lúa ohne Server zu verbinden.",
+      "title": "Geschichte, Team und Entwicklung von Earlify Health Technologies",
+      "description": "Wer hinter Earlify Health steht und wie es entstand: eine durchgehende Entwicklung seit 2017, von den ersten selbst gebauten Geräten für die Sprechstunde zu fünf serverlosen Werkzeugen für kindliches Hören und Sprechen.",
       "keywords": "Earlify Health Technologies, klinischer Ursprung, Dr. Frank Alberto Betances Reinoso, Tania López Montes, Carlos Miguel Chiesa Estomba, VIA+, Valeria+, Descubre con Lúa, Lúa, Construye con Lúa, MDR, EN 71"
     },
     "hero": {
-      "overline": "URSPRUNG & ENTWICKLUNG",
-      "h1Main": "Aus einem Praxisbedarf",
-      "h1Muted": "zu einem gemeinsamen Maßstab für kindliche Sprache",
-      "subtitle": "Wie sich Earlify Health von der klinischen Befundung bis zur Verbindung von Sprechstunde, Kita, Zuhause und haptischem Spiel ohne Server und ohne Offenlegung von Kinderdaten entwickelt hat.",
+      "overline": "URSPRUNG, TEAM & ENTWICKLUNG",
+      "h1Main": "Die Geschichte hinter Earlify Health",
+      "h1Muted": "beginnt mit der Frage einer Mutter",
+      "scene": "Sie verlässt die Sprechstunde mit einem gefalteten Blatt in der Tasche und Monaten bis zur nächsten Kontrolle. An der Tür dreht sie sich um und stellt die Frage, die alle Eltern stellen: „Herr Doktor, was mache ich heute Nachmittag zu Hause, damit mein Sohn sprechen lernt?“",
+      "subtitle": "Was wir als Antwort darauf gebaut haben, begleitet bereits 230 Familien zu Hause, kostenlos und offline, und trägt den Maßstab der Sprechstunde bis in die Kita.",
+      "jumpAria": "Auf dieser Seite",
+      "jump": {
+        "story": "Die Geschichte",
+        "team": "Das Team",
+        "press": "Pressespiegel"
+      },
       "backLink": "Zurück zur Plattform",
       "ctaPrimary": "Demo anfragen",
       "ctaSecondary": "Bei der klinischen Validierung von VIA+ mitwirken"
     },
+    "story": {
+      "overline": "01. Eine durchgehende Entwicklung",
+      "h2": "Warum ein praktizierender Arzt fünf Werkzeuge von Grund auf selbst gebaut hat",
+      "lead": "Die Technik, die Familien und öffentliche Einrichtungen brauchten, gab es nicht oder sie war zu teuer. Statt auf die Industrie zu warten, begann der Gründer, jedes Teil selbst zu entwerfen und zu programmieren. Earlify Health ist dieselbe Arbeitslinie, ununterbrochen seit 2017: Jede Etappe baut auf dem auf, was die vorherige hinterlassen hat.",
+      "lessonLabel": "Was diese Etappe hinterließ",
+      "chapters": [
+        {
+          "years": "2017–2019",
+          "place": "Teruel",
+          "site": "Hospital Obispo Polanco",
+          "title": "Kommt das Gerät nicht in die Sprechstunde, wird es gebaut",
+          "body": [
+            "Im Hospital Obispo Polanco fehlten bezahlbare Geräte zur Untersuchung von Schwindel und Gleichgewicht. Dr. Frank Alberto Betances Reinoso brachte die Sprechstunde mit der Polytechnischen Hochschule Teruel (Universität Saragossa) und dem Astronomieverein Teruel zusammen.",
+            "Daraus entstanden ein kostengünstiger Prototyp für den Video-Kopfimpulstest mit Video-Frenzelbrille, eine Ausgründung der Universität, die diese Geräte in mehr Sprechstunden bringen sollte, und ein Gerät mit Inertialsensor zur Ganganalyse und Sturzprävention."
+          ],
+          "lesson": "Technik zählt nur, wenn sie ein konkretes Problem direkt in der Sprechstunde löst."
+        },
+        {
+          "years": "2019–2021",
+          "place": "Donostia",
+          "site": "Universitätsklinikum Donostia",
+          "title": "Das Hören wird in der Klinik aktiviert, Sprache lernt man zu Hause",
+          "body": [
+            "Dieselbe Arbeitsweise ging in der Abteilung für Kinderaudiologie des Universitätsklinikums Donostia weiter, nun bei der Anpassung von Cochlea-Implantaten für Kinder. Dort zeigte sich die Grenze von Operation und Klinikgeräten. Die Einstellung eines Prozessors in der Sprechstunde öffnet die Tür zum Klang. Hören lernen und Sprache aufbauen geschieht jeden Nachmittag am Küchentisch und in der Kita.",
+            "Die Familien gingen mit losen Fotokopien nach Hause, ohne klare Anleitung und ohne Abstimmung zwischen Fachärzten und pädagogischen Fachkräften, und zwischen den Kontrollen gingen wertvolle Monate verloren. Aus dieser Zeit stammt auch die klinische Zusammenarbeit mit Dr. Carlos Miguel Chiesa Estomba."
+          ],
+          "lesson": "Die entscheidende Arbeit geschieht zwischen zwei Terminen, und niemand hat sie begleitet."
+        },
+        {
+          "years": "2021–2024",
+          "place": "Lugo",
+          "site": "Universitätsklinikum Lucus Augusti",
+          "title": "Familien zuhören und aus der Empfehlung eine tägliche Gewohnheit machen",
+          "body": [
+            "Die Antwort auf diese Lücke entstand am Universitätsklinikum Lucus Augusti, gemeinsam mit denen, die täglich mit kindlicher Hörschädigung leben: den Familien und Logopädinnen der Asociación Coruñesa de Promoción del Sordo (ACOPROS). Aus ihren Bedürfnissen wuchs der Keim von Valeria+: eine verständliche, geordnete tägliche Übungspraxis für zu Hause.",
+            "Hier haben wir auch die ersten Prototypen mit künstlicher Intelligenz für kindliches Sprechen erprobt, über die die Presse 2023 berichtete. Was sie uns lehrten, hat die gesamte Architektur verändert."
+          ],
+          "lesson": "Eine Empfehlung wirkt nur, wenn die Familie sie jeden Nachmittag wiederholen kann."
+        },
+        {
+          "years": "2025–2026",
+          "place": "Ourense",
+          "site": "Klinische Tätigkeit in Lugo · Promotion an der USC",
+          "title": "Fünf Werkzeuge, ein gemeinsamer Maßstab",
+          "body": [
+            "Dieselbe Linie wuchs weiter. Von Ourense aus, mit klinischer Tätigkeit in Lugo und einer laufenden Dissertation an der Universität Santiago de Compostela, wurde die Initiative gemeinsam mit dem ärztlichen Gründungsteam zu Earlify Health: eigene Software und eigene Hardware für Sprechstunde, Zuhause und Kita.",
+            "In diese Phase fallen die Veröffentlichung von Valeria+ bei Google Play, der 1. Preis beim Industrieforum der Maker Faire Galicia und die Aufnahme in das erste Inkubationsprogramm der Business Factory Health&Care."
+          ],
+          "lesson": "Sprechstunde, Zuhause und Kita müssen nach demselben Maßstab arbeiten."
+        }
+      ]
+    },
+    "principles": {
+      "overline": "02. Der anspruchsvollere Weg",
+      "h2": "Ohne Verbindung, ohne Cloud, ohne Blackbox",
+      "lead": "Wer den Pressespiegel liest, sieht: Die Klinikprototypen von 2023 erprobten künstliche Intelligenz für kindliches Sprechen. Diese Versuche haben uns die technische Lektion gelehrt, die Earlify Health heute ausmacht.",
+      "reason": "Eine Landschule ohne Netz und ein öffentlicher Gesundheitsdienst dürfen nicht von externen Servern abhängen. Keine Familie sollte Stimme oder Bild ihres Kindes einer kommerziellen Cloud überlassen müssen. Wir haben die Architektur von Grund auf neu entworfen, mit drei Nullen, die nicht verhandelbar sind.",
+      "items": [
+        {
+          "title": "Null externe Server",
+          "desc": "Alle fünf Werkzeuge funktionieren offline. Was Sprechstunde, Zuhause und Kita austauschen, reist in einem QR-Code, den der Erwachsene vorzeigt."
+        },
+        {
+          "title": "Null Pflichtkonten",
+          "desc": "Niemand muss sich registrieren, um anzufangen. Stimme und Kamera speichern weder Aufnahmen noch Fotos des Kindes."
+        },
+        {
+          "title": "Null probabilistische Modelle auf dem Gerät",
+          "desc": "Die Sprachaufnahmen werden vor der Veröffentlichung jeder App erstellt. Der Bericht von VIA+ entsteht aus festen, überprüfbaren Regeln und wird immer von der Fachkraft geprüft und unterschrieben."
+        }
+      ]
+    },
     "evolution": {
-      "overline": "01. Entwicklung in vier Phasen",
+      "overline": "03. Fünf Werkzeuge in vier Phasen",
       "h2": "Jede Technologie löste einen realen Bruch im Versorgungs- und Bildungsalltag",
-      "lead": "Das Ökosystem entstand nicht als lose Sammlung einzelner Apps, sondern als klinische Abfolge: sauber in der Sprechstunde messen, die Zeit zwischen Terminen ordnen, Kita einbinden und Sprache ins gemeinsame Spiel zurückholen.",
+      "lead": "Das Ökosystem folgt einer klinischen Abfolge: sauber in der Sprechstunde messen, die Zeit zwischen Terminen ordnen, die Kita einbinden und Sprache ins gemeinsame Spiel zurückholen.",
       "problemLabel": "Das Problem",
       "solutionLabel": "Die Lösung",
       "exploreLabel": "Mehr zu",
@@ -469,9 +842,9 @@
       ]
     },
     "team": {
-      "overline": "02. Wer dahintersteht",
-      "h2": "Klinische Leitung und ärztliches Gründungsteam",
-      "lead": "Earlify Health verbindet klinische Praxis in öffentlichen Krankenhäusern, Promotionsforschung sowie eigene Ingenieurskompetenz und vertikale Integration von der lokalen Software-Architektur bis zur Tisch-Hardware.",
+      "overline": "04. Wer dahintersteht",
+      "h2": "Praktizierende Ärztinnen und Ärzte, die das Problem täglich erleben",
+      "lead": "Earlify Health verbindet tägliche klinische Praxis, Promotionsforschung und eigene Entwicklung: von der Software bis zur Elektronik und zu den Teilen, die auf dem Tisch landen.",
       "members": [
         {
           "name": "Dr. Frank Alberto Betances Reinoso",
@@ -480,7 +853,7 @@
           "portrait": "/assets/dr-frank-betances.jpg",
           "portraitAlt": "Klinisches Porträt von Dr. Frank Alberto Betances Reinoso, Gründer und CEO von Earlify Health Technologies",
           "initials": "FB",
-          "bio": "Facharzt für HNO-Heilkunde und Kopf-Hals-Chirurgie mit Schwerpunkt Kinder-Audiologie (>15 Jahre klinische Praxis), Doktorand in digitaler Sprachrehabilitation an der Universität Santiago de Compostela (USC) und MBA.",
+          "bio": "Facharzt für HNO-Heilkunde und Kopf-Hals-Chirurgie mit Schwerpunkt Kinderaudiologie und mehr als 15 Jahren Sprechstunde. Doktorand in digitaler Sprachrehabilitation an der Universität Santiago de Compostela (USC) und MBA. Er entwirft und programmiert Software, Firmware und physische Teile der fünf Werkzeuge selbst.",
           "orcidLabel": "ORCID 0000-0002-6349-9537",
           "orcidUrl": "https://orcid.org/0000-0002-6349-9537"
         },
@@ -491,7 +864,7 @@
           "portrait": "/assets/dra-tania-lopez.jpg",
           "portraitAlt": "Porträt von Dra. Tania López Montes, Mitgründerin und ärztliches Gründungsteam von Earlify Health Technologies",
           "initials": "TL",
-          "bio": "Fachärztin für Augenheilkunde und biomedizinische Forscherin; ihre klinischen und pädagogischen Impulse haben das Design von Descubre con Lúa geprägt.",
+          "bio": "Augenärztin am Universitätsklinikum Ourense (CHUO) und biomedizinische Forscherin. Ihr klinisches und pädagogisches Urteil hat das visuelle und pädagogische Design von Descubre con Lúa geprägt.",
           "orcidLabel": null,
           "orcidUrl": null
         },
@@ -502,7 +875,7 @@
           "portrait": "/assets/dr-carlos-chiesa.png",
           "portraitAlt": "Klinisches Porträt von Dr. Carlos Miguel Chiesa Estomba, Mitgründer und ärztliches Gründungsteam von Earlify Health Technologies",
           "initials": "CC",
-          "bio": "Facharzt für HNO-Heilkunde, Doktor der Medizin und Forscher für klinische Innovation.",
+          "bio": "HNO-Arzt am Universitätsklinikum Donostia, Doktor der Medizin und klinischer Forscher. Er berät das Projekt wissenschaftlich und klinisch.",
           "orcidLabel": null,
           "orcidUrl": null
         }
@@ -522,9 +895,19 @@
       ]
     },
     "timeline": {
-      "overline": "03. Verifizierte Chronologie",
-      "h2": "Klinische, akademische und institutionelle Meilensteine (2023–2026)",
+      "overline": "05. Verifizierte Chronologie",
+      "h2": "Klinische, akademische und institutionelle Meilensteine (2019–2026)",
       "items": [
+        {
+          "year": "2019–2020",
+          "accent": false,
+          "title": "Bezahlbare Geräte für Schwindel und Gleichgewicht",
+          "points": [
+            "Nationaler Preis des spanischen Jugendinstituts (INJUVE), 2019.",
+            "Preis der Spanischen Gesellschaft für HNO-Heilkunde und Kopf-Hals-Chirurgie (SEORL-CCC), 2020.",
+            "Kostengünstiger Prototyp für Video-Frenzel und Video-Kopfimpulstest, veröffentlicht in der Zeitschrift Ciencia y Salud (2019)."
+          ]
+        },
         {
           "year": "2023",
           "accent": false,
@@ -561,13 +944,27 @@
             "Veröffentlichung von Valeria+ bei Google Play.",
             "Vorstellung der Usability-Ergebnisse von VIA+ (SUS 90/100) auf dem 52. SGORL-Kongress.",
             "1. Preis beim Industrieforum der Maker Faire Galicia.",
-            "Aufnahme und Start der Inkubation in der Business Factory Health&Care."
+            "Aufnahme und Start der Inkubation in der Business Factory Health&Care.",
+            "Finalist beim XI. Hackathon Salud: 15 von 99 eingereichten Projekten erreichten das Finale."
           ]
         }
       ]
     },
+    "press": {
+      "overline": "06. Pressespiegel",
+      "h2": "Was die Presse berichtet hat, von Teruel bis Ourense",
+      "lead": "Zeitungen, Radio und eine Fachzeitschrift begleiten diesen Weg seit 2019. Jeder Link öffnet die Originalquelle.",
+      "note": "Die Überschriften werden im Original zitiert, auf Spanisch oder Galicisch.",
+      "newTab": "öffnet in neuem Tab",
+      "kinds": {
+        "press": "Presse",
+        "radio": "Radio",
+        "journal": "Fachzeitschrift",
+        "org": "Verband"
+      }
+    },
     "regulatory": {
-      "overline": "04. Regulatorische Transparenz",
+      "overline": "07. Regulatorische Transparenz",
       "title": "Regulatorischer Status und Anwendungsbereich jeder Technologie",
       "lead": "Earlify Health wahrt eine strikte technische und rechtliche Trennung zwischen pädagogischen Werkzeugen, physischen Prototypen in Prüfung und klinischer Software in Validierung.",
       "items": [
@@ -593,31 +990,154 @@
     },
     "cta": {
       "overline": "Earlify Health Technologies",
-      "h2": "Möchten Sie sehen, wie es zu Ihrer Klinik, Kita oder Kommune passt?",
-      "desc": "Wir bieten kompakte 20-minütige Fachdemonstrationen für ärztliche Leitungen, HNO- und Frühförderstellen, Kommunen und Bildungsträger.",
-      "primary": "Demo anfragen",
-      "secondary": "Bei der klinischen Validierung von VIA+ mitwirken"
+      "h2": "So starten Sie heute mit Earlify Health",
+      "desc": "Drei Einstiege, je nachdem, wo Sie arbeiten oder wen Sie betreuen.",
+      "paths": [
+        {
+          "tag": "Krankenhäuser und Gesundheitsdienste",
+          "desc": "Führen Sie Valeria+ in Ihrer Abteilung ein, ohne die Patientenakte anzufassen, oder wirken Sie als Partnerzentrum an der klinischen Validierung von VIA+ mit.",
+          "actions": [
+            {
+              "label": "Valeria+ in meine Abteilung holen",
+              "topicIndex": 1,
+              "routeKey": null
+            },
+            {
+              "label": "An der Validierung von VIA+ mitwirken",
+              "topicIndex": 0,
+              "routeKey": null
+            }
+          ]
+        },
+        {
+          "tag": "Kitas und Kommunen",
+          "desc": "Starten Sie ein Pilotjahr mit Descubre con Lúa: Kita und Zuhause arbeiten jede Woche an derselben Lektion, offline und für Familien kostenlos.",
+          "actions": [
+            {
+              "label": "Pilotjahr anfragen",
+              "topicIndex": 2,
+              "routeKey": null
+            }
+          ]
+        },
+        {
+          "tag": "Familien und Forschung",
+          "desc": "Laden Sie Valeria+ noch heute kostenlos herunter. Für Studien- und Transfervereinbarungen schreiben Sie uns.",
+          "actions": [
+            {
+              "label": "Valeria+ kostenlos herunterladen",
+              "topicIndex": null,
+              "routeKey": "valeria"
+            },
+            {
+              "label": "Studie vorschlagen",
+              "topicIndex": 4,
+              "routeKey": null
+            }
+          ]
+        }
+      ],
+      "emailLead": "Sie können auch direkt schreiben an"
     }
   },
   "pt": {
     "seo": {
-      "title": "Origem clínica e evolução do ecossistema, Earlify Health Technologies",
-      "description": "Como evoluiu a Earlify Health desde a consulta de otorrinolaringologia e audiologia infantil até ligar VIA+, Valeria+, Descubre con Lúa, Lúa e Construye con Lúa sem servidores.",
+      "title": "A história, a equipa e a evolução da Earlify Health Technologies",
+      "description": "Quem está por trás da Earlify Health e como foi construída: uma evolução contínua desde 2017, dos primeiros equipamentos fabricados para a consulta a cinco ferramentas sem servidores para a audição e a linguagem infantil.",
       "keywords": "Earlify Health Technologies, origem clínica, Dr. Frank Alberto Betances Reinoso, Tania López Montes, Carlos Miguel Chiesa Estomba, VIA+, Valeria+, Descubre con Lúa, Lúa, Construye con Lúa, MDR, EN 71"
     },
     "hero": {
-      "overline": "ORIGEM E EVOLUÇÃO",
-      "h1Main": "De uma necessidade em consulta",
-      "h1Muted": "a um critério comum para a linguagem infantil",
-      "subtitle": "Como a Earlify Health evoluiu desde a avaliação clínica até ligar consulta, sala, casa e jogo físico sem servidores nem exposição de dados da criança.",
+      "overline": "ORIGEM, EQUIPA E EVOLUÇÃO",
+      "h1Main": "A história por trás da Earlify Health",
+      "h1Muted": "começa com a pergunta de uma mãe",
+      "scene": "Sai da consulta com uma folha dobrada na mala e meses pela frente até à próxima revisão. À porta vira-se e faz a pergunta de sempre: «Doutor, o que faço esta tarde em casa para ajudar o meu filho a falar?»",
+      "subtitle": "O que construímos para lhe responder já acompanha 230 famílias em casa, gratuitamente e sem ligação, e leva o critério da consulta até à sala.",
+      "jumpAria": "Nesta página",
+      "jump": {
+        "story": "A história",
+        "team": "A equipa",
+        "press": "Imprensa"
+      },
       "backLink": "Voltar à plataforma",
       "ctaPrimary": "Solicitar demonstração",
       "ctaSecondary": "Colaborar na validação clínica do VIA+"
     },
+    "story": {
+      "overline": "01. Uma evolução contínua",
+      "h2": "Porque é que um médico em exercício construiu cinco ferramentas de raiz",
+      "lead": "A tecnologia de que as famílias e os serviços públicos precisavam não existia ou custava demasiado. Em vez de esperar que a indústria a fabricasse, o fundador começou a desenhar e a programar cada peça. A Earlify Health é essa mesma linha de trabalho, sem interrupções desde 2017: cada etapa parte do que a anterior deixou.",
+      "lessonLabel": "O que esta etapa deixou",
+      "chapters": [
+        {
+          "years": "2017–2019",
+          "place": "Teruel",
+          "site": "Hospital Obispo Polanco",
+          "title": "Se o equipamento não chega à consulta, fabrica-se",
+          "body": [
+            "No Hospital Obispo Polanco faltavam equipamentos acessíveis para estudar a vertigem e o equilíbrio. O Dr. Frank Alberto Betances Reinoso juntou a consulta à Escola Universitária Politécnica de Teruel (Universidade de Saragoça) e à Associação de Astronomia de Teruel.",
+            "Dessa colaboração saíram um protótipo de vídeo-impulso cefálico com óculos de videofrenzel de baixo custo, uma empresa nascida na universidade para levar esse equipamento a mais consultas e um dispositivo com sensor inercial pensado para avaliar a marcha e prevenir quedas."
+          ],
+          "lesson": "A engenharia só serve se resolver um problema concreto junto do doente."
+        },
+        {
+          "years": "2019–2021",
+          "place": "Donostia",
+          "site": "Hospital Universitário Donostia",
+          "title": "O ouvido ativa-se no hospital; a linguagem aprende-se em casa",
+          "body": [
+            "A mesma forma de trabalhar continuou na Unidade de Audiologia Infantil do Hospital Universitário Donostia, agora a programar implantes cocleares em crianças. Aí tornou-se evidente o limite da cirurgia e dos dispositivos hospitalares. Calibrar um processador na consulta abre a porta ao som. Aprender a ouvir e construir a linguagem acontece todas as tardes à mesa de casa e no jardim de infância.",
+            "As famílias voltavam para casa com fotocópias soltas, sem um guia claro e sem continuidade entre especialistas e educadores, e entre revisões perdiam-se meses valiosos. Desses anos vem também a colaboração clínica com o Dr. Carlos Miguel Chiesa Estomba."
+          ],
+          "lesson": "O trabalho que conta acontece entre duas consultas, e ninguém o estava a acompanhar."
+        },
+        {
+          "years": "2021–2024",
+          "place": "Lugo",
+          "site": "Hospital Universitário Lucus Augusti",
+          "title": "Ouvir as famílias e transformar a orientação em hábito diário",
+          "body": [
+            "A resposta a esse vazio começou a ser construída no Hospital Universitário Lucus Augusti, com quem vive a surdez infantil todos os dias: as famílias e os terapeutas da fala da Asociación Coruñesa de Promoción del Sordo (ACOPROS). Das suas necessidades nasceu o embrião de Valeria+: levar para casa uma prática diária compreensível e organizada.",
+            "Foi também aqui que testámos os primeiros protótipos com inteligência artificial para a fala infantil, os mesmos que a imprensa noticiou em 2023. O que nos ensinaram mudou toda a arquitetura."
+          ],
+          "lesson": "Uma orientação só funciona se a família a conseguir repetir todas as tardes."
+        },
+        {
+          "years": "2025–2026",
+          "place": "Ourense",
+          "site": "Atividade clínica em Lugo · Doutoramento na USC",
+          "title": "Cinco ferramentas sob um mesmo critério",
+          "body": [
+            "A mesma linha continuou a crescer. A partir de Ourense, com atividade assistencial em Lugo e uma tese de doutoramento em curso na Universidade de Santiago de Compostela, a iniciativa tornou-se, com a equipa promotora médica, a Earlify Health: software e equipamento físico próprios para a consulta, a casa e a sala.",
+            "Nesta etapa chegaram a publicação de Valeria+ no Google Play, o primeiro prémio na Jornada da Indústria da Maker Faire Galicia e a entrada no primeiro programa de incubação da Business Factory Health&Care."
+          ],
+          "lesson": "Consulta, casa e sala têm de trabalhar com o mesmo critério."
+        }
+      ]
+    },
+    "principles": {
+      "overline": "02. O caminho mais exigente",
+      "h2": "Sem ligação, sem nuvem e sem caixas negras",
+      "lead": "Quem consultar o arquivo de imprensa verá que os protótipos hospitalares de 2023 exploravam a inteligência artificial para a fala infantil. Esses testes deixaram-nos a lição técnica que hoje define a Earlify Health.",
+      "reason": "Uma escola rural sem cobertura e um serviço público de saúde não podem depender de servidores externos. Nenhuma família deveria entregar a voz ou a imagem do seu filho a uma nuvem comercial. Redesenhámos a arquitetura de raiz com três zeros que não se negoceiam.",
+      "items": [
+        {
+          "title": "Zero servidores externos",
+          "desc": "As cinco ferramentas funcionam sem ligação. O que a consulta, a casa e a sala partilham viaja num código QR mostrado pelo adulto."
+        },
+        {
+          "title": "Zero contas obrigatórias",
+          "desc": "Ninguém se regista para começar. A voz e a câmara não guardam gravações nem fotografias da criança."
+        },
+        {
+          "title": "Zero modelos probabilísticos no dispositivo",
+          "desc": "As locuções são preparadas antes de cada aplicação ser publicada. O relatório do VIA+ é montado com regras fixas e auditáveis, e é sempre revisto e assinado pelo profissional."
+        }
+      ]
+    },
     "evolution": {
-      "overline": "01. Evolução em quatro fases",
+      "overline": "03. Cinco ferramentas em quatro fases",
       "h2": "Cada tecnologia nasceu para resolver uma rutura real do processo assistencial e educativo",
-      "lead": "O ecossistema não surgiu como uma coleção isolada de aplicações, mas sim como uma sequência clínica: medir bem em consulta, ordenar o que acontece entre sessões, alinhar o jardim de infância e devolver a linguagem ao jogo físico com um adulto.",
+      "lead": "O ecossistema segue uma sequência clínica: medir bem em consulta, ordenar o que acontece entre sessões, alinhar o jardim de infância e devolver a linguagem ao jogo físico com um adulto.",
       "problemLabel": "O problema",
       "solutionLabel": "A solução",
       "exploreLabel": "Explorar",
@@ -669,9 +1189,9 @@
       ]
     },
     "team": {
-      "overline": "02. Quem está por trás",
-      "h2": "Liderança clínica e equipa promotora médica",
-      "lead": "A Earlify Health combina prática assistencial direta em hospitais públicos, investigação doutoral e engenharia própria com integração vertical desde a arquitetura local até ao hardware de mesa.",
+      "overline": "04. Quem está por trás",
+      "h2": "Médicos em exercício que convivem com o problema que resolvem",
+      "lead": "A Earlify Health junta prática assistencial diária, investigação doutoral e engenharia própria: do software à eletrónica e às peças que chegam à mesa.",
       "members": [
         {
           "name": "Dr. Frank Alberto Betances Reinoso",
@@ -680,7 +1200,7 @@
           "portrait": "/assets/dr-frank-betances.jpg",
           "portraitAlt": "Retrato clínico do Dr. Frank Alberto Betances Reinoso, fundador e CEO da Earlify Health Technologies",
           "initials": "FB",
-          "bio": "Especialista em Otorrinolaringologia e Cirurgia de Cabeça e Pescoço com dedicação à audiologia infantil (>15 anos de prática clínica), doutorando em reabilitação digital da linguagem na Universidade de Santiago de Compostela (USC) e MBA.",
+          "bio": "Especialista em Otorrinolaringologia e Cirurgia de Cabeça e Pescoço dedicado à audiologia infantil, com mais de 15 anos de consulta. Doutorando em reabilitação digital da linguagem na Universidade de Santiago de Compostela (USC) e MBA. Desenha e programa ele próprio o software, o firmware e as peças físicas das cinco ferramentas.",
           "orcidLabel": "ORCID 0000-0002-6349-9537",
           "orcidUrl": "https://orcid.org/0000-0002-6349-9537"
         },
@@ -691,7 +1211,7 @@
           "portrait": "/assets/dra-tania-lopez.jpg",
           "portraitAlt": "Retrato da Dra. Tania López Montes, cofundadora e equipa promotora médica da Earlify Health Technologies",
           "initials": "TL",
-          "bio": "Especialista em Oftalmologia e investigadora biomédica; os seus contributos clínicos e pedagógicos deram forma ao desenho de Descubre con Lúa.",
+          "bio": "Oftalmologista no Complexo Hospitalario Universitario de Ourense e investigadora biomédica. O seu critério clínico e pedagógico deu forma ao desenho visual e educativo de Descubre con Lúa.",
           "orcidLabel": null,
           "orcidUrl": null
         },
@@ -702,7 +1222,7 @@
           "portrait": "/assets/dr-carlos-chiesa.png",
           "portraitAlt": "Retrato clínico do Dr. Carlos Miguel Chiesa Estomba, cofundador e equipa promotora médica da Earlify Health Technologies",
           "initials": "CC",
-          "bio": "Especialista em Otorrinolaringologia, doutor em Medicina e investigador em inovação clínica.",
+          "bio": "Otorrinolaringologista no Hospital Universitário Donostia, doutor em Medicina e investigador clínico. Presta o aconselhamento científico e clínico do projeto.",
           "orcidLabel": null,
           "orcidUrl": null
         }
@@ -722,9 +1242,19 @@
       ]
     },
     "timeline": {
-      "overline": "03. Cronologia verificada",
-      "h2": "Marcos clínicos, académicos e institucionais (2023–2026)",
+      "overline": "05. Cronologia verificada",
+      "h2": "Marcos clínicos, académicos e institucionais (2019–2026)",
       "items": [
+        {
+          "year": "2019–2020",
+          "accent": false,
+          "title": "Equipamentos acessíveis para a vertigem e o equilíbrio",
+          "points": [
+            "Prémio nacional do Instituto de la Juventud de España (2019).",
+            "Prémio da Sociedad Española de Otorrinolaringología y Cirugía de Cabeza y Cuello (2020).",
+            "Protótipo de videofrenzel e vídeo-impulso cefálico de baixo custo, publicado na revista Ciencia y Salud (2019)."
+          ]
+        },
         {
           "year": "2023",
           "accent": false,
@@ -761,13 +1291,27 @@
             "Publicação de Valeria+ no Google Play.",
             "Apresentação dos resultados de usabilidade do VIA+ (pontuação SUS 90/100) no 52.º Congresso da SGORL.",
             "Primeiro Prémio da Jornada da Indústria na Maker Faire Galicia.",
-            "Seleção e início de incubação na Business Factory Health&Care."
+            "Seleção e início de incubação na Business Factory Health&Care.",
+            "Finalista do XI Hackathon Salud: 15 projetos na final entre 99 apresentados."
           ]
         }
       ]
     },
+    "press": {
+      "overline": "06. Arquivo de imprensa",
+      "h2": "O que a imprensa contou, de Teruel a Ourense",
+      "lead": "Jornais, rádio e uma revista científica acompanham este percurso desde 2019. Cada ligação abre a fonte original.",
+      "note": "Os títulos são citados tal como foram publicados, em castelhano ou galego.",
+      "newTab": "abre num novo separador",
+      "kinds": {
+        "press": "Imprensa",
+        "radio": "Rádio",
+        "journal": "Revista científica",
+        "org": "Associação"
+      }
+    },
     "regulatory": {
-      "overline": "04. Transparência regulatória",
+      "overline": "07. Transparência regulatória",
       "title": "Estado regulatório e alcance de cada tecnologia",
       "lead": "A Earlify Health mantém uma fronteira técnica e legal explícita entre as suas ferramentas educativas, os seus protótipos físicos em ensaio e o software clínico em validação.",
       "items": [
@@ -793,31 +1337,154 @@
     },
     "cta": {
       "overline": "Earlify Health Technologies",
-      "h2": "Quer saber como se integra no seu serviço, escola ou município?",
-      "desc": "Organizamos demonstrações técnicas de 20 minutos para direções clínicas, serviços de otorrinolaringologia e intervenção precoce, autarquias e agrupamentos escolares.",
-      "primary": "Solicitar demonstração",
-      "secondary": "Colaborar na validação clínica do VIA+"
+      "h2": "Como começar hoje com a Earlify Health",
+      "desc": "Três pontos de partida, conforme o local onde trabalha ou de quem cuida.",
+      "paths": [
+        {
+          "tag": "Hospitais e serviços de saúde",
+          "desc": "Coloque Valeria+ em funcionamento no seu serviço sem tocar no processo clínico, ou junte-se como centro colaborador à validação clínica do VIA+.",
+          "actions": [
+            {
+              "label": "Levar Valeria+ para o meu serviço",
+              "topicIndex": 1,
+              "routeKey": null
+            },
+            {
+              "label": "Colaborar na validação do VIA+",
+              "topicIndex": 0,
+              "routeKey": null
+            }
+          ]
+        },
+        {
+          "tag": "Jardins de infância e autarquias",
+          "desc": "Ative um ano piloto de Descubre con Lúa: a sala e a casa trabalham a mesma lição todas as semanas, sem ligação e gratuitamente para as famílias.",
+          "actions": [
+            {
+              "label": "Pedir um ano piloto",
+              "topicIndex": 2,
+              "routeKey": null
+            }
+          ]
+        },
+        {
+          "tag": "Famílias e investigação",
+          "desc": "Descarregue Valeria+ gratuitamente hoje. Para acordos de estudo e transferência, escreva-nos.",
+          "actions": [
+            {
+              "label": "Descarregar Valeria+ grátis",
+              "topicIndex": null,
+              "routeKey": "valeria"
+            },
+            {
+              "label": "Propor um estudo",
+              "topicIndex": 4,
+              "routeKey": null
+            }
+          ]
+        }
+      ],
+      "emailLead": "Também pode escrever para"
     }
   },
   "zh": {
     "seo": {
-      "title": "临床缘起与生态演进｜Earlify Health Technologies",
-      "description": "了解 Earlify Health 如何从儿童耳鼻喉科与听力学诊室出发，逐步构建无服务器连接 VIA+、Valeria+、Descubre con Lúa、Lúa 与 Construye con Lúa 的完整生态。",
+      "title": "Earlify Health 的缘起、团队与演进｜Earlify Health Technologies",
+      "description": "了解 Earlify Health 背后的团队与成长历程：自 2017 年起一条不间断的演进之路，从最初为诊室自制的设备，到五款无需服务器的儿童听力与语言工具。",
       "keywords": "Earlify Health Technologies, 临床缘起, Dr. Frank Alberto Betances Reinoso, Tania López Montes, Carlos Miguel Chiesa Estomba, VIA+, Valeria+, Descubre con Lúa, Lúa, Construye con Lúa, MDR, EN 71"
     },
     "hero": {
-      "overline": "缘起与演进",
-      "h1Main": "源于诊室的一线临床需求，",
-      "h1Muted": "走向儿童语言发展的统一标准",
-      "subtitle": "Earlify Health 如何从临床评估出发，在零服务器、零儿童数据暴露的前提下，逐步打通诊室、课堂、家庭与实体桌游。",
+      "overline": "缘起、团队与演进",
+      "h1Main": "Earlify Health 背后的故事，",
+      "h1Muted": "始于一位母亲的提问",
+      "scene": "她走出诊室，包里装着一张对折的纸，离下次复诊还有好几个月。走到门口，她转过身，问出了那个每位家长都会问的问题：“医生，今天下午回到家，我该做些什么来帮孩子开口说话？”",
+      "subtitle": "为回答她而打造的工具，如今已陪伴 230 个家庭，免费、无需联网，并把诊室的标准一路带进课堂。",
+      "jumpAria": "本页内容",
+      "jump": {
+        "story": "发展历程",
+        "team": "团队",
+        "press": "媒体报道"
+      },
       "backLink": "返回平台总览",
       "ctaPrimary": "预约演示",
       "ctaSecondary": "参与 VIA+ 临床验证合作"
     },
+    "story": {
+      "overline": "01. 一条不间断的演进之路",
+      "h2": "一位在职医生为何从零打造五款工具",
+      "lead": "家庭和公立机构需要的技术，要么根本不存在，要么价格高得难以承受。创始人没有等待产业界来生产，而是亲手设计并编写每一个部件。Earlify Health 正是这条自 2017 年起从未中断的工作主线：每个阶段都建立在上一阶段留下的成果之上。",
+      "lessonLabel": "这一阶段留下的",
+      "chapters": [
+        {
+          "years": "2017–2019",
+          "place": "特鲁埃尔",
+          "site": "Obispo Polanco 医院",
+          "title": "设备进不了诊室，就自己造",
+          "body": [
+            "Obispo Polanco 医院缺少价格可及的眩晕与平衡检查设备。Frank Alberto Betances Reinoso 医生把临床工作与萨拉戈萨大学特鲁埃尔理工学院、特鲁埃尔天文协会联结在一起。",
+            "这次合作带来了三项成果：一台搭配视频 Frenzel 眼镜的低成本视频头脉冲试验原型机，一家为让更多诊室用上这类设备而成立的高校衍生企业，以及一款用于评估步态、预防跌倒的惯性传感器设备。"
+          ],
+          "lesson": "工程只有在诊室现场解决具体问题时才有价值。"
+        },
+        {
+          "years": "2019–2021",
+          "place": "多诺斯蒂亚",
+          "site": "Donostia 大学医院",
+          "title": "听觉在医院开启，语言在家里学会",
+          "body": [
+            "同样的工作方式延续到了 Donostia 大学医院儿童听力学科，这一次是为孩子调试人工耳蜗。在那里，手术和院内设备的局限显现出来。在诊室调好处理器，只是打开了声音的大门；学会聆听、建立语言，则发生在每天下午的家中餐桌旁和幼儿园里。",
+            "家长带着零散的复印资料回家，没有清晰的指引，专科医生与教师之间也缺乏衔接，两次复诊之间宝贵的几个月就这样流失。与 Carlos Miguel Chiesa Estomba 医生的临床合作，也始于这段时期。"
+          ],
+          "lesson": "真正关键的练习发生在两次就诊之间，而那段时间无人陪伴。"
+        },
+        {
+          "years": "2021–2024",
+          "place": "卢戈",
+          "site": "Lucus Augusti 大学医院",
+          "title": "倾听家庭，把医嘱变成每日习惯",
+          "body": [
+            "针对这一空白的解决方案，是在 Lucus Augusti 大学医院开始成形的，并与每天面对儿童听障的人们共同打磨：拉科鲁尼亚聋人促进协会（ACOPROS）的家庭与言语治疗师。Valeria+ 的雏形正源于他们的需求：把一套清晰、有条理的每日练习带回家。",
+            "最早一批将人工智能用于儿童言语的原型，我们也是在这里测试的，也就是 2023 年媒体报道过的那些。它们带来的经验，改变了整个架构。"
+          ],
+          "lesson": "只有家庭每天下午都能重复的医嘱，才真正有效。"
+        },
+        {
+          "years": "2025–2026",
+          "place": "奥伦塞",
+          "site": "卢戈临床执业 · USC 博士研究",
+          "title": "五款工具，同一标准",
+          "body": [
+            "这条主线继续延伸。以奥伦塞为基地，同时在卢戈从事临床工作、在圣地亚哥德孔波斯特拉大学攻读博士学位，这一项目与医学创始团队一同发展为 Earlify Health：面向诊室、家庭和课堂的自研软件与实体设备。",
+            "这一阶段，Valeria+ 上线 Google Play，项目获得 Maker Faire Galicia 产业专题日一等奖，并入选 Business Factory Health&Care 首期孵化计划。"
+          ],
+          "lesson": "诊室、家庭和课堂必须遵循同一标准。"
+        }
+      ]
+    },
+    "principles": {
+      "overline": "02. 更难走的路",
+      "h2": "不联网、不上云、不用黑箱",
+      "lead": "翻看媒体报道就会发现，2023 年的院内原型曾探索将人工智能用于儿童言语。正是那些试验，让我们得到了如今定义 Earlify Health 的技术经验。",
+      "reason": "没有网络覆盖的乡村学校和公立医疗机构不能依赖外部服务器；任何家庭都不应把孩子的声音或影像交给商业云。我们从零重新设计了架构，坚守三个不可妥协的“零”。",
+      "items": [
+        {
+          "title": "零外部服务器",
+          "desc": "五款工具均可离线运行。诊室、家庭和课堂之间共享的信息，通过成人出示的二维码传递。"
+        },
+        {
+          "title": "零强制账号",
+          "desc": "无需注册即可开始使用。语音和摄像头功能不保存儿童的任何录音或照片。"
+        },
+        {
+          "title": "设备端零概率模型",
+          "desc": "所有语音在应用发布前就已准备好。VIA+ 报告由固定、可审计的规则生成，并始终由专业人员审阅和签署。"
+        }
+      ]
+    },
     "evolution": {
-      "overline": "01. 四阶段演进逻辑",
+      "overline": "03. 五款工具，四个阶段",
       "h2": "每一项技术，都为修复真实诊疗与教育流程中的一处断点而生",
-      "lead": "这一生态并非零散应用的简单堆砌，而是一条严密的临床递进路径：先在诊室实现标准化测量，再理顺复诊间隙的家庭实践，继而对齐托幼课堂，最终让语言回归面对面成人陪伴下的实体操作。",
+      "lead": "这一生态遵循一条临床递进路径：先在诊室实现标准化测量，再理顺复诊间隙的家庭实践，继而对齐托幼课堂，最终让语言回归成人陪伴下的面对面实体操作。",
       "problemLabel": "现实痛点",
       "solutionLabel": "解决方案",
       "exploreLabel": "探索",
@@ -869,9 +1536,9 @@
       ]
     },
     "team": {
-      "overline": "02. 创立团队与背景",
-      "h2": "临床领衔与医学联合创始团队",
-      "lead": "Earlify Health 融合公立医院一线诊疗经验、博士课题研究以及自主研发与垂直整合能力，覆盖从本地软件架构到桌面交互硬件的全栈环节。",
+      "overline": "04. 创立团队与背景",
+      "h2": "每天直面这一难题的在职医生",
+      "lead": "Earlify Health 融合日常临床工作、博士课题研究与自主工程能力：从软件到电子硬件，再到摆上桌面的每一个部件。",
       "members": [
         {
           "name": "Dr. Frank Alberto Betances Reinoso",
@@ -880,7 +1547,7 @@
           "portrait": "/assets/dr-frank-betances.jpg",
           "portraitAlt": "Earlify Health Technologies 创始人兼首席执行官 Frank Alberto Betances Reinoso 博士临床肖像",
           "initials": "FB",
-          "bio": "耳鼻咽喉与头颈外科专科医师，专注小儿听力学（超过 15 年临床实践），圣地亚哥德孔波斯特拉大学 (USC) 数字语言康复方向在读博士，工商管理硕士 (MBA)。",
+          "bio": "耳鼻咽喉与头颈外科专科医师，专注小儿听力学，拥有超过 15 年临床经验。圣地亚哥德孔波斯特拉大学 (USC) 数字语言康复方向在读博士，工商管理硕士 (MBA)。五款工具的软件、固件和实体部件均由他亲自设计与开发。",
           "orcidLabel": "ORCID 0000-0002-6349-9537",
           "orcidUrl": "https://orcid.org/0000-0002-6349-9537"
         },
@@ -891,7 +1558,7 @@
           "portrait": "/assets/dra-tania-lopez.jpg",
           "portraitAlt": "Earlify Health Technologies 联合创始人及医学创始团队成员 Tania López Montes 博士肖像",
           "initials": "TL",
-          "bio": "眼科专科医师兼生物医学研究员，其临床与教育学洞见深度塑造了 Descubre con Lúa 的产品设计。",
+          "bio": "奥伦塞大学医院 (CHUO) 眼科医师兼生物医学研究员，其临床与教育学判断塑造了 Descubre con Lúa 的视觉与教育设计。",
           "orcidLabel": null,
           "orcidUrl": null
         },
@@ -902,7 +1569,7 @@
           "portrait": "/assets/dr-carlos-chiesa.png",
           "portraitAlt": "Earlify Health Technologies 联合创始人及医学创始团队成员 Carlos Miguel Chiesa Estomba 博士临床肖像",
           "initials": "CC",
-          "bio": "耳鼻咽喉科专科医师、医学博士及临床创新研究员。",
+          "bio": "Donostia 大学医院耳鼻咽喉科医师、医学博士及临床研究员，为项目提供科学与临床指导。",
           "orcidLabel": null,
           "orcidUrl": null
         }
@@ -922,9 +1589,19 @@
       ]
     },
     "timeline": {
-      "overline": "03. 核验里程碑",
-      "h2": "临床、学术与机构进展（2023—2026）",
+      "overline": "05. 核验里程碑",
+      "h2": "临床、学术与机构进展（2019—2026）",
       "items": [
+        {
+          "year": "2019–2020",
+          "accent": false,
+          "title": "眩晕与平衡的可及设备",
+          "points": [
+            "获西班牙青年协会 (INJUVE) 全国奖（2019）。",
+            "获西班牙耳鼻咽喉头颈外科学会 (SEORL-CCC) 奖（2020）。",
+            "低成本视频 Frenzel 与视频头脉冲试验原型机发表于《Ciencia y Salud》期刊（2019）。"
+          ]
+        },
         {
           "year": "2023",
           "accent": false,
@@ -961,13 +1638,27 @@
             "Valeria+ 正式上线 Google Play。",
             "在第 52 届西班牙加利西亚耳鼻喉学会 (SGORL) 年会上发表 VIA+ 临床可用性结果（SUS 评分 90/100）。",
             "获 Maker Faire Galicia 产业专题日一等奖。",
-            "入选并正式启动 Business Factory Health&Care 官方孵化。"
+            "入选并正式启动 Business Factory Health&Care 官方孵化。",
+            "入围第十一届 Hackathon Salud 决赛：99 个参赛项目中有 15 个进入决赛。"
           ]
         }
       ]
     },
+    "press": {
+      "overline": "06. 媒体报道",
+      "h2": "从特鲁埃尔到奥伦塞，媒体如何报道",
+      "lead": "自 2019 年以来，报纸、电台和一份科学期刊持续关注这段历程。每个链接均指向原始出处。",
+      "note": "标题保留发表时的原文（西班牙语或加利西亚语）。",
+      "newTab": "在新标签页中打开",
+      "kinds": {
+        "press": "报刊",
+        "radio": "电台",
+        "journal": "科学期刊",
+        "org": "协会"
+      }
+    },
     "regulatory": {
-      "overline": "04. 监管透明度声明",
+      "overline": "07. 监管透明度声明",
       "title": "各项技术的监管状态与适用边界",
       "lead": "Earlify Health 在技术架构与法律合规上严格划分教育类工具、待检实体硬件原型以及处于临床验证阶段的医疗软件。",
       "items": [
@@ -993,10 +1684,54 @@
     },
     "cta": {
       "overline": "Earlify Health Technologies",
-      "h2": "了解它如何契合您的临床科室、学校或市政体系？",
-      "desc": "我们为医院管理层、耳鼻喉科与儿童早期干预团队、地方政府及教育机构安排 20 分钟专项技术演示。",
-      "primary": "预约演示",
-      "secondary": "参与 VIA+ 临床验证合作"
+      "h2": "今天就开始使用 Earlify Health",
+      "desc": "三个起点，取决于您的工作场所或您照顾的对象。",
+      "paths": [
+        {
+          "tag": "医院与医疗机构",
+          "desc": "在不改动病历系统的前提下，让 Valeria+ 在您的科室落地；或作为合作中心参与 VIA+ 的临床验证。",
+          "actions": [
+            {
+              "label": "在我的科室使用 Valeria+",
+              "topicIndex": 1,
+              "routeKey": null
+            },
+            {
+              "label": "参与 VIA+ 临床验证",
+              "topicIndex": 0,
+              "routeKey": null
+            }
+          ]
+        },
+        {
+          "tag": "幼儿园与市政部门",
+          "desc": "启动 Descubre con Lúa 试点学年：课堂和家庭每周学习同一课，无需联网，对家庭免费。",
+          "actions": [
+            {
+              "label": "申请试点学年",
+              "topicIndex": 2,
+              "routeKey": null
+            }
+          ]
+        },
+        {
+          "tag": "家庭与科研",
+          "desc": "今天即可免费下载 Valeria+。如需洽谈研究与成果转化合作，请来信联系。",
+          "actions": [
+            {
+              "label": "免费下载 Valeria+",
+              "topicIndex": null,
+              "routeKey": "valeria"
+            },
+            {
+              "label": "提出研究合作",
+              "topicIndex": 4,
+              "routeKey": null
+            }
+          ]
+        }
+      ],
+      "emailLead": "也可以直接来信："
     }
   }
 }

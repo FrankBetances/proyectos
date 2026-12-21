@@ -1,0 +1,318 @@
+---
+import type { ValeriaProfileId } from '../data/valeriaProfiles';
+
+interface Props {
+  kind: ValeriaProfileId;
+  /** Par mínimo de la lengua de la página: dos palabras que solo cambian en el primer sonido. */
+  pair: { from: string; to: string; stem: string };
+  /** Las dos sílabas de la primera palabra, las mismas que dibuja la portada. */
+  syllables: string[];
+}
+
+const { kind, pair, syllables } = Astro.props;
+
+/** Los seis sonidos de Ling, del más grave al más agudo. */
+const LING_SOUNDS = ['m', 'u', 'a', 'i', 'sh', 's'];
+
+/** Trece barras que bajan de volumen de izquierda a derecha, con el vaivén de una onda. */
+const VOLUME_BARS = Array.from({ length: 13 }, (_, i) => {
+  const fade = 1 - i * 0.066;
+  return Number((fade * (i % 2 === 0 ? 1 : 0.68)).toFixed(3));
+});
+---
+
+<div class="specimen" aria-hidden="true">
+  {kind === 'hipoacusia' && (
+    <div class="spec-ling">
+      {LING_SOUNDS.map((sound, i) => (
+        <span class="ling-sound" style={`--i:${i}`}>
+          <i class="ling-bar"></i>
+          <b>{sound}</b>
+        </span>
+      ))}
+    </div>
+  )}
+
+  {kind === 'dislalias' && (
+    <div class="spec-pair">
+      <span class="pair-word pair-target"><em>{pair.from}</em>{pair.stem}</span>
+      <span class="pair-slash">/</span>
+      <span class="pair-word pair-foil"><em>{pair.to}</em>{pair.stem}</span>
+    </div>
+  )}
+
+  {kind === 'retraso' && (
+    <div class="spec-word">
+      <span>{syllables[0]}</span>
+      <span class="word-dots">
+        <i style="--i:0"></i>
+        <i style="--i:1"></i>
+        <i style="--i:2"></i>
+      </span>
+      <span class="word-late">{syllables[1]}</span>
+    </div>
+  )}
+
+  {kind === 'tea' && (
+    <div class="spec-steps">
+      <span class="step" style="--i:0">1</span>
+      <span class="step" style="--i:1">2</span>
+      <span class="step" style="--i:2">3</span>
+    </div>
+  )}
+
+  {kind === 'dislexia' && (
+    <div class="spec-mirror">
+      <span class="mirror-pair"><b class="mirror-flip">b</b><b class="mirror-twin">d</b></span>
+      <span class="mirror-pair"><b class="mirror-flip">p</b><b class="mirror-twin">q</b></span>
+    </div>
+  )}
+
+  {kind === 'sensorial' && (
+    <div class="spec-volume">
+      {VOLUME_BARS.map((height, i) => (
+        <i class="volume-bar" style={`--h:${height};--i:${i}`}></i>
+      ))}
+    </div>
+  )}
+</div>
+
+<style>
+  /* Especímenes tipográficos: cada situación se dibuja con letras y trazos propios, sin iconos de sistema */
+  .specimen {
+    --spec-ease: cubic-bezier(0.16, 1, 0.3, 1);
+    height: 6.75rem;
+    display: flex;
+    align-items: flex-end;
+    font-family: var(--font-serif);
+    font-weight: 500;
+    line-height: 1;
+    letter-spacing: -0.03em;
+    color: var(--ink);
+    user-select: none;
+  }
+
+  /* Los seis sonidos de Ling, de grave a agudo */
+  .spec-ling {
+    display: flex;
+    align-items: flex-end;
+    gap: 0.95rem;
+  }
+
+  .ling-sound {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.55rem;
+  }
+
+  .ling-bar {
+    width: 0.7rem;
+    height: calc(1.3rem + var(--i) * 0.72rem);
+    border-radius: var(--radius-full);
+    background: var(--ink);
+    transform-origin: bottom;
+    animation: ling-pulse 2.8s var(--spec-ease) infinite;
+    animation-delay: calc(var(--i) * 0.2s);
+  }
+
+  .ling-sound b {
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 0;
+  }
+
+  @keyframes ling-pulse {
+    0%, 32%, 100% { transform: scaleY(1); }
+    14% { transform: scaleY(0.5); }
+  }
+
+  /* Par mínimo: dos palabras que solo cambian en el primer sonido */
+  .spec-pair {
+    display: flex;
+    align-items: baseline;
+    gap: 0.6rem;
+    font-size: clamp(2.3rem, 3.1vw, 3rem);
+  }
+
+  .pair-word em {
+    font-style: italic;
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.16em;
+  }
+
+  .pair-slash {
+    font-weight: 400;
+    opacity: 0.4;
+  }
+
+  .pair-target {
+    animation: pair-target 4.2s ease-in-out infinite;
+  }
+
+  .pair-foil {
+    animation: pair-foil 4.2s ease-in-out infinite;
+  }
+
+  @keyframes pair-target {
+    0%, 12%, 46%, 100% { opacity: 1; }
+    22%, 36% { opacity: 0.26; }
+  }
+
+  @keyframes pair-foil {
+    0%, 56%, 92%, 100% { opacity: 1; }
+    66%, 82% { opacity: 0.26; }
+  }
+
+  /* La primera palabra, que tarda en llegar */
+  .spec-word {
+    display: flex;
+    align-items: baseline;
+    gap: 0.55rem;
+    font-size: clamp(2.5rem, 3.4vw, 3.3rem);
+  }
+
+  .word-dots {
+    display: inline-flex;
+    gap: 0.4rem;
+  }
+
+  .word-dots i {
+    width: 0.42rem;
+    height: 0.42rem;
+    border-radius: 50%;
+    background: var(--ink);
+    opacity: 0.45;
+    animation: word-dot 3.6s ease-in-out infinite;
+    animation-delay: calc(var(--i) * 0.32s);
+  }
+
+  .word-late {
+    opacity: 0.36;
+    animation: word-late 3.6s var(--spec-ease) infinite;
+  }
+
+  @keyframes word-dot {
+    0%, 30%, 100% { opacity: 0.45; transform: translateY(0); }
+    12% { opacity: 1; transform: translateY(-0.3rem); }
+  }
+
+  @keyframes word-late {
+    0%, 38%, 100% { opacity: 0.36; }
+    52%, 86% { opacity: 1; }
+  }
+
+  /* Primero, después, al final: el orden se ve antes de empezar */
+  .spec-steps {
+    display: flex;
+    align-items: center;
+    gap: 1.4rem;
+  }
+
+  .step {
+    position: relative;
+    width: 3.5rem;
+    height: 3.5rem;
+    display: grid;
+    place-items: center;
+    border: 2px solid var(--ink);
+    border-radius: 0.9rem;
+    font-family: var(--font-mono);
+    font-size: 1.1rem;
+    letter-spacing: 0;
+    animation: step-on 4.2s steps(1, end) infinite;
+    animation-delay: calc(var(--i) * 1.4s);
+  }
+
+  .step:first-child {
+    background: var(--ink);
+    color: #FFFFFF;
+  }
+
+  .step + .step::before {
+    content: '';
+    position: absolute;
+    right: calc(100% + 2px);
+    top: 50%;
+    width: 1.4rem;
+    height: 2px;
+    background: var(--ink);
+    opacity: 0.4;
+  }
+
+  @keyframes step-on {
+    0% { background: var(--ink); color: #FFFFFF; }
+    33.4%, 100% { background: transparent; color: var(--ink); }
+  }
+
+  /* Letras en espejo: la b que se vuelve d, la p que se vuelve q */
+  .spec-mirror {
+    display: flex;
+    align-items: baseline;
+    gap: 1.6rem;
+    font-size: clamp(3rem, 4vw, 3.8rem);
+  }
+
+  .mirror-pair {
+    display: inline-flex;
+    gap: 0.5rem;
+  }
+
+  .mirror-pair b {
+    display: inline-block;
+    font-weight: 500;
+  }
+
+  .mirror-flip {
+    animation: mirror-flip 3.8s var(--spec-ease) infinite;
+  }
+
+  .mirror-pair + .mirror-pair .mirror-flip {
+    animation-delay: 0.45s;
+  }
+
+  .mirror-twin {
+    opacity: 0.32;
+  }
+
+  @keyframes mirror-flip {
+    0%, 18%, 82%, 100% { transform: scaleX(1); }
+    38%, 62% { transform: scaleX(-1); }
+  }
+
+  /* El volumen lo decide el adulto: la onda baja */
+  .spec-volume {
+    height: 5.4rem;
+    display: flex;
+    align-items: center;
+    gap: 0.46rem;
+  }
+
+  .volume-bar {
+    width: 0.46rem;
+    height: calc(var(--h) * 100%);
+    border-radius: var(--radius-full);
+    background: var(--ink);
+    animation: volume-down 3.8s var(--spec-ease) infinite;
+    animation-delay: calc(var(--i) * 0.05s);
+  }
+
+  @keyframes volume-down {
+    0%, 12%, 88%, 100% { transform: scaleY(1); }
+    40%, 60% { transform: scaleY(0.34); }
+  }
+
+  /* Con ratón, el espécimen solo se anima al pasar por su tarjeta o al enfocarla */
+  @media (hover: hover) {
+    .specimen :is(i, b, span) {
+      animation-play-state: paused;
+    }
+
+    :global(.profile-tile:hover) .specimen :is(i, b, span),
+    :global(.profile-tile:focus-within) .specimen :is(i, b, span) {
+      animation-play-state: running;
+    }
+  }
+</style>
