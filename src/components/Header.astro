@@ -12,7 +12,7 @@ import {
 } from '../i18n/config';
 
 interface Props {
-  activeTab?: 'earlify' | 'via' | 'valeria' | 'descubre-con-lua' | 'construye-con-lua' | 'lua';
+  activeTab?: 'earlify' | 'via' | 'valeria' | 'descubre-con-lua' | 'construye-con-lua' | 'lua' | 'origen';
   locale?: Locale;
   routeKey?: RouteKey;
 }
@@ -41,6 +41,7 @@ const currentMeta = LOCALE_META[locale];
       <a href={localizePath('descubre-con-lua', locale, baseUrl)} class={activeTab === 'descubre-con-lua' ? 'active' : ''}>{t.descubre}</a>
       <a href={localizePath('lua', locale, baseUrl)} class={activeTab === 'lua' ? 'active' : ''}>{t.lua}</a>
       <a href={localizePath('construye-con-lua', locale, baseUrl)} class={activeTab === 'construye-con-lua' ? 'active' : ''}>{t.construye}</a>
+      <a href={localizePath('origen', locale, baseUrl)} class={activeTab === 'origen' ? 'active' : ''}>{t.about}</a>
 
       <button type="button" data-open-contact class="mobile-nav-cta">{t.cta}</button>
     </nav>
@@ -421,7 +422,8 @@ const currentMeta = LOCALE_META[locale];
     display: none;
   }
 
-  @media (max-width: 1120px) {
+  /* Siete enlaces: por debajo de 1180 px el menú en línea ya no cabe en español ni en portugués */
+  @media (max-width: 1180px) {
     .mobile-toggle {
       display: inline-flex;
     }
