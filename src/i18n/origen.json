@@ -110,7 +110,7 @@
           "secondRouteKey": null,
           "status": "En validación clínica hacia SaMD Clase IIa",
           "problem": "Cada profesional evaluaba con pruebas dispersas en papel y equipos aislados, dificultando comparar la evolución del niño entre visitas.",
-          "solution": "Una batería de 13 módulos pediátricos en tableta con informe determinista por reglas bajo supervisión profesional (actualmente en desarrollo y validación clínica hacia el marcado CE como SaMD Clase IIa)."
+          "solution": "Una batería de 12 módulos pediátricos en tableta con informe determinista por reglas bajo supervisión profesional (actualmente en desarrollo y validación clínica hacia el marcado CE como SaMD Clase IIa)."
         },
         {
           "num": "02",
@@ -457,7 +457,7 @@
           "secondRouteKey": null,
           "status": "In clinical validation toward Class IIa SaMD",
           "problem": "Clinicians assessed children with scattered paper forms and standalone equipment, making longitudinal comparison across visits difficult.",
-          "solution": "A 13-module pediatric tablet battery with a deterministic, rule-based report under specialist supervision (currently under development and clinical validation toward Class IIa SaMD CE marking)."
+          "solution": "A 12-module pediatric tablet battery with a deterministic, rule-based report under specialist supervision (currently under development and clinical validation toward Class IIa SaMD CE marking)."
         },
         {
           "num": "02",
@@ -804,7 +804,7 @@
           "secondRouteKey": null,
           "status": "In klinischer Validierung als Klasse-IIa-SaMD",
           "problem": "Fachkräfte untersuchten mit verstreuten Papierbögen und Einzelgeräten, was den Vergleich über Folgetermine hinweg erschwerte.",
-          "solution": "Eine Tablet-Batterie mit 13 pädiatrischen Modulen und regelbasiertem deterministischem Bericht unter fachärztlicher Aufsicht (derzeit in Entwicklung und klinischer Validierung für die CE-Kennzeichnung als SaMD Klasse IIa)."
+          "solution": "Eine Tablet-Batterie mit 12 pädiatrischen Modulen und regelbasiertem deterministischem Bericht unter fachärztlicher Aufsicht (derzeit in Entwicklung und klinischer Validierung für die CE-Kennzeichnung als SaMD Klasse IIa)."
         },
         {
           "num": "02",
@@ -1151,7 +1151,7 @@
           "secondRouteKey": null,
           "status": "Em validação clínica para SaMD Classe IIa",
           "problem": "Cada profissional avaliava com provas dispersas em papel e equipamentos isolados, dificultando comparar a evolução da criança entre consultas.",
-          "solution": "Uma bateria de 13 módulos pediátricos em tablet com relatório determinístico por regras sob supervisão profissional (atualmente em desenvolvimento e validação clínica para marcação CE como SaMD Classe IIa)."
+          "solution": "Uma bateria de 12 módulos pediátricos em tablet com relatório determinístico por regras sob supervisão profissional (atualmente em desenvolvimento e validação clínica para marcação CE como SaMD Classe IIa)."
         },
         {
           "num": "02",
@@ -1498,7 +1498,7 @@
           "secondRouteKey": null,
           "status": "正面向 IIa 类 SaMD 推进临床验证",
           "problem": "临床医生长期依赖分散的纸质表单和独立仪器开展评估，难以在历次复诊之间客观对比儿童的纵向进展。",
-          "solution": "在平板端集成 13 个儿童临床模块，由专业医师监督并基于显式规则生成确定性评估报告（目前处于研发与临床验证阶段，面向欧盟 IIa 类 SaMD CE 认证推进）。"
+          "solution": "在平板端集成 12 个儿童临床模块，由专业医师监督并基于显式规则生成确定性评估报告（目前处于研发与临床验证阶段，面向欧盟 IIa 类 SaMD CE 认证推进）。"
         },
         {
           "num": "02",

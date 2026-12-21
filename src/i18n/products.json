@@ -3,23 +3,23 @@
     "via": {
       "seo": {
         "title": "VIA+, valoración clínica pediátrica en tableta de Earlify Health Technologies",
-        "description": "Batería de 13 módulos de audición, voz, habla, deglución y neurodesarrollo en tableta calibrada de fábrica, con informe PDF determinista por reglas y cero IA en el dispositivo.",
+        "description": "Batería de 12 módulos de audición, voz, habla, deglución y neurodesarrollo en tableta calibrada de fábrica, con informe PDF determinista por reglas y cero IA en el dispositivo.",
         "keywords": "VIA+, valoración clínica pediátrica, audiometría infantil, análisis acústico de voz, SaMD Clase IIa MDR, SGORL, Earlify Health Technologies"
       },
       "hero": {
         "badge": "En validación clínica hacia MDR Clase IIa",
         "h1Main": "Valoración clínica pediátrica",
         "h1Muted": "en una sola tableta.",
-        "lead": "<strong>VIA+</strong> integra trece módulos de audición, voz, habla, deglución y neurodesarrollo en hardware calibrado de fábrica, generando un borrador PDF determinista por reglas que el especialista revisa y firma.",
+        "lead": "<strong>VIA+</strong> integra doce módulos de audición, voz, habla, deglución y neurodesarrollo en hardware calibrado de fábrica, generando un borrador PDF determinista por reglas que el especialista revisa y firma.",
         "regNote": "Actualmente en fase de validación clínica hacia producto sanitario SaMD Clase IIa (MDR 2017/745, sin marcado CE todavía).",
         "ctaPrimary": "Unirse al programa de validación",
-        "ctaSecondary": "Ver los 13 módulos",
+        "ctaSecondary": "Ver los 12 módulos",
         "imgAlt": "Selección de pruebas clínicas en VIA+"
       },
       "metricsAria": "Indicadores clínicos de VIA+",
       "metrics": [
         {
-          "val": "13",
+          "val": "12",
           "label": "Módulos pediátricos de audición, voz, habla, deglución y neurodesarrollo."
         },
         {
@@ -47,61 +47,56 @@
           },
           {
             "num": "02",
-            "name": "Cuestionario M-CHAT-R",
-            "desc": "Cribado estandarizado del neurodesarrollo temprano."
-          },
-          {
-            "num": "03",
             "name": "Sonómetro de sala",
             "desc": "Certificado de aptitud acústica en dB(A) antes de explorar."
           },
           {
-            "num": "04",
+            "num": "03",
             "name": "Audiometría tonal infantil",
             "desc": "Evaluación umbral adaptada a consulta pediátrica."
           },
           {
-            "num": "05",
+            "num": "04",
             "name": "El Tren del Sonido",
             "desc": "Audiometría condicionada por juego visual para mantener la atención."
           },
           {
-            "num": "06",
+            "num": "05",
             "name": "Análisis acústico de voz",
             "desc": "Parámetros F0, jitter, shimmer, HNR, formantes y escala GRBAS."
           },
           {
-            "num": "07",
+            "num": "06",
             "name": "Exploración de disfagia",
             "desc": "Protocolo estructurado MECV-V en sesión supervisada."
           },
           {
-            "num": "08",
+            "num": "07",
             "name": "Cribado de SAHS infantil",
             "desc": "Valoración estructurada de riesgo respiratorio nocturno."
           },
           {
-            "num": "09",
+            "num": "08",
             "name": "Articulación (T.A.R.)",
             "desc": "Registro fonético y fonológico con soporte guiado local."
           },
           {
-            "num": "10",
+            "num": "09",
             "name": "Audiometría verbal",
             "desc": "Discriminación del habla con locuciones calibradas sin red."
           },
           {
-            "num": "11",
+            "num": "10",
             "name": "Funciones ejecutivas",
             "desc": "Pruebas breves de control atencional y flexibilidad cognitiva."
           },
           {
-            "num": "12",
+            "num": "11",
             "name": "Análisis prosódico",
             "desc": "Medición objetiva de entonación, ritmo y dinámica vocal."
           },
           {
-            "num": "13",
+            "num": "12",
             "name": "Hitos del lenguaje (ASHA)",
             "desc": "Referencia estructurada por tramos de desarrollo infantil."
           }
@@ -707,23 +702,23 @@
     "via": {
       "seo": {
         "title": "VIA+, pediatric clinical assessment tablet by Earlify Health Technologies",
-        "description": "13-module assessment battery for pediatric hearing, voice, speech, swallowing, and neurodevelopment on a factory-calibrated tablet with deterministic rule-based PDF reports and zero on-device AI.",
+        "description": "12-module assessment battery for pediatric hearing, voice, speech, swallowing, and neurodevelopment on a factory-calibrated tablet with deterministic rule-based PDF reports and zero on-device AI.",
         "keywords": "VIA+, pediatric clinical assessment, pediatric audiology, acoustic voice analysis, Class IIa SaMD MDR, SGORL, Earlify Health Technologies"
       },
       "hero": {
         "badge": "In clinical validation toward MDR Class IIa",
         "h1Main": "Pediatric clinical assessment",
         "h1Muted": "on a single tablet.",
-        "lead": "<strong>VIA+</strong> integrates thirteen modules for hearing, voice, speech, swallowing, and neurodevelopment on factory-calibrated hardware, generating a deterministic rule-based PDF draft for specialist review and sign-off.",
+        "lead": "<strong>VIA+</strong> integrates twelve modules for hearing, voice, speech, swallowing, and neurodevelopment on factory-calibrated hardware, generating a deterministic rule-based PDF draft for specialist review and sign-off.",
         "regNote": "Currently undergoing clinical validation toward Class IIa SaMD certification (EU MDR 2017/745, not yet CE-marked).",
         "ctaPrimary": "Join the validation program",
-        "ctaSecondary": "See all 13 modules",
+        "ctaSecondary": "See all 12 modules",
         "imgAlt": "Clinical test selection screen in VIA+"
       },
       "metricsAria": "Clinical indicators for VIA+",
       "metrics": [
         {
-          "val": "13",
+          "val": "12",
           "label": "Pediatric modules covering hearing, voice, speech, swallowing, and neurodevelopment."
         },
         {
@@ -751,61 +746,56 @@
           },
           {
             "num": "02",
-            "name": "M-CHAT-R screening",
-            "desc": "Standardized early neurodevelopmental questionnaire."
-          },
-          {
-            "num": "03",
             "name": "Room sound level meter",
             "desc": "Acoustic suitability certificate in dB(A) prior to testing."
           },
           {
-            "num": "04",
+            "num": "03",
             "name": "Pediatric pure-tone audiometry",
             "desc": "Threshold assessment adapted for pediatric clinic workflows."
           },
           {
-            "num": "05",
+            "num": "04",
             "name": "The Sound Train",
             "desc": "Visual play-conditioned audiometry sustaining child engagement."
           },
           {
-            "num": "06",
+            "num": "05",
             "name": "Acoustic voice analysis",
             "desc": "F0, jitter, shimmer, HNR, formants, and GRBAS scale parameters."
           },
           {
-            "num": "07",
+            "num": "06",
             "name": "Dysphagia screening",
             "desc": "Structured MECV-V protocol in a supervised session."
           },
           {
-            "num": "08",
+            "num": "07",
             "name": "Pediatric OSA screening",
             "desc": "Structured nighttime respiratory risk evaluation."
           },
           {
-            "num": "09",
+            "num": "08",
             "name": "Articulation (T.A.R.)",
             "desc": "Guided local phonetic and phonological assessment log."
           },
           {
-            "num": "10",
+            "num": "09",
             "name": "Speech audiometry",
             "desc": "Word discrimination with calibrated prompts, completely offline."
           },
           {
-            "num": "11",
+            "num": "10",
             "name": "Executive functions",
             "desc": "Brief tasks assessing attentional control and cognitive flexibility."
           },
           {
-            "num": "12",
+            "num": "11",
             "name": "Prosodic analysis",
             "desc": "Objective measurement of intonation, rhythm, and vocal dynamics."
           },
           {
-            "num": "13",
+            "num": "12",
             "name": "Language milestones (ASHA)",
             "desc": "Structured reference across early childhood developmental bands."
           }
@@ -1411,23 +1401,23 @@
     "via": {
       "seo": {
         "title": "VIA+, pädiatrische Befundung auf dem Tablet von Earlify Health Technologies",
-        "description": "Testbatterie mit 13 Modulen für Hören, Stimme, Sprechen, Schlucken und Neuroentwicklung auf einem werksseitig kalibrierten Tablet mit deterministischem regelbasiertem PDF-Bericht und null KI.",
+        "description": "Testbatterie mit 12 Modulen für Hören, Stimme, Sprechen, Schlucken und Neuroentwicklung auf einem werksseitig kalibrierten Tablet mit deterministischem regelbasiertem PDF-Bericht und null KI.",
         "keywords": "VIA+, pädiatrische klinische Bewertung, Kinder-Audiometrie, akustische Stimmanalyse, Klasse IIa SaMD MDR, SGORL, Earlify Health Technologies"
       },
       "hero": {
         "badge": "In klinischer Validierung nach MDR Klasse IIa",
         "h1Main": "Pädiatrische klinische Bewertung",
         "h1Muted": "auf einem einzigen Tablet.",
-        "lead": "<strong>VIA+</strong> vereint dreizehn Module für Hören, Stimme, Sprechen, Schlucken und Neuroentwicklung auf werksseitig kalibrierter Hardware und erstellt einen regelbasierten PDF-Entwurf zur ärztlichen Prüfung und Signatur.",
+        "lead": "<strong>VIA+</strong> vereint zwölf Module für Hören, Stimme, Sprechen, Schlucken und Neuroentwicklung auf werksseitig kalibrierter Hardware und erstellt einen regelbasierten PDF-Entwurf zur ärztlichen Prüfung und Signatur.",
         "regNote": "Derzeit in klinischer Validierung als Medizinprodukte-Software (SaMD Klasse IIa nach EU MDR 2017/745, noch ohne CE-Kennzeichnung).",
         "ctaPrimary": "Am Validierungsprogramm teilnehmen",
-        "ctaSecondary": "Alle 13 Module ansehen",
+        "ctaSecondary": "Alle 12 Module ansehen",
         "imgAlt": "Testauswahl in VIA+"
       },
       "metricsAria": "Klinische Kennzahlen von VIA+",
       "metrics": [
         {
-          "val": "13",
+          "val": "12",
           "label": "Pädiatrische Module für Hören, Stimme, Sprechen, Schlucken und Neuroentwicklung."
         },
         {
@@ -1455,61 +1445,56 @@
           },
           {
             "num": "02",
-            "name": "M-CHAT-R-Fragebogen",
-            "desc": "Standardisiertes Screening der frühen Neuroentwicklung."
-          },
-          {
-            "num": "03",
             "name": "Raum-Schallpegelmesser",
             "desc": "Eignungszertifikat der Raumakustik in dB(A) vor Testbeginn."
           },
           {
-            "num": "04",
+            "num": "03",
             "name": "Kindliche Tonaudiometrie",
             "desc": "Schwellenbestimmung angepasst an die pädiatrische Sprechstunde."
           },
           {
-            "num": "05",
+            "num": "04",
             "name": "Der Klangzug",
             "desc": "Spielkonditionierte Audiometrie mit visueller Aufmerksamkeitsführung."
           },
           {
-            "num": "06",
+            "num": "05",
             "name": "Akustische Stimmanalyse",
             "desc": "Parameter F0, Jitter, Shimmer, HNR, Formanten und GRBAS-Skala."
           },
           {
-            "num": "07",
+            "num": "06",
             "name": "Dysphagie-Untersuchung",
             "desc": "Strukturiertes MECV-V-Protokoll in begleiteter Sitzung."
           },
           {
-            "num": "08",
+            "num": "07",
             "name": "Kindliches OSAS-Screening",
             "desc": "Strukturierte Einschätzung nächtlicher Atemrisiken."
           },
           {
-            "num": "09",
+            "num": "08",
             "name": "Artikulation (T.A.R.)",
             "desc": "Phonetische und phonologische Erfassung mit lokaler Führung."
           },
           {
-            "num": "10",
+            "num": "09",
             "name": "Sprachaudiometrie",
             "desc": "Sprachverständlichkeit mit kalibrierten Aufnahmen ohne Netz."
           },
           {
-            "num": "11",
+            "num": "10",
             "name": "Exekutive Funktionen",
             "desc": "Kurze Aufgaben zu Aufmerksamkeitssteuerung und Flexibilität."
           },
           {
-            "num": "12",
+            "num": "11",
             "name": "Prosodie-Analyse",
             "desc": "Objektive Messung von Intonation, Rhythmus und Stimmdynamik."
           },
           {
-            "num": "13",
+            "num": "12",
             "name": "Sprachmeilensteine (ASHA)",
             "desc": "Strukturierte Referenz nach kindlichen Entwicklungsstufen."
           }
@@ -2115,23 +2100,23 @@
     "via": {
       "seo": {
         "title": "VIA+, avaliação clínica pediátrica em tablet da Earlify Health Technologies",
-        "description": "Bateria de 13 módulos de audição, voz, fala, deglutição e neurodesenvolvimento em tablet calibrado de fábrica, com relatório PDF determinístico por regras e zero IA no dispositivo.",
+        "description": "Bateria de 12 módulos de audição, voz, fala, deglutição e neurodesenvolvimento em tablet calibrado de fábrica, com relatório PDF determinístico por regras e zero IA no dispositivo.",
         "keywords": "VIA+, avaliação clínica pediátrica, audiometria infantil, análise acústica da voz, SaMD Classe IIa MDR, SGORL, Earlify Health Technologies"
       },
       "hero": {
         "badge": "Em validação clínica para MDR Classe IIa",
         "h1Main": "Avaliação clínica pediátrica",
         "h1Muted": "num único tablet.",
-        "lead": "O <strong>VIA+</strong> integra treze módulos de audição, voz, fala, deglutição e neurodesenvolvimento em hardware calibrado de fábrica, gerando um rascunho PDF determinístico por regras que o especialista revê e assina.",
+        "lead": "O <strong>VIA+</strong> integra doze módulos de audição, voz, fala, deglutição e neurodesenvolvimento em hardware calibrado de fábrica, gerando um rascunho PDF determinístico por regras que o especialista revê e assina.",
         "regNote": "Atualmente em fase de validação clínica para dispositivo médico SaMD Classe IIa (MDR 2017/745, ainda sem marcação CE).",
         "ctaPrimary": "Integrar o programa de validação",
-        "ctaSecondary": "Ver os 13 módulos",
+        "ctaSecondary": "Ver os 12 módulos",
         "imgAlt": "Seleção de provas clínicas no VIA+"
       },
       "metricsAria": "Indicadores clínicos do VIA+",
       "metrics": [
         {
-          "val": "13",
+          "val": "12",
           "label": "Módulos pediátricos de audição, voz, fala, deglutição e neurodesenvolvimento."
         },
         {
@@ -2159,61 +2144,56 @@
           },
           {
             "num": "02",
-            "name": "Questionário M-CHAT-R",
-            "desc": "Rastreio estandardizado do neurodesenvolvimento precoce."
-          },
-          {
-            "num": "03",
             "name": "Sonómetro de sala",
             "desc": "Certificado de aptidão acústica em dB(A) antes de explorar."
           },
           {
-            "num": "04",
+            "num": "03",
             "name": "Audiometria tonal infantil",
             "desc": "Avaliação de limiares adaptada à consulta pediátrica."
           },
           {
-            "num": "05",
+            "num": "04",
             "name": "O Comboio do Som",
             "desc": "Audiometria condicionada por jogo visual para manter a atenção."
           },
           {
-            "num": "06",
+            "num": "05",
             "name": "Análise acústica da voz",
             "desc": "Parâmetros F0, jitter, shimmer, HNR, formantes e escala GRBAS."
           },
           {
-            "num": "07",
+            "num": "06",
             "name": "Exploração da disfagia",
             "desc": "Protocolo estruturado MECV-V em sessão supervisionada."
           },
           {
-            "num": "08",
+            "num": "07",
             "name": "Rastreio de SAOS infantil",
             "desc": "Avaliação estruturada de risco respiratório noturno."
           },
           {
-            "num": "09",
+            "num": "08",
             "name": "Articulação (T.A.R.)",
             "desc": "Registo fonético e fonológico com suporte guiado local."
           },
           {
-            "num": "10",
+            "num": "09",
             "name": "Audiometria verbal",
             "desc": "Discriminação da fala com locuções calibradas sem rede."
           },
           {
-            "num": "11",
+            "num": "10",
             "name": "Funções executivas",
             "desc": "Provas breves de controlo atencional e flexibilidade cognitiva."
           },
           {
-            "num": "12",
+            "num": "11",
             "name": "Análise prosódica",
             "desc": "Medição objetiva de entoação, ritmo e dinâmica vocal."
           },
           {
-            "num": "13",
+            "num": "12",
             "name": "Marcos da linguagem (ASHA)",
             "desc": "Referência estruturada por faixas de desenvolvimento infantil."
           }
@@ -2819,23 +2799,23 @@
     "via": {
       "seo": {
         "title": "VIA+｜Earlify Health Technologies 儿童临床平板评估系统",
-        "description": "在出厂校准平板上集成 13 个儿童听力、嗓音、言语、吞咽与神经发育临床模块，采用确定性规则生成 PDF 报告，终端零 AI 推理。",
+        "description": "在出厂校准平板上集成 12 个儿童听力、嗓音、言语、吞咽与神经发育临床模块，采用确定性规则生成 PDF 报告，终端零 AI 推理。",
         "keywords": "VIA+, 儿童临床评估, 小儿测听, 嗓音声学分析, 欧盟 MDR IIa 类 SaMD, SGORL, Earlify Health Technologies"
       },
       "hero": {
         "badge": "正面向欧盟 MDR IIa 类推进临床验证",
         "h1Main": "儿童临床综合评估，",
         "h1Muted": "尽在一台专业平板。",
-        "lead": "<strong>VIA+</strong> 在出厂校准的专用硬件上集成十三个听力、嗓音、言语、吞咽与神经发育模块，基于显式规则自动生成确定性 PDF 报告草稿，供专科医生审核并签署。",
+        "lead": "<strong>VIA+</strong> 在出厂校准的专用硬件上集成十二个听力、嗓音、言语、吞咽与神经发育模块，基于显式规则自动生成确定性 PDF 报告草稿，供专科医生审核并签署。",
         "regNote": "目前处于面向欧盟 MDR 2017/745 IIa 类独立软件医疗器械 (SaMD) 的临床验证阶段（尚未取得 CE 标志）。",
         "ctaPrimary": "加入临床验证合作计划",
-        "ctaSecondary": "查看全部 13 个模块",
+        "ctaSecondary": "查看全部 12 个模块",
         "imgAlt": "VIA+ 临床测试模块选择界面"
       },
       "metricsAria": "VIA+ 临床核心指标",
       "metrics": [
         {
-          "val": "13",
+          "val": "12",
           "label": "覆盖听力、嗓音、言语、吞咽与神经发育的儿童临床模块。"
         },
         {
@@ -2863,61 +2843,56 @@
           },
           {
             "num": "02",
-            "name": "M-CHAT-R 筛查量表",
-            "desc": "标准化早期神经发育风险筛查。"
-          },
-          {
-            "num": "03",
             "name": "诊室声级计",
             "desc": "检查前以 dB(A) 核验并出具诊室环境噪声达标凭证。"
           },
           {
-            "num": "04",
+            "num": "03",
             "name": "儿童纯音测听",
             "desc": "专为儿科诊室流程优化的听阈评估。"
           },
           {
-            "num": "05",
+            "num": "04",
             "name": "声音小火车",
             "desc": "通过视觉游戏强化维持儿童注意力的条件化游戏测听。"
           },
           {
-            "num": "06",
+            "num": "05",
             "name": "嗓音声学分析",
             "desc": "客观测量基频 F0、抖动、微扰、谐噪比 HNR、共振峰及 GRBAS 评分。"
           },
           {
-            "num": "07",
+            "num": "06",
             "name": "吞咽障碍评估",
             "desc": "在专业监督下执行的标准化 MECV-V 临床筛查流程。"
           },
           {
-            "num": "08",
+            "num": "07",
             "name": "儿童睡眠呼吸暂停 (SAHS) 筛查",
             "desc": "结构化夜间呼吸风险评估。"
           },
           {
-            "num": "09",
+            "num": "08",
             "name": "构音评估 (T.A.R.)",
             "desc": "本地引导式语音与音系评估记录。"
           },
           {
-            "num": "10",
+            "num": "09",
             "name": "言语测听",
             "desc": "基于离线校准标准词表的言语识别率测试。"
           },
           {
-            "num": "11",
+            "num": "10",
             "name": "执行功能评估",
             "desc": "简洁的注意控制与认知灵活性测验。"
           },
           {
-            "num": "12",
+            "num": "11",
             "name": "韵律声学分析",
             "desc": "客观量化语调轮廓、节奏与发声动态。"
           },
           {
-            "num": "13",
+            "num": "12",
             "name": "语言发育里程碑 (ASHA)",
             "desc": "按年龄段对照的结构化儿童语言发育参考体系。"
           }

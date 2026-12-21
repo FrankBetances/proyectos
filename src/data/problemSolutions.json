@@ -83,14 +83,14 @@
             "index": "05",
             "shortLabel": "Valoración fragmentada y lenta",
             "beforeState": "Equipos sueltos y papel",
-            "bridgeProtocol": "13 módulos + reglas",
+            "bridgeProtocol": "12 módulos + reglas",
             "afterState": "PDF auditable y firmado",
             "icon": "waveform-audit",
             "today": "La valoración pediátrica se reparte entre varios aparatos, hojas en papel y días de redacción de informe.",
             "product": "VIA+",
             "productRouteKey": "via",
             "badge": "En validación",
-            "solution": "Trece módulos clínicos en una tableta calibrada y un informe redactado por reglas auditables que el profesional revisa y firma."
+            "solution": "Doce módulos clínicos en una tableta calibrada y un informe redactado por reglas auditables que el profesional revisa y firma."
           }
         ]
       },
@@ -281,14 +281,14 @@
             "index": "05",
             "shortLabel": "Scattered, slow pediatric assessment",
             "beforeState": "Separate tools & paperwork",
-            "bridgeProtocol": "13 modules + rules",
+            "bridgeProtocol": "12 modules + rules",
             "afterState": "Auditable signed PDF",
             "icon": "waveform-audit",
             "today": "Pediatric evaluation is split across standalone devices, paper forms, and days of manual report writing.",
             "product": "VIA+",
             "productRouteKey": "via",
             "badge": "In validation",
-            "solution": "Thirteen clinical modules on a factory-calibrated tablet and an auditable rule-based PDF draft reviewed and signed by the specialist."
+            "solution": "Twelve clinical modules on a factory-calibrated tablet and an auditable rule-based PDF draft reviewed and signed by the specialist."
           }
         ]
       },
@@ -479,14 +479,14 @@
             "index": "05",
             "shortLabel": "Zersplitterte, langsame Diagnostik",
             "beforeState": "Einzelgeräte & Papier",
-            "bridgeProtocol": "13 Module + Regelwerk",
+            "bridgeProtocol": "12 Module + Regelwerk",
             "afterState": "Prüfbares signiertes PDF",
             "icon": "waveform-audit",
             "today": "Die pädiatrische Beurteilung verteilt sich auf mehrere Einzelgeräte, Papierbögen und Tage bis zum fertigen Bericht.",
             "product": "VIA+",
             "productRouteKey": "via",
             "badge": "In Validierung",
-            "solution": "Dreizehn klinische Module auf einem werksseitig kalibrierten Tablet plus ein regelbasierter PDF-Entwurf zur ärztlichen Prüfung und Signatur."
+            "solution": "Zwölf klinische Module auf einem werksseitig kalibrierten Tablet plus ein regelbasierter PDF-Entwurf zur ärztlichen Prüfung und Signatur."
           }
         ]
       },
@@ -677,14 +677,14 @@
             "index": "05",
             "shortLabel": "Avaliação fragmentada e morosa",
             "beforeState": "Equipamentos soltos e papel",
-            "bridgeProtocol": "13 módulos + regras",
+            "bridgeProtocol": "12 módulos + regras",
             "afterState": "PDF auditável e assinado",
             "icon": "waveform-audit",
             "today": "A avaliação pediátrica reparte-se por vários aparelhos, folhas em papel e dias de redação de relatório.",
             "product": "VIA+",
             "productRouteKey": "via",
             "badge": "Em validação",
-            "solution": "Treze módulos clínicos num tablet calibrado de fábrica e um relatório redigido por regras auditáveis que o especialista revê e assina."
+            "solution": "Doze módulos clínicos num tablet calibrado de fábrica e um relatório redigido por regras auditáveis que o especialista revê e assina."
           }
         ]
       },
@@ -875,14 +875,14 @@
             "index": "05",
             "shortLabel": "儿童评估分散且报告耗时",
             "beforeState": "设备分散与手工录入",
-            "bridgeProtocol": "13 模块 + 确定性规则",
+            "bridgeProtocol": "12 模块 + 确定性规则",
             "afterState": "可审计签名 PDF",
             "icon": "waveform-audit",
             "today": "儿童评估分散在多台仪器与纸质表格中，撰写完整报告往往耗费数日。",
             "product": "VIA+",
             "productRouteKey": "via",
             "badge": "临床验证中",
-            "solution": "在出厂校准平板上集成十三个临床模块，依据可审计显式规则自动生成报告草稿，由医生审核并签署。"
+            "solution": "在出厂校准平板上集成十二个临床模块，依据可审计显式规则自动生成报告草稿，由医生审核并签署。"
           }
         ]
       },
