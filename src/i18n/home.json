@@ -55,9 +55,9 @@
       ]
     },
     "evidence": {
-      "overline": "El reto clínico",
-      "h2Main": "La consulta dura quince minutos.",
-      "h2Italic": "El lenguaje se aprende en casa.",
+      "overline": "El problema",
+      "h2Main": "Una consulta con el especialista dura 15 minutos,",
+      "h2Italic": "pero el lenguaje se construye en casa.",
       "indicators": [
         {
           "value": "9,92 %",
@@ -309,9 +309,9 @@
       ]
     },
     "evidence": {
-      "overline": "The clinical challenge",
-      "h2Main": "The clinic visit lasts fifteen minutes.",
-      "h2Italic": "Language is learned at home.",
+      "overline": "The problem",
+      "h2Main": "A visit with the specialist lasts 15 minutes,",
+      "h2Italic": "but language is built at home.",
       "indicators": [
         {
           "value": "9.92%",
@@ -563,9 +563,9 @@
       ]
     },
     "evidence": {
-      "overline": "Die klinische Herausforderung",
-      "h2Main": "Der Termin dauert fünfzehn Minuten.",
-      "h2Italic": "Sprache entsteht zu Hause.",
+      "overline": "Das Problem",
+      "h2Main": "Ein Termin beim Facharzt dauert 15 Minuten,",
+      "h2Italic": "aber Sprache entsteht zu Hause.",
       "indicators": [
         {
           "value": "9,92 %",
@@ -817,9 +817,9 @@
       ]
     },
     "evidence": {
-      "overline": "O desafio clínico",
-      "h2Main": "A consulta dura quinze minutos.",
-      "h2Italic": "A linguagem aprende-se em casa.",
+      "overline": "O problema",
+      "h2Main": "Uma consulta com o especialista dura 15 minutos,",
+      "h2Italic": "mas a linguagem constrói-se em casa.",
       "indicators": [
         {
           "value": "9,92 %",
@@ -1071,9 +1071,9 @@
       ]
     },
     "evidence": {
-      "overline": "临床挑战",
-      "h2Main": "一次门诊只有十五分钟。",
-      "h2Italic": "而语言是在家中习得的。",
+      "overline": "问题所在",
+      "h2Main": "一次专科门诊只有 15 分钟，",
+      "h2Italic": "但语言是在家中建立起来的。",
       "indicators": [
         {
           "value": "9.92%",
