@@ -8,7 +8,6 @@ import GaliciaOriginBadge from '../components/GaliciaOriginBadge.astro';
 import PopUpBook from '../components/PopUpBook.astro';
 import Img from '../components/Img.astro';
 import LuaFace from '../components/LuaFace.astro';
-import LuaV5 from '../components/LuaV5.astro';
 import { ArrowRight, ArrowDown, ArrowUp, Mail, Copy, Check, ChevronDown } from 'lucide-astro';
 import '../styles/home.css';
 import homeData from '../i18n/home.json';
@@ -369,9 +368,13 @@ const homeJsonLd = {
         <div class="objects-grid">
           <a href={localizePath('lua', locale, baseUrl)} class="object-tile object-tile-lua" data-face-scrub>
             <div class="object-stage">
-              <div class="object-lua-render">
-                <LuaV5 alt={t.products.lua.alt} loading="lazy" sizes="(max-width: 640px) 52vw, 300px" />
-              </div>
+              <Img
+                src="/assets/lua/lua-v6-frontal-ancha.webp"
+                alt={t.products.lua.alt}
+                class="object-render"
+                widths={[480, 720, 960, 1500]}
+                sizes="(max-width: 1024px) 92vw, 560px"
+              />
               <LuaFace face="neutra" class="object-lua-face" />
             </div>
             <div class="object-copy">
@@ -388,10 +391,10 @@ const homeJsonLd = {
           <a href={localizePath('construye-con-lua', locale, baseUrl)} class="object-tile object-tile-construye">
             <div class="object-stage">
               <Img
-                src="/assets/construye/portada.jpg"
+                src="/assets/construye/lua-en-la-casita.webp"
                 alt={t.products.construye.alt}
-                class="object-construye-render"
-                widths={[480, 720, 960, 1280]}
+                class="object-render"
+                widths={[480, 720, 960, 1350]}
                 sizes="(max-width: 1024px) 92vw, 560px"
               />
             </div>

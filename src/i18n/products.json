@@ -403,7 +403,7 @@
     "lua": {
       "seo": {
         "title": "Lúa, acompañante físico silencioso de Earlify Health Technologies",
-        "description": "La gata negra de Earlify Health convertida en acompañante físico de mesa con pantalla circular de 28 expresiones, luz suave en tres estados, háptica opcional y lector NFC, sin micrófono ni altavoz.",
+        "description": "La gata negra de Earlify Health convertida en acompañante físico de mesa con pantalla circular de 28 expresiones, luz suave de colores, háptica opcional y lector NFC, sin micrófono ni altavoz.",
         "keywords": "Lúa, robot social educativo, silencio clínico, sin micrófono ni altavoz, hipoacusia, implante coclear, NFC, Earlify Health Technologies"
       },
       "hero": {
@@ -437,31 +437,48 @@
       "gallery": {
         "overline": "Diseño industrial y prototipado",
         "h2": "Cada detalle pensado para la mirada infantil y el silencio clínico",
-        "lead": "El módulo compacto compatible con los once sets de Construye con Lúa.",
+        "lead": "Lúa se monta sin tornillos ni pegamento y entra en los quince mundos de Construye con Lúa.",
         "photos": [
           {
-            "img": "/assets/lua/lua-v5-montada.webp",
-            "alt": "Lúa v5 montada: cabeza con pantalla circular sobre el cubo de luz",
-            "title": "Montada y encendida",
-            "caption": "Cabeza con pantalla circular sobre el cubo de luz translúcido, encajada en su base."
+            "img": "/assets/lua/lua-v6-accesorios.webp",
+            "alt": "Lúa con sombrero y cascabel, sonriendo en su pantalla circular",
+            "title": "Se viste a su gusto",
+            "caption": "Lazo o cascabel en el pecho, flor o sombrero en la cabeza y alas en la espalda. Cada accesorio entra recto y sale igual."
           },
           {
-            "img": "/assets/lua/lua-v5-espalda.webp",
-            "alt": "Espalda de Lúa v5 con la tapa de la cabeza y los accesorios encajados",
+            "img": "/assets/lua/lua-v6-espalda.webp",
+            "alt": "Espalda de Lúa con las alas, la cola y la marca de la nuca",
             "title": "Vista trasera",
-            "caption": "Tapa de la cabeza y accesorios que se encajan con espigas, sin pegamento."
+            "caption": "Alas, cola y, en la nuca, la marca que reconoce la cámara de la tableta. El USB-C de carga queda bajo la cola."
           },
           {
-            "img": "/assets/lua/lua-v5-despiece.webp",
-            "alt": "Despiece de Lúa v5: cabeza, cubo de luz, accesorios y base",
+            "img": "/assets/lua/lua-v6-despiece.webp",
+            "alt": "Despiece de Lúa: cabeza, orejas, cuerpo translúcido, brazos, patas, electrónica y base",
             "title": "Despiece",
-            "caption": "Cabeza, cubo de luz, accesorios y base: cada pieza encaja con clic, sin tornillos a la vista."
+            "caption": "Cabeza, orejas, brazos, patas y cola entran rectos en el cuerpo translúcido hasta el tope, sin tornillos ni pegamento."
           }
         ],
-        "rgbAlt": "Prototipo modular de Lúa iluminado en ámbar, azul y verde",
-        "rgbOverline": "Versión modular para mesa de juego",
-        "rgbTitle": "Iluminación suave en tres estados y lector NFC integrado",
-        "rgbDesc": "El cuerpo translúcido acompaña los turnos y los logros mediante luz cálida, fría o verde sin emplear nunca tonos punitivos ni sonidos que tapen la voz del adulto."
+        "lightsOverline": "Lúa en los mundos de juego",
+        "lightsTitle": "Cada mundo enciende a Lúa con su color",
+        "lightsDesc": "Al recibir la ficha de un mundo, el cuerpo translúcido toma su color y lo recuerda. Lúa pide con una luz, se apaga y espera. Ningún intento enciende una luz de error.",
+        "lightsAltPrefix": "Lúa iluminada con el color del mundo",
+        "lights": [
+          "Amigos",
+          "Camino",
+          "Sonido",
+          "Rampas",
+          "Soplo",
+          "Puente",
+          "Huerto",
+          "Casa",
+          "Pistas",
+          "Bomberos",
+          "Clínica",
+          "Tren",
+          "Teatro",
+          "Mercado",
+          "Isla"
+        ]
       },
       "expressionsSection": {
         "overline": "Lenguaje visual en pantalla circular",
@@ -550,7 +567,7 @@
         ],
         "rightTitle": "Cuerpo sensorial, NFC y respeto háptico",
         "rightBullets": [
-          "Lector NFC integrado para reconocer los once escenarios de Construye con Lúa incluso sin tableta.",
+          "Lector NFC integrado para reconocer los quince escenarios de Construye con Lúa incluso sin tableta.",
           "Error siempre neutro: jamás emplea luz roja ni vibración para señalar un fallo.",
           "Vibración háptica desactivada por defecto por respeto sensorial; solo la activa un adulto."
         ]
@@ -565,23 +582,23 @@
     },
     "construye": {
       "seo": {
-        "title": "Construye con Lúa, once sets manipulativos con NFC de Earlify Health Technologies",
-        "description": "Once escenarios modulares de construcción con ficha NFC pasiva para provocar fenómenos físicos con las manos o el soplo y transformarlos en lenguaje junto al adulto.",
+        "title": "Construye con Lúa, quince sets manipulativos con NFC de Earlify Health Technologies",
+        "description": "Quince escenarios modulares de construcción con ficha NFC pasiva para provocar fenómenos físicos con las manos o el soplo y transformarlos en lenguaje junto al adulto.",
         "keywords": "Construye con Lúa, sets construcción infantil NFC, atención temprana, escuelas infantiles, lenguaje manipulativo, Earlify Health Technologies"
       },
       "hero": {
-        "badge": "Once escenarios manipulativos con reconocimiento NFC",
+        "badge": "Quince escenarios manipulativos con reconocimiento NFC",
         "h1Main": "Primero las manos,",
         "h1Muted": "después la palabra.",
-        "lead": "Once sets de construcción para montar un pequeño mundo sobre la mesa, provocar un fenómeno físico con las manos o el soplo y nombrarlo en diálogo con el adulto.",
+        "lead": "Quince sets de construcción para montar un pequeño mundo sobre la mesa, provocar un fenómeno físico con las manos o el soplo y nombrarlo en diálogo con el adulto.",
         "ctaPrimary": "Solicitar información para centros",
-        "ctaSecondary": "Ver los 11 sets",
-        "imgAlt": "Conjunto de escenarios modulares de Construye con Lúa"
+        "ctaSecondary": "Ver los 15 sets",
+        "imgAlt": "Lúa en su zócalo junto al camino de baldosas, el puente y las puertas sorpresa de Construye con Lúa"
       },
       "metricsAria": "Características principales de Construye con Lúa",
       "metrics": [
         {
-          "val": "11",
+          "val": "15",
           "label": "Mundos temáticos de física cotidiana y juego simbólico con manuales visuales paso a paso."
         },
         {
@@ -595,76 +612,100 @@
       ],
       "setsSection": {
         "overline": "Catálogo visual de escenarios",
-        "h2": "Once mundos diseñados para provocar conversación real",
+        "h2": "Quince mundos diseñados para provocar conversación real",
         "lead": "Cada escenario parte de una acción concreta sobre la mesa para que el vocabulario nazca de lo que el niño acaba de construir y observar.",
         "altPrefix": "Render de estudio de",
         "altSuffix": "en Construye con Lúa",
         "items": [
           {
             "num": "01",
-            "name": "Kit Lúa",
-            "desc": "Base modular de iniciación para la mesa de trabajo y primeros encajes.",
-            "img": "/assets/construye/s0-kit-lua.jpg"
+            "name": "Kit base y amigos de Lúa",
+            "desc": "Una casita con orejas en la puerta. Detrás espera alguien, y solo sale si lo llaman.",
+            "img": "/assets/construye/set-s00.jpg"
           },
           {
             "num": "02",
-            "name": "El Camino de Lúa",
-            "desc": "Recorridos espaciales, turnos de juego y vocabulario de direccionalidad.",
-            "img": "/assets/construye/s1-camino.jpg"
+            "name": "El camino de Lúa y las puertas sorpresa",
+            "desc": "Lúa quiere llegar al parque: curvas, un túnel para los amigos y dos puertas que guardan algo.",
+            "img": "/assets/construye/set-s01.jpg"
           },
           {
             "num": "03",
-            "name": "La Estación de Sonido",
-            "desc": "Relación causa y efecto entre acción manual y respuesta visual.",
-            "img": "/assets/construye/s2-sonido.jpg"
+            "name": "La orquesta y cueva del eco de Lúa",
+            "desc": "Un tronco que suena gordo, una campana que suena fina y un tubo por donde viajan los secretos.",
+            "img": "/assets/construye/set-s02.jpg"
           },
           {
             "num": "04",
-            "name": "El Laboratorio de Rampas",
-            "desc": "Velocidad, inclinación y descripción del movimiento con objetos reales.",
-            "img": "/assets/construye/s3-rampas.jpg"
+            "name": "La montaña rusa y tobogán de Lúa",
+            "desc": "Ovillo quiere bajar. Hay curva, túnel y un desvío que manda la bola a un sitio o a otro.",
+            "img": "/assets/construye/set-s03.jpg"
           },
           {
             "num": "05",
-            "name": "La Máquina de Soplo",
-            "desc": "Control respiratorio guiado con boquillas higiénicas individuales.",
-            "img": "/assets/construye/s4-soplo.jpg"
+            "name": "El molino y el soplo de Lúa",
+            "desc": "Es el cumpleaños de Lúa: tres velas en la tarta, un molino que gira y una bola que quiere volar.",
+            "img": "/assets/construye/set-s04.jpg"
           },
           {
             "num": "06",
-            "name": "El Puente de Equilibrio",
-            "desc": "Peso, estabilidad y conversación comparativa sobre el equilibrio.",
-            "img": "/assets/construye/s5-puente.jpg"
+            "name": "El barco pirata y balancín de tesoros",
+            "desc": "El barco se mece sobre la ola. En cada cesta cabe un tesoro, y no siempre pesa lo que parece.",
+            "img": "/assets/construye/set-s05.jpg"
           },
           {
             "num": "07",
-            "name": "El Jardín",
-            "desc": "Juego simbólico de naturaleza, colores, formas y acciones cotidianas.",
-            "img": "/assets/construye/s6-jardin.jpg"
+            "name": "El huerto mágico y picnic de Lúa",
+            "desc": "De una semilla sale un tallo, y otro, y otro. Arriba, una flor que se ríe. Después, merienda.",
+            "img": "/assets/construye/set-s06.jpg"
           },
           {
             "num": "08",
-            "name": "La Comisaría",
-            "desc": "Roles sociales, turnos de diálogo y normas compartidas en mesa.",
-            "img": "/assets/construye/s8-comisaria.jpg"
+            "name": "La casa y rutinas de Lúa",
+            "desc": "Una casa de cuatro habitaciones que se ve por los cuatro lados. Miga tiene sueño y hay algo en el horno.",
+            "img": "/assets/construye/set-s07.jpg"
           },
           {
             "num": "09",
-            "name": "El Parque de Bomberos",
-            "desc": "Secuencias de acción rápida, narración y vocabulario de oficios.",
-            "img": "/assets/construye/s9-bomberos.jpg"
+            "name": "La estación de rescate y pistas",
+            "desc": "Ovillo ha perdido la pelota. El coche sale de la estación, sube la barrera y empieza la búsqueda.",
+            "img": "/assets/construye/set-s08.jpg"
           },
           {
             "num": "10",
-            "name": "El Hospital",
-            "desc": "Anticipación de rutinas sanitarias, cuidado y vocabulario corporal.",
-            "img": "/assets/construye/s10-hospital.jpg"
+            "name": "Los bomberos al rescate",
+            "desc": "Pío se ha escapado a la copa del árbol. La escalera crece tramo a tramo, y arriba hay una cesta.",
+            "img": "/assets/construye/set-s09.jpg"
           },
           {
             "num": "11",
-            "name": "Los Trenes",
-            "desc": "Encadenamiento de piezas, ritmo y expansión progresiva de frases.",
-            "img": "/assets/construye/s11-trenes.jpg"
+            "name": "La clínica veterinaria y mimos de Lúa",
+            "desc": "Suena la ambulancia. Ovillo baja por la rampa, algo mareado. Quien juega es quien cura.",
+            "img": "/assets/construye/set-s10.jpg"
+          },
+          {
+            "num": "12",
+            "name": "El tren de las palabras y mercancías",
+            "desc": "La locomotora gata tira de tres vagones: uno dice quién viaja, otro esconde qué lleva y el último, a dónde va.",
+            "img": "/assets/construye/set-s11.jpg"
+          },
+          {
+            "num": "13",
+            "name": "El teatro de sombras y cuentos de Lúa",
+            "desc": "El telón está cerrado. Detrás alguien se mueve. Uno, dos, tres… había una vez.",
+            "img": "/assets/construye/set-s12.jpg"
+          },
+          {
+            "num": "14",
+            "name": "El mercado y cocina de las emociones",
+            "desc": "Hoy hay mercado. Se pide, se pesa, se paga con huellas y se da a probar. Lúa abre la boca, o no.",
+            "img": "/assets/construye/set-s13.jpg"
+          },
+          {
+            "num": "15",
+            "name": "La isla del tesoro y los sentidos",
+            "desc": "Un cofre cerrado y tres llaves escondidas: una en la cueva, otra debajo del puente y otra quién sabe.",
+            "img": "/assets/construye/set-s14.jpg"
           }
         ]
       },
@@ -1102,7 +1143,7 @@
     "lua": {
       "seo": {
         "title": "Lúa, silent physical tabletop companion by Earlify Health Technologies",
-        "description": "Earlify's black cat mascot brought to life as a silent tabletop companion with a circular 28-expression display, gentle tri-state lighting, optional haptics, and NFC reader—no microphone or speaker.",
+        "description": "Earlify's black cat mascot brought to life as a silent tabletop companion with a circular 28-expression display, gentle color lighting, optional haptics, and NFC reader—no microphone or speaker.",
         "keywords": "Lúa, social educational companion, clinical silence, zero microphone zero speaker, hearing loss, cochlear implant, NFC, Earlify Health Technologies"
       },
       "hero": {
@@ -1136,31 +1177,48 @@
       "gallery": {
         "overline": "Industrial design & prototyping",
         "h2": "Every contour crafted for a child's gaze and clinical quiet",
-        "lead": "The modular hub compatible with all eleven Construye con Lúa sets.",
+        "lead": "Lúa goes together without screws or glue and fits all fifteen Construye con Lúa worlds.",
         "photos": [
           {
-            "img": "/assets/lua/lua-v5-montada.webp",
-            "alt": "Lúa v5 assembled: head with round screen on the light cube",
-            "title": "Assembled and lit",
-            "caption": "Head with a round screen on the translucent light cube, clicked into its base."
+            "img": "/assets/lua/lua-v6-accesorios.webp",
+            "alt": "Lúa wearing a hat and a bell, smiling on her round screen",
+            "title": "Dressed her way",
+            "caption": "A bow or a bell on the chest, a flower or a hat on the head and wings on the back. Each accessory pushes straight in and pulls straight out."
           },
           {
-            "img": "/assets/lua/lua-v5-espalda.webp",
-            "alt": "Back of Lúa v5 with the head cover and accessories attached",
+            "img": "/assets/lua/lua-v6-espalda.webp",
+            "alt": "Back of Lúa showing her wings, her tail and the marker on the nape",
             "title": "Back view",
-            "caption": "Head cover and accessories attach with pegs, no glue."
+            "caption": "Wings, tail and, on the nape, the marker the tablet camera recognizes. The USB-C charging port sits under the tail."
           },
           {
-            "img": "/assets/lua/lua-v5-despiece.webp",
-            "alt": "Exploded view of Lúa v5: head, light cube, accessories and base",
+            "img": "/assets/lua/lua-v6-despiece.webp",
+            "alt": "Exploded view of Lúa: head, ears, translucent body, arms, legs, electronics and base",
             "title": "Exploded view",
-            "caption": "Head, light cube, accessories and base: every piece clicks in, with no visible screws."
+            "caption": "Head, ears, arms, legs and tail push straight into the translucent body until they stop, with no screws and no glue."
           }
         ],
-        "rgbAlt": "Modular Lúa prototype illuminated in amber, blue, and green",
-        "rgbOverline": "Modular tabletop edition",
-        "rgbTitle": "Soft tri-state lighting and built-in NFC reader",
-        "rgbDesc": "The translucent body signals turn-taking and milestones through warm amber, cool blue, or soft green light—never using punitive tones or sounds that mask the adult's voice."
+        "lightsOverline": "Lúa in the play worlds",
+        "lightsTitle": "Each world lights Lúa up in its own color",
+        "lightsDesc": "When Lúa is given a world's token, her translucent body takes on its color and remembers it. She asks with a light, switches it off and waits. No attempt ever turns on an error light.",
+        "lightsAltPrefix": "Lúa lit in the color of the world",
+        "lights": [
+          "Friends",
+          "Path",
+          "Sound",
+          "Ramps",
+          "Breath",
+          "Bridge",
+          "Garden",
+          "House",
+          "Clues",
+          "Firefighters",
+          "Clinic",
+          "Train",
+          "Theater",
+          "Market",
+          "Island"
+        ]
       },
       "expressionsSection": {
         "overline": "Visual language on circular display",
@@ -1249,7 +1307,7 @@
         ],
         "rightTitle": "Sensory body, NFC & haptic respect",
         "rightBullets": [
-          "Integrated NFC reader recognizes all eleven Construye con Lúa sets even without a tablet.",
+          "Integrated NFC reader recognizes all fifteen Construye con Lúa sets even without a tablet.",
           "Always-neutral error handling: never flashes red or vibrates to signal a mistake.",
           "Haptic purr disabled by default out of sensory respect; activated solely by an adult."
         ]
@@ -1264,23 +1322,23 @@
     },
     "construye": {
       "seo": {
-        "title": "Construye con Lúa, eleven NFC manipulative sets by Earlify Health Technologies",
-        "description": "Eleven modular building scenarios with passive NFC tags designed to trigger physical phenomena by hand or breath and turn action into spoken dialogue with an adult.",
+        "title": "Construye con Lúa, fifteen NFC manipulative sets by Earlify Health Technologies",
+        "description": "Fifteen modular building scenarios with passive NFC tags designed to trigger physical phenomena by hand or breath and turn action into spoken dialogue with an adult.",
         "keywords": "Construye con Lúa, NFC building sets, early intervention, preschools, hands-on language therapy, Earlify Health Technologies"
       },
       "hero": {
-        "badge": "Eleven manipulative scenarios with NFC recognition",
+        "badge": "Fifteen manipulative scenarios with NFC recognition",
         "h1Main": "Hands first,",
         "h1Muted": "words follow.",
-        "lead": "Eleven modular construction sets for building a miniature world on the table, sparking a physical phenomenon by hand or breath, and naming it together with an adult.",
+        "lead": "Fifteen modular construction sets for building a miniature world on the table, sparking a physical phenomenon by hand or breath, and naming it together with an adult.",
         "ctaPrimary": "Request center information",
-        "ctaSecondary": "See all 11 sets",
-        "imgAlt": "Complete collection of modular building sets from Construye con Lúa"
+        "ctaSecondary": "See all 15 sets",
+        "imgAlt": "Lúa on her stand beside the tile path, the bridge and the surprise doors from Construye con Lúa"
       },
       "metricsAria": "Key features of Construye con Lúa",
       "metrics": [
         {
-          "val": "11",
+          "val": "15",
           "label": "Themed worlds of everyday physics and symbolic play with step-by-step visual guides."
         },
         {
@@ -1294,76 +1352,100 @@
       ],
       "setsSection": {
         "overline": "Visual scenario catalog",
-        "h2": "Eleven worlds built to spark real conversation",
+        "h2": "Fifteen worlds built to spark real conversation",
         "lead": "Each scenario begins with a tangible action on the tabletop so vocabulary grows directly out of what the child just built and witnessed.",
         "altPrefix": "Studio render of",
         "altSuffix": "in Construye con Lúa",
         "items": [
           {
             "num": "01",
-            "name": "Lúa Starter Kit",
-            "desc": "Modular starter base for tabletop play and early interlocking skills.",
-            "img": "/assets/construye/s0-kit-lua.jpg"
+            "name": "Starter Kit and Lúa's Friends",
+            "desc": "A little house with ears on its door. Someone is waiting behind it, and only comes out when called.",
+            "img": "/assets/construye/set-s00.jpg"
           },
           {
             "num": "02",
-            "name": "Lúa's Path",
-            "desc": "Spatial routes, turn-taking games, and directional vocabulary.",
-            "img": "/assets/construye/s1-camino.jpg"
+            "name": "Lúa's Path and the Surprise Doors",
+            "desc": "Lúa wants to reach the park: curves, a tunnel for her friends and two doors that are hiding something.",
+            "img": "/assets/construye/set-s01.jpg"
           },
           {
             "num": "03",
-            "name": "The Sound Station",
-            "desc": "Cause-and-effect links between manual action and visual feedback.",
-            "img": "/assets/construye/s2-sonido.jpg"
+            "name": "Lúa's Orchestra and Echo Cave",
+            "desc": "A log with a deep sound, a bell with a thin one and a tube where secrets travel.",
+            "img": "/assets/construye/set-s02.jpg"
           },
           {
             "num": "04",
-            "name": "The Ramp Lab",
-            "desc": "Speed, slope, and describing motion with real physical objects.",
-            "img": "/assets/construye/s3-rampas.jpg"
+            "name": "Lúa's Roller Coaster and Slide",
+            "desc": "Ovillo wants to ride down. There is a curve, a tunnel and a switch that sends the ball one way or the other.",
+            "img": "/assets/construye/set-s03.jpg"
           },
           {
             "num": "05",
-            "name": "The Breath Machine",
-            "desc": "Guided airflow and breath control with individual hygienic mouthpieces.",
-            "img": "/assets/construye/s4-soplo.jpg"
+            "name": "Lúa's Windmill and Blowing Game",
+            "desc": "It is Lúa's birthday: three candles on the cake, a windmill that spins and a ball that wants to fly.",
+            "img": "/assets/construye/set-s04.jpg"
           },
           {
             "num": "06",
-            "name": "The Balance Bridge",
-            "desc": "Weight, stability, and comparative conversation around equilibrium.",
-            "img": "/assets/construye/s5-puente.jpg"
+            "name": "The Pirate Ship and Treasure Seesaw",
+            "desc": "The ship rocks on the wave. Each basket holds a treasure, and it does not always weigh what it seems.",
+            "img": "/assets/construye/set-s05.jpg"
           },
           {
             "num": "07",
-            "name": "The Garden",
-            "desc": "Symbolic play around nature, colors, shapes, and everyday actions.",
-            "img": "/assets/construye/s6-jardin.jpg"
+            "name": "Lúa's Magic Garden and Picnic",
+            "desc": "One seed grows a stem, then another, then another. On top, a flower that laughs. Then it is snack time.",
+            "img": "/assets/construye/set-s06.jpg"
           },
           {
             "num": "08",
-            "name": "The Police Station",
-            "desc": "Social roles, dialogue turns, and shared rules at the table.",
-            "img": "/assets/construye/s8-comisaria.jpg"
+            "name": "Lúa's House and Daily Routines",
+            "desc": "A four-room house you can see from all four sides. Miga is sleepy and something is in the oven.",
+            "img": "/assets/construye/set-s07.jpg"
           },
           {
             "num": "09",
-            "name": "The Fire Station",
-            "desc": "Fast-paced action sequences, storytelling, and community roles.",
-            "img": "/assets/construye/s9-bomberos.jpg"
+            "name": "The Rescue Station and Clues",
+            "desc": "Ovillo has lost the ball. The car leaves the station, the barrier goes up and the search begins.",
+            "img": "/assets/construye/set-s08.jpg"
           },
           {
             "num": "10",
-            "name": "The Hospital",
-            "desc": "Preparing for clinical routines, caregiving, and body vocabulary.",
-            "img": "/assets/construye/s10-hospital.jpg"
+            "name": "Firefighters to the Rescue",
+            "desc": "Pío has escaped to the top of the tree. The ladder grows section by section, and there is a basket at the top.",
+            "img": "/assets/construye/set-s09.jpg"
           },
           {
             "num": "11",
-            "name": "The Trains",
-            "desc": "Sequential linking, rhythm, and progressive sentence expansion.",
-            "img": "/assets/construye/s11-trenes.jpg"
+            "name": "Lúa's Vet Clinic and Cuddles",
+            "desc": "Here comes the ambulance. Ovillo rolls down the ramp, a little dizzy. Whoever plays is the one who heals.",
+            "img": "/assets/construye/set-s10.jpg"
+          },
+          {
+            "num": "12",
+            "name": "The Train of Words and Cargo",
+            "desc": "The cat locomotive pulls three wagons: one says who is traveling, one hides what it carries and the last says where it goes.",
+            "img": "/assets/construye/set-s11.jpg"
+          },
+          {
+            "num": "13",
+            "name": "Lúa's Shadow Theater and Stories",
+            "desc": "The curtain is closed. Someone is moving behind it. One, two, three… once upon a time.",
+            "img": "/assets/construye/set-s12.jpg"
+          },
+          {
+            "num": "14",
+            "name": "The Market and Kitchen of Emotions",
+            "desc": "It is market day. You ask, weigh, pay with paw prints and offer a taste. Lúa opens her mouth, or not.",
+            "img": "/assets/construye/set-s13.jpg"
+          },
+          {
+            "num": "15",
+            "name": "Treasure Island and the Senses",
+            "desc": "A locked chest and three hidden keys: one in the cave, one under the bridge and one who knows where.",
+            "img": "/assets/construye/set-s14.jpg"
           }
         ]
       },
@@ -1801,7 +1883,7 @@
     "lua": {
       "seo": {
         "title": "Lúa, stiller physischer Begleiter von Earlify Health Technologies",
-        "description": "Die schwarze Katze von Earlify Health als stiller Tischbegleiter mit rundem Display, 28 Ausdrücken, sanftem Licht in drei Zuständen, optionaler Haptik und NFC-Leser — ohne Mikrofon und ohne Lautsprecher.",
+        "description": "Die schwarze Katze von Earlify Health als stiller Tischbegleiter mit rundem Display, 28 Ausdrücken, sanftem Farblicht, optionaler Haptik und NFC-Leser — ohne Mikrofon und ohne Lautsprecher.",
         "keywords": "Lúa, pädagogischer Begleiter, klinische Stille, ohne Mikrofon ohne Lautsprecher, Hörverlust, Cochlea-Implantat, NFC, Earlify Health Technologies"
       },
       "hero": {
@@ -1835,31 +1917,48 @@
       "gallery": {
         "overline": "Industriedesign & Prototyping",
         "h2": "Jedes Detail für den kindlichen Blick und klinische Ruhe gestaltet",
-        "lead": "Das kompakte Modul passend zu allen elf Sets von Construye con Lúa.",
+        "lead": "Lúa wird ohne Schrauben und ohne Klebstoff zusammengesteckt und passt in alle fünfzehn Welten von Construye con Lúa.",
         "photos": [
           {
-            "img": "/assets/lua/lua-v5-montada.webp",
-            "alt": "Lúa v5 montiert: Kopf mit rundem Display auf dem Lichtwürfel",
-            "title": "Montiert und beleuchtet",
-            "caption": "Kopf mit rundem Display auf dem durchscheinenden Lichtwürfel, in die Basis eingerastet."
+            "img": "/assets/lua/lua-v6-accesorios.webp",
+            "alt": "Lúa mit Hut und Glöckchen, lächelnd auf ihrem runden Display",
+            "title": "Angezogen, wie sie mag",
+            "caption": "Schleife oder Glöckchen auf der Brust, Blume oder Hut auf dem Kopf und Flügel am Rücken. Jedes Accessoire wird gerade eingesteckt und ebenso wieder abgezogen."
           },
           {
-            "img": "/assets/lua/lua-v5-espalda.webp",
-            "alt": "Rückseite von Lúa v5 mit Kopfdeckel und aufgesteckten Accessoires",
+            "img": "/assets/lua/lua-v6-espalda.webp",
+            "alt": "Rückseite von Lúa mit Flügeln, Schwanz und der Markierung im Nacken",
             "title": "Rückansicht",
-            "caption": "Kopfdeckel und Accessoires werden mit Zapfen befestigt, ohne Klebstoff."
+            "caption": "Flügel, Schwanz und im Nacken die Markierung, die die Tablet-Kamera erkennt. Der USB-C-Ladeanschluss sitzt unter dem Schwanz."
           },
           {
-            "img": "/assets/lua/lua-v5-despiece.webp",
-            "alt": "Explosionsansicht von Lúa v5: Kopf, Lichtwürfel, Accessoires und Basis",
+            "img": "/assets/lua/lua-v6-despiece.webp",
+            "alt": "Explosionsansicht von Lúa: Kopf, Ohren, durchscheinender Körper, Arme, Beine, Elektronik und Basis",
             "title": "Explosionsansicht",
-            "caption": "Kopf, Lichtwürfel, Accessoires und Basis: Jedes Teil rastet ein, ohne sichtbare Schrauben."
+            "caption": "Kopf, Ohren, Arme, Beine und Schwanz werden gerade bis zum Anschlag in den durchscheinenden Körper gesteckt, ohne Schrauben und ohne Klebstoff."
           }
         ],
-        "rgbAlt": "Modulares Lúa-Modul beleuchtet in Bernstein, Blau und Grün",
-        "rgbOverline": "Modulare Spieltisch-Version",
-        "rgbTitle": "Sanftes Licht in drei Zuständen und integrierter NFC-Leser",
-        "rgbDesc": "Das lichtdurchlässige Gehäuse begleitet Wechsel und Erfolge mit warmem, kühlem oder grünem Licht — ohne je strafende Signale oder maskierende Töne zu erzeugen."
+        "lightsOverline": "Lúa in den Spielwelten",
+        "lightsTitle": "Jede Welt lässt Lúa in ihrer Farbe leuchten",
+        "lightsDesc": "Bekommt Lúa die Spielmarke einer Welt, nimmt ihr durchscheinender Körper deren Farbe an und merkt sie sich. Lúa bittet mit einem Licht, schaltet es aus und wartet. Kein Versuch löst je ein Fehlerlicht aus.",
+        "lightsAltPrefix": "Lúa leuchtet in der Farbe der Welt",
+        "lights": [
+          "Freunde",
+          "Weg",
+          "Klang",
+          "Rampen",
+          "Pusten",
+          "Brücke",
+          "Garten",
+          "Haus",
+          "Spuren",
+          "Feuerwehr",
+          "Klinik",
+          "Zug",
+          "Theater",
+          "Markt",
+          "Insel"
+        ]
       },
       "expressionsSection": {
         "overline": "Visuelle Sprache auf dem Runddisplay",
@@ -1948,7 +2047,7 @@
         ],
         "rightTitle": "Sensorkorpus, NFC & haptischer Respekt",
         "rightBullets": [
-          "Integrierter NFC-Leser erkennt alle elf Szenarien von Construye con Lúa auch ohne Tablet.",
+          "Integrierter NFC-Leser erkennt alle fünfzehn Szenarien von Construye con Lúa auch ohne Tablet.",
           "Stets neutrale Fehlerreaktion: nutzt niemals rotes Licht oder Vibration als Fehlersignal.",
           "Haptisches Schnurren ab Werk deaktiviert; ausschließlich durch Erwachsene aktivierbar."
         ]
@@ -1963,23 +2062,23 @@
     },
     "construye": {
       "seo": {
-        "title": "Construye con Lúa, elf haptische Bausets mit NFC von Earlify Health Technologies",
-        "description": "Elf modulare Spielwelten mit passivem NFC-Chip, um physikalische Phänomene mit Händen oder Atem auszulösen und im Dialog mit Erwachsenen in Sprache zu übersetzen.",
+        "title": "Construye con Lúa, fünfzehn haptische Bausets mit NFC von Earlify Health Technologies",
+        "description": "Fünfzehn modulare Spielwelten mit passivem NFC-Chip, um physikalische Phänomene mit Händen oder Atem auszulösen und im Dialog mit Erwachsenen in Sprache zu übersetzen.",
         "keywords": "Construye con Lúa, NFC Bausets Kinder, Frühförderung, Kitas, haptische Sprachförderung, Earlify Health Technologies"
       },
       "hero": {
-        "badge": "Elf haptische Spielwelten mit NFC-Erkennung",
+        "badge": "Fünfzehn haptische Spielwelten mit NFC-Erkennung",
         "h1Main": "Erst die Hände,",
         "h1Muted": "dann das Wort.",
-        "lead": "Elf Bausets, mit denen Kinder eine kleine Welt auf dem Tisch aufbauen, ein physikalisches Phänomen mit den Händen oder dem Atem auslösen und es im Gespräch mit Erwachsenen benennen.",
+        "lead": "Fünfzehn Bausets, mit denen Kinder eine kleine Welt auf dem Tisch aufbauen, ein physikalisches Phänomen mit den Händen oder dem Atem auslösen und es im Gespräch mit Erwachsenen benennen.",
         "ctaPrimary": "Infos für Einrichtungen anfragen",
-        "ctaSecondary": "Alle 11 Sets ansehen",
-        "imgAlt": "Gesamtansicht der modularen Bausets von Construye con Lúa"
+        "ctaSecondary": "Alle 15 Sets ansehen",
+        "imgAlt": "Lúa auf ihrem Sockel neben dem Plattenweg, der Brücke und den Überraschungstüren von Construye con Lúa"
       },
       "metricsAria": "Hauptmerkmale von Construye con Lúa",
       "metrics": [
         {
-          "val": "11",
+          "val": "15",
           "label": "Thematische Welten aus Alltagsphysik und Rollenspiel mit Schritt-für-Schritt-Bildkarten."
         },
         {
@@ -1993,76 +2092,100 @@
       ],
       "setsSection": {
         "overline": "Visueller Szenarienkatalog",
-        "h2": "Elf Welten für echte Gespräche am Tisch",
+        "h2": "Fünfzehn Welten für echte Gespräche am Tisch",
         "lead": "Jede Spielwelt beginnt mit einer greifbaren Handlung, damit neuer Wortschatz direkt aus dem entsteht, was das Kind selbst gebaut und beobachtet hat.",
         "altPrefix": "Studio-Ansicht von",
         "altSuffix": "in Construye con Lúa",
         "items": [
           {
             "num": "01",
-            "name": "Starter-Kit Lúa",
-            "desc": "Modulare Grundplatte für den Arbeitstisch und erste Steckverbindungen.",
-            "img": "/assets/construye/s0-kit-lua.jpg"
+            "name": "Basis-Kit und Lúas Freunde",
+            "desc": "Ein Häuschen mit Ohren an der Tür. Dahinter wartet jemand und kommt nur heraus, wenn man ihn ruft.",
+            "img": "/assets/construye/set-s00.jpg"
           },
           {
             "num": "02",
-            "name": "Lúas Weg",
-            "desc": "Raumwege, Spielerwechsel und Wortschatz zu Richtungen.",
-            "img": "/assets/construye/s1-camino.jpg"
+            "name": "Lúas Weg und die Überraschungstüren",
+            "desc": "Lúa möchte in den Park: Kurven, ein Tunnel für die Freunde und zwei Türen, die etwas verbergen.",
+            "img": "/assets/construye/set-s01.jpg"
           },
           {
             "num": "03",
-            "name": "Die Klangstation",
-            "desc": "Ursache-Wirkung-Zusammenhang zwischen Handgriff und Lichtsignal.",
-            "img": "/assets/construye/s2-sonido.jpg"
+            "name": "Lúas Orchester und Echohöhle",
+            "desc": "Ein Baumstamm, der tief klingt, eine Glocke, die hell klingt, und ein Rohr, durch das Geheimnisse reisen.",
+            "img": "/assets/construye/set-s02.jpg"
           },
           {
             "num": "04",
-            "name": "Das Rampen-Labor",
-            "desc": "Geschwindigkeit, Neigung und Bewegung realer Objekte beschreiben.",
-            "img": "/assets/construye/s3-rampas.jpg"
+            "name": "Lúas Achterbahn und Rutsche",
+            "desc": "Ovillo will hinunter. Es gibt eine Kurve, einen Tunnel und eine Weiche, die die Kugel hierhin oder dorthin schickt.",
+            "img": "/assets/construye/set-s03.jpg"
           },
           {
             "num": "05",
-            "name": "Die Puste-Maschine",
-            "desc": "Geführte Atemkontrolle mit hygienischen Einzelmundstücken.",
-            "img": "/assets/construye/s4-soplo.jpg"
+            "name": "Lúas Mühle und Pustespiel",
+            "desc": "Lúa hat Geburtstag: drei Kerzen auf der Torte, eine Mühle, die sich dreht, und eine Kugel, die fliegen will.",
+            "img": "/assets/construye/set-s04.jpg"
           },
           {
             "num": "06",
-            "name": "Die Gleichgewichtsbrücke",
-            "desc": "Gewicht, Stabilität und vergleichendes Sprechen über Balance.",
-            "img": "/assets/construye/s5-puente.jpg"
+            "name": "Das Piratenschiff und die Schatzwippe",
+            "desc": "Das Schiff schaukelt auf der Welle. In jeden Korb passt ein Schatz, und er wiegt nicht immer so viel, wie es scheint.",
+            "img": "/assets/construye/set-s05.jpg"
           },
           {
             "num": "07",
-            "name": "Der Garten",
-            "desc": "Rollenspiel rund um Natur, Farben, Formen und Alltagshandlungen.",
-            "img": "/assets/construye/s6-jardin.jpg"
+            "name": "Lúas Zaubergarten und Picknick",
+            "desc": "Aus einem Samen wächst ein Stängel, dann noch einer und noch einer. Oben lacht eine Blume. Danach gibt es Picknick.",
+            "img": "/assets/construye/set-s06.jpg"
           },
           {
             "num": "08",
-            "name": "Die Polizeistation",
-            "desc": "Soziale Rollen, Gesprächswechsel und gemeinsame Tischregeln.",
-            "img": "/assets/construye/s8-comisaria.jpg"
+            "name": "Lúas Haus und Alltag",
+            "desc": "Ein Haus mit vier Zimmern, das man von allen vier Seiten sieht. Miga ist müde, und im Ofen ist etwas.",
+            "img": "/assets/construye/set-s07.jpg"
           },
           {
             "num": "09",
-            "name": "Die Feuerwehrwache",
-            "desc": "Schnelle Handlungsfolgen, Erzählen und Berufswortschatz.",
-            "img": "/assets/construye/s9-bomberos.jpg"
+            "name": "Die Rettungsstation und die Spuren",
+            "desc": "Ovillo hat den Ball verloren. Das Auto fährt aus der Station, die Schranke geht hoch und die Suche beginnt.",
+            "img": "/assets/construye/set-s08.jpg"
           },
           {
             "num": "10",
-            "name": "Das Krankenhaus",
-            "desc": "Vorbereitung auf Arztbesuche, Fürsorge und Körperwortschatz.",
-            "img": "/assets/construye/s10-hospital.jpg"
+            "name": "Feuerwehr im Rettungseinsatz",
+            "desc": "Pío ist in die Baumkrone entwischt. Die Leiter wächst Stück für Stück, und oben wartet ein Korb.",
+            "img": "/assets/construye/set-s09.jpg"
           },
           {
             "num": "11",
-            "name": "Die Züge",
-            "desc": "Reihenfolgen, Rhythmus und schrittweise Satzverlängerung.",
-            "img": "/assets/construye/s11-trenes.jpg"
+            "name": "Lúas Tierklinik und Kuschelzeit",
+            "desc": "Der Krankenwagen kommt. Ovillo rollt die Rampe hinunter, etwas schwindelig. Wer spielt, der heilt.",
+            "img": "/assets/construye/set-s10.jpg"
+          },
+          {
+            "num": "12",
+            "name": "Der Zug der Wörter und Waren",
+            "desc": "Die Katzenlok zieht drei Wagen: Einer sagt, wer reist, einer versteckt, was er geladen hat, und der letzte sagt, wohin es geht.",
+            "img": "/assets/construye/set-s11.jpg"
+          },
+          {
+            "num": "13",
+            "name": "Lúas Schattentheater und Geschichten",
+            "desc": "Der Vorhang ist zu. Dahinter bewegt sich jemand. Eins, zwei, drei … es war einmal.",
+            "img": "/assets/construye/set-s12.jpg"
+          },
+          {
+            "num": "14",
+            "name": "Der Markt und die Küche der Gefühle",
+            "desc": "Heute ist Markt. Man bestellt, wiegt, bezahlt mit Pfotenabdrücken und lässt probieren. Lúa macht den Mund auf, oder auch nicht.",
+            "img": "/assets/construye/set-s13.jpg"
+          },
+          {
+            "num": "15",
+            "name": "Die Schatzinsel und die Sinne",
+            "desc": "Eine verschlossene Truhe und drei versteckte Schlüssel: einer in der Höhle, einer unter der Brücke und einer wer weiß wo.",
+            "img": "/assets/construye/set-s14.jpg"
           }
         ]
       },
@@ -2500,7 +2623,7 @@
     "lua": {
       "seo": {
         "title": "Lúa, companheira física silenciosa da Earlify Health Technologies",
-        "description": "A gata preta da Earlify Health transformada em companheira física de mesa com ecrã circular de 28 expressões, luz suave em três estados, háptica opcional e leitor NFC, sem microfone nem altifalante.",
+        "description": "A gata preta da Earlify Health transformada em companheira física de mesa com ecrã circular de 28 expressões, luz suave de cores, háptica opcional e leitor NFC, sem microfone nem altifalante.",
         "keywords": "Lúa, companheira educativa silenciosa, silêncio clínico, sem microfone nem altifalante, hipoacusia, implante coclear, NFC, Earlify Health Technologies"
       },
       "hero": {
@@ -2534,31 +2657,48 @@
       "gallery": {
         "overline": "Design industrial e prototipagem",
         "h2": "Cada pormenor pensado para o olhar infantil e o silêncio clínico",
-        "lead": "O módulo compacto compatível com os onze conjuntos de Construye con Lúa.",
+        "lead": "A Lúa monta-se sem parafusos nem cola e entra nos quinze mundos de Construye con Lúa.",
         "photos": [
           {
-            "img": "/assets/lua/lua-v5-montada.webp",
-            "alt": "Lúa v5 montada: cabeça com ecrã circular sobre o cubo de luz",
-            "title": "Montada e acesa",
-            "caption": "Cabeça com ecrã circular sobre o cubo de luz translúcido, encaixada na base."
+            "img": "/assets/lua/lua-v6-accesorios.webp",
+            "alt": "Lúa com chapéu e guizo, a sorrir no seu ecrã circular",
+            "title": "Veste-se a seu gosto",
+            "caption": "Laço ou guizo no peito, flor ou chapéu na cabeça e asas nas costas. Cada acessório entra a direito e sai da mesma forma."
           },
           {
-            "img": "/assets/lua/lua-v5-espalda.webp",
-            "alt": "Costas da Lúa v5 com a tampa da cabeça e os acessórios encaixados",
+            "img": "/assets/lua/lua-v6-espalda.webp",
+            "alt": "Costas da Lúa com as asas, a cauda e a marca na nuca",
             "title": "Vista traseira",
-            "caption": "Tampa da cabeça e acessórios encaixam com pinos, sem cola."
+            "caption": "Asas, cauda e, na nuca, a marca que a câmara do tablet reconhece. A porta USB-C de carregamento fica por baixo da cauda."
           },
           {
-            "img": "/assets/lua/lua-v5-despiece.webp",
-            "alt": "Vista explodida da Lúa v5: cabeça, cubo de luz, acessórios e base",
+            "img": "/assets/lua/lua-v6-despiece.webp",
+            "alt": "Vista explodida da Lúa: cabeça, orelhas, corpo translúcido, braços, patas, eletrónica e base",
             "title": "Vista explodida",
-            "caption": "Cabeça, cubo de luz, acessórios e base: cada peça encaixa com clique, sem parafusos à vista."
+            "caption": "Cabeça, orelhas, braços, patas e cauda entram a direito no corpo translúcido até ao batente, sem parafusos nem cola."
           }
         ],
-        "rgbAlt": "Protótipo modular da Lúa iluminado em âmbar, azul e verde",
-        "rgbOverline": "Versão modular para mesa de jogo",
-        "rgbTitle": "Iluminação suave em três estados e leitor NFC integrado",
-        "rgbDesc": "O corpo translúcido acompanha os turnos e as conquistas através de luz quente, fria ou verde, sem nunca utilizar tons punitivos nem sons que tapem a voz do adulto."
+        "lightsOverline": "A Lúa nos mundos de jogo",
+        "lightsTitle": "Cada mundo acende a Lúa com a sua cor",
+        "lightsDesc": "Ao receber a ficha de um mundo, o corpo translúcido assume a sua cor e guarda-a. A Lúa pede com uma luz, apaga-a e espera. Nenhuma tentativa acende uma luz de erro.",
+        "lightsAltPrefix": "Lúa iluminada com a cor do mundo",
+        "lights": [
+          "Amigos",
+          "Caminho",
+          "Som",
+          "Rampas",
+          "Sopro",
+          "Ponte",
+          "Horta",
+          "Casa",
+          "Pistas",
+          "Bombeiros",
+          "Clínica",
+          "Comboio",
+          "Teatro",
+          "Mercado",
+          "Ilha"
+        ]
       },
       "expressionsSection": {
         "overline": "Linguagem visual em ecrã circular",
@@ -2647,7 +2787,7 @@
         ],
         "rightTitle": "Corpo sensorial, NFC e respeito háptico",
         "rightBullets": [
-          "Leitor NFC integrado para reconhecer os onze cenários de Construye con Lúa mesmo sem tablet.",
+          "Leitor NFC integrado para reconhecer os quinze cenários de Construye con Lúa mesmo sem tablet.",
           "Erro sempre neutro: nunca utiliza luz vermelha nem vibração para assinalar uma falha.",
           "Vibração háptica desativada por defeito por respeito sensorial; apenas um adulto a pode ativar."
         ]
@@ -2662,23 +2802,23 @@
     },
     "construye": {
       "seo": {
-        "title": "Construye con Lúa, onze conjuntos manipulativos com NFC da Earlify Health Technologies",
-        "description": "Onze cenários modulares de construção com etiqueta NFC passiva para provocar fenómenos físicos com as mãos ou o sopro e transformá-los em linguagem junto do adulto.",
+        "title": "Construye con Lúa, quinze conjuntos manipulativos com NFC da Earlify Health Technologies",
+        "description": "Quinze cenários modulares de construção com etiqueta NFC passiva para provocar fenómenos físicos com as mãos ou o sopro e transformá-los em linguagem junto do adulto.",
         "keywords": "Construye con Lúa, conjuntos construção infantil NFC, intervenção precoce, jardins de infância, linguagem manipulativa, Earlify Health Technologies"
       },
       "hero": {
-        "badge": "Onze cenários manipulativos com reconhecimento NFC",
+        "badge": "Quinze cenários manipulativos com reconhecimento NFC",
         "h1Main": "Primeiro as mãos,",
         "h1Muted": "depois a palavra.",
-        "lead": "Onze conjuntos de construção para montar um pequeno mundo sobre a mesa, provocar um fenómeno físico com as mãos ou o sopro e nomeá-lo em diálogo com o adulto.",
+        "lead": "Quinze conjuntos de construção para montar um pequeno mundo sobre a mesa, provocar um fenómeno físico com as mãos ou o sopro e nomeá-lo em diálogo com o adulto.",
         "ctaPrimary": "Solicitar informação para centros",
-        "ctaSecondary": "Ver os 11 conjuntos",
-        "imgAlt": "Conjunto completo de cenários modulares de Construye con Lúa"
+        "ctaSecondary": "Ver os 15 conjuntos",
+        "imgAlt": "Lúa no seu suporte junto ao caminho de placas, à ponte e às portas-surpresa de Construye con Lúa"
       },
       "metricsAria": "Características principais de Construye con Lúa",
       "metrics": [
         {
-          "val": "11",
+          "val": "15",
           "label": "Mundos temáticos de física quotidiana e jogo simbólico com manuais visuais passo a passo."
         },
         {
@@ -2692,76 +2832,100 @@
       ],
       "setsSection": {
         "overline": "Catálogo visual de cenários",
-        "h2": "Onze mundos desenhados para provocar conversa real",
+        "h2": "Quinze mundos desenhados para provocar conversa real",
         "lead": "Cada cenário parte de uma ação concreta sobre a mesa para que o vocabulário nasça daquilo que a criança acabou de construir e observar.",
         "altPrefix": "Render de estúdio de",
         "altSuffix": "em Construye con Lúa",
         "items": [
           {
             "num": "01",
-            "name": "Kit Lúa",
-            "desc": "Base modular de iniciação para a mesa de trabalho e primeiros encaixes.",
-            "img": "/assets/construye/s0-kit-lua.jpg"
+            "name": "Kit base e amigos da Lúa",
+            "desc": "Uma casinha com orelhas na porta. Atrás espera alguém, e só sai se o chamarem.",
+            "img": "/assets/construye/set-s00.jpg"
           },
           {
             "num": "02",
-            "name": "O Caminho da Lúa",
-            "desc": "Percursos espaciais, turnos de jogo e vocabulário de direcionalidade.",
-            "img": "/assets/construye/s1-camino.jpg"
+            "name": "O caminho da Lúa e as portas-surpresa",
+            "desc": "A Lúa quer chegar ao parque: curvas, um túnel para os amigos e duas portas que guardam alguma coisa.",
+            "img": "/assets/construye/set-s01.jpg"
           },
           {
             "num": "03",
-            "name": "A Estação de Som",
-            "desc": "Relação causa e efeito entre ação manual e resposta visual.",
-            "img": "/assets/construye/s2-sonido.jpg"
+            "name": "A orquestra e gruta do eco da Lúa",
+            "desc": "Um tronco que soa grosso, um sino que soa fino e um tubo por onde viajam os segredos.",
+            "img": "/assets/construye/set-s02.jpg"
           },
           {
             "num": "04",
-            "name": "O Laboratório de Rampas",
-            "desc": "Velocidade, inclinação e descrição do movimento com objetos reais.",
-            "img": "/assets/construye/s3-rampas.jpg"
+            "name": "A montanha-russa e escorrega da Lúa",
+            "desc": "O Ovillo quer descer. Há curva, túnel e um desvio que manda a bola para um lado ou para o outro.",
+            "img": "/assets/construye/set-s03.jpg"
           },
           {
             "num": "05",
-            "name": "A Máquina de Sopro",
-            "desc": "Controlo respiratório guiado com bocais higiénicos individuais.",
-            "img": "/assets/construye/s4-soplo.jpg"
+            "name": "O moinho e o sopro da Lúa",
+            "desc": "É o aniversário da Lúa: três velas no bolo, um moinho que gira e uma bola que quer voar.",
+            "img": "/assets/construye/set-s04.jpg"
           },
           {
             "num": "06",
-            "name": "A Ponte do Equilíbrio",
-            "desc": "Peso, estabilidade e conversa comparativa sobre o equilíbrio.",
-            "img": "/assets/construye/s5-puente.jpg"
+            "name": "O barco pirata e balancé de tesouros",
+            "desc": "O barco balança sobre a onda. Em cada cesto cabe um tesouro, e nem sempre pesa o que parece.",
+            "img": "/assets/construye/set-s05.jpg"
           },
           {
             "num": "07",
-            "name": "O Jardim",
-            "desc": "Jogo simbólico sobre natureza, cores, formas e ações quotidianas.",
-            "img": "/assets/construye/s6-jardin.jpg"
+            "name": "A horta mágica e piquenique da Lúa",
+            "desc": "De uma semente nasce um caule, e outro, e outro. Lá em cima, uma flor que se ri. Depois, lanche.",
+            "img": "/assets/construye/set-s06.jpg"
           },
           {
             "num": "08",
-            "name": "A Esquadra",
-            "desc": "Papéis sociais, turnos de diálogo e normas partilhadas à mesa.",
-            "img": "/assets/construye/s8-comisaria.jpg"
+            "name": "A casa e rotinas da Lúa",
+            "desc": "Uma casa de quatro divisões que se vê pelos quatro lados. A Miga tem sono e há qualquer coisa no forno.",
+            "img": "/assets/construye/set-s07.jpg"
           },
           {
             "num": "09",
-            "name": "O Quartel de Bombeiros",
-            "desc": "Sequências de ação rápida, narração e vocabulário de profissões.",
-            "img": "/assets/construye/s9-bomberos.jpg"
+            "name": "A estação de resgate e pistas",
+            "desc": "O Ovillo perdeu a bola. O carro sai da estação, sobe a cancela e começa a busca.",
+            "img": "/assets/construye/set-s08.jpg"
           },
           {
             "num": "10",
-            "name": "O Hospital",
-            "desc": "Antecipação de rotinas de saúde, cuidado e vocabulário corporal.",
-            "img": "/assets/construye/s10-hospital.jpg"
+            "name": "Os bombeiros em resgate",
+            "desc": "O Pío fugiu para a copa da árvore. A escada cresce lanço a lanço, e lá em cima há um cesto.",
+            "img": "/assets/construye/set-s09.jpg"
           },
           {
             "num": "11",
-            "name": "Os Comboios",
-            "desc": "Encadeamento de peças, ritmo e expansão progressiva de frases.",
-            "img": "/assets/construye/s11-trenes.jpg"
+            "name": "A clínica veterinária e mimos da Lúa",
+            "desc": "Toca a ambulância. O Ovillo desce pela rampa, um pouco tonto. Quem brinca é quem cura.",
+            "img": "/assets/construye/set-s10.jpg"
+          },
+          {
+            "num": "12",
+            "name": "O comboio das palavras e mercadorias",
+            "desc": "A locomotiva gata puxa três vagões: um diz quem viaja, outro esconde o que leva e o último, para onde vai.",
+            "img": "/assets/construye/set-s11.jpg"
+          },
+          {
+            "num": "13",
+            "name": "O teatro de sombras e contos da Lúa",
+            "desc": "O pano está fechado. Atrás, alguém se mexe. Um, dois, três… era uma vez.",
+            "img": "/assets/construye/set-s12.jpg"
+          },
+          {
+            "num": "14",
+            "name": "O mercado e cozinha das emoções",
+            "desc": "Hoje há mercado. Pede-se, pesa-se, paga-se com pegadas e dá-se a provar. A Lúa abre a boca, ou não.",
+            "img": "/assets/construye/set-s13.jpg"
+          },
+          {
+            "num": "15",
+            "name": "A ilha do tesouro e os sentidos",
+            "desc": "Uma arca fechada e três chaves escondidas: uma na gruta, outra debaixo da ponte e outra sabe-se lá onde.",
+            "img": "/assets/construye/set-s14.jpg"
           }
         ]
       },
@@ -3199,7 +3363,7 @@
     "lua": {
       "seo": {
         "title": "Lúa｜Earlify Health Technologies 静默实体陪伴硬件",
-        "description": "将 Earlify Health 黑猫吉祥物化为桌面实体伙伴：28 种表情圆屏、三态柔光、可选触觉反馈与 NFC 识别，无麦克风亦无扬声器。",
+        "description": "将 Earlify Health 黑猫吉祥物化为桌面实体伙伴：28 种表情圆屏、多彩柔光、可选触觉反馈与 NFC 识别，无麦克风亦无扬声器。",
         "keywords": "Lúa, 教育社交机器人, 临床静默设计, 无麦克风无扬声器, 听力障碍, 人工耳蜗, NFC, Earlify Health Technologies"
       },
       "hero": {
@@ -3233,31 +3397,48 @@
       "gallery": {
         "overline": "工业设计与原型演进",
         "h2": "每一处细节，皆为儿童视线与临床静默而生",
-        "lead": "可与十一套 Construye con Lúa 积木场景无缝组合的紧凑模块版。",
+        "lead": "Lúa 无需螺丝与胶水即可组装，并可放入 Construye con Lúa 的全部十五个场景。",
         "photos": [
           {
-            "img": "/assets/lua/lua-v5-montada.webp",
-            "alt": "组装完成的 Lúa v5：圆形屏幕头部位于发光立方体之上",
-            "title": "组装完成并点亮",
-            "caption": "圆形屏幕头部安放在半透明发光立方体上，并卡入底座。"
+            "img": "/assets/lua/lua-v6-accesorios.webp",
+            "alt": "戴着帽子和铃铛的 Lúa，圆形屏幕上露出微笑",
+            "title": "随心装扮",
+            "caption": "胸前可配蝴蝶结或铃铛，头顶可配花朵或帽子，背后可装翅膀。每个配件直插即合，直拔即取。"
           },
           {
-            "img": "/assets/lua/lua-v5-espalda.webp",
-            "alt": "Lúa v5 背面：头部后盖与已卡装的配件",
+            "img": "/assets/lua/lua-v6-espalda.webp",
+            "alt": "Lúa 背面：翅膀、尾巴与后颈处的识别标记",
             "title": "背面",
-            "caption": "头部后盖与配件通过销钉卡装，无需胶水。"
+            "caption": "翅膀、尾巴，以及后颈处供平板摄像头识别的标记。USB-C 充电口位于尾巴下方。"
           },
           {
-            "img": "/assets/lua/lua-v5-despiece.webp",
-            "alt": "Lúa v5 爆炸图：头部、发光立方体、配件与底座",
+            "img": "/assets/lua/lua-v6-despiece.webp",
+            "alt": "Lúa 爆炸图：头部、耳朵、半透明机身、手臂、脚、电子模块与底座",
             "title": "爆炸图",
-            "caption": "头部、发光立方体、配件与底座：每个部件一扣即合，没有外露螺丝。"
+            "caption": "头部、耳朵、手臂、脚与尾巴直插入半透明机身直至到位，无需螺丝与胶水。"
           }
         ],
-        "rgbAlt": "Lúa 模块化原型呈现琥珀、蓝、绿三态柔光",
-        "rgbOverline": "桌面游戏模块化版本",
-        "rgbTitle": "三态柔和灯光与内置 NFC 识别",
-        "rgbDesc": "半透明机身以暖光、冷光与绿光温柔陪伴轮次切换与任务达成，绝不使用惩罚性红光或盖过成人人声的提示音。"
+        "lightsOverline": "游戏场景中的 Lúa",
+        "lightsTitle": "每个场景都为 Lúa 点亮专属色彩",
+        "lightsDesc": "收到某个场景的识别片后，半透明机身会亮起该场景的颜色并记住它。Lúa 用灯光发出请求，随后熄灯等待。任何一次尝试都不会点亮错误提示灯。",
+        "lightsAltPrefix": "亮起场景专属色彩的 Lúa：",
+        "lights": [
+          "朋友",
+          "小路",
+          "声音",
+          "坡道",
+          "吹气",
+          "桥",
+          "菜园",
+          "家",
+          "线索",
+          "消防",
+          "诊所",
+          "火车",
+          "剧场",
+          "市场",
+          "小岛"
+        ]
       },
       "expressionsSection": {
         "overline": "圆形屏幕视觉语言",
@@ -3346,7 +3527,7 @@
         ],
         "rightTitle": "感官机身、NFC 与触觉尊重",
         "rightBullets": [
-          "内置 NFC 读卡模块，即使脱离平板也可直接识别 Construye con Lúa 的全部十一套场景。",
+          "内置 NFC 读卡模块，即使脱离平板也可直接识别 Construye con Lúa 的全部十五套场景。",
           "错误反馈始终保持中性：绝不以红光或震动提示失误。",
           "出于感官友好原则，触觉震动默认关闭，仅由成人按需手动开启。"
         ]
@@ -3361,23 +3542,23 @@
     },
     "construye": {
       "seo": {
-        "title": "Construye con Lúa｜Earlify Health Technologies 十一套 NFC 实体建构教具",
-        "description": "十一套内置无源 NFC 标签的模块化桌面建构场景，让儿童用双手或吹气触发物理现象，并在成人陪伴对话中自然发展语言。",
+        "title": "Construye con Lúa｜Earlify Health Technologies 十五套 NFC 实体建构教具",
+        "description": "十五套内置无源 NFC 标签的模块化桌面建构场景，让儿童用双手或吹气触发物理现象，并在成人陪伴对话中自然发展语言。",
         "keywords": "Construye con Lúa, NFC 幼儿建构教具, 儿童早期干预, 幼儿园教具, 动手语言启蒙, Earlify Health Technologies"
       },
       "hero": {
-        "badge": "十一套支持 NFC 自动识别的实体建构场景",
+        "badge": "十五套支持 NFC 自动识别的实体建构场景",
         "h1Main": "先动手探索，",
         "h1Muted": "再开口表达。",
-        "lead": "十一套桌面模块化建构套装，让孩子亲手搭建微型世界、用双手或吹气引发真实物理现象，并在与成人的自然对话中为其命名和讲述。",
+        "lead": "十五套桌面模块化建构套装，让孩子亲手搭建微型世界、用双手或吹气引发真实物理现象，并在与成人的自然对话中为其命名和讲述。",
         "ctaPrimary": "索取机构配置方案",
-        "ctaSecondary": "浏览全部 11 套场景",
-        "imgAlt": "Construye con Lúa 全系列模块化建构场景展示"
+        "ctaSecondary": "浏览全部 15 套场景",
+        "imgAlt": "Lúa 立于底座上，旁边是 Construye con Lúa 的拼板小路、小桥与惊喜门"
       },
       "metricsAria": "Construye con Lúa 核心特点",
       "metrics": [
         {
-          "val": "11",
+          "val": "15",
           "label": "围绕日常物理现象与象征性游戏的主题场景，配套分步图文手册。"
         },
         {
@@ -3391,76 +3572,100 @@
       ],
       "setsSection": {
         "overline": "场景视觉目录",
-        "h2": "十一个激发真实对话的微型世界",
+        "h2": "十五个激发真实对话的微型世界",
         "lead": "每个场景都以一次具体的桌面动作为起点，让新词汇自然诞生于孩子刚刚亲手搭成并观察到的现象之中。",
         "altPrefix": "Construye con Lúa 场景渲染图：",
         "altSuffix": "",
         "items": [
           {
             "num": "01",
-            "name": "Lúa 入门套装",
-            "desc": "桌面建构基础底板与初次拼插启蒙模块。",
-            "img": "/assets/construye/s0-kit-lua.jpg"
+            "name": "基础套装与 Lúa 的朋友们",
+            "desc": "小屋的门上长着一对耳朵。门后有位朋友在等，只有被叫到才会出来。",
+            "img": "/assets/construye/set-s00.jpg"
           },
           {
             "num": "02",
-            "name": "Lúa 的小路",
-            "desc": "空间路径规划、轮流游戏与方位介词训练。",
-            "img": "/assets/construye/s1-camino.jpg"
+            "name": "Lúa 的小路与惊喜门",
+            "desc": "Lúa 想去公园：一路有弯道、给朋友们钻的隧道，还有两扇藏着东西的门。",
+            "img": "/assets/construye/set-s01.jpg"
           },
           {
             "num": "03",
-            "name": "声音驿站",
-            "desc": "建立动手操作与视觉反馈之间的因果联结。",
-            "img": "/assets/construye/s2-sonido.jpg"
+            "name": "Lúa 的乐队与回声洞",
+            "desc": "一截声音低沉的树干，一只声音清脆的铃铛，还有一根让悄悄话旅行的管子。",
+            "img": "/assets/construye/set-s02.jpg"
           },
           {
             "num": "04",
-            "name": "斜坡实验室",
-            "desc": "借助真实物体探索速度、坡度与运动描述词汇。",
-            "img": "/assets/construye/s3-rampas.jpg"
+            "name": "Lúa 的过山车与滑梯",
+            "desc": "Ovillo 想滑下去。这里有弯道、隧道，还有一个把球送往不同方向的岔道。",
+            "img": "/assets/construye/set-s03.jpg"
           },
           {
             "num": "05",
-            "name": "吹气动力机",
-            "desc": "配备独立卫生吹嘴的引导式呼吸气流控制教具。",
-            "img": "/assets/construye/s4-soplo.jpg"
+            "name": "Lúa 的风车与吹气游戏",
+            "desc": "今天是 Lúa 的生日：蛋糕上插着三支蜡烛，一架会转的风车，还有一颗想飞起来的球。",
+            "img": "/assets/construye/set-s04.jpg"
           },
           {
             "num": "06",
-            "name": "平衡之桥",
-            "desc": "围绕重量、稳固与平衡展开比较型语言对话。",
-            "img": "/assets/construye/s5-puente.jpg"
+            "name": "海盗船与宝藏跷跷板",
+            "desc": "海盗船在浪上摇晃。每个篮子能装一件宝藏，而它的重量并不总是看上去那样。",
+            "img": "/assets/construye/set-s05.jpg"
           },
           {
             "num": "07",
-            "name": "小花园",
-            "desc": "围绕自然、色彩、形状与日常动作的象征性游戏。",
-            "img": "/assets/construye/s6-jardin.jpg"
+            "name": "Lúa 的魔法菜园与野餐",
+            "desc": "一粒种子长出一节茎，又一节，再一节。顶上开出一朵会笑的花。然后，开始野餐。",
+            "img": "/assets/construye/set-s06.jpg"
           },
           {
             "num": "08",
-            "name": "社区警局",
-            "desc": "社会角色扮演、对话轮次与桌面共同规则练习。",
-            "img": "/assets/construye/s8-comisaria.jpg"
+            "name": "Lúa 的家与日常作息",
+            "desc": "一座四面都能看进去的四房小屋。Miga 困了，烤箱里还烤着东西。",
+            "img": "/assets/construye/set-s07.jpg"
           },
           {
             "num": "09",
-            "name": "消防站",
-            "desc": "快速动作序列、事件叙事与职业主题词汇拓展。",
-            "img": "/assets/construye/s9-bomberos.jpg"
+            "name": "救援站与线索",
+            "desc": "Ovillo 把球弄丢了。小车驶出救援站，栏杆抬起，搜寻开始。",
+            "img": "/assets/construye/set-s08.jpg"
           },
           {
             "num": "10",
-            "name": "小医院",
-            "desc": "预演就医流程、照护互动与身体部位词汇学习。",
-            "img": "/assets/construye/s10-hospital.jpg"
+            "name": "消防员出动救援",
+            "desc": "Pío 逃到了树梢上。梯子一节一节升高，顶端有一只篮子。",
+            "img": "/assets/construye/set-s09.jpg"
           },
           {
             "num": "11",
-            "name": "小火车",
-            "desc": "部件串联、节奏感知与句子长度循序渐进拓展。",
-            "img": "/assets/construye/s11-trenes.jpg"
+            "name": "Lúa 的宠物诊所与抱抱",
+            "desc": "救护车来了。Ovillo 顺着坡道滑下来，有点头晕。谁在玩，谁就来治病。",
+            "img": "/assets/construye/set-s10.jpg"
+          },
+          {
+            "num": "12",
+            "name": "词语与货物小火车",
+            "desc": "猫咪火车头拉着三节车厢：一节说出谁在旅行，一节藏着运的东西，最后一节说出要去哪里。",
+            "img": "/assets/construye/set-s11.jpg"
+          },
+          {
+            "num": "13",
+            "name": "Lúa 的皮影剧场与故事",
+            "desc": "幕布还合着，后面有人在动。一、二、三……很久很久以前。",
+            "img": "/assets/construye/set-s12.jpg"
+          },
+          {
+            "num": "14",
+            "name": "情绪市场与厨房",
+            "desc": "今天赶集。点单、称重、用爪印付钱，再请人尝一口。Lúa 张开嘴，或者不张。",
+            "img": "/assets/construye/set-s13.jpg"
+          },
+          {
+            "num": "15",
+            "name": "金银岛与感官",
+            "desc": "一只上锁的宝箱和三把藏起来的钥匙：一把在山洞里，一把在桥下，还有一把不知在哪里。",
+            "img": "/assets/construye/set-s14.jpg"
           }
         ]
       },
